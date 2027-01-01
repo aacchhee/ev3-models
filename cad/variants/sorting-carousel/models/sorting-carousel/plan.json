@@ -5085,28 +5085,28 @@
       "refs": [],
       "text": [
         [
-          "1. Print at 100% and check the 50 mm line. Cut out the 144 mm disc.",
-          "2. Back with light card. Use four 8 mm square removable pads. Aim for 2 mm combined thickness.",
-          "3. Place four narrow pads 16 mm on either side of centre and 40 mm each way along the rails.",
-          "4. Press down with 0 facing the EV3. Mark the hub and disc together."
+          "1. Print at 100%. Check disc.svg (50 mm) or sorteringskarusell.pdf (100 mm).",
+          "2. Cut Ø144 mm and back with light card.",
+          "3. Place four removable 8 × 8 mm pads at ±16 mm across and ±40 mm along the rails. Total with disc 2 mm.",
+          "4. Press 0 towards EV3. Mark hub and disc together. Save tape for samples."
         ],
         [
-          "1. Skriv ut i 100 % og mål streken på 50 mm. Klipp ut skiva på 144 mm.",
-          "2. Bruk lett kartong og fire avtakbare puter på 8 × 8 mm. Sikt mot 2 mm samlet tykkelse.",
-          "3. Sett fire smale teipbiter 16 mm til hver side for sentrum og 40 mm hver vei langs skinnene.",
-          "4. Trykk fast med 0 mot EV3. Sett et felles merke på nav og skive."
+          "1. Skriv ut i 100 %. Sjekk disc.svg (50 mm) eller sorteringskarusell.pdf (100 mm).",
+          "2. Klipp ut Ø144 mm og lim på tynn kartong.",
+          "3. Fest fire avtakbare puter 8 × 8 mm ved ±16 mm på tvers og ±40 mm langs skinnene. Med skiva i alt 2 mm.",
+          "4. Trykk fast med 0 mot EV3. Merk nav og skive sammen. Spar teipen til prøvene."
         ],
         [
-          "1. Печать 100 %, проверьте линию 50 мм. Вырежьте диск 144 мм.",
-          "2. Используйте картон и четыре съёмные накладки 8 × 8 мм. Общая толщина 2 мм.",
-          "3. Наклейте четыре полоски в 16 мм от центра поперёк и в 40 мм вдоль реек в обе стороны.",
-          "4. Прижмите нулём к EV3. Нанесите общую метку на диск и ступицу."
+          "1. Печать 100 %. Проверьте disc.svg (50 мм) или sorteringskarusell.pdf (100 мм).",
+          "2. Вырежьте Ø144 мм и наклейте на тонкий картон.",
+          "3. Четыре съёмные подушечки 8 × 8 мм на ±16 мм поперёк и ±40 мм вдоль реек. Вместе с диском 2 мм.",
+          "4. Прижмите нулём к EV3. Отметьте ступицу и диск вместе. Лента для образцов."
         ],
         [
-          "1. Drucke in 100 %, prüfe die 50-mm-Linie und schneide die 144-mm-Scheibe aus.",
-          "2. Nutzt Karton und vier ablösbare Pads von 8 × 8 mm. Zusammen 2 mm dick.",
-          "3. Klebe vier schmale Streifen je 16 mm seitlich und je 40 mm längs der Schienen von der Mitte entfernt auf.",
-          "4. Drücke die Scheibe mit 0 zum EV3 an. Markiere Nabe und Scheibe zusammen."
+          "1. Druck 100 %. Prüft disc.svg (50 mm) oder sorteringskarusell.pdf (100 mm).",
+          "2. Ø144 mm ausschneiden und auf dünnen Karton kleben.",
+          "3. Vier ablösbare Pads 8 × 8 mm bei ±16 mm quer und ±40 mm längs der Schienen. Mit Scheibe 2 mm.",
+          "4. Mit 0 zum EV3 andrücken. Nabe und Scheibe zusammen markieren. Klebeband für Proben aufheben."
         ]
       ],
       "eye": [
@@ -5123,16 +5123,20 @@
       ],
       "text": [
         [
-          "Fit the block from outside in holes three and five from the top."
+          "Fit the block from outside in holes three and five from the top.",
+          "Leave the disc and C in place even when hidden. Reserve one 35 cm lead for 3."
         ],
         [
-          "Sett klossen inn utenfra i hull tre og fem ovenfra."
+          "Sett klossen inn utenfra i hull tre og fem ovenfra.",
+          "La skiva og C sitte selv når de ikke vises. Legg av én kabel på 35 cm til 3."
         ],
         [
-          "Вставьте блок снаружи в третье и пятое отверстия сверху."
+          "Вставьте блок снаружи в третье и пятое отверстия сверху.",
+          "Оставьте диск и C на месте, даже если они скрыты. Отложите провод 35 см для 3."
         ],
         [
-          "Stecke den Block von außen ins dritte und fünfte Loch von oben."
+          "Stecke den Block von außen ins dritte und fünfte Loch von oben.",
+          "Scheibe und C auch in Ansichten ohne sie montiert lassen. Ein Kabel 35 cm für 3 bereitlegen."
         ]
       ],
       "eye": [
@@ -5796,7 +5800,7 @@
         ],
         [
           "1. Slå av. Drei tre runder med brikkene. Stopp ved gnissing eller glidning.",
-          "2. Bare registrering. Sjekk tomkoden og C fra 0 til 1 som vist.",
+          "2. Bare registrer. Sjekk tomkoden og C fra 0 til 1 som vist.",
           "3. Still 0 fra 11. Følg Prosjekter. Stopp ved feil nummer."
         ],
         [

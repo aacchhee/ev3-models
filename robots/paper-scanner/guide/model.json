@@ -36,7 +36,8 @@
         "Skyv det lille tannhjulet mot navet.",
         "Сдвиньте малую шестерню до ступицы.",
         "Schiebe das kleine Zahnrad bis zur Nabe."
-      ]
+      ],
+      "detail": 1
     },
     {
       "parts": "32526-15:2 2780-0:4",
@@ -174,21 +175,22 @@
     {
       "parts": "32524-71:1 32523-2:1 32184-4:1 43093-1:2",
       "text": [
-        "Place the post and green spacer beside the runner. Fit the corner block.",
-        "Sett stolpen og den grønne avstandsbjelken ved siden av skinnen. Fest hjørneklossen.",
-        "Установите стойку и зелёную распорку рядом с полозом. Закрепите угловой блок.",
-        "Stelle die Stütze und den grünen Abstandhalter neben die Leiste. Befestige den Eckverbinder."
-      ]
+        "Join the corner block to the post. Hold the loose post and green spacer beside the runner until the next step.",
+        "Fest hjørneklossen til stolpen. Hold den løse stolpen og det grønne mellomstykket inntil skinnen til neste trinn.",
+        "Прикрепите уголок к стойке. Придерживайте свободную стойку и зелёную планку у направляющей до следующего шага.",
+        "Eckblock am Pfosten befestigen. Losen Pfosten und grünes Zwischenstück bis zum nächsten Schritt an die Schiene halten."
+      ],
+      "detail": 1
     },
     {
       "parts": "32140-4:1 2780-0:2 3673-71:1 4519-71:1",
       "text": [
-        "Fit the red angle with the short pins.\nSlide the grey 3L axle into the cross hole until the ends are flush.",
-        "Fest den røde vinkelen med de korte pinnene.\nSkyv den grå 3L-akslingen gjennom krysshullet til endene ligger plant.",
-        "Закрепите красный уголок короткими штифтами.\nВставьте серую ось 3L в крестовое отверстие заподлицо.",
-        "Befestige den roten Winkel mit den kurzen Stiften.\nStecke die graue 3L-Achse bündig durch das Kreuzloch."
+        "Fit the red angle with the short pins.\nSlide the grey 3L axle into the cross hole until the ends are flush.\nPass it through the end hole of the 13L runner while a partner holds the spacer.",
+        "Fest den røde vinkelen med de korte pinnene.\nSkyv den grå 3L-akslingen gjennom krysshullet til endene ligger plant.\nFør den gjennom endehullet i 13L-skinnen mens en annen holder mellomstykket.",
+        "Закрепите красный уголок короткими штифтами.\nВставьте серую ось 3L в крестовое отверстие заподлицо.\nПроведите её через крайнее отверстие рейки 13L, пока напарник держит планку.",
+        "Befestige den roten Winkel mit den kurzen Stiften.\nStecke die graue 3L-Achse bündig durch das Kreuzloch.\nDurch das Endloch der 13L-Schiene führen. Zweite Person hält das Zwischenstück."
       ],
-      "detail": 1
+      "detail": 2
     },
     {
       "parts": "32523-2:1 32556-19:2",
@@ -281,19 +283,19 @@
     {
       "parts": "32524-71:1 32523-2:1 32184-4:1 43093-1:2",
       "text": [
-        "Place the post and green spacer beside the runner. Fit the corner block.",
-        "Sett stolpen og den grønne avstandsbjelken ved siden av skinnen. Fest hjørneklossen.",
-        "Установите стойку и зелёную распорку рядом с полозом. Закрепите угловой блок.",
-        "Stelle die Stütze und den grünen Abstandhalter neben die Leiste. Befestige den Eckverbinder."
+        "Join the corner block to the post. Hold the loose post and green spacer beside the runner until the next step.",
+        "Fest hjørneklossen til stolpen. Hold den løse stolpen og det grønne mellomstykket inntil skinnen til neste trinn.",
+        "Прикрепите уголок к стойке. Придерживайте свободную стойку и зелёную планку у направляющей до следующего шага.",
+        "Eckblock am Pfosten befestigen. Losen Pfosten und grünes Zwischenstück bis zum nächsten Schritt an die Schiene halten."
       ]
     },
     {
       "parts": "32140-4:1 2780-0:2 3673-71:1 4519-71:1",
       "text": [
-        "Fit the red angle with the short pins.\nSlide the grey 3L axle into the cross hole until the ends are flush.",
-        "Fest den røde vinkelen med de korte pinnene.\nSkyv den grå 3L-akslingen gjennom krysshullet til endene ligger plant.",
-        "Закрепите красный уголок короткими штифтами.\nВставьте серую ось 3L в крестовое отверстие заподлицо.",
-        "Befestige den roten Winkel mit den kurzen Stiften.\nStecke die graue 3L-Achse bündig durch das Kreuzloch."
+        "Fit the red angle with the short pins.\nSlide the grey 3L axle into the cross hole until the ends are flush.\nPass it through the end hole of the 13L runner while a partner holds the spacer.",
+        "Fest den røde vinkelen med de korte pinnene.\nSkyv den grå 3L-akslingen gjennom krysshullet til endene ligger plant.\nFør den gjennom endehullet i 13L-skinnen mens en annen holder mellomstykket.",
+        "Закрепите красный уголок короткими штифтами.\nВставьте серую ось 3L в крестовое отверстие заподлицо.\nПроведите её через крайнее отверстие рейки 13L, пока напарник держит планку.",
+        "Befestige den roten Winkel mit den kurzen Stiften.\nStecke die graue 3L-Achse bündig durch das Kreuzloch.\nDurch das Endloch der 13L-Schiene führen. Zweite Person hält das Zwischenstück."
       ],
       "detail": 1
     },
@@ -359,10 +361,10 @@
     {
       "parts": "95652-15:1 43093-1:2",
       "text": [
-        "Press the cross ends into the black blocks.\nBefore mounting, click the 25 cm lead for 2 into the sensor.\nPush the sensor onto the round ends with both eyes up. Route the lead sideways.",
-        "Trykk kryssendene inn i de svarte klossene.\nKlikk kabelen på 25 cm til port 2 inn i sensoren før du monterer den.\nTrykk sensoren på de runde endene med begge øynene opp. Før kabelen ut til siden.",
-        "Вставьте крестовые концы в чёрные блоки.\nДо установки защёлкните в датчике кабель 25 см для порта 2.\nНаденьте датчик на круглые концы глазами вверх. Отведите провод вбок.",
-        "Drücke die Kreuzenden in die schwarzen Blöcke.\nStecke vor dem Einbau das 25-cm-Kabel für 2 in den Sensor.\nStecke den Sensor mit den Augen nach oben auf die runden Enden. Führe das Kabel seitlich heraus."
+        "Press the cross ends into the black blocks.\nBefore mounting, click the 25 cm lead for 2 into the sensor.\nPush the sensor onto the round ends with both eyes up. Route the lead sideways.\nSome views hide cables. Park free ends outside the moving parts until 67–68.",
+        "Trykk kryssendene inn i de svarte klossene.\nKlikk kabelen på 25 cm til port 2 inn i sensoren før du monterer den.\nTrykk sensoren på de runde endene med begge øynene opp. Før kabelen ut til siden.\nNoen bilder skjuler kablene. Hold frie ender unna bevegelige deler til 67–68.",
+        "Вставьте крестовые концы в чёрные блоки.\nДо установки защёлкните в датчике кабель 25 см для порта 2.\nНаденьте датчик на круглые концы глазами вверх. Отведите провод вбок.\nНа части рисунков провода скрыты. До шагов 67–68 держите концы вдали от подвижных деталей.",
+        "Drücke die Kreuzenden in die schwarzen Blöcke.\nStecke vor dem Einbau das 25-cm-Kabel für 2 in den Sensor.\nStecke den Sensor mit den Augen nach oben auf die runden Enden. Führe das Kabel seitlich heraus.\nKabel teils ausgeblendet. Freie Enden bis 67–68 von beweglichen Teilen fernhalten."
       ],
       "detail": 1
     },
@@ -476,7 +478,8 @@
         "Trykk det lille tannhjulet mot bjelken.",
         "Прижмите малую шестерню к балке.",
         "Drücke das kleine Zahnrad an den Balken."
-      ]
+      ],
+      "detail": 1
     },
     {
       "parts": "3649-0:1 48989-0:2",
@@ -496,7 +499,7 @@
         "Наденьте белую балку отверстиями 1, 3, 13 и 15 на штифты.\nВведите ось со стороны белой балки через отверстие 8 и шестерню.\nТорец оси вровень с внешней стороной первой балки.",
         "Drücke den weißen Balken mit Loch 1, 3, 13 und 15 auf die Stifte.\nSchiebe die Achse von der weißen Seite durch Loch 8 und das Zahnrad.\nAchse außen bündig mit dem ersten Balken einsetzen."
       ],
-      "detail": 1
+      "detail": 2
     },
     {
       "parts": "3713-71:2 56908-71:1 41897-0:1",
@@ -505,7 +508,8 @@
         "Sett dekket på felgen først.\nSkyv hjulet mot den første bøssingen.\nSett den andre bøssingen på motsatt side.",
         "Сначала наденьте шину на обод.\nСдвиньте колесо до первой втулки.\nПоставьте вторую втулку с другой стороны.",
         "Setze zuerst den Reifen auf die Felge.\nSchiebe das Rad bis zur ersten Buchse.\nSetze die zweite Buchse auf die Gegenseite."
-      ]
+      ],
+      "detail": 1
     },
     {
       "parts": "59443-4:1 4519-71:1 92911-72:1 99948-494:1 3713-71:1",
@@ -514,7 +518,8 @@
         "Forleng akslingen med den røde skjøten og 3L-akslingen.\nTrykk inn kulen. Skyv på holderen og lås med bøssingen.",
         "Удлините вал красной муфтой и осью 3L.\nВставьте шар. Наденьте держатель и закрепите втулкой.",
         "Verlängere die Welle mit dem roten Verbinder und der 3L-Achse.\nDrücke die Kugel ein. Schiebe die Fassung auf und sichere sie mit der Buchse."
-      ]
+      ],
+      "detail": 1
     },
     {
       "parts": "32524-71:2 2780-0:2",
@@ -571,7 +576,7 @@
         "Закрепите длинную балку двумя штифтами. Проденьте ось через ролик и установите обе полувтулки.",
         "Befestige den langen Arm mit zwei Stiften. Schiebe die Achse durch die Rolle und setze beide halben Buchsen auf."
       ],
-      "detail": 1
+      "detail": 2
     },
     {
       "parts": "4185-72:1 32523-0:2 6558-1:1",
@@ -596,21 +601,22 @@
     {
       "parts": "32526-15:1 32140-4:1 2780-0:1",
       "text": [
-        "Fit both bent beams at the loose end of the rail.",
-        "Sett begge vinkelbjelkene på den løse enden av skinnen.",
-        "Установите обе угловые балки на свободном конце рельса.",
-        "Setze beide Winkelbalken an das lose Ende der Schiene."
-      ]
+        "Pin the two bent beams together. Hold them at the free end of the rail until the next step.",
+        "Fest de to vinkelbjelkene sammen med pinnen. Hold dem ved den frie enden av skinnen til neste trinn.",
+        "Соедините две угловые балки штифтом. До следующего шага придерживайте их у свободного конца направляющей.",
+        "Die beiden Winkelbalken mit dem Stift verbinden. Bis zum nächsten Schritt ans freie Schienenende halten."
+      ],
+      "detail": 1
     },
     {
       "parts": "32073-71:1 32123-14:2 3706-71:1 32013-0:2",
       "text": [
-        "Slide both axles through the bracket and fit the end stops.\nRemove the temporary support.",
-        "Før begge akslingene gjennom braketten og sett på stoppene.\nFjern den midlertidige støtten.",
-        "Вставьте оси в кронштейн и закрепите ограничители.\nУберите временную опору.",
-        "Schiebe beide Achsen durch den Halter und sichere die Enden.\nEntferne die provisorische Stütze."
+        "1. Have a partner hold white outside and red at the last two rail holes.\n2. Fit 5L through the next-to-last hole and 6L through the last.\n3. Secure both ends before taking away the support.",
+        "1. La en annen holde den hvite vinkelen utvendig og den røde ved de to siste hullene.\n2. Sett 5L i nest siste hull og 6L i siste.\n3. Lås endene før dere tar bort støtten.",
+        "1. Напарник держит белый уголок снаружи, красный у двух крайних отверстий.\n2. Вставьте 5L в предпоследнее отверстие, 6L в крайнее.\n3. Закрепите концы и уберите подпорку.",
+        "1. Zu zweit den weißen Winkel außen und den roten an den letzten zwei Löchern halten.\n2. 5L durchs vorletzte und 6L durchs letzte Loch stecken.\n3. Beide Enden sichern, dann Stütze entfernen."
       ],
-      "detail": 1
+      "detail": 2
     },
     {
       "parts": "95648-15:1 2780-0:2",
@@ -697,16 +703,16 @@
       "Druckt fjellkartlegging.pdf und bilderekonstruksjon.pdf einzeln auf mattem A4 bei 100 %. Prüft den 100-mm-Strich. Scannt die Karte einmal und dasselbe Bild zweimal. Blatt neu einlegen. Drei verschiedene CSV-Dateien mit je 121 unterschiedlichen Punkten behalten."
     ],
     [
-      "Use Record only. With motors idle, move B away from switch 1 and feed C forward by 10 mm each. Expect about +102° each. Check black and white on 3. Return to electrical closure on 1. Mark this point and back off 4 mm. Verify 1 is released.",
-      "Velg Bare registrering. Med motorene i ro flytter dere B bort fra bryter 1 og C i materetningen, begge 10 mm. Vent omtrent +102° på hver. Prøv svart og hvitt på 3. Gå tilbake til 1 skifter verdi. Merk punktet og trekk 4 mm tilbake. Sjekk at 1 er ute.",
-      "В режиме записи без запуска вручную сдвиньте B от кнопки и C вперёд на 10 мм. Ожидайте около +102° на каждой оси. Проверьте чёрное и белое на 3. Вернитесь до смены значения 1. Отметьте точку, отступите 4 мм и проверьте отпускание.",
-      "Nur aufzeichnen. Bewegt B vom Taster und C in Vorschubrichtung je 10 mm von Hand. Erwartet je etwa +102°. Prüft Schwarz und Weiß auf 3. Zurück bis 1 umschaltet. Markiert den Punkt, geht 4 mm zurück und prüft die Freigabe."
+      "After step 68 centre stiff smooth 210 × 254 × 0.5 mm card on both ramps. Start 48 mm before the feed axle. Support the outer edge level with fixed stacks, about 97 mm high. Check 7–8 mm from lens to paper. Stop for sag or rubbing.",
+      "Etter 68 sentrerer dere stiv, glatt kartong på 210 × 254 × 0,5 mm over begge rampene. Start 48 mm før valseakselen. Støtt ytterkanten vannrett på faste stabler, ca. 97 mm høye. Sjekk 7–8 mm fra linse til ark. Stopp ved svikt eller gnissing.",
+      "После 68 положите по центру обеих рамп гладкий жёсткий картон 210 × 254 × 0,5 мм. Ближний край за 48 мм до оси. Подоприте дальний край на той же высоте закреплёнными стопками около 97 мм. Проверьте зазор 7–8 мм до бумаги. При прогибе или трении остановитесь.",
+      "Nach 68 festen glatten Karton 210 × 254 × 0,5 mm mittig auf beide Rampen legen. Beginn 48 mm vor der Walzenachse. Außenkante waagerecht auf festen Stapeln etwa 97 mm hoch abstützen. Linse bis Papier 7–8 mm. Bei Durchhang oder Reibung stoppen."
     ],
     [
-      "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · events off",
-      "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · uten hendelser",
-      "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · без событий",
-      "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · ohne Ereignisse"
+      "Use Record only. With motors idle, move B away from switch 1 and feed C forward by 10 mm each. Expect about +102° each. Check black and white on 3. Return to electrical closure on 1. Mark this point and back off 4 mm. Verify 1 is released.",
+      "Velg Bare registrer. Med motorene i ro flytter dere B bort fra bryter 1 og C i materetningen, begge 10 mm. Vent omtrent +102° på hver. Prøv svart og hvitt på 3. Gå tilbake til 1 skifter verdi. Merk punktet og trekk 4 mm tilbake. Sjekk at 1 er ute.",
+      "В режиме записи без запуска вручную сдвиньте B от кнопки и C вперёд на 10 мм. Ожидайте около +102° на каждой оси. Проверьте чёрное и белое на 3. Вернитесь до смены значения 1. Отметьте точку, отступите 4 мм и проверьте отпускание.",
+      "Nur aufzeichnen. Bewegt B vom Taster und C in Vorschubrichtung je 10 mm von Hand. Erwartet je etwa +102°. Prüft Schwarz und Weiß auf 3. Zurück bis 1 umschaltet. Markiert den Punkt, geht 4 mm zurück und prüft die Freigabe."
     ],
     [
       "Before every attempt, including after Back, return B by hand to 4 mm from first electrical contact. Check that 1 is released.",
@@ -721,10 +727,10 @@
       "Vor dem Start das Blatt mit Druck nach oben an beide Reifen legen. 2 frei lassen. Unten Modelldateien → A1_B2.py → Code öffnen wählen. Code mit Aufzeichnung starten."
     ],
     [
-      "After step 68 centre stiff smooth 210 × 254 × 0.5 mm card on both ramps. Start 48 mm before the feed axle. Support the outer edge level with fixed stacks, about 97 mm high. Check 7–8 mm from lens to paper. Stop for sag or rubbing.",
-      "Etter 68 sentrerer dere stiv, glatt kartong på 210 × 254 × 0,5 mm over begge rampene. Start 48 mm før valseakselen. Støtt ytterkanten vannrett på faste stabler, ca. 97 mm høye. Sjekk 7–8 mm fra linse til ark. Stopp ved svikt eller gnissing.",
-      "После 68 положите по центру обеих рамп гладкий жёсткий картон 210 × 254 × 0,5 мм. Ближний край за 48 мм до оси. Подоприте дальний край на той же высоте закреплёнными стопками около 97 мм. Проверьте зазор 7–8 мм до бумаги. При прогибе или трении остановитесь.",
-      "Nach 68 festen glatten Karton 210 × 254 × 0,5 mm mittig auf beide Rampen legen. Beginn 48 mm vor der Walzenachse. Außenkante waagerecht auf festen Stapeln etwa 97 mm hoch abstützen. Linse bis Papier 7–8 mm. Bei Durchhang oder Reibung stoppen."
+      "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · events off",
+      "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · uten hendelser",
+      "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · без событий",
+      "A1_B2.py · B° C° 3 (%) row col ready · 25 ms × 300 s · ohne Ereignisse"
     ],
     [
       "Mark both sides of the card at sheet length minus 50 mm from the axle (247 mm for A4). Centre within 8 s. After feed compare both trailing corners, not the hidden ticks. Right within 10 s only if both are within 1 mm. Otherwise Back. Extend both marks onto fixed tape tabs outside the paper before loading.",
@@ -739,10 +745,10 @@
       "Zweimal beim Hinweis mit Zurück abbrechen. Fehlen an beiden Ecken jedes Mal 2 mm, tillegg um 2 erhöhen. Überschuss abziehen. Bereich 3–20 mm. Neu einlegen und prüfen. Bei Schieflauf, Schlupf oder falscher Richtung stoppen."
     ],
     [
-      "Save the full CSV. Repeat if readings are missing.",
-      "Lagre hele CSV-fila. Gjenta hvis avlesninger mangler.",
-      "Сохраните весь CSV. При пропусках повторите.",
-      "Speichert die ganze CSV-Datei. Bei Lücken wiederholen."
+      "Save the full CSV. Require 121 points and at least two final rows with v_ready = 2.",
+      "Lagre hele CSV-fila. Krev 121 punkter og minst to siste rader med v_ready = 2.",
+      "Сохраните весь CSV. Нужны 121 точка и минимум две последние строки с v_ready = 2.",
+      "Ganze CSV speichern. 121 Punkte und mindestens zwei Schlusszeilen mit v_ready = 2 prüfen."
     ]
   ]
 }

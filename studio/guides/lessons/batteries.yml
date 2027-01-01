@@ -120,6 +120,7 @@ paper-scanner:
 light-follower:
   text:
     - ["Use the rechargeable pack or fit six AA cells before the white beam under 1–4.", "Bruk det oppladbare batteriet eller sett inn seks AA-batterier før den hvite bjelken under 1–4.", "Вставьте аккумулятор или шесть AA до балки под 1–4.", "Setzt Akku oder sechs AA vor dem weißen Balken unter 1–4 ein."]
+    - ["Work in pairs. Switch off. For charging remove the beam under 1–4 if needed. For AA cells and reassembly follow 135–137.", "Jobb to sammen. Slå av. Ta om nødvendig av bjelken under 1–4 for lading. For AA og montering, følg 135–137.", "Работайте вдвоём. Выключите блок. Для зарядки при необходимости снимите балку под 1–4. Замена AA и сборка на шагах 135–137.", "Zu zweit arbeiten. Ausschalten. Zum Laden bei Bedarf Balken unter 1–4 abziehen. Für AA und Zusammenbau 135–137 befolgen."]
   robots: [light-follower]
 wave-driver:
   text:
@@ -128,6 +129,7 @@ wave-driver:
 sorting-carousel:
   text:
     - ["Use the rechargeable pack or fit six AA cells before the white beam under 1–4.", "Bruk batteripakken eller sett inn seks AA-batterier før bjelken under 1–4.", "Вставьте аккумулятор или шесть AA до балки под 1–4.", "Setzt Akku oder sechs AA vor dem Balken unter 1–4 ein."]
+    - ["Work in pairs. Switch off. For charging remove the beam under 1–4 if needed. For AA cells and reassembly follow 98–100.", "Jobb to sammen. Slå av. Ta om nødvendig av bjelken under 1–4 for lading. For AA og montering, følg 98–100.", "Работайте вдвоём. Выключите блок. Для зарядки при необходимости снимите балку под 1–4. Замена AA и сборка на шагах 98–100.", "Zu zweit arbeiten. Ausschalten. Zum Laden bei Bedarf Balken unter 1–4 abziehen. Für AA und Zusammenbau 98–100 befolgen."]
   robots: [sorting-carousel]
 farmers-ferry:
   text:

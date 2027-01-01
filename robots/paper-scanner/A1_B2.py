@@ -272,6 +272,7 @@ with robot.start():
         nr += 1
     robot.motor_stop("BC")
     if ok and nr == 121 and lystall == 605:
+        ready = 2
         robot.write("Sjekk 121 i CSV", 3)
     else:
         robot.write("Sjekk. Prov igjen", 3)

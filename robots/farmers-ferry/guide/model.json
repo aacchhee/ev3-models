@@ -533,10 +533,10 @@
       "id": "rear-corners",
       "parts": "44809-4:2",
       "text": [
-        "Fit the red corners on the outer pins.\nPoint the top holes up.",
-        "Fest de røde hjørnene på de ytre pinnene.\nVend topphullene opp.",
-        "Наденьте красные уголки на внешние штифты.\nВерхние отверстия направьте вверх.",
-        "Setze die roten Ecken auf die äußeren Stifte.\nDie oberen Löcher zeigen nach oben."
+        "Fit the red corners on the outer pins.\nPoint the top holes up.\nHold them upright until 52.",
+        "Fest de røde hjørnene på de ytre pinnene.\nVend topphullene opp.\nHold dem slik til 52.",
+        "Наденьте красные уголки на внешние штифты.\nВерхние отверстия направьте вверх.\nДержите их так до шага 52.",
+        "Setze die roten Ecken auf die äußeren Stifte.\nDie oberen Löcher zeigen nach oben.\nBis 52 so festhalten."
       ],
       "source": 34
     },
@@ -610,10 +610,10 @@
       "id": "right-wheel",
       "parts": "",
       "text": [
-        "Keep the raised centre of the rim facing out.\nSlide the wheel onto the axle.\nSpin it gently to check it clears the brace.",
-        "Vend det utstående navet utover.\nTre hjulet på akselen.\nDrei hjulet forsiktig og sjekk at det går klar av staget.",
-        "Выступающая ступица должна смотреть наружу.\nНаденьте колесо на ось.\nПоверните колесо рукой и проверьте, что оно не задевает распорку.",
-        "Die vorstehende Nabe zeigt nach außen.\nSchiebe das Rad auf die Achse.\nDrehe das Rad vorsichtig und prüfe, ob es an der Strebe vorbeiläuft."
+        "Keep the raised centre of the rim facing out.\nSlide the wheel onto the axle.\nSpin it gently to check it clears the brace.\nLeave about 7 mm outside the hub for the retainer.",
+        "Vend det utstående navet utover.\nTre hjulet på akselen.\nDrei hjulet forsiktig og sjekk at det går klar av staget.\nLa ca. 7 mm stikke ut fra navet til låsen.",
+        "Выступающая ступица должна смотреть наружу.\nНаденьте колесо на ось.\nПоверните колесо рукой и проверьте, что оно не задевает распорку.\nОставьте около 7 мм за ступицей для фиксатора.",
+        "Die vorstehende Nabe zeigt nach außen.\nSchiebe das Rad auf die Achse.\nDrehe das Rad vorsichtig und prüfe, ob es an der Strebe vorbeiläuft.\nEtwa 7 mm für die Sicherung aus der Nabe ragen lassen."
       ],
       "source": 39
     },
@@ -665,10 +665,10 @@
       "id": "left-wheel",
       "parts": "",
       "text": [
-        "Keep the raised centre of the rim facing out.\nSlide the wheel onto the axle.\nSpin it gently to check it clears the brace.",
-        "Vend det utstående navet utover.\nTre hjulet på akselen.\nDrei hjulet forsiktig og sjekk at det går klar av staget.",
-        "Выступающая ступица должна смотреть наружу.\nНаденьте колесо на ось.\nПоверните колесо рукой и проверьте, что оно не задевает распорку.",
-        "Die vorstehende Nabe zeigt nach außen.\nSchiebe das Rad auf die Achse.\nDrehe das Rad vorsichtig und prüfe, ob es an der Strebe vorbeiläuft."
+        "Keep the raised centre of the rim facing out.\nSlide the wheel onto the axle.\nSpin it gently to check it clears the brace.\nLeave about 7 mm outside the hub for the retainer.",
+        "Vend det utstående navet utover.\nTre hjulet på akselen.\nDrei hjulet forsiktig og sjekk at det går klar av staget.\nLa ca. 7 mm stikke ut fra navet til låsen.",
+        "Выступающая ступица должна смотреть наружу.\nНаденьте колесо на ось.\nПоверните колесо рукой и проверьте, что оно не задевает распорку.\nОставьте около 7 мм за ступицей для фиксатора.",
+        "Die vorstehende Nabe zeigt nach außen.\nSchiebe das Rad auf die Achse.\nDrehe das Rad vorsichtig und prüfe, ob es an der Strebe vorbeiläuft.\nEtwa 7 mm für die Sicherung aus der Nabe ragen lassen."
       ],
       "source": 42
     },
@@ -687,10 +687,10 @@
       "id": "left-cable",
       "parts": "",
       "text": [
-        "Connect the left motor to port B with a 35 cm cable.\nLoop it above the tyre and outside the brace.",
-        "Koble venstre motor til port B med en 35 cm kabel.\nLegg kabelen i en bue over dekket utenfor staget.",
-        "Подключите левый мотор к порту B кабелем 35 см.\nПроложите петлю над шиной снаружи распорки.",
-        "Verbinde den linken Motor mit Anschluss B über ein 35 cm langes Kabel.\nLege die Schlaufe über den Reifen außen an der Strebe vorbei."
+        "Connect the left motor to port B with a 35 cm cable.\nLoop it above the tyre and outside the brace.\nColours show the routes of the black leads.",
+        "Koble venstre motor til port B med en 35 cm kabel.\nLegg kabelen i en bue over dekket utenfor staget.\nFargene viser banen til de svarte kablene.",
+        "Подключите левый мотор к порту B кабелем 35 см.\nПроложите петлю над шиной снаружи распорки.\nЦветом показаны трассы чёрных проводов.",
+        "Verbinde den linken Motor mit Anschluss B über ein 35 cm langes Kabel.\nLege die Schlaufe über den Reifen außen an der Strebe vorbei.\nFarben zeigen die Wege der schwarzen Kabel."
       ],
       "source": 44
     },
@@ -1023,10 +1023,10 @@
       "id": "gyro-ready",
       "parts": "",
       "text": [
-        "Check both red buttons move freely.\nKeep the loop clear of the display and keys.",
-        "Sjekk at begge røde knapper går fritt.\nHold løkken unna skjerm og taster.",
-        "Проверьте свободный ход обеих красных кнопок.\nПетля не должна закрывать экран и клавиши.",
-        "Prüfe beide roten Tasten auf freien Hub.\nHalte Bildschirm und Tasten frei."
+        "Check both red buttons move freely.\nKeep the loop clear of the display and keys.\nKeep both front units connected as in 101.",
+        "Sjekk at begge røde knapper går fritt.\nHold løkken unna skjerm og taster.\nLa begge enhetene foran stå tilkoblet som i 101.",
+        "Проверьте свободный ход обеих красных кнопок.\nПетля не должна закрывать экран и клавиши.\nОставьте оба передних узла подключёнными, как в 101.",
+        "Prüfe beide roten Tasten auf freien Hub.\nHalte Bildschirm und Tasten frei.\nBeide vorderen Einheiten wie in 101 angeschlossen lassen."
       ],
       "source": 10
     },
@@ -1094,10 +1094,10 @@
       "id": "dock",
       "parts": "",
       "text": [
-        "1. Brace both uprights square. Align the crosses with the red buttons.\n2. Fit the 30 mm high blocks. Start at 18 mm front and 32.5 mm rear projection.\n3. Roll by hand. Shim until each switch closes before the block takes the load.",
-        "1. Støtt begge kaiene i rett vinkel. Rett kryssene mot de røde knappene.\n2. Fest klossene med høyde 30 mm. Start med 18 mm utstikk foran og 32,5 mm bak.\n3. Trill for hånd. Juster med mellomlegg til bryteren slår inn før klossen tar imot.",
-        "1. Закрепите стойки под прямым углом. Совместите кресты с красными кнопками.\n2. Закрепите упоры высотой 30 мм. Начальный выступ спереди 18 мм, сзади 32,5 мм.\n3. Катите рукой. Подберите прокладки так, чтобы датчик срабатывал до касания упора.",
-        "1. Stütze beide Wände rechtwinklig ab. Richte die Kreuze auf die roten Tasten aus.\n2. Montiere 30 mm hohe Klötze. Beginne mit 18 mm Überstand vorn und 32,5 mm hinten.\n3. Schiebe von Hand. Unterlege die Klötze so, dass die Taste vor dem Anschlag schaltet."
+        "1. Brace both uprights square. Align the crosses with the red buttons.\n2. Fit the 30 mm high blocks. Start at 18 mm front and 32.5 mm rear projection.\n3. Roll by hand. Shim until each switch closes before the block takes the load.\nThe switch must close before the low support hits the stop. Never bottom the button.",
+        "1. Støtt begge kaiene i rett vinkel. Rett kryssene mot de røde knappene.\n2. Fest klossene med høyde 30 mm. Start med 18 mm utstikk foran og 32,5 mm bak.\n3. Trill for hånd. Juster med mellomlegg til bryteren slår inn før klossen tar imot.\nBryteren må slå inn før den lave støtten treffer stoppet. Ikke press knappen i bunn.",
+        "1. Закрепите стойки под прямым углом. Совместите кресты с красными кнопками.\n2. Закрепите упоры высотой 30 мм. Начальный выступ спереди 18 мм, сзади 32,5 мм.\n3. Катите рукой. Подберите прокладки так, чтобы датчик срабатывал до касания упора.\nДатчик должен сработать до касания нижней опоры. Не вжимайте кнопку до упора.",
+        "1. Stütze beide Wände rechtwinklig ab. Richte die Kreuze auf die roten Tasten aus.\n2. Montiere 30 mm hohe Klötze. Beginne mit 18 mm Überstand vorn und 32,5 mm hinten.\n3. Schiebe von Hand. Unterlege die Klötze so, dass die Taste vor dem Anschlag schaltet.\nSchalter muss vor Anschlag der unteren Stütze schließen. Knopf nie ganz eindrücken."
       ]
     },
     {
@@ -1122,10 +1122,10 @@
     },
     {
       "text": [
-        "1. Record only. Roll both ways by hand. Check 1 and 2 separately.\n2. Towards 1 both B and C should rise about 205° per 100 mm. If both fall set mot_h = −1.\n3. Stop if they disagree, a wheel rubs or a switch misses.",
-        "1. Velg Bare registrering. Trill begge veier for hånd. Prøv 1 og 2 hver for seg.\n2. Mot 1 skal B og C øke ca. 205° per 100 mm. Hvis begge synker, sett mot_h = −1.\n3. Stopp ved ulike utslag, hjul som subber eller brytere som ikke virker.",
-        "1. Только запись. Прокатите в обе стороны. Проверьте 1 и 2 отдельно.\n2. К 1 оба счётчика B и C растут примерно на 205° за 100 мм. Если оба убывают, задайте mot_h = −1.\n3. При расхождении, трении или пропуске контакта остановитесь.",
-        "1. Nur aufzeichnen. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.\n2. Zu 1 steigen B und C um etwa 205° pro 100 mm. Fallen beide, mot_h = −1 setzen.\n3. Bei Abweichung, Reiben oder fehlendem Kontakt stoppen."
+        "1. Record only. Roll both ways by hand. Check 1 and 2 separately.\n2. Towards 1 both B and C should rise about 205° per 100 mm. If both fall set mot_h = -1.\n3. Stop if they disagree, a wheel rubs or a switch misses.",
+        "1. Velg Bare registrer. Trill begge veier for hånd. Prøv 1 og 2 hver for seg.\n2. Mot 1 skal B og C øke ca. 205° per 100 mm. Hvis begge synker, sett mot_h = -1.\n3. Stopp ved ulike utslag, hjul som subber eller brytere som ikke virker.",
+        "1. Только запись. Прокатите в обе стороны. Проверьте 1 и 2 отдельно.\n2. К 1 оба счётчика B и C растут примерно на 205° за 100 мм. Если оба убывают, задайте mot_h = -1.\n3. При расхождении, трении или пропуске контакта остановитесь.",
+        "1. Nur aufzeichnen. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.\n2. Zu 1 steigen B und C um etwa 205° pro 100 mm. Fallen beide, mot_h = -1 setzen.\n3. Bei Abweichung, Reiben oder fehlendem Kontakt stoppen."
       ],
       "parts": ""
     },
