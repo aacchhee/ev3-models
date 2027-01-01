@@ -1,0 +1,38 @@
+[
+ {
+  "model": "ev3ram-coin-pusher/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   4,
+   23
+  ],
+  "reason": "IDs 4 and 21. The continuous X-axis core inferred for 87082 spans its real central transverse round hole. 2780 enters that hole along local Y. Axis offset 0.014 LDU and engagement 20.00 LDU. The two integral pin ends terminate on either side of the bore."
+ },
+ {
+  "model": "ev3ram-coin-pusher/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   5,
+   68
+  ],
+  "reason": "IDs 5 and 66. The continuous X-axis core inferred for 87082 spans its real central transverse round hole. 6558 enters that hole along local Y. Axis offset 0.014 LDU and engagement 20.00 LDU. The two integral pin ends terminate on either side of the bore."
+ },
+ {
+  "model": "ev3ram-coin-pusher/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   15,
+   24
+  ],
+  "reason": "IDs 15 and 22. The continuous X-axis core inferred for 87082 spans its real central transverse round hole. 2780 enters that hole along local Y. Axis offset 0.014 LDU and engagement 20.00 LDU. The two integral pin ends terminate on either side of the bore."
+ },
+ {
+  "model": "ev3ram-coin-pusher/model.ldr",
+  "finding": "solid-plastic",
+  "placements": [
+   16,
+   67
+  ],
+  "reason": "IDs 16 and 65. The continuous X-axis core inferred for 87082 spans its real central transverse round hole. 6558 enters that hole along local Y. Axis offset 0.014 LDU and engagement 20.00 LDU. The two integral pin ends terminate on either side of the bore."
+ }
+]

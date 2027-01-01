@@ -1,0 +1,17 @@
+# One marked play disk
+
+Never use money. Use five smooth, flat white card disks, 15 ± 0.1 mm across and 3 ± 0.2 mm thick, up to 1 g each. Colour the edge of just one. Keep the faces white. Prepare thin paper, a shallow paper tray and removable tape. An adult cuts the pieces.
+
+![Deck and sling, dimensions in mm](lane.svg)
+
+1. Disconnect D. Put the crank at the rear position in step 264. On the deck centreline put a strip of paper 23 mm wide, 0.1 mm thick and 82 mm long. Fold up 3 mm along each edge for the first 58 mm only. Cut off the rest of each wall. Align the front of the paper with the front edge of the axle spacers above the forks. Tape the outside of the folds to the fixed deck. Nothing goes under the moving shelf except one flat paper layer.
+2. Centre a smooth 19 mm paper strip over the two middle forks. Start 1 mm ahead of the deck lip and 5 mm below it. Pass under the crossbar from step 108 and keep lead 2 clear. The strip should meet the table 145 mm ahead of the lip, measured horizontally. That takes about 155 mm of sloping paper for a deck 63 mm high. Continue flat into a shallow tray. Tape the ends from outside. Keep the strip taut with no edge in the fall. With D unplugged try one marked disk by hand. Reject any sag, snag, rubbing or bounce out.
+3. Use two narrow pieces of removable tape on each black 5L beam to mark a 16 ± 0.2 mm opening. Measure halfway along each smooth top. Put the inner tape edges 8 mm either side of that midpoint within 0.2 mm. Keep the tape on top, outside the opening and clear of the light. Lower the disk exactly between the marks. Even at 16.2 mm, the disk edges stay within 8.3 mm of centre at the slot. Check centring again on the deck. A swinging sling can still miss the 16.8 mm minimum lane. Reject any offset row.
+4. Lay four disks touching, mark first, front rim 1 mm from the drop. Fold a 6 × 200 mm paper strip loosely around disk five like a sling. Hold it upright with both ends taut. Mark both tails level with a ruler 27 mm vertically above the lowest rim. Align the marks with the tops of both beams each time you present a disk. Lower its white face upright in the front slot between the two black 5L beams. Keep the narrow strip to one side of the light. Use a contrasting strip if necessary. Hold at sensor height for half a second. Lower it near the rear side of the slot. Tip towards the forks and pull out one end of the strip. Check five flat disks centred in one row. Do not touch a running mechanism.
+5. With D still disconnected turn a full cycle by hand. Count one marked disk in the tray and four above. Stop if the shelf rubs, a disk climbs or the row splits. Empty and reset before another trial. See [push.py instructions](PYTHON.md).
+
+## Limits
+
+Along the centre of the LDraw model, X = −10, shelf face Z = 95.15, fixed lip Z = −119. Each unit is 0.4 mm. Subtract 21.67 mm of travel from 85.66 mm to get a final pushing distance to the lip of 64 mm. At full push the leading centre passes the lip by about 3.5 mm. The next centre is still about 11.5 mm behind it. With a maximum 17.2 mm channel, 14.9 mm disks, 1 mm less stroke, 0.4 mm extra deck length and 0.4 mm total squash, the first centre still clears. The 24.8 mm gap exceeds the disk diagonal. A 3.2 mm disk with two paper layers fits through the 8 mm inlet. Friction, rebound and crank play are assumptions to test by hand. A measured short stroke or failed transfer is a failed round.
+
+Adaptation by Brick Studio, based on [EV3 Robots and More](SOURCES.md), © 2017 · CC BY-NC-SA 4.0.
