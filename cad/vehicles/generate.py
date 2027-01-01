@@ -305,7 +305,8 @@ def draw_step(target, plan, parts, frame, settings, scene, preview):
         page = beside(page, orientation(settings["orientation"], parts))
     if settings.get("rechargeable"):
         from battery_views import power_panel
-        page = beside(power_panel(target, parts[plan["brick"]][2]), page)
+        # This inset shows the loose brick. Its hinge and arrows use EV3 coordinates.
+        page = beside(power_panel(target, np.eye(4)), page)
     return stack(images[0], page) if stacked else page
 
 

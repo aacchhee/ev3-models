@@ -5,17 +5,21 @@ import assembly
 import draw
 
 
-def power_panel(target, body, *, aa=False, opening=False):
+def power_panel(target, body, *, aa=False, opening=False, angle=38):
     from vehicles.generate import trim
-    # Both covers engage on the +X side. The two release tabs are at -X.
-    hinge = assembly.rotation(-38, "z", [82.5, 74.5, 0])
-    cover = hinge @ body @ assembly.shift(0, 90, 0)
-    arrows = [((hinge @ [-75, 80, z, 1])[:3], [-75, 82, z]) for z in (-50, 50)]
-    if opening:
+    # The fixed tabs of 11142 and 99143 hook into the -X edge.
+    # The two ribbed grips on +X meet the recesses traced by mark_latches.
+    hinge = assembly.rotation(angle, "z", [-82.5, 74.5, 0])
+    cover = body @ hinge @ assembly.shift(0, 90, 0)
+    arrows = [((body @ hinge @ [86, 82, z, 1])[:3],
+               (body @ [84.5, 84.5, z, 1])[:3]) for z in (-50, 50)]
+    if opening and angle < 15:
+        arrows = [(b, a) for a, b in arrows]
+    elif opening:
         arrows = [(b, .68 * a + .32 * np.array(b)) for a, b in arrows]
     part = "99143" if aa else "95656"
     image = draw.step(target, None, [("99141c01", 15, body)],
-                      [(part, 71, cover, np.zeros(3))], [-1, .63, -.38],
+                      [(part, 71, cover, np.zeros(3))], body[:3, :3] @ [1, .63, -.38],
                       W=890, H=820, arrows=arrows, boxparts=[])
     draw.mark_latches(image, body)
     pen = ImageDraw.Draw(image)
