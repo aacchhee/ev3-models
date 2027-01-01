@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<g font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#152c42">
+<text x="105" y="19" font-weight="bold" font-size="7">D1  /  Twelve stations</text>
+<text x="105" y="28" font-size="3.8">Print at actual size · Check 50 mm below · Cut the outer circle</text>
+<g transform="translate(105 113)">
+<g transform="rotate(0)">
+<path fill="#ffd055" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">0</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(30)">
+<path fill="#fff" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">1</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(60)">
+<path fill="#e0e9ee" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">2</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(90)">
+<path fill="#fff" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">3</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(120)">
+<path fill="#e0e9ee" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">4</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(150)">
+<path fill="#fff" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">5</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(180)">
+<path fill="#e0e9ee" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">6</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(210)">
+<path fill="#fff" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">7</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(240)">
+<path fill="#e0e9ee" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">8</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(270)">
+<path fill="#fff" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">9</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(300)">
+<path fill="#e0e9ee" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">10</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<g transform="rotate(330)">
+<path fill="#fff" stroke="#6f8391" stroke-width=".22" d="M0 0L69.547 -18.635A72 72 0 0 1 69.547 18.635Z"/>
+<rect x="43.6" y="-8.8" width="24.8" height="17.6" rx="1" fill="#c1cad1" stroke="#45566a" stroke-width=".4"/>
+<rect x="27.2" y="-7.6" width="12" height="15.2" rx="1.6"/>
+<text transform="translate(33.2 0) rotate(-90)" y="2.65" fill="white" font-weight="bold" font-size="7.5">11</text>
+<path d="M69 0h3" stroke="#152c42" stroke-width=".65"/></g>
+<circle r="20" fill="#152c42"/><path d="M-4 0h8 M0 -4v8" stroke="white" stroke-width=".3"/>
+<circle r="72" fill="none" stroke="#152c42" stroke-width=".4"/></g>
+<text x="105" y="199" font-size="4.5">Station 0 faces the EV3. Mark the fixed sight line on the sensor.</text>
+<text x="105" y="207" font-size="4">Place each sample on edge, long side along a radius.</text>
+<text x="105" y="214" font-size="4">Keep the top smooth. Both pin ends face sideways.</text>
+<path d="M80 235h50 M80 232v6 M130 232v6" stroke="#152c42" stroke-width=".3"/>
+<text x="105" y="244" font-size="4">50 mm</text>
+<text x="105" y="267" font-size="3.6">Ø 144 mm · Read radius 56 mm · Mount over four pads on the rails</text>
+<text x="105" y="276" font-size="3.4">Brick Studio · CC BY-SA 4.0</text></g></svg>

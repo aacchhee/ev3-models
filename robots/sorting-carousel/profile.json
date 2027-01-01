@@ -1,0 +1,20 @@
+{
+  "id": "sorting-carousel",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "sorting-carousel",
+      "name": "Sorting carousel",
+      "kit": 45544,
+      "lesson": "sorting-carousel",
+      "ports": {
+        "3": "color",
+        "C": "large"
+      },
+      "optional": ""
+    }
+  ]
+}
