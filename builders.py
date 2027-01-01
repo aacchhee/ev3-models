@@ -468,7 +468,23 @@ class OpenRocker(Mechanism):
         self.led("off")
 
 
+class HandWheel(Mechanism):
+    "The motor is a structural support and stays unplugged."
+
+    def motor(self, *args, **kwargs):
+        raise ValueError("use the external handwheel")
+
+    def stop_all(self):
+        raise ValueError("there are no connected motors")
+
+
 BUILDERS = {
+    "paper-scanner": Model(45544, "Paper scanner", Mechanism, "paper-scanner", {"1": "touch", "2": "ultrasonic", "3": "color", "C": "large", "B": "large"}),
+    "light-follower": Model(45544, "Light follower", Mechanism, "light-follower", {"1": "touch", "3": "color", "B": "large", "C": "large"}),
+    "paper-conveyor": Model(45544, "Paper conveyor", Mechanism, "paper-conveyor", {"1": "touch", "2": "ultrasonic", "3": "color", "C": "large", "4": "color"}),
+    "wave-driver": Model(45544, "Hand wave driver", HandWheel, "wave-driver", {}),
+    "sorting-carousel": Model(45544, "Sorting carousel", Mechanism, "sorting-carousel", {"3": "color", "C": "large"}),
+    "farmers-ferry": Model(45544, "Farmer’s ferry", Mechanism, "farmers-ferry", {"B": "large", "C": "large", "1": "touch", "2": "touch", "3": "color"}),
     "sample-lab": Model(45544, "Sample Lab", SampleLab, "sample-lab", {"4":"ultrasonic"}),
     "open-rocker": Model(45544, "Open Rocker", OpenRocker, "open-rocker", {"A":"large", "1":"touch"}),
     "ev3ram-radar": Model(45544, "Radar System", Ev3RamRadar, "ev3ram-radar",

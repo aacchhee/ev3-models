@@ -38,7 +38,7 @@ module.exports = function stage(dist) {
     const order=own[item.id]?.modules;
     if (order) item.modules=Object.fromEntries(Object.entries(item.modules).sort(([a],[b])=>order.indexOf(a)-order.indexOf(b)));
   }
-  for (const [id,{name,kit,lesson,ports,optional,designer,variantOf}] of Object.entries(own)) {
+  for (const [id,{name,kit,lesson,ports,optional,designer,variantOf}] of Object.entries(own).sort(([,a],[,b])=>Number(!!a.variantOf)-Number(!!b.variantOf))) {
     // A version of another robot with its own drawings. It shares that robot's card, summary and projects.
     if (variantOf) {
       const item=items.find(item=>item.id===variantOf);
@@ -165,7 +165,7 @@ module.exports = function stage(dist) {
     assert.ok(activities[key] && author && new URL(url).protocol==='https:',key);
   }
   for (const id of excluded) delete introductions[id];
-  for (const [id,{summary,projects,use,designer,variantOf}] of Object.entries(own)) {
+  for (const [id,{summary,projects,use,designer,variantOf}] of Object.entries(own).sort(([,a],[,b])=>Number(!!a.variantOf)-Number(!!b.variantOf))) {
     if (designer) continue;
     if (variantOf) {
       assert.ok(use.every(translated),id);

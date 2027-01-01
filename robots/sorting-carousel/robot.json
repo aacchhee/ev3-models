@@ -1,0 +1,8 @@
+{
+  "name": "Sorting carousel",
+  "guide": "illustrated",
+  "model": "cad/variants/sorting-carousel/models/sorting-carousel/model.ldr",
+  "api": [
+    "sorting-carousel"
+  ]
+}

@@ -1,0 +1,1266 @@
+{
+  "kit": "45544",
+  "steps": [
+    {
+      "id": "driving-base-01",
+      "parts": "95658-15:1 6558-1:1",
+      "text": [
+        "Start with the right motor.\nPush the short end into the marked hole.",
+        "Begynn med høyre motor.\nTrykk den korte enden inn i det merkede hullet.",
+        "Начните с правого мотора.\nВставьте короткий конец в отмеченное отверстие.",
+        "Beginne mit dem rechten Motor.\nDrücke das kurze Ende ins markierte Loch."
+      ],
+      "source": 2
+    },
+    {
+      "id": "right-rail",
+      "parts": "32271-71:1",
+      "text": [
+        "Slide the bent beam on, tip down.\nIt can swing. Hold it until the axle in 4 locks it.",
+        "Tre på vinkelbjelken med spissen ned.\nDen kan svinge. Hold den til akslingen i 4 låser den.",
+        "Наденьте изогнутую балку концом вниз.\nБалка может поворачиваться. Держите её до фиксации осью на шаге 4.",
+        "Schiebe den Winkelbalken mit der Spitze nach unten auf.\nDer Balken kann schwenken. Bis zur Sicherung mit der Achse in 4 festhalten."
+      ],
+      "source": 3
+    },
+    {
+      "id": "right-sleeve",
+      "parts": "3705-0:1 59443-4:1",
+      "text": [
+        "Insert the black axle to the stop in the red sleeve.",
+        "Skyv den svarte akselen helt inn i den røde hylsen.",
+        "Вставьте чёрную ось до упора в красную муфту.",
+        "Schiebe die schwarze Achse bis zum Anschlag in die rote Hülse."
+      ],
+      "source": 4
+    },
+    {
+      "id": "right-tie",
+      "parts": "",
+      "text": [
+        "Pass the axle out from the motor side.\nLeave one stud outside.",
+        "Før akselen ut fra motorsiden.\nLa én knott stikke ut.",
+        "Проденьте ось со стороны мотора.\nОставьте снаружи длину в один модуль.",
+        "Führe die Achse von der Motorseite nach außen.\nLass eine Noppe überstehen."
+      ],
+      "source": 4
+    },
+    {
+      "id": "right-tip-pin",
+      "parts": "43093-1:1",
+      "text": [
+        "Insert the cross end in the tip of the grey beam.",
+        "Sett kryssenden i tuppen av den grå bjelken.",
+        "Вставьте крестовой конец в кончик серой балки.",
+        "Stecke das Kreuzende in die Spitze des grauen Balkens."
+      ],
+      "source": 4
+    },
+    {
+      "id": "right-rail-pins",
+      "parts": "2780-0:1 6558-1:2",
+      "text": [
+        "Push the two long blue pins in long end first.\nFit the black pin in the other marked hole.",
+        "Skyv de to lange blå pinnene inn med den lange enden først.\nSett den svarte pinnen i det andre merkede hullet.",
+        "Вставьте два длинных синих штифта длинным концом вперёд.\nВставьте чёрный штифт в другое отмеченное отверстие.",
+        "Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein.\nStecke den schwarzen Stift in das andere markierte Loch."
+      ],
+      "source": 5
+    },
+    {
+      "id": "driving-base-02",
+      "parts": "32526-71:1",
+      "text": [
+        "Fit the L over all three pins.\nAlign the second hole from the bottom with the red hub.",
+        "Sett L-bjelken på alle tre pinnene.\nRett inn det andre hullet nedenfra mot det røde navet.",
+        "Наденьте уголок на три штифта.\nСовместите второе отверстие снизу с центром красной ступицы.",
+        "Stecke den Winkel auf alle drei Stifte.\nRichte das zweite Loch von unten an der roten Nabe aus."
+      ],
+      "source": 6
+    },
+    {
+      "id": "right-bearing-pins",
+      "parts": "2780-0:2",
+      "text": [
+        "Insert both black pins.\nLeave the hole between the pins free for the axle.",
+        "Sett inn begge de svarte pinnene.\nLa hullet mellom pinnene være fritt til akselen.",
+        "Вставьте оба чёрных штифта.\nОставьте отверстие между штифтами свободным для оси.",
+        "Stecke beide schwarzen Stifte ein.\nLass das Loch zwischen den Stiften für die Achse frei."
+      ],
+      "source": 6
+    },
+    {
+      "id": "right-shaft",
+      "parts": "55013-72:1",
+      "text": [
+        "Feed the axle from inside until the stop touches the red hub.",
+        "Skyv akselen innenfra til stopperen møter det røde navet.",
+        "Вставьте ось изнутри до упора в красную ступицу.",
+        "Schiebe die Achse von innen ein, bis der Anschlag die rote Nabe berührt."
+      ],
+      "source": 7
+    },
+    {
+      "id": "right-bearing",
+      "parts": "32523-0:1",
+      "text": [
+        "Slide the black beam over the axle and both pins.",
+        "Tre den svarte bjelken over akselen og begge pinnene.",
+        "Наденьте чёрную балку на ось и оба штифта.",
+        "Schiebe den schwarzen Balken über die Achse und beide Stifte."
+      ],
+      "source": 8
+    },
+    {
+      "id": "driving-base-03",
+      "parts": "32348-15:1 43093-1:1 87083-72:1",
+      "text": [
+        "Build a separate arm.\nBoth stops face inwards.",
+        "Bygg en egen arm.\nBegge stoppene vender innover.",
+        "Соберите отдельный рычаг.\nОба упора обращены внутрь.",
+        "Baue einen separaten Arm.\nBeide Anschläge zeigen nach innen."
+      ],
+      "source": 9
+    },
+    {
+      "id": "right-probe-mount",
+      "parts": "",
+      "text": [
+        "Line up both blue pins.\nPoint the axle outwards.",
+        "Rett inn begge de blå pinnene.\nLa akselen peke utover.",
+        "Совместите оба синих штифта с отверстиями.\nОсь направьте наружу.",
+        "Richte beide blauen Stifte aus.\nDie Achse zeigt nach außen."
+      ],
+      "source": 9
+    },
+    {
+      "id": "driving-base-04",
+      "parts": "64179-71:1 2780-0:2",
+      "text": [
+        "Build the bridge separately.\nPut two black pins on top.",
+        "Bygg broen for seg.\nSett to svarte pinner på toppen.",
+        "Соберите перемычку отдельно.\nСверху вставьте два чёрных штифта.",
+        "Baue die Brücke separat.\nStecke oben zwei schwarze Stifte ein."
+      ],
+      "source": 10
+    },
+    {
+      "id": "bridge-corners",
+      "parts": "43093-1:2",
+      "text": [
+        "Push the round ends into the bottom corners.",
+        "Trykk de runde endene inn i de nedre hjørnene.",
+        "Вставьте круглые концы в нижние углы.",
+        "Drücke die runden Enden in die unteren Ecken."
+      ],
+      "source": 11
+    },
+    {
+      "id": "bridge-blocks",
+      "parts": "6536-71:2",
+      "text": [
+        "Fit both blocks with the round holes up.",
+        "Monter begge koblingene med de runde hullene øverst.",
+        "Наденьте обе детали круглыми отверстиями вверх.",
+        "Setze beide Verbinder mit den runden Löchern nach oben auf."
+      ],
+      "source": 12
+    },
+    {
+      "id": "mount-bridge",
+      "parts": "",
+      "text": [
+        "Press the bridge onto both blue pins.\nKeep the black pins upright.",
+        "Trykk broen på begge de blå pinnene.\nHold de svarte pinnene loddrett.",
+        "Насадите перемычку на оба синих штифта.\nЧёрные штифты направьте вверх.",
+        "Drücke die Brücke auf beide blauen Stifte.\nDie schwarzen Stifte zeigen nach oben."
+      ],
+      "source": 13
+    },
+    {
+      "id": "driving-base-05",
+      "parts": "4519-71:1",
+      "text": [
+        "Push the axle to the centre stop.\nTwo studs remain outside.",
+        "Skyv akselen til midtstoppen.\nTo knotter stikker ut.",
+        "Вставьте ось до упора посередине.\nСнаружи останется длина в два модуля.",
+        "Schiebe die Achse bis zum mittleren Anschlag.\nZwei Noppen stehen über."
+      ],
+      "source": 14
+    },
+    {
+      "id": "driving-base-06",
+      "parts": "95658-15:1 6558-1:1",
+      "text": [
+        "Build the left motor separately.\nPush the short end into the marked hole.",
+        "Bygg venstre motor for seg.\nTrykk den korte enden inn i det merkede hullet.",
+        "Соберите левый мотор отдельно.\nВставьте короткий конец в отмеченное отверстие.",
+        "Baue den linken Motor separat.\nDrücke das kurze Ende ins markierte Loch."
+      ],
+      "source": 15
+    },
+    {
+      "id": "left-rail",
+      "parts": "32271-71:1",
+      "text": [
+        "Slide the bent beam on, tip down.\nIt can swing. Hold it until the axle in 23 locks it.",
+        "Tre på vinkelbjelken med spissen ned.\nDen kan svinge. Hold den til akslingen i 23 låser den.",
+        "Наденьте изогнутую балку концом вниз.\nБалка может поворачиваться. Держите её до фиксации осью на шаге 23.",
+        "Schiebe den Winkelbalken mit der Spitze nach unten auf.\nDer Balken kann schwenken. Bis zur Sicherung mit der Achse in 23 festhalten."
+      ],
+      "source": 16
+    },
+    {
+      "id": "left-tip-pin",
+      "parts": "43093-1:1",
+      "text": [
+        "Insert the cross end in the tip of the grey beam.",
+        "Sett kryssenden i tuppen av den grå bjelken.",
+        "Вставьте крестовой конец в кончик серой балки.",
+        "Stecke das Kreuzende in die Spitze des grauen Balkens."
+      ],
+      "source": 16
+    },
+    {
+      "id": "left-rail-pins",
+      "parts": "2780-0:1 6558-1:2",
+      "text": [
+        "Push the two long blue pins in long end first.\nFit the black pin in the other marked hole.",
+        "Skyv de to lange blå pinnene inn med den lange enden først.\nSett den svarte pinnen i det andre merkede hullet.",
+        "Вставьте два длинных синих штифта длинным концом вперёд.\nВставьте чёрный штифт в другое отмеченное отверстие.",
+        "Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein.\nStecke den schwarzen Stift in das andere markierte Loch."
+      ],
+      "source": 16
+    },
+    {
+      "id": "left-sleeve",
+      "parts": "3705-0:1 59443-4:1",
+      "text": [
+        "Insert the black axle to the stop in the red sleeve.",
+        "Skyv den svarte akselen helt inn i den røde hylsen.",
+        "Вставьте чёрную ось до упора в красную муфту.",
+        "Schiebe die schwarze Achse bis zum Anschlag in die rote Hülse."
+      ],
+      "source": 17
+    },
+    {
+      "id": "left-tie",
+      "parts": "",
+      "text": [
+        "Pass the axle out from the motor side.\nLeave one stud outside.",
+        "Før akselen ut fra motorsiden.\nLa én knott stikke ut.",
+        "Проденьте ось со стороны мотора.\nОставьте снаружи длину в один модуль.",
+        "Führe die Achse von der Motorseite nach außen.\nLass eine Noppe überstehen."
+      ],
+      "source": 17
+    },
+    {
+      "id": "driving-base-07",
+      "parts": "32526-71:1",
+      "text": [
+        "Fit the L over all three pins.\nAlign the second hole from the bottom with the red hub.",
+        "Sett L-bjelken på alle tre pinnene.\nRett inn det andre hullet nedenfra mot det røde navet.",
+        "Наденьте уголок на три штифта.\nСовместите второе отверстие снизу с центром красной ступицы.",
+        "Stecke den Winkel auf alle drei Stifte.\nRichte das zweite Loch von unten an der roten Nabe aus."
+      ],
+      "source": 18
+    },
+    {
+      "id": "left-bearing-pins",
+      "parts": "2780-0:2",
+      "text": [
+        "Insert both black pins.\nLeave the hole between the pins free for the axle.",
+        "Sett inn begge de svarte pinnene.\nLa hullet mellom pinnene være fritt til akselen.",
+        "Вставьте оба чёрных штифта.\nОставьте отверстие между штифтами свободным для оси.",
+        "Stecke beide schwarzen Stifte ein.\nLass das Loch zwischen den Stiften für die Achse frei."
+      ],
+      "source": 18
+    },
+    {
+      "id": "left-shaft",
+      "parts": "55013-72:1",
+      "text": [
+        "Feed the axle from inside until the stop touches the red hub.",
+        "Skyv akselen innenfra til stopperen møter det røde navet.",
+        "Вставьте ось изнутри до упора в красную ступицу.",
+        "Schiebe die Achse von innen ein, bis der Anschlag die rote Nabe berührt."
+      ],
+      "source": 19
+    },
+    {
+      "id": "left-bearing",
+      "parts": "32523-0:1",
+      "text": [
+        "Slide the black beam over the axle and both pins.",
+        "Tre den svarte bjelken over akselen og begge pinnene.",
+        "Наденьте чёрную балку на ось и оба штифта.",
+        "Schiebe den schwarzen Balken über die Achse und beide Stifte."
+      ],
+      "source": 20
+    },
+    {
+      "id": "driving-base-08",
+      "parts": "32348-15:1 43093-1:1 87083-72:1",
+      "text": [
+        "Build a separate arm.\nBoth stops face inwards.",
+        "Bygg en egen arm.\nBegge stoppene vender innover.",
+        "Соберите отдельный рычаг.\nОба упора обращены внутрь.",
+        "Baue einen separaten Arm.\nBeide Anschläge zeigen nach innen."
+      ],
+      "source": 21
+    },
+    {
+      "id": "left-probe-mount",
+      "parts": "",
+      "text": [
+        "Line up both blue pins.\nPoint the axle outwards.",
+        "Rett inn begge de blå pinnene.\nLa akselen peke utover.",
+        "Совместите оба синих штифта с отверстиями.\nОсь направьте наружу.",
+        "Richte beide blauen Stifte aus.\nDie Achse zeigt nach außen."
+      ],
+      "source": 21
+    },
+    {
+      "id": "join-drives",
+      "parts": "",
+      "text": [
+        "Slide the grey axle into the open end of the red sleeve.\nLine up both blue pins.\nPress the motors together.",
+        "Tre den grå akselen inn i den åpne enden av den røde hylsen.\nRett inn begge de blå pinnene.\nPress motorene sammen.",
+        "Вставьте серую ось в открытый конец красной муфты.\nСовместите оба синих штифта с отверстиями.\nСдвиньте моторы вместе.",
+        "Schiebe die graue Achse in das offene Ende der roten Hülse.\nRichte beide blauen Stifte aus.\nDrücke die Motoren zusammen."
+      ],
+      "source": 22
+    },
+    {
+      "id": "driving-base-09",
+      "parts": "64178-71:1",
+      "text": [
+        "Turn the model over.\nFit the short bars of the long frame into the grooves under the motors.\nLine up the marked holes.",
+        "Snu modellen.\nSett de korte stavene på den lange rammen ned i sporene under motorene.\nRett inn de merkede hullene.",
+        "Переверните модель.\nВставьте короткие перекладины длинной рамы в пазы под моторами.\nСовместите отмеченные отверстия.",
+        "Drehe das Modell um.\nSetze die kurzen Stege des langen Rahmens in die Nuten unter den Motoren.\nRichte die markierten Löcher aus."
+      ],
+      "source": 23
+    },
+    {
+      "id": "floor-left",
+      "parts": "32054-4:2",
+      "text": [
+        "Lock this side with two red pins.\nPush the collars flush.",
+        "Lås denne siden med to røde pinner.\nTrykk kragene helt inntil.",
+        "Закрепите эту сторону двумя красными штифтами.\nПрижмите буртики вплотную.",
+        "Verriegle diese Seite mit zwei roten Stiften.\nDrücke die Kragen bündig an."
+      ],
+      "source": 24
+    },
+    {
+      "id": "floor-right",
+      "parts": "32054-4:2",
+      "text": [
+        "Lock this side with two red pins.\nPush the collars flush.",
+        "Lås denne siden med to røde pinner.\nTrykk kragene helt inntil.",
+        "Закрепите эту сторону двумя красными штифтами.\nПрижмите буртики вплотную.",
+        "Verriegle diese Seite mit zwei roten Stiften.\nDrücke die Kragen bündig an."
+      ],
+      "source": 24
+    },
+    {
+      "id": "driving-base-10",
+      "parts": "32140-4:1 4519-71:1 6558-1:1",
+      "text": [
+        "Build the caster separately.\nInsert the grey axle and the long blue pin.\nLeave two studs of each sticking out.",
+        "Bygg kulehjulet for seg.\nSett inn den grå akselen og den lange blå pinnen.\nLa begge stikke ut to knotter hver.",
+        "Соберите шариковую опору отдельно.\nВставьте серую ось и длинный синий штифт.\nОсь и штифт должны выступать на два модуля каждый.",
+        "Baue die Kugelrolle separat.\nStecke die graue Achse und den langen blauen Stift ein.\nLass beide jeweils zwei Noppen überstehen."
+      ],
+      "source": 25
+    },
+    {
+      "id": "caster-left",
+      "parts": "55615-71:1",
+      "text": [
+        "Push the two moulded pins into the free end.",
+        "Trykk de to faste pinnene inn i den ledige enden.",
+        "Вставьте два встроенных штифта в свободный конец.",
+        "Drücke die beiden angeformten Stifte ins freie Ende."
+      ],
+      "source": 26
+    },
+    {
+      "id": "caster-socket",
+      "parts": "92911-72:1",
+      "text": [
+        "Slide the cup onto both ends.\nIts opening faces the floor.",
+        "Tre skålen på begge endene.\nÅpningen skal vende mot gulvet.",
+        "Наденьте чашку на оба конца.\nНаправьте отверстие к полу.",
+        "Schiebe die Schale auf beide Enden.\nDie Öffnung zeigt zum Boden."
+      ],
+      "source": 27
+    },
+    {
+      "id": "caster-close",
+      "parts": "32140-4:1",
+      "text": [
+        "Press on the second red elbow.",
+        "Sett på den andre røde vinkelen.",
+        "Наденьте второй красный уголок.",
+        "Drücke den zweiten roten Winkel auf."
+      ],
+      "source": 28
+    },
+    {
+      "id": "caster-right",
+      "parts": "55615-71:1",
+      "text": [
+        "Fit the matching grey corner on this side.",
+        "Monter det andre grå hjørnet på denne siden.",
+        "Закрепите второй серый уголок с этой стороны.",
+        "Setze das zweite graue Eckstück auf dieser Seite ein."
+      ],
+      "source": 29
+    },
+    {
+      "id": "driving-base-11",
+      "parts": "32184-0:1 43093-1:2",
+      "text": [
+        "Push both blue cross ends into the black connector.",
+        "Trykk begge de blå kryssendene inn i den svarte koblingen.",
+        "Вставьте крестовые концы обоих синих штифтов в чёрную деталь.",
+        "Stecke beide blauen Kreuzenden in den schwarzen Verbinder."
+      ],
+      "source": 30
+    },
+    {
+      "id": "caster-left-pin",
+      "parts": "2780-0:1",
+      "text": [
+        "Put a black pin in the middle, at right angles.",
+        "Sett en svart pinne på tvers i midten.",
+        "Вставьте чёрный штифт поперёк посередине.",
+        "Stecke einen schwarzen Stift quer in die Mitte."
+      ],
+      "source": 30
+    },
+    {
+      "id": "caster-left-seat",
+      "parts": "",
+      "text": [
+        "Press the blue ends down.\nPoint the black pin away from the cup.",
+        "Trykk de blå endene ned.\nLa den svarte pinnen peke bort fra skålen.",
+        "Прижмите синие концы.\nЧёрный штифт направьте от чашки.",
+        "Drücke die blauen Enden nach unten.\nDer schwarze Stift zeigt von der Schale weg."
+      ],
+      "source": 30
+    },
+    {
+      "id": "caster-right-bar",
+      "parts": "32184-0:1 43093-1:2",
+      "text": [
+        "Push both blue cross ends into the black connector.",
+        "Trykk begge de blå kryssendene inn i den svarte koblingen.",
+        "Вставьте крестовые концы обоих синих штифтов в чёрную деталь.",
+        "Stecke beide blauen Kreuzenden in den schwarzen Verbinder."
+      ],
+      "source": 30
+    },
+    {
+      "id": "caster-right-pin",
+      "parts": "2780-0:1",
+      "text": [
+        "Put a black pin in the middle, at right angles.",
+        "Sett en svart pinne på tvers i midten.",
+        "Вставьте чёрный штифт поперёк посередине.",
+        "Stecke einen schwarzen Stift quer in die Mitte."
+      ],
+      "source": 30
+    },
+    {
+      "id": "caster-right-seat",
+      "parts": "",
+      "text": [
+        "Press the blue ends down.\nPoint the black pin away from the cup.",
+        "Trykk de blå endene ned.\nLa den svarte pinnen peke bort fra skålen.",
+        "Прижмите синие концы.\nЧёрный штифт направьте от чашки.",
+        "Drücke die blauen Enden nach unten.\nDer schwarze Stift zeigt von der Schale weg."
+      ],
+      "source": 30
+    },
+    {
+      "id": "caster-ball",
+      "parts": "99948-80:1",
+      "text": [
+        "Snap the steel ball into the cup.\nCheck that it rolls.",
+        "Klikk stålkulen inn i skålen.\nSjekk at den ruller.",
+        "Защёлкните стальной шарик в чашке.\nПроверьте вращение.",
+        "Drücke die Stahlkugel in die Schale.\nPrüfe, ob sie rollt."
+      ],
+      "source": 31
+    },
+    {
+      "id": "attach-caster",
+      "parts": "",
+      "text": [
+        "Line up the four grey pegs with the long frame.\nAlign the two black pins with the motors.\nPress all six in together.",
+        "Rett inn de fire grå tappene mot den lange rammen.\nRett inn de to svarte pinnene mot motorene.\nTrykk inn alle seks samtidig.",
+        "Совместите четыре серых выступа с отверстиями длинной рамы.\nНаправьте два чёрных штифта в отверстия моторов.\nВдавите все шесть одновременно.",
+        "Richte die vier grauen Zapfen am langen Rahmen aus.\nRichte die beiden schwarzen Stifte an den Motoren aus.\nDrücke alle sechs gleichzeitig hinein."
+      ],
+      "source": 32
+    },
+    {
+      "id": "driving-base-12",
+      "parts": "2780-0:4",
+      "text": [
+        "Turn the base upright.\nAbove each motor socket, use the two holes nearest the centre.",
+        "Snu understellet riktig vei.\nBruk de to hullene nærmest midten over hver motorkontakt.",
+        "Поставьте шасси шариком вниз.\nНад каждым разъёмом мотора вставьте штифты в два ближайших к центру отверстия.",
+        "Stelle das Fahrgestell aufrecht hin.\nStecke die Stifte über jeder Motorbuchse in die zwei Löcher zur Mitte hin."
+      ],
+      "source": 33
+    },
+    {
+      "id": "rear-beam",
+      "parts": "32316-71:1",
+      "text": [
+        "Bridge the inner pins.\nKeep the three middle holes free.",
+        "Fest bjelken på de indre pinnene.\nLa de tre midterste hullene stå åpne.",
+        "Соедините внутренние штифты.\nОставьте три средних отверстия свободными.",
+        "Verbinde die inneren Stifte.\nLass die drei mittleren Löcher frei."
+      ],
+      "source": 34
+    },
+    {
+      "id": "rear-corners",
+      "parts": "44809-4:2",
+      "text": [
+        "Fit the red corners on the outer pins.\nPoint the top holes up.",
+        "Fest de røde hjørnene på de ytre pinnene.\nVend topphullene opp.",
+        "Наденьте красные уголки на внешние штифты.\nВерхние отверстия направьте вверх.",
+        "Setze die roten Ecken auf die äußeren Stifte.\nDie oberen Löcher zeigen nach oben."
+      ],
+      "source": 34
+    },
+    {
+      "id": "rear-posts",
+      "parts": "2780-0:2",
+      "text": [
+        "Insert the two pins from above.",
+        "Sett inn de to pinnene ovenfra.",
+        "Вставьте два штифта сверху.",
+        "Stecke die beiden Stifte von oben ein."
+      ],
+      "source": 35
+    },
+    {
+      "id": "driving-base-13",
+      "parts": "99141c01-15:1 95656-71:1",
+      "text": [
+        "Leave the EV3 off. Take off the battery lid and take out any AA batteries.\nHook in the rechargeable battery until it clicks.\nOr put in six AA batteries and close the lid.",
+        "La EV3 være avslått. Ta av batterilokket og ta ut AA-batteriene hvis det er noen.\nHekt inn det oppladbare batteriet til det klikker.\nEller sett i seks AA-batterier og lukk lokket.",
+        "Выключите EV3. Снимите крышку батарейного отсека и выньте батарейки AA, если они есть.\nЗаведите аккумулятор в пазы до щелчка.\nИли вставьте шесть батареек AA и закройте крышку.",
+        "Lass den EV3 aus. Nimm den Batteriedeckel ab und AA-Batterien heraus, falls welche drin sind.\nHake den Akku ein, bis er einrastet.\nOder setze sechs AA-Batterien ein und schließe den Deckel."
+      ],
+      "source": 36
+    },
+    {
+      "id": "attach-ev3",
+      "parts": "",
+      "text": [
+        "Face ports A–D towards the forks.\nLower the EV3 onto all four pins.",
+        "Vend portene A–D mot gaflene.\nSenk EV3 på alle fire pinnene.",
+        "Поверните порты A–D к вилкам.\nОпустите EV3 на все четыре штифта.",
+        "Richte die Anschlüsse A–D zu den Gabeln.\nSenke den EV3 auf alle vier Stifte."
+      ],
+      "source": 37
+    },
+    {
+      "id": "driving-base-14",
+      "parts": "32009-15:1 43093-1:1 2780-0:1",
+      "text": [
+        "Start a separate white brace.\nFit the blue cross end at the tip of the long leg.\nPut the black pin in the third hole from that tip.",
+        "Begynn på et løst hvitt stag.\nSett den blå kryssenden ytterst på den lange armen.\nSett den svarte pinnen i tredje hull fra samme ende.",
+        "Соберите белую распорку отдельно.\nВставьте синий крестовой конец в крайнее отверстие длинного плеча.\nВставьте чёрный штифт в третье отверстие от того же конца.",
+        "Baue eine weiße Strebe separat.\nStecke das blaue Kreuzende in die Spitze des langen Schenkels.\nStecke den schwarzen Stift von dort aus ins dritte Loch."
+      ],
+      "source": 38
+    },
+    {
+      "id": "right-brace-attach",
+      "parts": "",
+      "text": [
+        "Fit the bottom over the black axle and long blue pin.\nAlign both top pins with the EV3.\nPress evenly at both ends.",
+        "Tre nedre del på den svarte akselen og den lange blå pinnen.\nRett inn begge de øvre pinnene mot EV3.\nTrykk jevnt i begge ender.",
+        "Наденьте низ распорки на чёрную ось и длинный синий штифт.\nСовместите два верхних штифта с отверстиями EV3.\nРавномерно прижмите оба конца.",
+        "Setze das untere Ende auf die schwarze Achse und den langen blauen Stift.\nRichte die beiden oberen Stifte am EV3 aus.\nDrücke beide Enden gleichmäßig an."
+      ],
+      "source": 38
+    },
+    {
+      "id": "right-tyre",
+      "parts": "56908-71:1 41897-0:1",
+      "text": [
+        "Press the rim into the tyre.\nSeat both edges evenly.",
+        "Trykk felgen inn i dekket.\nSjekk at begge kantene sitter jevnt.",
+        "Вдавите обод в шину.\nВыровняйте оба края.",
+        "Drücke die Felge in den Reifen.\nRichte beide Ränder gleichmäßig aus."
+      ],
+      "source": 39
+    },
+    {
+      "id": "right-wheel",
+      "parts": "",
+      "text": [
+        "Keep the raised centre of the rim facing out.\nSlide the wheel onto the axle.\nSpin it gently to check it clears the brace.",
+        "Vend det utstående navet utover.\nTre hjulet på akselen.\nDrei hjulet forsiktig og sjekk at det går klar av staget.",
+        "Выступающая ступица должна смотреть наружу.\nНаденьте колесо на ось.\nПоверните колесо рукой и проверьте, что оно не задевает распорку.",
+        "Die vorstehende Nabe zeigt nach außen.\nSchiebe das Rad auf die Achse.\nDrehe das Rad vorsichtig und prüfe, ob es an der Strebe vorbeiläuft."
+      ],
+      "source": 39
+    },
+    {
+      "id": "right-cap",
+      "parts": "41669-15:1",
+      "text": [
+        "Press the white tooth against the hub.\nSpin the wheel by hand.",
+        "Trykk den hvite tannen mot navet.\nDrei hjulet for hånd.",
+        "Прижмите белый зубец к ступице.\nПроверните колесо рукой.",
+        "Drücke den weißen Zahn an die Nabe.\nDrehe das Rad von Hand."
+      ],
+      "source": 40
+    },
+    {
+      "id": "driving-base-15",
+      "parts": "32009-15:1 43093-1:1 2780-0:1",
+      "text": [
+        "Start a separate white brace.\nFit the blue cross end at the tip of the long leg.\nPut the black pin in the third hole from that tip.",
+        "Begynn på et løst hvitt stag.\nSett den blå kryssenden ytterst på den lange armen.\nSett den svarte pinnen i tredje hull fra samme ende.",
+        "Соберите белую распорку отдельно.\nВставьте синий крестовой конец в крайнее отверстие длинного плеча.\nВставьте чёрный штифт в третье отверстие от того же конца.",
+        "Baue eine weiße Strebe separat.\nStecke das blaue Kreuzende in die Spitze des langen Schenkels.\nStecke den schwarzen Stift von dort aus ins dritte Loch."
+      ],
+      "source": 41
+    },
+    {
+      "id": "left-brace-attach",
+      "parts": "",
+      "text": [
+        "Fit the bottom over the black axle and long blue pin.\nAlign both top pins with the EV3.\nPress evenly at both ends.",
+        "Tre nedre del på den svarte akselen og den lange blå pinnen.\nRett inn begge de øvre pinnene mot EV3.\nTrykk jevnt i begge ender.",
+        "Наденьте низ распорки на чёрную ось и длинный синий штифт.\nСовместите два верхних штифта с отверстиями EV3.\nРавномерно прижмите оба конца.",
+        "Setze das untere Ende auf die schwarze Achse und den langen blauen Stift.\nRichte die beiden oberen Stifte am EV3 aus.\nDrücke beide Enden gleichmäßig an."
+      ],
+      "source": 41
+    },
+    {
+      "id": "left-tyre",
+      "parts": "56908-71:1 41897-0:1",
+      "text": [
+        "Press the rim into the tyre.\nSeat both edges evenly.",
+        "Trykk felgen inn i dekket.\nSjekk at begge kantene sitter jevnt.",
+        "Вдавите обод в шину.\nВыровняйте оба края.",
+        "Drücke die Felge in den Reifen.\nRichte beide Ränder gleichmäßig aus."
+      ],
+      "source": 42
+    },
+    {
+      "id": "left-wheel",
+      "parts": "",
+      "text": [
+        "Keep the raised centre of the rim facing out.\nSlide the wheel onto the axle.\nSpin it gently to check it clears the brace.",
+        "Vend det utstående navet utover.\nTre hjulet på akselen.\nDrei hjulet forsiktig og sjekk at det går klar av staget.",
+        "Выступающая ступица должна смотреть наружу.\nНаденьте колесо на ось.\nПоверните колесо рукой и проверьте, что оно не задевает распорку.",
+        "Die vorstehende Nabe zeigt nach außen.\nSchiebe das Rad auf die Achse.\nDrehe das Rad vorsichtig und prüfe, ob es an der Strebe vorbeiläuft."
+      ],
+      "source": 42
+    },
+    {
+      "id": "left-cap",
+      "parts": "41669-15:1",
+      "text": [
+        "Press the white tooth against the hub.\nSpin the wheel by hand.",
+        "Trykk den hvite tannen mot navet.\nDrei hjulet for hånd.",
+        "Прижмите белый зубец к ступице.\nПроверните колесо рукой.",
+        "Drücke den weißen Zahn an die Nabe.\nDrehe das Rad von Hand."
+      ],
+      "source": 43
+    },
+    {
+      "id": "left-cable",
+      "parts": "",
+      "text": [
+        "Connect the left motor to port B with a 35 cm cable.\nLoop it above the tyre and outside the brace.",
+        "Koble venstre motor til port B med en 35 cm kabel.\nLegg kabelen i en bue over dekket utenfor staget.",
+        "Подключите левый мотор к порту B кабелем 35 см.\nПроложите петлю над шиной снаружи распорки.",
+        "Verbinde den linken Motor mit Anschluss B über ein 35 cm langes Kabel.\nLege die Schlaufe über den Reifen außen an der Strebe vorbei."
+      ],
+      "source": 44
+    },
+    {
+      "id": "right-cable",
+      "parts": "",
+      "text": [
+        "Connect the right motor to port C with a 35 cm cable.\nLoop it above the tyre and outside the brace.",
+        "Koble høyre motor til port C med en 35 cm kabel.\nLegg kabelen i en bue over dekket utenfor staget.",
+        "Подключите правый мотор к порту C кабелем 35 см.\nПроложите петлю над шиной снаружи распорки.",
+        "Verbinde den rechten Motor mit Anschluss C über ein 35 cm langes Kabel.\nLege die Schlaufe über den Reifen außen an der Strebe vorbei."
+      ],
+      "source": 45
+    },
+    {
+      "id": "base-ready",
+      "parts": "",
+      "text": [
+        "Both tyres and the ball must touch the floor.\nRoll by hand to check for rubbing cables.\nContinue with all three sensors.",
+        "Begge dekkene og kulen skal berøre gulvet.\nTrill for hånd og sjekk at kablene ikke subber.\nMonter alle tre sensorene.",
+        "Обе шины и шарик должны касаться пола.\nПрокатите шасси вручную, чтобы проверить, не задевают ли кабели колёса.\nУстановите все три датчика.",
+        "Beide Reifen und die Kugel müssen den Boden berühren.\nPrüfe beim Schieben, ob die Kabel frei bleiben.\nMontiere alle drei Sensoren."
+      ],
+      "source": 46
+    },
+    {
+      "id": "color-front-01",
+      "parts": "4519-71:1 60483-0:1",
+      "text": [
+        "On this mount the colour sensor looks forward.\nSlide the axle into the cross hole.\nLeave two studs outside.",
+        "På denne holderen ser fargesensoren fremover.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
+        "На этом креплении датчик цвета смотрит вперёд.\nВставьте ось в крестовое отверстие.\nОставьте снаружи длину в два модуля.",
+        "An dieser Halterung schaut der Farbsensor nach vorn.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Noppen überstehen."
+      ],
+      "source": 2
+    },
+    {
+      "id": "color-front-02",
+      "parts": "95650-15:1",
+      "text": [
+        "Point the lens forwards and the socket back.",
+        "Vend linsen fremover og kontakten bakover.",
+        "Направьте линзу вперёд, а разъём назад.",
+        "Die Linse zeigt nach vorn, die Buchse nach hinten."
+      ],
+      "source": 3
+    },
+    {
+      "id": "color-front-lever",
+      "parts": "33299a-0:1",
+      "text": [
+        "Slide the lever onto the axle.\nPush its small pin into the sensor foot.",
+        "Tre spaken på akselen.\nTrykk den lille pinnen inn i sensorfoten.",
+        "Наденьте рычажок на ось.\nВставьте его штифт в лапку датчика.",
+        "Schiebe den Hebel auf die Achse.\nDrücke den kleinen Stift in den Sensorfuß."
+      ],
+      "source": 3
+    },
+    {
+      "id": "color-front-plug",
+      "parts": "",
+      "text": [
+        "Push the 25 cm cable into the colour sensor until it clicks.\nRun the cable upwards.\nKeep the other end loose.",
+        "Trykk kabelen på 25 cm inn i fargesensoren til den klikker.\nFør kabelen oppover.\nLa den andre enden være løs.",
+        "Вставьте кабель длиной 25 см в датчик цвета до щелчка.\nНаправьте кабель вверх.\nВторой конец оставьте свободным.",
+        "Stecke das 25 cm lange Kabel in den Farbsensor, bis es klickt.\nFühre das Kabel nach oben.\nLass das andere Ende lose."
+      ],
+      "source": 6
+    },
+    {
+      "id": "color-front-03",
+      "parts": "",
+      "text": [
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the right axle, thick beam first, up to the white bent beam.\nKeep the cable above the tyre.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på høyre aksel med den tykke bjelken først, helt inn til den hvite vinkelbjelken.\nHold kabelen over dekket.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на правую ось толстой балкой вперёд, до упора в белую изогнутую балку.\nДержите кабель над шиной.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse, bis an den weißen Winkelbalken.\nHalte das Kabel über dem Reifen."
+      ],
+      "source": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "color-front-wire",
+      "parts": "",
+      "text": [
+        "No gyro mast. Keep the rear free for switch 2.\nRun the loose end back above the tyre.\nPlug the loose end into port 3.",
+        "Uten gyromast. La det være plass til bryter 2 bak.\nFør den løse enden bakover over dekket.\nSett den løse enden i port 3.",
+        "Без гироскопа. Оставьте место сзади для кнопки 2.\nПроведите свободный конец назад над шиной.\nПодключите свободный конец к порту 3.",
+        "Kein Gyromast. Hinten Platz für Taster 2 lassen.\nFühre das lose Ende über dem Reifen nach hinten.\nStecke das lose Ende in Anschluss 3."
+      ],
+      "source": 6
+    },
+    {
+      "id": "color-front-ready",
+      "parts": "",
+      "text": [
+        "No gyro mast. Keep the rear free for switch 2.\nKeep the cable clear of the lens and the turning tyre.\nTo unplug the sensor later, slide its mount off first.",
+        "Uten gyromast. La det være plass til bryter 2 bak.\nHold kabelen unna linsen og dekket.\nSkal du koble fra sensoren senere, trekker du av holderen først.",
+        "Без гироскопа. Оставьте место сзади для кнопки 2.\nКабель не должен закрывать линзу и задевать шину.\nЧтобы потом отсоединить датчик, сначала снимите его крепление с оси.",
+        "Kein Gyromast. Hinten Platz für Taster 2 lassen.\nDas Kabel darf weder die Linse verdecken noch am Reifen schleifen.\nZieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst."
+      ],
+      "source": 7
+    },
+    {
+      "id": "touch-01",
+      "parts": "4519-71:1 60483-0:1",
+      "text": [
+        "Use the left arm for touch.\nSlide the axle into the cross hole.\nLeave two studs outside.",
+        "Bruk venstre arm til trykksensoren.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
+        "Для датчика касания нужен левый рычаг.\nВставьте ось в крестовое отверстие.\nОставьте снаружи длину в два модуля.",
+        "Der Berührungssensor kommt auf den linken Arm.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Noppen überstehen."
+      ],
+      "source": 2
+    },
+    {
+      "id": "touch-02",
+      "parts": "95648-15:1",
+      "text": [
+        "Point the red button forwards.",
+        "Vend den røde knappen fremover.",
+        "Направьте красную кнопку вперёд.",
+        "Der rote Taster zeigt nach vorn."
+      ],
+      "source": 3
+    },
+    {
+      "id": "touch-lever",
+      "parts": "33299a-0:1",
+      "text": [
+        "Slide the lever onto the axle.\nPush its small pin into the sensor foot.",
+        "Tre spaken på akselen.\nTrykk den lille pinnen inn i sensorfoten.",
+        "Наденьте рычажок на ось.\nВставьте его штифт в лапку датчика.",
+        "Schiebe den Hebel auf die Achse.\nDrücke den kleinen Stift in den Sensorfuß."
+      ],
+      "source": 3
+    },
+    {
+      "id": "touch-plug",
+      "parts": "",
+      "text": [
+        "Push the 25 cm cable into the touch sensor until it clicks.\nRun the cable upwards.\nKeep the other end loose.",
+        "Trykk kabelen på 25 cm inn i trykksensoren til den klikker.\nFør kabelen oppover.\nLa den andre enden være løs.",
+        "Вставьте кабель длиной 25 см в датчик касания до щелчка.\nНаправьте кабель вверх.\nВторой конец оставьте свободным.",
+        "Stecke das 25 cm lange Kabel in den Berührungssensor, bis es klickt.\nFühre das Kabel nach oben.\nLass das andere Ende lose."
+      ],
+      "source": 6
+    },
+    {
+      "id": "touch-03",
+      "parts": "",
+      "text": [
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the left axle, thick beam first, up to the white bent beam.\nKeep the cable above the tyre. Keep the colour module and its cable on 3, omitted here.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på venstre aksel med den tykke bjelken først, helt inn til den hvite vinkelbjelken.\nHold kabelen over dekket. Behold fargemodulen og kabel 3, som er utelatt her.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на левую ось толстой балкой вперёд, до упора в белую изогнутую балку.\nДержите кабель над шиной. Оставьте модуль цвета с проводом на 3, здесь они не показаны.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse, bis an den weißen Winkelbalken.\nHalte das Kabel über dem Reifen. Nicht gezeigtes Farbmodul mit Kabel an 3 belassen."
+      ],
+      "source": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": "touch-wire",
+      "parts": "",
+      "text": [
+        "Run the loose end back above the tyre.\nPlug the loose end into port 1. Keep the colour module and its cable on 3, omitted here.",
+        "Før den løse enden bakover over dekket.\nSett den løse enden i port 1. Behold fargemodulen og kabel 3, som er utelatt her.",
+        "Проведите свободный конец назад над шиной.\nПодключите свободный конец к порту 1. Оставьте модуль цвета с проводом на 3, здесь они не показаны.",
+        "Führe das lose Ende über dem Reifen nach hinten.\nStecke das lose Ende in Anschluss 1. Nicht gezeigtes Farbmodul mit Kabel an 3 belassen."
+      ],
+      "source": 6
+    },
+    {
+      "id": "touch-ready",
+      "parts": "",
+      "text": [
+        "Press the red button by hand. Does it spring back?\nTo unplug the sensor later, slide its mount off first.\nKeep the colour sensor on 3 and the front switch on 1, even where omitted.",
+        "Trykk på den røde knappen for hånd. Fjærer den tilbake?\nSkal du koble fra sensoren senere, trekker du av holderen først.\nBehold fargesensoren på 3 og bryteren foran på 1, også når de er utelatt på bildet.",
+        "Нажмите красную кнопку рукой. Она возвращается на место?\nЧтобы потом отсоединить датчик, сначала снимите его крепление с оси.\nСохраните датчик цвета на 3 и переднюю кнопку на 1, даже если они не показаны.",
+        "Drücke den roten Taster von Hand. Federt er zurück?\nZieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst.\nFarbsensor an 3 und Fronttaster an 1 belassen, auch wenn im Bild ausgelassen."
+      ],
+      "source": 7
+    },
+    {
+      "id": "gyro-01",
+      "parts": "32348-15:1",
+      "text": [
+        "Lay out one white bend for the rear mast.",
+        "Legg frem en hvit vinkelbjelke til masten bak.",
+        "Подготовьте белую угловую балку для задней стойки.",
+        "Lege einen weißen Winkelbalken für den hinteren Mast bereit."
+      ],
+      "source": 2
+    },
+    {
+      "id": "gyro-shafts",
+      "parts": "4519-71:2",
+      "text": [
+        "Insert one axle at each end.\nLeave two studs of each outside.",
+        "Sett en aksel i hver ende.\nLa to knotter stikke ut på hver.",
+        "Вставьте по оси в оба конца.\nОставьте снаружи по два модуля каждой оси.",
+        "Stecke eine Achse in jedes Ende.\nLass jeweils zwei Noppen überstehen."
+      ],
+      "source": 3
+    },
+    {
+      "id": "gyro-sensor",
+      "parts": "95648-15:1",
+      "text": [
+        "From the right, slide the second touch sensor onto the top axle.\nPoint the red button away from the EV3 brick.",
+        "Skyv den andre trykksensoren på øvre aksel fra høyre.\nVend den røde knappen bort fra EV3-klossen.",
+        "Справа наденьте второй датчик касания на верхнюю ось.\nКрасная кнопка смотрит от блока EV3.",
+        "Schiebe den zweiten Berührungssensor von rechts auf die obere Achse.\nDie rote Taste zeigt vom EV3 weg."
+      ],
+      "source": 4
+    },
+    {
+      "id": "gyro-02",
+      "parts": "32348-15:1",
+      "text": [
+        "Fit the bend over the lower axle.\nPoint the free tip down.",
+        "Tre knekket på den nedre akselen.\nVend den frie spissen ned.",
+        "Наденьте сгиб на нижнюю ось.\nСвободный конец направьте вниз.",
+        "Stecke den Knick auf die untere Achse.\nDie freie Spitze zeigt nach unten."
+      ],
+      "source": 4
+    },
+    {
+      "id": "gyro-lock",
+      "parts": "4519-71:2",
+      "text": [
+        "Push the upper axle through both bends, flush on the far side.\nCentre the lower axle with one stud on each side.",
+        "Skyv den øvre akselen gjennom begge vinklene til den flukter på baksiden.\nSentrer den nedre akselen med én knott på hver side.",
+        "Вставьте верхнюю ось через оба уголка заподлицо с дальней стороной.\nНижняя ось должна выступать на один модуль с каждой стороны.",
+        "Schiebe die obere Achse durch beide Winkel, bis sie hinten bündig ist.\nLass die untere Achse auf beiden Seiten eine Noppe überstehen."
+      ],
+      "source": 6
+    },
+    {
+      "id": "gyro-close",
+      "parts": "32348-15:1",
+      "text": [
+        "Close the upper arm with the last white bend.",
+        "Lukk overarmen med den siste hvite vinkelbjelken.",
+        "Установите последнюю белую угловую балку, чтобы закрыть верхнее плечо.",
+        "Schließe den oberen Arm mit dem letzten weißen Winkelbalken."
+      ],
+      "source": 5
+    },
+    {
+      "id": "gyro-03",
+      "parts": "42003-72:1 32054-4:1",
+      "text": [
+        "Insert a red pin in the upper round hole.",
+        "Sett en rød pinne i det øvre runde hullet.",
+        "Вставьте красный штифт в верхнее круглое отверстие.",
+        "Setze einen roten Stift ins obere runde Loch."
+      ],
+      "source": 7
+    },
+    {
+      "id": "gyro-left-seat",
+      "parts": "",
+      "text": [
+        "Slide this block onto the bottom axle.\nPoint the red pin forwards.",
+        "Tre koblingen på den nederste akselen.\nVend den røde pinnen fremover.",
+        "Наденьте деталь на нижнюю ось.\nНаправьте красный штифт вперёд.",
+        "Schiebe den Verbinder auf die untere Achse.\nDer rote Stift zeigt nach vorn."
+      ],
+      "source": 7
+    },
+    {
+      "id": "gyro-right-block",
+      "parts": "42003-72:1 32054-4:1",
+      "text": [
+        "Insert a red pin in the upper round hole.",
+        "Sett en rød pinne i det øvre runde hullet.",
+        "Вставьте красный штифт в верхнее круглое отверстие.",
+        "Setze einen roten Stift ins obere runde Loch."
+      ],
+      "source": 7
+    },
+    {
+      "id": "gyro-right-seat",
+      "parts": "",
+      "text": [
+        "Slide this block onto the bottom axle.\nPoint the red pin forwards.",
+        "Tre koblingen på den nederste akselen.\nVend den røde pinnen fremover.",
+        "Наденьте деталь на нижнюю ось.\nНаправьте красный штифт вперёд.",
+        "Schiebe den Verbinder auf die untere Achse.\nDer rote Stift zeigt nach vorn."
+      ],
+      "source": 7
+    },
+    {
+      "id": "gyro-plug",
+      "parts": "",
+      "text": [
+        "Push the 25 cm cable into port 2 until it clicks.\nRun the cable out to the left.\nKeep the other end loose.",
+        "Trykk kabelen på 25 cm inn i port 2 til den klikker.\nFør kabelen ut til venstre.\nLa den andre enden være løs.",
+        "Вставьте кабель длиной 25 см в порт 2 до щелчка.\nВыведите кабель влево.\nВторой конец оставьте свободным.",
+        "Stecke das 25 cm lange Kabel in Anschluss 2, bis es klickt.\nFühre das Kabel nach links heraus.\nLass das andere Ende lose."
+      ],
+      "source": 9
+    },
+    {
+      "id": "gyro-04",
+      "parts": "",
+      "text": [
+        "Hold the cable to the left.\nPush the red pins into the rear beam.\nLeave its centre empty.",
+        "Hold kabelen til venstre.\nTrykk de røde pinnene inn i den bakre bjelken.\nLa midten stå åpen.",
+        "Держите кабель слева.\nВставьте красные штифты в заднюю балку.\nОставьте середину свободной.",
+        "Halte das Kabel links.\nDrücke die roten Stifte in den hinteren Balken.\nLass die Mitte frei."
+      ],
+      "source": 8
+    },
+    {
+      "id": "gyro-wire",
+      "parts": "",
+      "text": [
+        "Bring the loop up on the left of the mast.\nFrom above the screen, plug into the switch.\nKeep the loop above the rear edge.",
+        "Løft løkken på venstre side av masta.\nSett pluggen i sensoren fra skjermsiden.\nHold løkken over bakkanten.",
+        "Поднимите петлю слева от стойки.\nВставьте штекер в датчик со стороны экрана.\nДержите петлю над задним краем.",
+        "Hebe die Schlaufe links am Mast an.\nStecke den Stecker von der Bildschirmseite in den Sensor.\nHalte die Schlaufe über der Hinterkante."
+      ],
+      "source": 9
+    },
+    {
+      "id": "gyro-ready",
+      "parts": "",
+      "text": [
+        "Check both red buttons move freely.\nKeep the loop clear of the display and keys.",
+        "Sjekk at begge røde knapper går fritt.\nHold løkken unna skjerm og taster.",
+        "Проверьте свободный ход обеих красных кнопок.\nПетля не должна закрывать экран и клавиши.",
+        "Prüfe beide roten Tasten auf freien Hub.\nHalte Bildschirm und Tasten frei."
+      ],
+      "source": 10
+    },
+    {
+      "id": "net",
+      "parts": "",
+      "text": [
+        "1. Print sheet 1 at 100%. Check the 50 mm bar.\n2. Cut the white sleeve and both lips. Fold the wings back 90°.\n3. Cut the U from firm 2 mm foam. Leave the top open.",
+        "1. Skriv ut ark 1 i 100 %. Kontroller 50 mm-streken.\n2. Klipp ut det hvite omslaget og begge listene. Brett vingene 90° bakover.\n3. Skjær U-en i fast 2 mm skum. La toppen stå åpen.",
+        "1. Печатайте лист 1 в масштабе 100 %. Проверьте отрезок 50 мм.\n2. Вырежьте белую обёртку и две планки. Загните боковины назад на 90°.\n3. Вырежьте П-образную рамку из плотной пены 2 мм. Оставьте верх открытым.",
+        "1. Drucke Blatt 1 mit 100 %. Prüfe die 50-mm-Linie.\n2. Schneide die weiße Hülle und beide Leisten aus. Falte die Flügel um 90° zurück.\n3. Schneide das U aus festem 2-mm-Schaum. Lass es oben offen."
+      ]
+    },
+    {
+      "id": "slot",
+      "parts": "",
+      "text": [
+        "1. Glue the U to the blank inner face. Keep the 2 mm sill at the bottom.\n2. Glue the 5 mm lips flush with the outer edges.\n3. Keep glue out of the 20 × 2 mm slot. Let it dry.",
+        "1. Lim U-en på den hvite innsiden med 2 mm kant nederst.\n2. Lim de 5 mm brede listene langs ytterkantene.\n3. Hold lim unna sporet på 20 × 2 mm. La det tørke.",
+        "1. Приклейте рамку к белой внутренней стороне. Порог 2 мм внизу.\n2. Приклейте планки шириной 5 мм вровень с наружными краями.\n3. В паз 20 × 2 мм не должен попасть клей. Дайте ему высохнуть.",
+        "1. Klebe das U innen auf die weiße Fläche. Der 2-mm-Steg liegt unten.\n2. Klebe die 5 mm breiten Leisten bündig an die Außenkanten.\n3. Halte den Schlitz von 20 × 2 mm frei von Kleber. Lass alles trocknen."
+      ]
+    },
+    {
+      "id": "cards",
+      "parts": "",
+      "text": [
+        "1. Cut three tokens and a grey test card. Back each to 1.4 mm total.\n2. W wolf · G goat · C cabbage. Only the white back means empty.\n3. Keep the grey card for rejection tests.",
+        "1. Klipp ut tre brikker og et grått testkort. Bygg opp til 1,4 mm tykkelse.\n2. W ulv · G geit · C kål. Bare hvit bakvegg betyr tomt.\n3. Bruk grått bare for å teste avvisning.",
+        "1. Вырежьте три жетона и серую пробу. Доведите толщину каждого до 1,4 мм.\n2. W волк · G коза · C капуста. Только белая стенка означает пустой отсек.\n3. Серая карта нужна для проверки отказа.",
+        "1. Schneide drei Karten und eine graue Probe aus. Verstärke sie auf je 1,4 mm.\n2. W Wolf · G Ziege · C Kohl. Nur die weiße Rückwand bedeutet leer.\n3. Nutze Grau nur als Ablehnungsprobe."
+      ]
+    },
+    {
+      "id": "seat",
+      "parts": "",
+      "text": [
+        "1. Face the white window towards the right sensor. Set a 10 mm optical gap.\n2. Set the lower edge 35 mm above the floor. Tape both wings to the sides.\n3. Slide one token down to the sill, colour towards the lens.",
+        "1. Vend det hvite feltet mot høyre sensor. La det være 10 mm til linsen.\n2. Sett underkanten 35 mm over gulvet. Fest begge vingene med teip på sidene.\n3. Skyv én brikke ned til kanten med fargen mot linsen.",
+        "1. Обратите белое окно к правому датчику. Оставьте 10 мм до линзы.\n2. Установите низ на высоте 35 мм. Закрепите боковины лентой по бокам.\n3. Опустите один жетон до упора цветом к линзе.",
+        "1. Richte das weiße Feld zum rechten Sensor. Lass 10 mm zur Linse.\n2. Setze die Unterkante 35 mm über den Boden. Klebe beide Flügel seitlich fest.\n3. Schiebe eine Karte bis zum Anschlag ein. Die Farbe zeigt zur Linse."
+      ]
+    },
+    {
+      "id": "load",
+      "parts": "",
+      "text": [
+        "Keep the letter above the rim. Check that a second card cannot fit.\nLoad and unload only at rest. Lift the token straight up.\nCheck for a stable white reading after unloading.",
+        "Hold bokstaven over kanten. Sjekk at det ikke er plass til to kort.\nLast og loss bare i ro. Løft brikken rett opp.\nSjekk at sensoren måler stabilt hvitt etter lossing.",
+        "Буква должна быть видна. Убедитесь, что второй жетон не входит.\nМеняйте груз только на стоянке. Поднимайте жетон прямо вверх.\nПосле выгрузки дождитесь устойчивого белого сигнала.",
+        "Der Buchstabe bleibt sichtbar. Prüfe, dass keine zweite Karte hineinpasst.\nBe- und entlade nur im Stand. Ziehe die Karte gerade nach oben.\nPrüfe nach dem Entladen, ob der Sensor stabil Weiß erkennt."
+      ]
+    },
+    {
+      "id": "lane",
+      "parts": "",
+      "text": [
+        "1. Tape blue paper flat. Fix two smooth rails 166 mm apart inside.\n2. Use sheet 2. For 700 mm of travel set the faces 932.85 mm apart.\n3. Centre dock 2. Offset dock 1 by 56 mm to the left. Leave the pocket side open.",
+        "1. Teip blått papir flatt. Fest to glatte lister med 166 mm fri bredde.\n2. Bruk ark 2. For 700 mm kjøring skal kaiflatene stå 932,85 mm fra hverandre.\n3. Sentrer kai 2. Flytt kai 1 56 mm mot venstre. Hold lommesiden fri.",
+        "1. Закрепите синюю бумагу без складок. Оставьте между гладкими рейками 166 мм.\n2. По листу 2 выставьте грани на расстоянии 932,85 мм для пути 700 мм.\n3. Причал 2 поставьте по центру. Причал 1 сместите на 56 мм влево. Оставьте карману место.",
+        "1. Klebe blaues Papier flach auf. Lasse innen 166 mm zwischen den glatten Leisten.\n2. Nutze Blatt 2. Für 700 mm Fahrweg liegen die Flächen 932,85 mm auseinander.\n3. Zentriere Anleger 2. Versetze Anleger 1 um 56 mm nach links. Lass die Taschenseite frei."
+      ]
+    },
+    {
+      "id": "dock",
+      "parts": "",
+      "text": [
+        "1. Brace both uprights square. Align the crosses with the red buttons.\n2. Fit the 30 mm high blocks. Start at 18 mm front and 32.5 mm rear projection.\n3. Roll by hand. Shim until each switch closes before the block takes the load.",
+        "1. Støtt begge kaiene i rett vinkel. Rett kryssene mot de røde knappene.\n2. Fest klossene med høyde 30 mm. Start med 18 mm utstikk foran og 32,5 mm bak.\n3. Trill for hånd. Juster med mellomlegg til bryteren slår inn før klossen tar imot.",
+        "1. Закрепите стойки под прямым углом. Совместите кресты с красными кнопками.\n2. Закрепите упоры высотой 30 мм. Начальный выступ спереди 18 мм, сзади 32,5 мм.\n3. Катите рукой. Подберите прокладки так, чтобы датчик срабатывал до касания упора.",
+        "1. Stütze beide Wände rechtwinklig ab. Richte die Kreuze auf die roten Tasten aus.\n2. Montiere 30 mm hohe Klötze. Beginne mit 18 mm Überstand vorn und 32,5 mm hinten.\n3. Schiebe von Hand. Unterlege die Klötze so, dass die Taste vor dem Anschlag schaltet."
+      ]
+    },
+    {
+      "id": "ready",
+      "parts": "",
+      "text": [
+        "Keep the pocket clear at dock 1 and the loop clear at dock 2.\nUnknown or missing reading? Stay at the dock. Report any sticking or rubbing.",
+        "Hold lomma fri ved kai 1 og løkken fri ved kai 2.\nUkjent eller manglende måling? Bli ved kai. Meld fra om noe setter seg fast eller subber.",
+        "На причале 1 проверьте зазор у кармана, на причале 2 у петли провода.\nНет уверенного сигнала? Останьтесь у причала. Сообщите о заедании или трении.",
+        "Prüfe die Tasche an Anleger 1 und die Schlaufe an Anleger 2 auf Freiraum.\nUnklare oder fehlende Messung? Bleibe am Anleger. Melde Klemmen oder Reibung."
+      ]
+    },
+    {
+      "text": [
+        "1. At the bottom select Model files → D3.py → Open code. Use forsok = 0.\n2. Press and release Centre on orange within 15 s. Restart for each reading.\n3. Test every card and empty three times. Use four distinct stable codes. Grey must match none.",
+        "1. Nederst velger dere Modellfiler → D3.py → Åpne kode. Bruk forsok = 0.\n2. Trykk og slipp midt ved oransje lys innen 15 s. Start på nytt for hver avlesning.\n3. Prøv hvert kort og tom lomme tre ganger. Bruk fire ulike stabile koder. Grått må skille seg ut.",
+        "1. Внизу выберите Файлы модели → D3.py → Открыть код. Задайте forsok = 0.\n2. При оранжевом свете нажмите и отпустите центр за 15 с. Каждый отсчёт — новый запуск.\n3. Трижды проверьте каждую карту и пустой карман. Четыре разных устойчивых кода. Серый не совпадает ни с одним.",
+        "1. Unten Modelldateien → D3.py → Code öffnen. forsok = 0 einstellen.\n2. Bei Orange Mitte binnen 15 s drücken und loslassen. Für jede Messung neu starten.\n3. Jede Karte und leere Tasche dreimal prüfen. Vier verschiedene stabile Codes. Grau darf keinem entsprechen."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "1. Record only. Roll both ways by hand. Check 1 and 2 separately.\n2. Towards 1 both B and C should rise about 205° per 100 mm. If both fall set mot_h = −1.\n3. Stop if they disagree, a wheel rubs or a switch misses.",
+        "1. Velg Bare registrering. Trill begge veier for hånd. Prøv 1 og 2 hver for seg.\n2. Mot 1 skal B og C øke ca. 205° per 100 mm. Hvis begge synker, sett mot_h = −1.\n3. Stopp ved ulike utslag, hjul som subber eller brytere som ikke virker.",
+        "1. Только запись. Прокатите в обе стороны. Проверьте 1 и 2 отдельно.\n2. К 1 оба счётчика B и C растут примерно на 205° за 100 мм. Если оба убывают, задайте mot_h = −1.\n3. При расхождении, трении или пропуске контакта остановитесь.",
+        "1. Nur aufzeichnen. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.\n2. Zu 1 steigen B und C um etwa 205° pro 100 mm. Fallen beide, mot_h = −1 setzen.\n3. Bei Abweichung, Reiben oder fehlendem Kontakt stoppen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Change the batteries\nPower off. Unplug 2 and free the loop above the mast.",
+        "Bytt batterier\nSlå av. Koble fra 2 og løsne løkken over masta.",
+        "Замена батареек\nВыключите питание. Отключите 2 и освободите петлю над стойкой.",
+        "Batterien wechseln\nSchalte aus. Ziehe 2 ab und löse die Schlaufe über dem Mast."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Pull the mast straight back with both red pins.\nTo charge, stop here. Refit the mast and reconnect 2 before use.",
+        "Trekk masta rett bakover med begge de røde pinnene.\nStopp her for lading. Sett masta på igjen og koble til 2 før bruk.",
+        "Вытяните стойку назад вместе с обоими красными штифтами.\nДля зарядки остановитесь здесь. Перед работой верните стойку и подключите 2.",
+        "Mast mit beiden roten Stiften gerade nach hinten abziehen.\nZum Laden hier anhalten. Vor Gebrauch Mast einsetzen und 2 anschließen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "For AA cells unplug 1 and 3 at the brick. Leave B and C connected.\nSupport the chassis. Pull off each wheel with its white retainer. Leave the axles in place.",
+        "For AA-batterier trekker dere ut 1 og 3 på klossen. La B og C stå i.\nStøtt understellet. Trekk av hvert hjul med den hvite låsen. La akslene sitte.",
+        "Для замены батареек AA отсоедините 1 и 3 от блока. Оставьте B и C подключёнными.\nПридерживайте раму. Снимите каждое колесо с белым фиксатором. Оси оставьте на месте.",
+        "Für AA-Zellen 1 und 3 am Stein abziehen. B und C eingesteckt lassen.\nFahrgestell stützen. Jedes Rad mit der weißen Sicherung abziehen. Achsen stecken lassen."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Lift cable C slightly and pull the white brace straight out.\nRepeat with B on the other side.",
+        "Løft kabel C litt og trekk den hvite støtten rett ut.\nGjør det samme med B på den andre siden.",
+        "Чуть приподнимите провод C и вытяните белую распорку прямо наружу.\nПовторите с проводом B с другой стороны.",
+        "Kabel C leicht anheben und die weiße Strebe gerade herausziehen.\nAuf der anderen Seite mit B wiederholen."
+      ],
+      "parts": "",
+      "detail": 1
+    },
+    {
+      "text": [
+        "Hold the base down. Lift the brick off all four pins.\nTurn it over without pulling on B or C.",
+        "Hold understellet nede. Løft klossen av alle fire pinnene.\nSnu den uten å dra i B eller C.",
+        "Придерживая основание, снимите блок с четырёх штифтов.\nПереверните его, не натягивая провода B и C.",
+        "Gestell festhalten. Stein von den vier Stiften abheben.\nUmdrehen, ohne an B oder C zu ziehen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Fit the rechargeable pack or six AA cells. Reassemble in reverse order.\nCheck the wheel locks, both switches and all five leads again.",
+        "Sett inn batteripakken eller seks AA-batterier. Monter i motsatt rekkefølge.\nSjekk begge hjullåsene, bryterne og alle fem kablene igjen.",
+        "Вставьте аккумулятор или шесть AA. Соберите в обратном порядке.\nПроверьте фиксаторы колёс, кнопки и пять кабелей.",
+        "Setze Akku oder sechs AA-Zellen ein. Baue in umgekehrter Reihenfolge zusammen.\nPrüfe Radsicherungen, beide Taster und alle fünf Kabel."
+      ],
+      "parts": ""
+    }
+  ],
+  "name": "Farmer’s ferry",
+  "ports": {
+    "B": "large",
+    "C": "large",
+    "1": "touch",
+    "2": "touch",
+    "3": "color"
+  },
+  "lesson": "farmers-ferry",
+  "optional": "",
+  "boxed": true,
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": [
+    "Adapted from LEGO Education Robot Educator. Brick Studio (CC BY-SA 4.0) · LDraw.org (CC BY 2.0, 4.0).",
+    "Bygger på LEGO Education Robot Educator. Brick Studio (CC BY-SA 4.0) · LDraw.org (CC BY 2.0, 4.0).",
+    "По мотивам LEGO Education Robot Educator. Brick Studio (CC BY-SA 4.0) · LDraw.org (CC BY 2.0, 4.0).",
+    "Nach einer Vorlage von LEGO Education Robot Educator. Brick Studio (CC BY-SA 4.0) · LDraw.org (CC BY 2.0, 4.0)."
+  ],
+  "summary": [
+    "Carry a card between two docks.",
+    "Frakt et kort mellom to kaier.",
+    "Перевезите карту между причалами.",
+    "Befördert eine Karte zwischen zwei Anlegestellen."
+  ],
+  "projects": [
+    "farmers-ferry"
+  ],
+  "use": [
+    [
+      "Use all five cables. B and C drive the wheels. Switches 1 and 2 stop the ferry. Sensor 3 reads the card.",
+      "Bruk alle fem kablene. B og C driver hjulene. Bryterne 1 og 2 stopper ferja. Sensor 3 leser kortet.",
+      "Нужны все пять кабелей. B и C вращают колёса. Кнопки 1 и 2 останавливают паром. Датчик 3 читает карту.",
+      "Alle fünf Kabel verwenden. B und C treiben die Räder an. Taster 1 und 2 stoppen die Fähre. Sensor 3 liest die Karte."
+    ],
+    [
+      "Add glue and 2 mm foam. Charge before fitting the removable mast. For charging repeat 104–105 and refit. For six AA cells continue to 109.",
+      "Finn fram lim og 2 mm skum. Lad før montering av den avtakbare masta. For lading gjentar dere 104–105 og setter masta tilbake. For seks AA-batterier fortsetter dere til 109.",
+      "Нужны клей и пена 2 мм. Зарядите до установки съёмной стойки. Для зарядки повторите 104–105 и верните стойку. Для шести AA продолжайте до 109.",
+      "Kleber und 2 mm Schaum bereitlegen. Vor Montage des abnehmbaren Masts laden. Zum Laden 104–105 wiederholen und Mast zurücksetzen. Für sechs AA weiter bis 109."
+    ],
+    [
+      "Read four different codes with forsok = 0. Test each switch.",
+      "Les fire ulike koder med forsok = 0. Prøv hver bryter.",
+      "Считайте четыре разных кода при forsok = 0. Проверьте обе кнопки.",
+      "Lest vier verschiedene Codes mit forsok = 0. Prüft beide Taster."
+    ],
+    [
+      "At the bottom choose Model files → D3.py → Open code → Run code and record. Centre starts. Back stops.",
+      "Velg Modellfiler → D3.py → Åpne kode → Kjør kode og registrer nederst. Midt starter. Tilbake stopper.",
+      "Внизу выберите Файлы модели → D3.py → Открыть код → Запустить с записью. Центр — пуск. Назад — стоп.",
+      "Unten Modelldateien → D3.py → Code öffnen → Code ausführen und aufzeichnen. Mitte startet. Zurück stoppt."
+    ],
+    [
+      "In D3.py replace tom, ulv, geit, kaal with the four measured IDs 1–7 for empty, wolf, goat and cabbage. Centre confirms within 15 s whenever orange.",
+      "I D3.py erstatter dere tom, ulv, geit, kaal med de fire målte kodene 1–7 for tom, ulv, geit og kål. Bekreft med midtknappen innen 15 s ved oransje lys.",
+      "В D3.py замените tom, ulv, geit, kaal измеренными кодами 1–7 для пустого кармана, волка, козы и капусты. При оранжевом свете нажмите центр за 15 с.",
+      "In D3.py tom, ulv, geit, kaal durch die vier gemessenen IDs 1–7 für leer, Wolf, Ziege und Kohl ersetzen. Bei Orange binnen 15 s mit Mitte bestätigen."
+    ],
+    [
+      "1 · Set b,u,g,k to last farmer, wolf, goat, cabbage sides (V=0, H=1). Start docked. Try the goat first. Confirm, wait for orange after stopping, unload and confirm empty.\n2 · Set b=0. Start empty with both switches free. Push to V until 2 closes, then confirm for six round trips.",
+      "1 · Sett b,u,g,k til siste side for bonde, ulv, geit og kål (V=0, H=1). Start ved kai. Prøv geita først. Bekreft, vent på oransje lys etter stopp, loss og bekreft tom lomme.\n2 · Sett b=0. Start tom med begge brytere ute. Skyv til V til 2 slår inn og bekreft for seks rundturer.",
+      "1 · В b,u,g,k задайте стороны фермера, волка, козы и капусты (V=0, H=1). Начните у причала с козой. Подтвердите, после остановки дождитесь оранжевого света, выгрузите и подтвердите пустой карман.\n2 · b=0. Старт без груза с отпущенными кнопками. Подведите к V до срабатывания 2 и подтвердите шесть рейсов туда и обратно.",
+      "1 · b,u,g,k sind die letzten Seiten von Bauer, Wolf, Ziege und Kohl (V=0, H=1). Am Anleger mit Ziege beginnen. Bestätigen, nach Stopp auf Orange warten, entladen und leer bestätigen.\n2 · b=0. Leer mit freien Tastern starten. Bis Kontakt 2 nach V schieben und sechs Rundfahrten bestätigen."
+    ],
+    [
+      "D3.py · 1 2 3 (ID) B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · events for 1 only",
+      "D3.py · 1 2 3 (ID) B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · hendelser bare for 1",
+      "D3.py · 1 2 3 (ID) B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · события только для 1",
+      "D3.py · 1 2 3 (ID) B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Ereignisse nur bei 1"
+    ],
+    [
+      "Save the full CSV. Repeat if readings are missing.",
+      "Lagre hele CSV-fila. Gjenta hvis avlesninger mangler.",
+      "Сохраните весь CSV. При пропусках повторите.",
+      "Speichert die ganze CSV-Datei. Bei Lücken wiederholen."
+    ]
+  ]
+}

@@ -42,6 +42,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [EV3MEG](robots/ev3meg) | Illustrated | [LDraw](cad/bonus/geometry/models/ev3meg/model.ldr) |
 | [EV3RSTORM](robots/ev3rstorm) | Illustrated | [LDraw](cad/bonus/geometry/models/ev3rstorm/model.ldr) |
 | [EXPLOR3R](robots/explor3r) | Original guide only | [LDraw](cad/projects/geometry/models/explor3r/model.ldr) |
+| [Farmer’s ferry](robots/farmers-ferry) | Illustrated | [LDraw](cad/variants/farmers-ferry/models/farmers-ferry/model.ldr) |
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
 | [Flipper Sumo Core](robots/flipper-sumo-core) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo-core/model.ldr) |
 | [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
@@ -51,9 +52,11 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Geared Rim Rover](robots/geared-rim-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-412/model.ldr) |
 | [GRIPP3R](robots/gripp3r) | Illustrated | [LDraw](cad/bonus/geometry/models/gripp3r/model.ldr) |
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
+| [Hand wave driver](robots/wave-driver) | Illustrated | [LDraw](cad/variants/wave-driver/models/wave-driver/model.ldr) |
 | [HOMI3](robots/homi3) | Illustrated | [LDraw](cad/classroom/geometry/models/homi3/model.ldr) |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
 | [KRAZ3](robots/kraz3) | Illustrated | [LDraw](cad/bonus/geometry/models/kraz3/model.ldr) |
+| [Light follower](robots/light-follower) | Illustrated | [LDraw](cad/variants/light-follower/models/light-follower/model.ldr) |
 | [Locking Frame Carrier](robots/locking-frame-carrier) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-975/model.ldr) |
 | [Long Frame](robots/long-frame) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-406/model.ldr) |
 | [Low Tower Crane](robots/low-tower-crane) | Illustrated | [LDraw](cad/machines/geometry/models/fll-576/model.ldr) |
@@ -73,6 +76,8 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Open Rocker](robots/open-rocker) | Illustrated | [LDraw](cad/machines/geometry/models/fll-662/model.ldr) |
 | [Open-frame Drive](robots/open-frame-drive) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-394/model.ldr) |
 | [Paddle Skiff](robots/paddle-skiff) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-747/model.ldr) |
+| [Paper conveyor](robots/paper-conveyor) | Illustrated | [LDraw](cad/variants/paper-conveyor/models/paper-conveyor/model.ldr) |
+| [Paper scanner](robots/paper-scanner) | Illustrated | [LDraw](cad/variants/paper-scanner/models/paper-scanner/model.ldr) |
 | [Passive Scoop](robots/passive-scoop) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-363/model.ldr) |
 | [Pattern Board Scanner](robots/jander-pattern-board-scanner) | Candidate | [LDraw](cad/licensed/geometry/models/jander-pattern-board-scanner/model.ldr) |
 | [Perimeter Chassis](robots/perimeter-chassis) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-741/model.ldr) |
@@ -103,6 +108,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
 | [Six-foot Crawler](robots/six-foot-crawler) | Illustrated | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
 | [Snow Scout](robots/snow-scout) | Work in progress | [LDraw](cad/animals/geometry/models/fll-431/model.ldr) |
+| [Sorting carousel](robots/sorting-carousel) | Illustrated | [LDraw](cad/variants/sorting-carousel/models/sorting-carousel/model.ldr) |
 | [SPIK3R](robots/spik3r) | Illustrated | [LDraw](cad/bonus/geometry/models/spik3r/model.ldr) |
 | [Spirograph](robots/spirograph) | Illustrated | [LDraw](robots/spirograph/cad/model.ldr) |
 | [Three Arm](robots/three-arm) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-625/model.ldr) |

@@ -1,0 +1,8 @@
+{
+  "name": "Hand wave driver",
+  "guide": "illustrated",
+  "model": "cad/variants/wave-driver/models/wave-driver/model.ldr",
+  "api": [
+    "wave-driver"
+  ]
+}

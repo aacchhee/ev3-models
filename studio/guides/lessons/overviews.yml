@@ -371,3 +371,27 @@ through-shaft:
   - ["The car follows a wide S and backs up.", "Bilen kjører i en vid S og rygger.", "Машина проезжает широкую букву S и сдаёт назад.", "Das Auto fährt ein weites S und setzt zurück."]
   - ["The rear shaft drives two large wheels together.", "Bakakselen driver to store hjul sammen.", "Задняя ось ведёт два больших колеса вместе.", "Die hintere Achse treibt zwei große Räder gemeinsam an."]
   - ["The small front wheels roll separately as the upright shaft turns.", "De små forhjulene ruller hver for seg når den stående akselen dreier.", "Маленькие передние колёса катятся независимо при повороте вертикальной оси.", "Die kleinen Vorderräder rollen einzeln, wenn sich die Lenkachse dreht."]
+paper-scanner:
+  - ["B moves the light sensor across the sheet.", "B flytter lyssensoren på tvers av arket.", "B перемещает датчик поперёк листа.", "B bewegt den Lichtsensor quer zum Blatt."]
+  - ["C feeds the paper over two tyres.", "C mater papiret over to dekk.", "C подаёт бумагу на двух шинах.", "C führt das Blatt über zwei Reifen."]
+  - ["The head scans eleven rows in alternating directions.", "Hodet leser elleve rader i sikksakk.", "Головка считывает 11 строк змейкой.", "Der Kopf liest elf Zeilen im Zickzack."]
+light-follower:
+  - ["C turns the base.", "C dreier foten.", "C поворачивает основание.", "C dreht den Fuß."]
+  - ["B tilts the sensor towards a lamp.", "B vipper sensoren mot en lampe.", "B наклоняет датчик к лампе.", "B neigt den Sensor zur Lampe."]
+  - ["Sensor 3 measures ambient light at each angle.", "Sensor 3 måler omgivelseslys ved hver vinkel.", "Датчик 3 измеряет освещённость под каждым углом.", "Sensor 3 misst das Umgebungslicht bei jedem Winkel."]
+paper-conveyor:
+  - ["The carriage locks in the centre.", "Vogna låses i midten.", "Каретка фиксируется в центре.", "Der Wagen rastet in der Mitte ein."]
+  - ["C pulls a printed sheet past two sensors.", "C trekker et ark forbi to sensorer.", "C протягивает лист мимо двух датчиков.", "C zieht ein Blatt an zwei Sensoren vorbei."]
+  - ["Compare the delay at two speeds.", "Sammenlign forsinkelsen ved to hastigheter.", "Сравните задержку на двух скоростях.", "Vergleicht die Verzögerung bei zwei Geschwindigkeiten."]
+wave-driver:
+  - ["The handwheel moves the line 16 mm.", "Håndhjulet beveger snora 16 mm.", "Маховик перемещает шнур на 16 мм.", "Das Handrad bewegt die Schnur um 16 mm."]
+  - ["One turn sends a pulse along the cord.", "Én runde sender en puls langs snora.", "Один оборот создаёт импульс.", "Eine Umdrehung erzeugt einen Impuls."]
+  - ["Film the return and the standing wave from above.", "Film returen og den stående bølgen ovenfra.", "Снимите возврат и стоячую волну сверху.", "Filmt Rücklauf und stehende Welle von oben."]
+sorting-carousel:
+  - ["C moves a disc through twelve stations.", "C dreier en skive med tolv felt.", "C вращает диск на двенадцать позиций.", "C dreht eine Scheibe mit zwölf Plätzen."]
+  - ["Eight samples pass under a fixed colour sensor.", "Åtte brikker passerer en fast fargesensor.", "Восемь образцов проходят под неподвижным датчиком цвета.", "Acht Proben passieren einen festen Farbsensor."]
+  - ["Choose the jump size or plan your own route.", "Velg hopplengde eller lag en egen rute.", "Выберите шаг или задайте свой маршрут.", "Wählt Sprungweite oder eigene Route."]
+farmers-ferry:
+  - ["B and C drive between two docks.", "B og C driver ferja mellom to kaier.", "B и C ведут паром между причалами.", "B und C fahren zwischen zwei Anlegern."]
+  - ["Switches 1 and 2 detect arrival.", "Bryterne 1 og 2 registrerer ankomst.", "Кнопки 1 и 2 отмечают прибытие.", "Taster 1 und 2 melden die Ankunft."]
+  - ["Sensor 3 identifies the cargo card.", "Sensor 3 leser lastekortet.", "Датчик 3 распознаёт карточку груза.", "Sensor 3 erkennt die Frachtkarte."]
