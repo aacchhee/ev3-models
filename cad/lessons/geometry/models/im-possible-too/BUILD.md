@@ -1596,27 +1596,27 @@ Page 41 of the author's guide.
 
 **EN**
 
-1. Take a grey 11-hole beam for a rear leg. Push a black ball into hole 4 and a black pin into hole 7.
-2. Is the ball loose? A black pin with a ball (6628) does the job too.
-3. Make two of these.
+1. On a grey 11-hole rear leg put a black ball in hole 4 and a black pin in hole 7.
+2. Turn the leg over above the tray. If the ball slips out, use a ball pin (6628) instead.
+3. Make and check a second leg.
 
 **NB**
 
-1. Ta en grå bjelke med 11 hull til et bakbein. Skyv en svart kule inn i hull 4 og en svart pinne inn i hull 7.
-2. Sitter kulen løst? En svart pinne med kule (6628) går også.
-3. Lag to slike.
+1. På et grått bakbein med 11 hull setter du en svart kule i hull 4 og en svart pinne i hull 7.
+2. Snu beinet over brettet. Faller kulen ut, bruker du en kulepinne (6628) i stedet.
+3. Lag og sjekk ett bein til.
 
 **RU**
 
-1. Возьмите серую балку на 11 отверстий для задней ноги. В отверстие 4 вставьте чёрный шарик, а в отверстие 7 чёрный штифт.
-2. Шарик выпадает? Подойдёт и чёрный штифт с шариком (6628).
-3. Соберите две такие детали.
+1. На серой задней ноге с 11 отверстиями вставьте чёрный шарик в отверстие 4, а чёрный штифт в отверстие 7.
+2. Переверните ногу над лотком. Если шарик выпадает, замените его штифтом с шариком (6628).
+3. Сделайте и проверьте вторую ногу.
 
 **DE**
 
-1. Nimm einen grauen 11-Loch-Balken für ein hinteres Bein. Stecke eine schwarze Kugel in Loch 4 und einen schwarzen Stift in Loch 7.
-2. Sitzt die Kugel locker? Ein schwarzer Stift mit Kugel (6628) geht auch.
-3. Baue zwei davon.
+1. Stecke am grauen Hinterbein mit 11 Löchern eine schwarze Kugel in Loch 4 und einen schwarzen Stift in Loch 7.
+2. Drehe das Bein über der Schale um. Fällt die Kugel heraus, nimm einen Kugelstift (6628).
+3. Baue und prüfe das zweite Bein.
 
 Page 30 of the author's guide.
 
@@ -2784,25 +2784,25 @@ Page 59 of the author's guide.
 
 1. Keep all cables clear of legs and gears.
 2. See Projects for the pads and the walking test.
-3. The detail shows both soles from below. Arrows show the easy sliding direction of the four inner pads.
+3. Bottom view. The sensor on port 4 is at the top. The arrows show the easy direction for the inner pads.
 
 **NB**
 
 1. Hold kablene unna bein og tannhjul.
 2. Se Prosjekter for putene og gangprøven.
-3. Utsnittet viser sålene nedenfra. Pilene viser hvilken vei de fire indre putene glir lett.
+3. Sett nedenfra. Sensoren i port 4 er øverst. Pilene viser hvilken vei de indre putene glir lett.
 
 **RU**
 
 1. Держите кабели подальше от ног и шестерён.
 2. Накладки и проверка ходьбы описаны в разделе «Проекты».
-3. На врезке подошвы снизу. Стрелки показывают направление лёгкого скольжения четырёх внутренних накладок.
+3. Вид снизу. Датчик порта 4 вверху. Стрелки показывают, куда легче скользят внутренние накладки.
 
 **DE**
 
 1. Halte Kabel von Beinen und Zahnrädern fern.
 2. Siehe Projekte für die Pads und den Lauftest.
-3. Das Detail zeigt beide Sohlen von unten. Die Pfeile zeigen die leichte Gleitrichtung der vier inneren Pads.
+3. Ansicht von unten. Der Sensor an Anschluss 4 ist oben. Die Pfeile zeigen die leichte Gleitrichtung der inneren Polster.
 
 Page 59 of the author's guide.
 

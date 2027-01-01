@@ -31,7 +31,17 @@ def soles(parts):
             if inner:
                 arrow = [((u, v+14), (u, v-14)), ((u, v-14), (u+10, v-2)), ((u, v-14), (u-10, v-2))]
                 sheets.mark(sheet, arrow, (255, 255, 255), 3.2)
-    return sheet
+    # Mark the sensor end of the bottom view using the same port number as the wiring.
+    from PIL import Image, ImageDraw, ImageFont
+    panel = Image.new("RGB", (900, 518), "white")
+    panel.paste(Image.fromarray(sheet), (0, 96))
+    pen = ImageDraw.Draw(panel)
+    pen.rounded_rectangle((355, 6, 545, 88), 14, fill="#344257")
+    for x in (388, 512):
+        pen.ellipse((x-21, 26, x+21, 68), fill="#172035", outline="#d4e4ef", width=4)
+    pen.text((450, 49), "4", font=ImageFont.truetype("DejaVuSans-Bold.ttf", 44),
+             anchor="mm", fill="white")
+    return np.asarray(panel)
 
 
 def main(lib, output):
