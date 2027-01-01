@@ -1,0 +1,17 @@
+{
+  "id": "wave-driver",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://liga.robotika.sk/?id-assignment=74&id-team=213&page=solution",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "wave-driver",
+      "name": "Hand wave driver",
+      "kit": 45544,
+      "lesson": "wave-driver",
+      "ports": {},
+      "optional": ""
+    }
+  ]
+}
