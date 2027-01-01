@@ -1,0 +1,8 @@
+{
+  "name": "Light follower",
+  "guide": "illustrated",
+  "model": "cad/variants/light-follower/models/light-follower/model.ldr",
+  "api": [
+    "light-follower"
+  ]
+}

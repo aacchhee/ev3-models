@@ -1,0 +1,11 @@
+[
+  {
+    "model": "light-follower/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      77,
+      34
+    ],
+    "reason": "The vertical axle runs through the transverse bore of the long pin shown in LEGO Education PDF pages 33 and 43. The pin centreline passes through this intentionally hollow crossing."
+  }
+]
