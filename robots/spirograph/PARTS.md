@@ -50,18 +50,34 @@
 
 **A + D** 2 × 35 cm · **C** 25 cm
 
-Cut stiff card 1–1.5 mm thick into a 54 mm circle and thin paper into 52 mm circles. Use four 6 × 6 mm double-sided foam pads 1 mm thick under the card. Cut four red strips of thin paper tape 6 × 10 mm and four blue 4 × 10 mm. Use a removable dot and a sharp pencil.
+Cut stiff card 1–1.5 mm thick into a 54 mm circle and thin paper into 52 mm circles. Use four 8 × 10 mm double-sided foam pads 1 mm thick under the card. Cut four red strips of thin paper tape 6 × 10 mm and four blue 4 × 10 mm. Use a removable dot and a sharp pencil.
 
-Klipp en sirkel på 54 mm av stiv kartong på 1–1,5 mm og sirkler på 52 mm av tynt papir. Bruk fire biter dobbeltsidig skumteip på 6 × 6 mm med tykkelse 1 mm under kartongen. Klipp fire røde strimler av tynn papirteip på 6 × 10 mm og fire blå på 4 × 10 mm. Bruk en avtakbar prikk og en spiss blyant.
+Klipp en sirkel på 54 mm av stiv kartong på 1–1,5 mm og sirkler på 52 mm av tynt papir. Bruk fire biter dobbeltsidig skumteip på 8 × 10 mm med tykkelse 1 mm under kartongen. Klipp fire røde strimler av tynn papirteip på 6 × 10 mm og fire blå på 4 × 10 mm. Bruk en avtakbar prikk og en spiss blyant.
 
-Вырежи круг 54 мм из жёсткого картона толщиной 1–1,5 мм и круги 52 мм из тонкой бумаги. Под картон нужны четыре квадрата двусторонней вспененной ленты 6 × 6 мм толщиной 1 мм. Нарежь тонкую бумажную ленту. Нужны четыре красные полоски 6 × 10 мм и четыре синие 4 × 10 мм. Приготовь съёмную точку и острый карандаш.
+Вырежи круг 54 мм из жёсткого картона толщиной 1–1,5 мм и круги 52 мм из тонкой бумаги. Под картон нужны четыре прямоугольника двусторонней вспененной ленты 8 × 10 мм толщиной 1 мм. Нарежь тонкую бумажную ленту. Нужны четыре красные полоски 6 × 10 мм и четыре синие 4 × 10 мм. Приготовь съёмную точку и острый карандаш.
 
-Schneide einen Kreis mit 54 mm aus fester Pappe von 1–1,5 mm Dicke und Kreise mit 52 mm aus dünnem Papier. Nimm vier Stücke doppelseitiges Schaumklebeband von 6 × 6 mm mit 1 mm Dicke unter der Pappe. Schneide dünnes Papierklebeband zu. Nimm vier rote Streifen mit 6 × 10 mm und vier blaue mit 4 × 10 mm. Nimm einen ablösbaren Punkt und einen spitzen Bleistift.
+Schneide einen Kreis mit 54 mm aus fester Pappe von 1–1,5 mm Dicke und Kreise mit 52 mm aus dünnem Papier. Nimm vier Stücke doppelseitiges Schaumklebeband von 8 × 10 mm mit 1 mm Dicke unter der Pappe. Schneide dünnes Papierklebeband zu. Nimm vier rote Streifen mit 6 × 10 mm und vier blaue mit 4 × 10 mm. Nimm einen ablösbaren Punkt und einen spitzen Bleistift.
 
-Choose a round felt pen 8.0–8.1 mm across, 100–140 mm long, 6–10 g without cap or clip. The lower 80 mm must be smooth and straight above the tip. It must write under its own weight.
+Use a round felt pen 100–140 mm long. The first 80 mm above the tip must be smooth and straight. With its sleeve and without cap or clip it must weigh 7–10 g. It must write a continuous 1 mm line under its own weight.
 
-Velg en rund tusj med diameter 8,0–8,1 mm, lengde 100–140 mm og vekt 6–10 g uten hette eller klips. De nederste 80 mm over spissen må være glatte og rette. Den skal skrive med egen tyngde.
+At 77 ask an adult to measure the square both ways with callipers. The pen must be 0.08–0.12 mm narrower each way. For 8.80 mm aim for 8.68–8.72 mm. A smooth pen that fits needs no sleeve.
 
-Нужен круглый фломастер диаметром 8,0–8,1 мм, длиной 100–140 мм и массой 6–10 г без колпачка и зажима. Нижние 80 мм над наконечником должны быть прямыми и гладкими. Он должен писать под своим весом.
+For an 8.1 mm pen try smooth paper 60 × 79 mm, about 0.1 mm thick. Start 12 mm above the tip. Wrap tightly about three times. Measure the dry wrap before gluing. Glue the last turn flat on the inside. Let it dry. Colour 3 mm at each end blue. Measure all around and along the sleeve. If it slips, has a ridge or misses the size, roll again with different paper.
 
-Nimm einen runden Filzstift mit 8,0–8,1 mm Durchmesser, 100–140 mm Länge und 6–10 g ohne Kappe oder Clip. Die unteren 80 mm über der Spitze müssen glatt und gerade sein. Er soll mit seinem eigenen Gewicht schreiben.
+Bruk en rund tusj på 100–140 mm. De første 80 mm over spissen må være glatte og rette. Med hylse og uten hette eller klips skal den veie 7–10 g. Den skal tegne en hel strek på 1 mm med egen tyngde.
+
+Ved 77 ber du en voksen måle firkanten begge veier med skyvelære. Tusjen skal være 0,08–0,12 mm smalere begge veier. Ved 8,80 mm sikter du mot 8,68–8,72 mm. En glatt tusj som passer, trenger ingen hylse.
+
+Til en tusj på 8,1 mm kan du prøve glatt papir på 60 × 79 mm, ca. 0,1 mm tykt. Start 12 mm over spissen. Rull stramt rundt tre ganger. Mål før du limer. Lim siste runde flatt på innsiden. La tørke. Farg 3 mm i hver ende blå. Mål rundt og langs hylsen. Glir den, har en kant eller passer dårlig, prøv annet papir.
+
+Нужен круглый фломастер длиной 100–140 мм. Первые 80 мм над кончиком должны быть гладкими и прямыми. С бумажной трубкой, без колпачка и зажима он должен весить 7–10 г. Под своим весом он должен проводить сплошную линию шириной 1 мм.
+
+В шаге 77 попроси взрослого измерить квадрат штангенциркулем в обоих направлениях. Фломастер должен быть на 0,08–0,12 мм тоньше в каждом направлении. При 8,80 мм нужен диаметр 8,68–8,72 мм. Если гладкий фломастер подходит, трубка не нужна.
+
+Для диаметра 8,1 мм попробуй гладкую бумагу 60 × 79 мм толщиной около 0,1 мм. Отступи 12 мм от кончика. Плотно оберни примерно три раза. Измерь обмотку до склеивания. Промажь последний виток клеем изнутри и разгладь. Дай высохнуть. Закрась синим по 3 мм на концах. Измерь диаметр по кругу и по длине. Если трубка сползает, есть выступ или размер не подходит, попробуй другую бумагу.
+
+Nimm einen runden Filzstift von 100–140 mm Länge. Die ersten 80 mm über der Spitze müssen glatt und gerade sein. Mit Hülse und ohne Kappe oder Clip soll er 7–10 g wiegen. Unter seinem eigenen Gewicht soll er eine durchgehende 1 mm breite Linie ziehen.
+
+Bei 77 misst ein Erwachsener das Quadrat mit einem Messschieber in beiden Richtungen. Der Stift soll jeweils 0,08–0,12 mm dünner sein. Bei 8,80 mm sind das 8,68–8,72 mm. Ein passender glatter Stift braucht keine Hülse.
+
+Bei einem Stift von 8,1 mm probiere glattes Papier von 60 × 79 mm und etwa 0,1 mm Dicke. Beginne 12 mm über der Spitze. Wickle es etwa dreimal straff herum. Miss die Wicklung vor dem Kleben. Klebe die letzte Lage innen glatt fest. Lass sie trocknen. Male an beiden Enden je 3 mm blau an. Miss rundum und längs der Hülse. Rutscht sie, steht eine Kante ab oder passt die Größe nicht, probiere anderes Papier.

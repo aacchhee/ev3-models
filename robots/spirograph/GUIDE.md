@@ -12,15 +12,19 @@ Our own design, checked in CAD, not built yet. Inspired by Christoph Bartneck, P
 
 One Core Set 45544, two 35 cm leads and one 25 cm lead. Use 10 mm paper tape for the cables.
 
-Cut stiff card 1–1.5 mm thick into a 54 mm circle and thin paper into 52 mm circles. Use four 6 × 6 mm double-sided foam pads 1 mm thick under the card. Cut four red strips of thin paper tape 6 × 10 mm and four blue 4 × 10 mm. Use a removable dot and a sharp pencil.
+Cut stiff card 1–1.5 mm thick into a 54 mm circle and thin paper into 52 mm circles. Use four 8 × 10 mm double-sided foam pads 1 mm thick under the card. Cut four red strips of thin paper tape 6 × 10 mm and four blue 4 × 10 mm. Use a removable dot and a sharp pencil.
 
-Choose a round felt pen 8.0–8.1 mm across, 100–140 mm long, 6–10 g without cap or clip. The lower 80 mm must be smooth and straight above the tip. It must write under its own weight.
+Use a round felt pen 100–140 mm long. The first 80 mm above the tip must be smooth and straight. With its sleeve and without cap or clip it must weigh 7–10 g. It must write a continuous 1 mm line under its own weight.
+
+At 77 ask an adult to measure the square both ways with callipers. The pen must be 0.08–0.12 mm narrower each way. For 8.80 mm aim for 8.68–8.72 mm. A smooth pen that fits needs no sleeve.
+
+For an 8.1 mm pen try smooth paper 60 × 79 mm, about 0.1 mm thick. Start 12 mm above the tip. Wrap tightly about three times. Measure the dry wrap before gluing. Glue the last turn flat on the inside. Let it dry. Colour 3 mm at each end blue. Measure all around and along the sleeve. If it slips, has a ridge or misses the size, roll again with different paper.
 
 **Keep hair, hands and sleeves clear of moving arms. Hold centre to stop. Disconnect before adjustments.**
 
-Look from the cables towards the paper. Black leads follow coloured routes. Blue A goes to the higher left motor, green D to the lower right and orange C to the table.
+Look from the cables towards the paper. Black leads follow coloured routes. Blue A goes to the higher left motor, green D to the lower right and orange C to the table. Keep spare paper and blue strips for the pen test. Use a line 1 mm wide or less. For gaps check for rocking card or a sticking pen. Try another pen if needed.
 
-Stop, unplug and remove the pen. Check both marks. If the tooth dot moved, refit the card and repeat 62. Replace loose tape. Use fresh paper. Repeat 63 and 80–84. Start without the pen.
+When the motors stop, lift the pen. For surprise.py copy the counts before pressing Centre. Switch off and unplug at the motors. Before peeling the paper check the tooth dot and all four lines. Reject any shift. For a moved dot refit the card and repeat 62. Renew loose tape. For new drawings use fresh paper. Repeat 63 and 80–84. Skip 81 for the same tested pen. Start without the pen.
 
 Charge below ports 1–4. Change the pack or six AA cells from underneath in steps 86–87.
 
@@ -30,7 +34,7 @@ Charge below ports 1–4. Change the pack or six AA cells from underneath in ste
 
 - Change only the table turns. Can you predict the new loops before the screen shows them?
 
-- Keep hair, hands and sleeves clear of moving arms. Hold centre to stop. Disconnect before adjustments. Stop, unplug and remove the pen. Check both marks. If the tooth dot moved, refit the card and repeat 62. Replace loose tape. Use fresh paper. Repeat 63 and 80–84. Start without the pen.
+- Four pencil lines show if the paper slips.
 
 Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · Christoph Bartneck · PG52 · RoboCamp · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [SOURCES](SOURCES.md) · [LDraw](../../ldraw/AUTHORS.md)
 
@@ -119,265 +123,268 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ## 10 / 87
 
-<img src="../../studio/guides/own/parts/44294-71.webp" width="73" alt="44294"> **2×** 44294 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
-
-![10](guide/10.webp)
-
-1. From the left slide both axles into holes 5 and 7 from the top of the left leg.
-2. Leave 1½ widths inside. Hold them there for the bushes.
-
-## 11 / 87
-
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
-
-![11](guide/11.webp)
-
-1. From inside, push both bushes up to the leg.
-2. Half a width still shows on each tip.
-
-## 12 / 87
-
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
-
-![12](guide/12.webp)
-
-1. Slide a black beam onto both axles from outside.
-2. Use its end holes. Hold the stack until step 15.
-
-## 13 / 87
-
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
-
-![13](guide/13.webp)
-
-1. Slide a black beam onto both axles from outside.
-2. Use its end holes. Hold the stack until step 15.
-
-## 14 / 87
-
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
-
-![14](guide/14.webp)
-
-1. Slide both rails onto the axles from outside.
-2. Use hole 2 from the front on each rail. Point the long ends back.
-
-## 15 / 87
-
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
-
-![15](guide/15.webp)
-
-1. Fit both bushes from outside.
-2. Leave half a width on each end of each axle.
-3. Hold the rails until step 28. They can still swing.
-
-## 16 / 87
-
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
-
-![16](guide/16.webp)
-
-1. Push the pins from outside into holes 5 and 7 from the top of the right leg.
-
-## 17 / 87
-
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
-
-![17](guide/17.webp)
-
-1. Press the rails onto the pins from outside in hole 2 from the front.
-2. Point them back. Hold them level until step 39.
-
-## 18 / 87
-
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
-
-![18](guide/18.webp)
-
-1. From outside press two pins into each left rail.
-2. Use holes 1 and 3 from the rear.
-
-## 19 / 87
-
 <img src="../../studio/guides/own/parts/64179-71.webp" width="73" alt="64179"> **1×** 64179
 
-![19](guide/19.webp)
+![10](guide/10.webp)
 
 1. Start the left side separately.
 2. Stand the grey frame on its long edge.
 
-## 20 / 87
+## 11 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![20](guide/20.webp)
+![11](guide/11.webp)
 
 1. Press the pins down into the first two upward holes from the back.
 2. The free upward hole faces the table end.
 
-## 21 / 87
+## 12 / 87
 
 <img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
-![21](guide/21.webp)
+![12](guide/12.webp)
 
 1. Point the red hub up and towards the front.
 2. Lower the motor onto both pins at the side shown.
 
-## 22 / 87
+## 13 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![22](guide/22.webp)
+![13](guide/13.webp)
 
 1. From inside, press pins into the top and bottom rows.
 2. Use holes 3 and 5 from the back in both rows.
 
-## 23 / 87
+## 14 / 87
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-![23](guide/23.webp)
+![14](guide/14.webp)
 
 1. Press both black legs on from inside.
 2. Match holes 1 and 5 from the top to the pins.
 
-## 24 / 87
+## 15 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![24](guide/24.webp)
+![15](guide/15.webp)
 
 1. From outside, put pins into holes 7 and 9 from the top of both legs.
 
-## 25 / 87
+## 16 / 87
 
 <img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **2×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
 
-![25](guide/25.webp)
+![16](guide/16.webp)
 
 1. Push two long rails on from outside.
 2. Use holes 1 and 3 from the back. Point the long ends forward.
 
-## 26 / 87
+## 17 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![26](guide/26.webp)
+![17](guide/17.webp)
 
 1. From inside, press a pin into hole 5 from the front of each long rail.
 
-## 27 / 87
+## 18 / 87
 
 <img src="../../studio/guides/own/parts/32316-71.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-![27](guide/27.webp)
+![18](guide/18.webp)
 
 1. Press the short grey beam on from inside.
 2. Use holes 1 and 3 from its top. Leave two holes below.
 
-## 28 / 87
-
-![28](guide/28.webp)
-
-1. Hold the short rails level. Fit the whole side from outside onto all four pins.
-2. Use holes 1 and 3 from the front of both long rails.
-
-## 29 / 87
+## 19 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![29](guide/29.webp)
+![19](guide/19.webp)
 
-1. Press two pins from outside into each right rail.
-2. Use holes 1 and 3 from the back.
+1. Work on the inside of this side unit.
+2. Put pins in holes 1 and 3 from the front of both 13-hole rails.
 
-## 30 / 87
+## 20 / 87
+
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![20](guide/20.webp)
+
+1. Fit one 9-hole rail at a time from inside.
+2. Use holes 1 and 3 from the back. Point the long ends forward.
+
+## 21 / 87
+
+<img src="../../studio/guides/own/parts/44294-71.webp" width="73" alt="44294"> **2×** 44294 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+
+![21](guide/21.webp)
+
+1. From the left slide both axles into holes 5 and 7 from the top of the left leg.
+2. Leave 1½ widths inside. Hold them there for the bushes.
+
+## 22 / 87
+
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+
+![22](guide/22.webp)
+
+1. From inside, push both bushes up to the leg.
+2. Half a width still shows on each tip.
+
+## 23 / 87
+
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
+
+![23](guide/23.webp)
+
+1. Slide a black beam onto both axles from outside.
+2. Use its end holes. Hold the stack until step 26.
+3. Push up to the leg.
+
+## 24 / 87
+
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
+
+![24](guide/24.webp)
+
+1. Slide a black beam onto both axles from outside.
+2. Use its end holes. Hold the stack until step 26.
+3. Press against the first beam.
+
+## 25 / 87
+
+![25](guide/25.webp)
+
+1. A helper holds the left motor. Slide the side on from the left.
+2. Both axles go in hole 2 from the front of each short rail.
+3. Press up to the spacers. Hold for 26.
+
+## 26 / 87
+
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+
+![26](guide/26.webp)
+
+1. Push both bushes up to the rails.
+2. Leave half a width on each end of each axle.
+
+## 27 / 87
 
 <img src="../../studio/guides/own/parts/64179-71.webp" width="73" alt="64179"> **1×** 64179
 
-![30](guide/30.webp)
+![27](guide/27.webp)
 
 1. Build the right side separately.
 2. Turn the other frame as shown.
 
-## 31 / 87
+## 28 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![31](guide/31.webp)
+![28](guide/28.webp)
 
 1. Press the pins down into the first two upward holes from the back.
 2. The free upward hole faces the table end.
 
-## 32 / 87
+## 29 / 87
 
 <img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
-![32](guide/32.webp)
+![29](guide/29.webp)
 
 1. Point the red hub up and towards the front.
 2. Lower the motor onto both pins at the side shown.
 
-## 33 / 87
+## 30 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![33](guide/33.webp)
+![30](guide/30.webp)
 
 1. From inside, press pins into the top and bottom rows.
 2. Use holes 3 and 5 from the back in both rows.
 
-## 34 / 87
+## 31 / 87
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-![34](guide/34.webp)
+![31](guide/31.webp)
 
 1. Press both legs on from inside. Use holes 2 and 6 from the top.
 2. One hole sticks up. This motor sits lower.
 
-## 35 / 87
+## 32 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![35](guide/35.webp)
+![32](guide/32.webp)
 
 1. From outside, put pins into holes 7 and 9 from the top of both legs.
 
-## 36 / 87
+## 33 / 87
 
 <img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **2×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
 
-![36](guide/36.webp)
+![33](guide/33.webp)
 
 1. Push two long rails on from outside.
 2. Use holes 1 and 3 from the back. Point the long ends forward.
 
-## 37 / 87
+## 34 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![37](guide/37.webp)
+![34](guide/34.webp)
 
 1. From inside, press a pin into hole 5 from the front of each long rail.
 
-## 38 / 87
+## 35 / 87
 
 <img src="../../studio/guides/own/parts/32316-71.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-![38](guide/38.webp)
+![35](guide/35.webp)
 
 1. Press the short grey beam on from inside.
 2. Use holes 1 and 3 from its top. Leave two holes below.
+
+## 36 / 87
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
+
+![36](guide/36.webp)
+
+1. Work on the inside of this side unit.
+2. Put pins in holes 1 and 3 from the front of both 13-hole rails.
+
+## 37 / 87
+
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![37](guide/37.webp)
+
+1. Fit one 9-hole rail at a time from inside.
+2. Use holes 1 and 3 from the back. Point the long ends forward.
+
+## 38 / 87
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![38](guide/38.webp)
+
+1. Push the pins from outside into holes 5 and 7 from the top of the right leg.
 
 ## 39 / 87
 
 ![39](guide/39.webp)
 
-1. Hold the short rails level. Fit the whole side from outside onto all four pins.
-2. Use holes 1 and 3 from the front of both long rails.
+1. Have a helper support the right motor. Fit the side from the right.
+2. Start both pins in hole 2 from the front of each short rail.
+3. Press both rails home.
 
 ## 40 / 87
 
@@ -385,22 +392,23 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-![40](guide/40.webp)
-
-1. Count from the front. Use hole 8 in each 13L rail below A.
-2. From outside push the black axle through the upper rail and the grey through the lower.
-3. Leave just 8 mm inside above and 4 mm inside below.
-
-## 41 / 87
-
 <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
+![40](guide/40.webp)
+
+1. Make two axles on the table.
+2. Yellow ring on the grey 5L axle. Grey ring on the black 6L axle.
+3. Keep each end flush with its ring.
+
+## 41 / 87
+
 ![41](guide/41.webp)
 
-1. Fit the rings inside, grey above and yellow below.
-2. Press until the ends are flush.
+1. Count 8 holes from the front on both 13L rails under A.
+2. From between the motors push out through hole 8. Grey axle below first, black above.
+3. Press both rings to the rails. Hold until 45.
 
 ## 42 / 87
 
@@ -408,7 +416,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![42](guide/42.webp)
 
-1. Slide the short beam onto both ends outside.
+1. Slide the short beam onto both outer ends up to the rails.
 2. Leave the middle hole empty.
 
 ## 43 / 87
@@ -425,7 +433,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![44](guide/44.webp)
 
-1. Slide both round holes over the axles.
+1. Slide the round holes up to the black beam.
 2. Keep the crosses upright under the motor lug, one hole behind the round ends.
 
 ## 45 / 87
@@ -436,8 +444,8 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![45](guide/45.webp)
 
-1. Lock the outside ends with grey above and yellow below.
-2. Turn the crosses into line again.
+1. Push the stops up to the blocks. Grey above, yellow below.
+2. Both axle tips flush. Line up the crosses again.
 
 ## 46 / 87
 
@@ -474,22 +482,23 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-![49](guide/49.webp)
-
-1. Count from the front. Use hole 8 in each 13L rail below D.
-2. From outside push the black axle through the upper rail and the grey through the lower.
-3. Leave just 8 mm inside above and 4 mm inside below.
-
-## 50 / 87
-
 <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
+![49](guide/49.webp)
+
+1. Make two axles on the table.
+2. Yellow ring on the grey 5L axle. Grey ring on the black 6L axle.
+3. Keep each end flush with its ring.
+
+## 50 / 87
+
 ![50](guide/50.webp)
 
-1. Fit the rings inside, grey above and yellow below.
-2. Press until the ends are flush.
+1. Count 8 holes from the front on both 13L rails under D.
+2. From between the motors push out through hole 8. Grey axle below first, black above.
+3. Press both rings to the rails. Hold until 54.
 
 ## 51 / 87
 
@@ -497,7 +506,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![51](guide/51.webp)
 
-1. Slide the short beam onto both ends outside.
+1. Slide the short beam onto both outer ends up to the rails.
 2. Leave the middle hole empty.
 
 ## 52 / 87
@@ -514,7 +523,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![53](guide/53.webp)
 
-1. Slide both round holes over the axles.
+1. Slide the round holes up to the black beam.
 2. Keep the crosses upright under the motor lug, one hole behind the round ends.
 
 ## 54 / 87
@@ -525,8 +534,8 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![54](guide/54.webp)
 
-1. Lock the outside ends with grey above and yellow below.
-2. Turn the crosses into line again.
+1. Push the stops up to the blocks. Grey above, yellow below.
+2. Both axle tips flush. Line up the crosses again.
 
 ## 55 / 87
 
@@ -589,9 +598,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![61](guide/61.webp)
 
-1. Place four equal foam pads over the crosses around the axle.
-2. Centre the 54 mm card on them and press evenly.
-3. Turn by hand. The rim must stay level.
+1. Under the 54 mm card put four 8 × 10 mm pads. For a pattern print foam.svg at 100%. Check 50 mm.
+2. Measure 8 mm outwards. Leave 6 mm from centre to each pad.
+3. Centre over the 42 mm gear. Press and spin. Rim level?
 
 ## 62 / 87
 
@@ -605,9 +614,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![63](guide/63.webp)
 
-1. Centre the 52 mm paper.
+1. Centre a 52 mm disc. Allow a 1 mm rim. Match any foam.svg ticks to red strips.
 2. Fold four blue strips over the rim between the red ones. Leave 4 mm on top.
-3. Draw across paper and card. After each run reject a broken line or a shifted tooth dot.
+3. Above the red strips extend four lines onto the card. Double one.
 
 ## 64 / 87
 
@@ -617,6 +626,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. Turn the lower red hub on the right by hand.
 2. Push the grey pin down one hole straight ahead of the cross, parallel to the rails.
+3. Mark the fixed case on paper tape in line with the rear hole. Leave the hub free.
 
 ## 65 / 87
 
@@ -644,6 +654,7 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. Turn the higher hub on the left to match the right one.
 2. Push the grey pin down one hole straight ahead of the cross, parallel to the rails.
+3. Mark the fixed case on paper tape in line with the rear hole. Leave the hub free.
 
 ## 68 / 87
 
@@ -674,58 +685,54 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ## 71 / 87
 
-<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
+<img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6"> <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
 ![71](guide/71.webp)
 
-1. Lay the next angle the opposite way to close a square.
-2. Its short end meets the middle of those five holes. Two holes reach past the arm.
-3. Hold the stack for the axles.
+1. Leave the arm aside. On the black 6L axle fit one yellow ring.
+2. Keep the end flush with the ring.
 
 ## 72 / 87
 
-<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
+<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5"> <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
 ![72](guide/72.webp)
 
-1. Lay the third angle exactly like the first.
-2. Keep the square open in the middle.
+1. Fit a ring flush on the grey 5L axle too.
 
 ## 73 / 87
 
-<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
-
 ![73](guide/73.webp)
 
-1. Lay the last angle exactly like the second.
-2. Line up the two opposite corners through all four layers.
+1. From below, black through hole 13 and the angle.
+2. Grey through the far end of the short side.
+3. Hold both rings up against the beams until 77.
 
 ## 74 / 87
 
-<img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
+<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
 
 ![74](guide/74.webp)
 
-1. From above slide the black axle through all four layers and hole 13 of the arm.
-2. Leave half a width at each end. Hold it until step 77.
+1. Slip a second angle over both axles.
+2. Turn it opposite to the first to close a square.
 
 ## 75 / 87
 
-<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
 
 ![75](guide/75.webp)
 
-1. Press the grey axle down through the opposite corner of the four angles only.
-2. Leave half a width above and below. Hold both axles.
+1. Fit the third angle the same way as the second.
 
 ## 76 / 87
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **2×** 32123
+<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
 
 ![76](guide/76.webp)
 
-1. Press a yellow ring onto each axle from below.
-2. Support the top ends with your fingers.
+1. Fit the top angle like the bottom one in 70.
+2. Look through the square.
 
 ## 77 / 87
 
@@ -733,8 +740,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![77](guide/77.webp)
 
-1. Fit the other two rings from above.
-2. Check that both axle ends are flush with each ring.
+1. Fit both top rings flush with the axle tips.
+2. Ask an adult to measure the opening both ways with callipers.
+3. Over 0.04 mm apart? Reseat all four angles and measure again.
 
 ## 78 / 87
 
@@ -756,15 +764,15 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. With cables off, turn each red hub a full turn, then turn both together.
 2. Turn the paper too. Nothing should catch or lift.
-3. Reset both pins straight ahead of their crosses, parallel to the rails.
+3. Pins straight ahead along the rails. Line up both rear holes with their marks.
 
 ## 81 / 87
 
 ![81](guide/81.webp)
 
-1. Lower the pen into the square. Lift it 2 mm and let go.
-2. It should drop gently under its own weight. Try a thinner pen if it sticks.
-3. Remove it before connecting the cables.
+1. On spare paper try the fitted pen. Lift 2 mm. It must fall freely.
+2. Turn only the gear once by hand. Look for a thin, unbroken 16 mm ring.
+3. Lift the pen. Check the marks. Repeat 63.
 
 ## 82 / 87
 
@@ -786,14 +794,15 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. Green · Use 35 cm from the lower right motor to D.
 2. Tape the loop outside, below the moving parts.
+3. Leave the pen out. Follow Projects → Set up.
 
 ## 85 / 87
 
 ![85](guide/85.webp)
 
-1. Get clover.py under Model files. Open code in Brick Studio. Start without the pen.
-2. At Ready? RIGHT, insert the pen. Keep clear. Tap Right.
-3. Hold centre to stop. Before another run follow 87.3.
+1. Model files → clover.py. Brick Studio → Open code. Start without pen.
+2. At Ready? RIGHT insert the pen. Stand clear. Tap Right.
+3. Hold centre to stop. Once still, lift the pen. Check the drawing and marks.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Spirograph)
 
@@ -803,18 +812,24 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![86](guide/86.webp)
 
-1. For a battery change, switch off, lift out the pen and remove loose paper.
-2. Release the tape on the leads. Press the clips and unplug all three leads at both ends.
+1. Off. Remove pen and loose paper. Leave the card taped down.
+2. Keep the leads taped and plugged in. Leave both clips clear.
 
 ## 87 / 87
 
 ![87](guide/87.webp)
 
-1. Support the frame. Reach the battery from below.
-2. Change the pack or six AA cells. Lock the catches. Stand upright.
-3. For each new run follow Projects → Set up. Repeat 63 and 80–84.
+1. Support the frame. Stop if a lead pulls tight.
+2. Change the pack or six AA cells from below. Lock both clips.
+3. Stand upright. Unplug at the motors before 80. Repeat 82–84.
 
 ## Projects
+
+### Set up
+
+Before the first drawing and after changing ports, leave the pen out. Get numbers.py from Model files below. In Brick Studio choose Open code. In every file keep LEFT, RIGHT and TABLE set to your ports. In numbers.py use the starting counts 1, 2 and 3. Run it. Check the screen shows 1, 2 and 3. At Ready? RIGHT tap Right. From above with paper ahead, the high left pin turns clockwise once, the low right pin turns anticlockwise twice and the paper turns clockwise three times. Hold centre if a support lifts or a count is wrong. Switch off and unplug before correcting. Check the marks, reset at 80 and reconnect. Open clover.py the same way. With each new pen try 85 on spare paper. Compare the ends with a 1 mm mark on a ruler. The line must join within one nib width. No breaks or shifted marks. Switch off and unplug. If the sleeve moves or sticks, refit it and test again. Repeat on fresh paper after resetting at 63 and 80–84. Then try orbit.py.
+
+When the motors stop, lift the pen. For surprise.py copy the counts before pressing Centre. Switch off and unplug at the motors. Before peeling the paper check the tooth dot and all four lines. Reject any shift. For a moved dot refit the card and repeat 62. Renew loose tape. For new drawings use fresh paper. Repeat 63 and 80–84. Skip 81 for the same tested pen. Start without the pen.
 
 ### Clover
 
@@ -854,7 +869,7 @@ Download surprise.py under Model files at the bottom of the page. In Brick Studi
 
 Start surprise.py. Read the three numbers. Do only actions 2 and 3 of step 85.
 
-Copy the three numbers into numbers.py. Does the preview repeat?
+At Lift pen, take out the pen. Copy the three counts before pressing Centre. Try them in numbers.py. Does the preview repeat?
 
 ## Model files
 

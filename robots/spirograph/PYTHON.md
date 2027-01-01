@@ -6,14 +6,14 @@ Look from the large motor cables towards the paper. The higher left crank is A, 
 
 1. Follow steps 62–63 and 80–84 with both crank pins one pitch forward from the crosses, parallel to the rails. Keep the pen out.
 2. Run one file. The screen shows the reduced numbers, in left, right, table order, and 420 line segments. Wait for “Ready? RIGHT”. Set the pen in the square without pushing down. Keep clear and press and release right. Hold centre during drawing to abort.
-3. Lift the pen when the motors stop. If the display says “Stopped”, unplug, check that the shafts and pen are free and reset the starting pose before another run. For a repeat, switch off and unplug, fit fresh centred paper and reset both pins parallel to the rails. With power off, look for a break in the pencil line and check the mark under the card against the same gear tooth. Reject either shift. Replace the loose tape and repeat the free-turn check. Reject gaps, slipping paper or a closure error wider than one nib. A thick spot at the start or end can mean the pen sat too long.
+3. Lift the pen when the motors stop. After a successful surprise.py run copy Left, Right and Table before pressing Centre. Use those counts in numbers.py after resetting both rear holes to their case marks. If the display says “Stopped”, unplug, check that the shafts and pen are free and reset the starting pose before another run. Before removing the old paper, switch off and unplug. Check all four pencil lines and the tooth dot. Reject any shift. Fit fresh centred paper and reset both pins parallel to the rails. Replace the loose tape and repeat the free-turn check. Reject gaps, slipping paper or a closure error wider than one nib. A thick spot at the start or end can mean the pen sat too long.
 
 | File | Left | Right | Table |
 |---|---:|---:|---:|
 | clover.py | 3 | 3 | 1 |
 | rosette.py | 4 | 4 | 7 |
 | orbit.py | 2 | 5 | 3 |
-| numbers.py | 2 | 3 | 5 |
+| numbers.py | 1 | 2 | 3 |
 | surprise.py | random | random | random |
 
 In numbers.py set left, right and table to whole turns from 1 through 7. The program divides by the greatest common divisor. For 2, 4, 6 the first simultaneous return is 1, 2, 3. A self-intersection before then need not finish the pattern. Reproduce a surprise by entering its displayed numbers. Compare the screen with the paper, allowing for a rotation of the loose disc. For a dry run, leave the pen out. Check both pins come home and note the angle of a small pencil mark on the paper rim before and after.
@@ -32,3 +32,10 @@ Plotter = robot_for("spirograph", left_crank="A", right_crank="D", table="C")
 def empty_table(r):
     r.try_table()
 ```
+
+
+After a port change keep LEFT, RIGHT and TABLE consistent across all five files. Before first ink and after reassignment, run numbers.py without a pen. Set left, right and table to 1, 2 and 3. With the paper ahead, look down from above. The high left pin should go once clockwise, the lower right twice counterclockwise and the paper three times clockwise. Stop for lifting supports or reversed roles. Switch off and unplug before correcting any lead or resetting the pins.
+
+Each shaft has its own highest reading. A retreat over 3° stops all three. Check overrun means a shaft passed its intended angle by more than 4° during the 200 ms brake check. Remove the pen and check the closure and registration before the next attempt.
+
+At step 81 use the measured pen fit from the parts list. The 16 mm ring checks free movement and ink contact. To check the load from both arms, run clover.py on spare paper and repeat on fresh paper after lifting and resetting. Try orbit.py after a further reset. Each line must be continuous and close within its own width, at most 1 mm. Check against a ruler. Reject any movement of the pen sleeve or paper marks.
