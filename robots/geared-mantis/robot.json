@@ -1,6 +1,7 @@
 {
   "name": "Geared Mantis",
   "guide": "illustrated",
+  "simulation": true,
   "model": "cad/animals/geometry/models/fll-680/model.ldr",
   "api": [
     "geared-mantis"

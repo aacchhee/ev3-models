@@ -26,7 +26,7 @@ Stand behind the robot and look towards its eyes. Left and right stay the same w
 
 Use a smooth, level floor. Before each run, turn the unpowered right arm straight ahead as in step 63. Keep fingers and hair away.
 
-Find snap.py, catch.py and carry.py under Model files below. Download one and choose Open code in Brick Studio. Transfer it to the EV3 and run it there.
+Open Model files below. Choose snap.py, catch.py or carry.py, then Download raw file. In Brick Studio use Open code. Tap Centre only after checking the empty pads and straight right arm. Hold Left to stop.
 
 Use a loose paper ball, 32–34 mm and at most 2 g. For carry.py leave a long thin paper tail to test the grip. Keep hands clear.
 
@@ -46,7 +46,7 @@ Stå bak roboten og se mot øynene. Venstre og høyre er de samme når bildet sn
 
 Bruk et glatt, flatt gulv. Før hver tur slår du av motorene og retter høyre arm fremover som i trinn 63. Hold fingre og hår unna.
 
-Finn snap.py, catch.py og carry.py under Modellfiler nederst. Last ned én fil og velg Åpne kode i Brick Studio. Overfør programmet til EV3 og kjør det der.
+Åpne Modellfiler nederst. Velg snap.py, catch.py eller carry.py og så Download raw file. Velg Åpne kode i Brick Studio. Trykk midtknappen først når putene er tomme og høyre arm står rett. Hold venstre for å stoppe.
 
 Bruk en løs papirkule på 32–34 mm og høyst 2 g. La en lang, tynn papirhale stikke ut for å prøve grepet med carry.py. Hold hendene unna.
 
@@ -66,7 +66,7 @@ Bruk en løs papirkule på 32–34 mm og høyst 2 g. La en lang, tynn papirhale 
 
 Выберите ровный гладкий пол. Перед каждым запуском при выключенных моторах направьте правую лапу вперёд как на шаге 63. Берегите пальцы и волосы.
 
-Внизу в разделе «Файлы модели» есть snap.py, catch.py и carry.py. Скачайте файл и выберите «Открыть код» в Brick Studio. Перенесите программу на EV3 и запустите её там.
+Откройте «Файлы модели» внизу. Выберите snap.py, catch.py или carry.py и нажмите Download raw file. В Brick Studio выберите «Открыть код». Нажмите центральную кнопку, только если лапы пусты и правая направлена прямо. Для остановки держите левую кнопку.
 
 Возьмите рыхлый бумажный шарик 32–34 мм до 2 г. Для carry.py оставьте длинный тонкий бумажный хвостик, чтобы проверить захват. Берегите руки.
 
@@ -86,7 +86,7 @@ Schau von hinten in Blickrichtung des Roboters. Links und rechts bleiben beim Dr
 
 Nimm einen glatten, ebenen Boden. Stelle vor jedem Lauf den rechten Arm bei ausgeschalteten Motoren wie in Schritt 63 gerade nach vorn. Halte Finger und Haare fern.
 
-Unten unter Modelldateien findest du snap.py, catch.py und carry.py. Lade eine Datei herunter und wähle Code öffnen in Brick Studio. Übertrage das Programm auf den EV3 und starte es dort.
+Öffne unten Modelldateien. Wähle snap.py, catch.py oder carry.py und dann Download raw file. Wähle in Brick Studio Code öffnen. Drücke die Mitte erst bei leeren Greifern und geradem rechten Arm. Halte zum Stoppen die linke Taste.
 
 Nimm eine lockere Papierkugel mit 32–34 mm und höchstens 2 g. Lass für carry.py einen langen dünnen Papierstreifen zum Prüfen des Griffs herausragen. Halte die Hände fern.
 
@@ -845,22 +845,22 @@ Nimm eine lockere Papierkugel mit 32–34 mm und höchstens 2 g. Lass für carry
 **EN**
 
 1. Press the blocks on from behind. Put the cross holes near the middle facing up.
-2. Hold the loose shelf level until step 84.
+2. Hold the loose blocks level until step 84.
 
 **NB**
 
 1. Trykk klossene på bakfra. La krysshullene vende opp inn mot midten.
-2. Hold den løse hyllen vannrett til trinn 84.
+2. Hold de løse klossene vannrett til trinn 84.
 
 **RU**
 
 1. Прижмите блоки сзади. Крестовые отверстия ближе к середине смотрят вверх.
-2. Держите полку ровно до шага 84.
+2. Держите свободные блоки ровно до шага 84.
 
 **DE**
 
 1. Drücke die Verbinder von hinten auf. Die Kreuzlöcher liegen innen und zeigen nach oben.
-2. Halte die lose Ablage bis Schritt 84 waagerecht.
+2. Halte die losen Blöcke bis Schritt 84 waagerecht.
 
 ### 32 / 91
 
@@ -990,19 +990,23 @@ Nimm eine lockere Papierkugel mit 32–34 mm und höchstens 2 g. Lass für carry
 
 **EN**
 
-1. Push the wheels on from outside, cross holes towards the motors.
+1. Point the cross holes towards the motors.
+2. Slide each rim up to its inner bush.
 
 **NB**
 
-1. Skyv hjulene inn utenfra med krysshullene mot motorene.
+1. Vend krysshullene mot motorene.
+2. Skyv hver felg inn til den indre bøssingen.
 
 **RU**
 
-1. Наденьте колёса снаружи крестовыми отверстиями к моторам.
+1. Направьте крестовые отверстия к моторам.
+2. Надвиньте каждый обод до внутренней втулки.
 
 **DE**
 
-1. Schiebe die Räder von außen mit den Kreuzlöchern zu den Motoren auf.
+1. Richte die Kreuzlöcher zu den Motoren.
+2. Schiebe jede Felge bis an die innere Buchse.
 
 ### 38 / 91
 
@@ -1615,23 +1619,23 @@ Nimm eine lockere Papierkugel mit 32–34 mm und höchstens 2 g. Lass für carry
 
 **EN**
 
-1. Turn the 7L axle a little by hand. The two gears turn opposite ways.
-2. Set the right arm straight again.
+1. Turn the 7L axle a little by hand. The pads move together.
+2. Set the right arm straight ahead again.
 
 **NB**
 
-1. Drei 7L-akselen litt for hånd. Tannhjulene går hver sin vei.
-2. Rett høyre arm frem igjen.
+1. Drei 7L-akselen litt for hånd. Putene går mot hverandre.
+2. Rett høyre arm fremover igjen.
 
 **RU**
 
-1. Слегка поверните ось 7L рукой. Шестерни вращаются в разные стороны.
-2. Снова направьте правую лапу прямо.
+1. Немного поверните ось 7L рукой. Подушечки сблизятся.
+2. Снова направьте правую лапу прямо вперёд.
 
 **DE**
 
-1. Drehe die 7L-Achse leicht von Hand. Die Zahnräder drehen sich gegeneinander.
-2. Richte den rechten Arm wieder gerade aus.
+1. Drehe die 7L-Achse leicht von Hand. Die Polster nähern sich.
+2. Richte den rechten Arm wieder gerade nach vorn.
 
 ### 64 / 91
 
@@ -2346,26 +2350,26 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Point the right arm straight ahead. Keep fingers clear.
-2. Try snap.py under Model files at the bottom. Use Open code in Brick Studio.
+1. Switch off and straighten the right arm as in 63 before each run.
+2. Check 38 mm between the centres of the two front yellow rings before placing the ball for carry.py.
 3. Tell us how your build went.
 
 **NB**
 
-1. Rett høyre arm fremover. Hold fingrene unna.
-2. Prøv snap.py under Modellfiler nederst. Bruk Åpne kode i Brick Studio.
+1. Slå av og rett høyre arm som i 63 før hver tur.
+2. Sjekk 38 mm mellom sentrene i de to fremste gule ringene før du legger ut kulen for carry.py.
 3. Fortell hvordan det gikk å bygge.
 
 **RU**
 
-1. Направьте правую лапу прямо. Уберите пальцы.
-2. Попробуйте snap.py в разделе «Файлы модели» внизу. Нажмите «Открыть код» в Brick Studio.
+1. Перед каждым запуском выключите питание и выпрямите правую лапу как на шаге 63.
+2. Перед установкой шарика для carry.py проверьте расстояние между центрами двух передних жёлтых колец в 38 мм.
 3. Расскажите, как прошла сборка.
 
 **DE**
 
-1. Richte den rechten Arm gerade nach vorn. Halte die Finger fern.
-2. Teste snap.py unter Modelldateien unten. Wähle Code öffnen in Brick Studio.
+1. Schalte vor jedem Lauf aus und richte den rechten Arm wie in 63 gerade aus.
+2. Prüfe vor dem Einlegen der Kugel für carry.py den Abstand der beiden vorderen gelben Ringe von Mitte zu Mitte auf 38 mm.
 3. Berichte uns, wie der Bau lief.
 
 ## 2 · Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
@@ -2378,25 +2382,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Switch off and unplug all four leads at the EV3.
 2. Support the neck and pull the 9L brace off to the right.
-3. The next two pictures omit the four loose leads. Leave them on the motors and sensor.
+3. Both battery pictures hide the four leads. Leave the far ends connected.
 
 **NB**
 
 1. Slå av og trekk ut alle fire kablene fra EV3.
 2. Støtt halsen og trekk 9L-staget av mot høyre.
-3. De to batteribildene skjuler de fire løse ledningene. La dem sitte på motorene og sensoren.
+3. Begge batteribildene skjuler de fire kablene. La de andre endene stå i.
 
 **RU**
 
 1. Выключите EV3 и отсоедините от него все четыре кабеля.
 2. Придержите шею и снимите распорку 9L вправо.
-3. На двух рисунках замены нет четырёх проводов. Оставьте их на моторах и датчике.
+3. На обоих рисунках замены батареи не показаны четыре кабеля. Оставьте дальние концы подключёнными.
 
 **DE**
 
 1. Schalte aus und ziehe alle vier Kabel am EV3 ab.
 2. Stütze den Hals und ziehe die 9L-Strebe nach rechts ab.
-3. Beide Batteriebilder lassen die vier losen Kabel weg. Lass sie an Motoren und Sensor.
+3. Beide Akkubilder blenden die vier Kabel aus. Lass die anderen Enden eingesteckt.
 
 ### 2.2
 
@@ -2404,23 +2408,27 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Lift the EV3 straight off the pins. Change the battery.
-2. Refit the EV3 with its two side pins, then the brace. Reconnect the leads as in steps 87–90.
+1. Lift the EV3 with both side pins.
+2. Change the pack or the AA cells.
+3. Refit the brick and brace before wiring as in 87–90.
 
 **NB**
 
-1. Løft EV3 rett opp fra pinnene. Bytt batteri.
-2. Sett EV3 tilbake med de to sidepinnene, så staget. Koble til som i trinn 87–90.
+1. Løft EV3 med begge sidepinnene.
+2. Bytt batteripakken eller AA-batteriene.
+3. Sett EV3 og støtten på plass før du kobler som i 87–90.
 
 **RU**
 
-1. Поднимите EV3 со штифтов. Замените батарею.
-2. Верните EV3 с двумя боковыми штифтами, затем распорку. Подключите кабели как на шагах 87–90.
+1. Поднимите EV3 с обоими боковыми штифтами.
+2. Замените аккумулятор или батарейки AA.
+3. Верните EV3 и распорку на место и подключите кабели как на шагах 87–90.
 
 **DE**
 
-1. Hebe den EV3 gerade von den Stiften. Wechsle den Akku oder die Batterien.
-2. Setze den EV3 mit seinen zwei Seitenstiften wieder ein, dann die Strebe. Verbinde die Kabel wie in Schritt 87–90.
+1. Hebe den EV3 mit beiden seitlichen Stiften ab.
+2. Tausche den Akku oder die AA-Zellen.
+3. Setze EV3 und Strebe ein und verbinde die Kabel wie in 87–90.
 
 Guide redesign and drawings: Andrey Chesnokov
 

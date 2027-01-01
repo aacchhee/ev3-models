@@ -223,7 +223,13 @@ def plate(index, temp):
         return wiring(step)
     if name == 'gear-test':
         focus = [35, *range(73, 90), 98, 99, *range(130, 142)]
-        return draw.straight([(*parts[i], True) for i in focus], step['eye'], 1280, 960)
+        image = draw.straight([(*parts[i], True) for i in focus], step['eye'], 1280, 960)
+        d = ImageDraw.Draw(image)
+        d.text((145,28),str(index),font=draw.F(84),fill=draw.DARK)
+        for x,sign in [(248,1),(878,-1)]:
+            d.line((x,735,x+sign*100,735),fill='#008968',width=13)
+            d.polygon([(x+sign*130,735),(x+sign*90,708),(x+sign*90,762)],fill='#008968')
+        return image
     moves = plan.get('mates', {}).get(name, step.get('off', frame.pull))
     removed = {i for ids, _ in moves for i in ids}
     old = [parts[i] for i in frame.before if i not in removed]
@@ -253,13 +259,16 @@ def plate(index, temp):
                       boxparts=tray(step['refs']), hand=step.get('arrows', ()), W=1400,H=1120)
     print(index,name,draw.REPORT.get(index),flush=True)
     if name == 'eyes':
-        detail = draw.step(temp/'reverse.png', index, [parts[k] for k in (103,101)],
+        detail = draw.step(temp/'reverse.png', None, [parts[k] for k in (103,101)],
                            [(*parts[100],np.array([140,0,0]))], step['second'],
                            arrows=[(np.array([90,-380,-100]),np.array([15,-380,-100]))],
                            rings=draw.marks([[p,c,m[:3,3].tolist(),m[:3,:3].ravel().tolist()] for p,c,m in (parts[103],parts[101],parts[100])], np.array([[0,0,0],[0,0,0],[140,0,0]])), W=860,H=440,boxparts=[])
         canvas = Image.new('RGB',(image.width,image.height+450),'white')
         canvas.paste(image)
-        canvas.paste(detail,((image.width-860)//2,image.height))
+        left = (image.width-860)//2
+        canvas.paste(detail,(left,image.height))
+        ImageDraw.Draw(canvas).rounded_rectangle((left,image.height+2,left+858,image.height+442),
+                                                 22,outline='#14996f',width=4)
         image = canvas
     if name == 'wheels':
         image = orientation(image)
@@ -286,13 +295,52 @@ def plate(index, temp):
     return image
 
 
+def pickup(image):
+    # Top view as seen from behind. Six pixels per mm. The left pad
+    # is slightly behind the right because the gears mesh half a tooth apart.
+    sheet = Image.new('RGB',(image.width,image.height+688),'white')
+    sheet.paste(image)
+    d = ImageDraw.Draw(sheet)
+    y = image.height
+    ink, green = draw.DARK, '#008065'
+    d.rounded_rectangle((90,y+5,1400,y+678),24,outline=green,width=5)
+    d.text((135,y+52),'carry.py',font=draw.F(50),fill=ink)
+    d.text((135,y+255),'Ø 32–34 mm',font=draw.F(39),fill=ink)
+    d.text((135,y+315),'≤ 2 g',font=draw.F(39),fill=ink)
+    d.line((420,y+274,570,y+243),fill=ink,width=3)
+    d.rectangle((650,y+16,690,y+199),fill='#fff3d0',outline='#886423',width=3)
+    d.line((693,y+59,800,y+59),fill=ink,width=3)
+    d.text((820,y+38),'15 cm',font=draw.F(36),fill=ink)
+    d.ellipse((571,y+111,769,y+309),fill='#fff3d0',outline='#886423',width=5)
+    for x,offset,tip in [(556,6,526),(784,-6,784)]:
+        d.line((x,y+438+offset,tip,y+550),fill='#929ca4',width=46)
+        d.ellipse((x-24,y+414+offset,x+24,y+462+offset),fill=ink)
+        d.ellipse((x-12,y+426+offset,x+12,y+450+offset),fill='#ffd132')
+    for dy in range(178,470,22):
+        d.line((670,y+dy,670,y+dy+12),fill=green,width=4)
+    for dy in (210,438):
+        d.line((644,y+dy,698,y+dy),fill=green,width=5)
+        d.line((670,y+dy-22,670,y+dy+22),fill=green,width=5)
+        d.line((818,y+dy,1044,y+dy),fill=ink,width=3)
+    d.line((1010,y+210,1010,y+438),fill=ink,width=5)
+    for dy,sign in [(210,1),(438,-1)]:
+        d.polygon([(1010,y+dy),(997,y+dy+32*sign),(1023,y+dy+32*sign)],fill=ink)
+    d.text((1055,y+292),'38 mm',font=draw.F(55),fill=ink)
+    for x,sign in ((556,1),(784,-1)):
+        d.line((x,y+473,x,y+596),fill=ink,width=3)
+        d.polygon([(x,y+580),(x+sign*32,y+567),(x+sign*32,y+593)],fill=ink)
+    d.line((556,y+580,784,y+580),fill=ink,width=5)
+    d.text((670,y+623),'38 mm',anchor='mm',font=draw.F(50),fill=ink)
+    return sheet
+
+
 def wiring(step):
     leads = cable_parts(step)
     wire = step['id'].startswith('wire-')
     items = [(*parts[i],not wire) for i in plan['cover']['refs']]
     image = draw.straight(items+leads,step['eye'],1490,1120)
     if not wire:
-        return image
+        return pickup(image)
     key = step['routes'][-1]
     route = plan['routes'][key]
     colour = '#'+draw.PAL[route['colour']]

@@ -59,10 +59,10 @@
         "Nimm einen glatten, ebenen Boden. Stelle vor jedem Lauf den rechten Arm bei ausgeschalteten Motoren wie in Schritt 63 gerade nach vorn. Halte Finger und Haare fern."
       ],
       [
-        "Find snap.py, catch.py and carry.py under Model files below. Download one and choose Open code in Brick Studio. Transfer it to the EV3 and run it there.",
-        "Finn snap.py, catch.py og carry.py under Modellfiler nederst. Last ned én fil og velg Åpne kode i Brick Studio. Overfør programmet til EV3 og kjør det der.",
-        "Внизу в разделе «Файлы модели» есть snap.py, catch.py и carry.py. Скачайте файл и выберите «Открыть код» в Brick Studio. Перенесите программу на EV3 и запустите её там.",
-        "Unten unter Modelldateien findest du snap.py, catch.py und carry.py. Lade eine Datei herunter und wähle Code öffnen in Brick Studio. Übertrage das Programm auf den EV3 und starte es dort."
+        "Open Model files below. Choose snap.py, catch.py or carry.py, then Download raw file. In Brick Studio use Open code. Tap Centre only after checking the empty pads and straight right arm. Hold Left to stop.",
+        "Åpne Modellfiler nederst. Velg snap.py, catch.py eller carry.py og så Download raw file. Velg Åpne kode i Brick Studio. Trykk midtknappen først når putene er tomme og høyre arm står rett. Hold venstre for å stoppe.",
+        "Откройте «Файлы модели» внизу. Выберите snap.py, catch.py или carry.py и нажмите Download raw file. В Brick Studio выберите «Открыть код». Нажмите центральную кнопку, только если лапы пусты и правая направлена прямо. Для остановки держите левую кнопку.",
+        "Öffne unten Modelldateien. Wähle snap.py, catch.py oder carry.py und dann Download raw file. Wähle in Brick Studio Code öffnen. Drücke die Mitte erst bei leeren Greifern und geradem rechten Arm. Halte zum Stoppen die linke Taste."
       ],
       [
         "Use a loose paper ball, 32–34 mm and at most 2 g. For carry.py leave a long thin paper tail to test the grip. Keep hands clear.",
@@ -2045,19 +2045,19 @@
       "text": [
         [
           "Press the blocks on from behind. Put the cross holes near the middle facing up.",
-          "Hold the loose shelf level until step 84."
+          "Hold the loose blocks level until step 84."
         ],
         [
           "Trykk klossene på bakfra. La krysshullene vende opp inn mot midten.",
-          "Hold den løse hyllen vannrett til trinn 84."
+          "Hold de løse klossene vannrett til trinn 84."
         ],
         [
           "Прижмите блоки сзади. Крестовые отверстия ближе к середине смотрят вверх.",
-          "Держите полку ровно до шага 84."
+          "Держите свободные блоки ровно до шага 84."
         ],
         [
           "Drücke die Verbinder von hinten auf. Die Kreuzlöcher liegen innen und zeigen nach oben.",
-          "Halte die lose Ablage bis Schritt 84 waagerecht."
+          "Halte die losen Blöcke bis Schritt 84 waagerecht."
         ]
       ],
       "eye": [
@@ -2376,16 +2376,20 @@
       ],
       "text": [
         [
-          "Push the wheels on from outside, cross holes towards the motors."
+          "Point the cross holes towards the motors.",
+          "Slide each rim up to its inner bush."
         ],
         [
-          "Skyv hjulene inn utenfra med krysshullene mot motorene."
+          "Vend krysshullene mot motorene.",
+          "Skyv hver felg inn til den indre bøssingen."
         ],
         [
-          "Наденьте колёса снаружи крестовыми отверстиями к моторам."
+          "Направьте крестовые отверстия к моторам.",
+          "Надвиньте каждый обод до внутренней втулки."
         ],
         [
-          "Schiebe die Räder von außen mit den Kreuzlöchern zu den Motoren auf."
+          "Richte die Kreuzlöcher zu den Motoren.",
+          "Schiebe jede Felge bis an die innere Buchse."
         ]
       ],
       "eye": [
@@ -3842,20 +3846,20 @@
       "pull": [],
       "text": [
         [
-          "Turn the 7L axle a little by hand. The two gears turn opposite ways.",
-          "Set the right arm straight again."
+          "Turn the 7L axle a little by hand. The pads move together.",
+          "Set the right arm straight ahead again."
         ],
         [
-          "Drei 7L-akselen litt for hånd. Tannhjulene går hver sin vei.",
-          "Rett høyre arm frem igjen."
+          "Drei 7L-akselen litt for hånd. Putene går mot hverandre.",
+          "Rett høyre arm fremover igjen."
         ],
         [
-          "Слегка поверните ось 7L рукой. Шестерни вращаются в разные стороны.",
-          "Снова направьте правую лапу прямо."
+          "Немного поверните ось 7L рукой. Подушечки сблизятся.",
+          "Снова направьте правую лапу прямо вперёд."
         ],
         [
-          "Drehe die 7L-Achse leicht von Hand. Die Zahnräder drehen sich gegeneinander.",
-          "Richte den rechten Arm wieder gerade aus."
+          "Drehe die 7L-Achse leicht von Hand. Die Polster nähern sich.",
+          "Richte den rechten Arm wieder gerade nach vorn."
         ]
       ],
       "eye": [
@@ -5257,23 +5261,23 @@
       "pull": [],
       "text": [
         [
-          "Point the right arm straight ahead. Keep fingers clear.",
-          "Try snap.py under Model files at the bottom. Use Open code in Brick Studio.",
+          "Switch off and straighten the right arm as in 63 before each run.",
+          "Check 38 mm between the centres of the two front yellow rings before placing the ball for carry.py.",
           "Tell us how your build went."
         ],
         [
-          "Rett høyre arm fremover. Hold fingrene unna.",
-          "Prøv snap.py under Modellfiler nederst. Bruk Åpne kode i Brick Studio.",
+          "Slå av og rett høyre arm som i 63 før hver tur.",
+          "Sjekk 38 mm mellom sentrene i de to fremste gule ringene før du legger ut kulen for carry.py.",
           "Fortell hvordan det gikk å bygge."
         ],
         [
-          "Направьте правую лапу прямо. Уберите пальцы.",
-          "Попробуйте snap.py в разделе «Файлы модели» внизу. Нажмите «Открыть код» в Brick Studio.",
+          "Перед каждым запуском выключите питание и выпрямите правую лапу как на шаге 63.",
+          "Перед установкой шарика для carry.py проверьте расстояние между центрами двух передних жёлтых колец в 38 мм.",
           "Расскажите, как прошла сборка."
         ],
         [
-          "Richte den rechten Arm gerade nach vorn. Halte die Finger fern.",
-          "Teste snap.py unter Modelldateien unten. Wähle Code öffnen in Brick Studio.",
+          "Schalte vor jedem Lauf aus und richte den rechten Arm wie in 63 gerade aus.",
+          "Prüfe vor dem Einlegen der Kugel für carry.py den Abstand der beiden vorderen gelben Ringe von Mitte zu Mitte auf 38 mm.",
           "Berichte uns, wie der Bau lief."
         ]
       ],
@@ -5299,22 +5303,22 @@
         [
           "Switch off and unplug all four leads at the EV3.",
           "Support the neck and pull the 9L brace off to the right.",
-          "The next two pictures omit the four loose leads. Leave them on the motors and sensor."
+          "Both battery pictures hide the four leads. Leave the far ends connected."
         ],
         [
           "Slå av og trekk ut alle fire kablene fra EV3.",
           "Støtt halsen og trekk 9L-staget av mot høyre.",
-          "De to batteribildene skjuler de fire løse ledningene. La dem sitte på motorene og sensoren."
+          "Begge batteribildene skjuler de fire kablene. La de andre endene stå i."
         ],
         [
           "Выключите EV3 и отсоедините от него все четыре кабеля.",
           "Придержите шею и снимите распорку 9L вправо.",
-          "На двух рисунках замены нет четырёх проводов. Оставьте их на моторах и датчике."
+          "На обоих рисунках замены батареи не показаны четыре кабеля. Оставьте дальние концы подключёнными."
         ],
         [
           "Schalte aus und ziehe alle vier Kabel am EV3 ab.",
           "Stütze den Hals und ziehe die 9L-Strebe nach rechts ab.",
-          "Beide Batteriebilder lassen die vier losen Kabel weg. Lass sie an Motoren und Sensor."
+          "Beide Akkubilder blenden die vier Kabel aus. Lass die anderen Enden eingesteckt."
         ]
       ],
       "eye": [
@@ -5348,20 +5352,24 @@
       "pull": [],
       "text": [
         [
-          "Lift the EV3 straight off the pins. Change the battery.",
-          "Refit the EV3 with its two side pins, then the brace. Reconnect the leads as in steps 87–90."
+          "Lift the EV3 with both side pins.",
+          "Change the pack or the AA cells.",
+          "Refit the brick and brace before wiring as in 87–90."
         ],
         [
-          "Løft EV3 rett opp fra pinnene. Bytt batteri.",
-          "Sett EV3 tilbake med de to sidepinnene, så staget. Koble til som i trinn 87–90."
+          "Løft EV3 med begge sidepinnene.",
+          "Bytt batteripakken eller AA-batteriene.",
+          "Sett EV3 og støtten på plass før du kobler som i 87–90."
         ],
         [
-          "Поднимите EV3 со штифтов. Замените батарею.",
-          "Верните EV3 с двумя боковыми штифтами, затем распорку. Подключите кабели как на шагах 87–90."
+          "Поднимите EV3 с обоими боковыми штифтами.",
+          "Замените аккумулятор или батарейки AA.",
+          "Верните EV3 и распорку на место и подключите кабели как на шагах 87–90."
         ],
         [
-          "Hebe den EV3 gerade von den Stiften. Wechsle den Akku oder die Batterien.",
-          "Setze den EV3 mit seinen zwei Seitenstiften wieder ein, dann die Strebe. Verbinde die Kabel wie in Schritt 87–90."
+          "Hebe den EV3 mit beiden seitlichen Stiften ab.",
+          "Tausche den Akku oder die AA-Zellen.",
+          "Setze EV3 und Strebe ein und verbinde die Kabel wie in 87–90."
         ]
       ],
       "eye": [
