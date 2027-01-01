@@ -383,6 +383,10 @@ paper-conveyor:
   - ["The carriage locks in the centre.", "Vogna låses i midten.", "Каретка фиксируется в центре.", "Der Wagen rastet in der Mitte ein."]
   - ["C pulls a printed sheet past two sensors.", "C trekker et ark forbi to sensorer.", "C протягивает лист мимо двух датчиков.", "C zieht ein Blatt an zwei Sensoren vorbei."]
   - ["Compare the delay at two speeds.", "Sammenlign forsinkelsen ved to hastigheter.", "Сравните задержку на двух скоростях.", "Vergleicht die Verzögerung bei zwei Geschwindigkeiten."]
+twin-trail:
+  - ["Two tracks drive a sled through two bends.", "To belter driver en slede gjennom to svinger.", "Две гусеницы ведут сани по двум поворотам.", "Zwei Ketten treiben einen Schlitten durch zwei Kurven."]
+  - ["The small wheels carry the skis and grip the floor.", "Småhjulene bærer skiene og griper i gulvet.", "Маленькие колёса поддерживают лыжи и цепляются за пол.", "Kleine Räder tragen die Ski und greifen am Boden."]
+  - ["The medium motor holds each bend while the large motor drives.", "Den mellomstore motoren holder svingen mens den store driver.", "Средний мотор удерживает поворот, пока большой ведёт сани.", "Der mittlere Motor hält die Lenkung, während der große antreibt."]
 wave-driver:
   - ["The handwheel moves the line 16 mm.", "Håndhjulet beveger snora 16 mm.", "Маховик перемещает шнур на 16 мм.", "Das Handrad bewegt die Schnur um 16 mm."]
   - ["One turn sends a pulse along the cord.", "Én runde sender en puls langs snora.", "Один оборот создаёт импульс.", "Eine Umdrehung erzeugt einen Impuls."]

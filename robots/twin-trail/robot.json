@@ -1,5 +1,9 @@
 {
   "name": "Twin Trail",
-  "guide": "work-in-progress",
-  "model": "cad/chassis/geometry/models/fll-642/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/chassis/geometry/models/fll-642/model.ldr",
+  "api": [
+    "twin-trail"
+  ],
+  "inspiration": "fll-642"
 }

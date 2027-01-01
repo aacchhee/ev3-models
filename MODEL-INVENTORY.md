@@ -123,7 +123,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Twin Ball Collector](robots/twin-ball-collector) | Work in progress | [LDraw](cad/machines/geometry/models/fll-159/model.ldr) |
 | [Twin Deck](robots/twin-deck) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-403/model.ldr) |
 | [Twin Roller Rover](robots/twin-roller-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-338/model.ldr) |
-| [Twin Trail](robots/twin-trail) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-642/model.ldr) |
+| [Twin Trail](robots/twin-trail) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-642/model.ldr) |
 | [Twin-belt Collector](robots/twin-belt-collector) | Work in progress | [LDraw](cad/machines/geometry/models/fll-185/model.ldr) |
 | [Twin-track Sled](robots/twin-track-sled) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-433/model.ldr) |
 | [Twin-track Sled, one core set](robots/twin-track-sled-core) | Work in progress | [LDraw](cad/variants/twin-track-sled-core/model.ldr) |

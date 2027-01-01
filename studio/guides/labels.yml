@@ -386,6 +386,7 @@ through-shaft: ["Through Shaft", "Gjennomgående aksel", "Сквозная ос�
 paper-scanner: ["Paper scanner", "Papirskanner", "Сканер бумаги", "Papierscanner"]
 light-follower: ["Light follower", "Lysfølger", "Поиск света", "Lichtfolger"]
 paper-conveyor: ["Paper conveyor", "Transportbånd", "Бумажный конвейер", "Papierförderband"]
+twin-trail: ["Twin Trail", "Dobbeltspor", "Двойная колея", "Doppelspur"]
 wave-driver: ["Hand wave driver", "Bølgemaskin", "Волновая машина", "Wellenmaschine"]
 sorting-carousel: ["Sorting carousel", "Sorteringskarusell", "Сортировочная карусель", "Sortierkarussell"]
 farmers-ferry: ["Farmer’s ferry", "Ferje", "Паром фермера", "Bauernfähre"]

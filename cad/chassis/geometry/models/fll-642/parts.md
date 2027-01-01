@@ -1,32 +1,36 @@
-# Twin Trail · 176 placements
+# Twin Trail · 45544
 
-One row per part and colour. Count each complete motor, sensor or EV3 unit once. Step 1 names the cables.
+168 + 1 × 25 cm + 1 × 35 cm
 
-| Count | Part | Colour | LDraw | Steps |
-|---:|---|---|---|---|
-| 30 | Technic Pin with Friction and Slots | Black (0) | `2780` | 2 × 2, 4 × 4, 5 × 8, 7 × 4, 8 × 4, 21 × 4, 22 × 4 |
-| 2 | Technic Wedge Belt Wheel Tyre | Black (0) | `2815` | 33 × 2 |
-| 2 | Technic Pin Long with Stop Bush | Red (4) | `32054` | 24 × 2 |
-| 4 | Technic Axle 2 Notched | Red (4) | `32062` | 10 × 4 |
-| 1 | Technic Axle 5 | Light Bluish Grey (71) | `32073` | 26 × 1 |
-| 6 | Technic Bush 1/2 Smooth with Axle Hole Reduced | Yellow (14) | `32123a` | 18 × 2, 20 × 2, 33 × 2 |
-| 4 | Technic Beam 15 | White (15) | `32278` | 3 × 2, 6 × 2 |
-| 6 | Technic Beam 3 | Red (4) | `32523` | 4 × 2, 29 × 2, 30 × 2 |
-| 7 | Technic Beam 7 | Light Bluish Grey (71) | `32524` | 22 × 1, 28 × 2, 29 × 1, 30 × 1, 31 × 1, 32 × 1 |
-| 4 | Technic Beam 11 | Light Bluish Grey (71) | `32525` | 2 × 2, 7 × 1, 8 × 1 |
-| 2 | Technic Beam 3 x 5 Bent 90 | White (15) | `32526` | 4 × 2 |
-| 2 | Technic Pin Long without Friction with Single Slot | Tan (19) | `32556a` | 31 × 1, 32 × 1 |
-| 2 | Technic Axle 4 | Black (0) | `3705` | 33 × 2 |
-| 2 | Technic Axle 12 | Black (0) | `3708` | 1 × 2 |
-| 25 | Technic Bush with Two Flanges | Light Bluish Grey (71) | `3713` | 11 × 8, 26 × 1, 27 × 8, 28 × 4, 34 × 2, 35 × 2 |
-| 2 | Technic Axle 10 | Black (0) | `3737` | 25 × 2 |
-| 2 | Technic Beam 9 | Light Bluish Grey (71) | `40490` | 21 × 2 |
-| 2 | Technic Wedge Belt Wheel - Reinforced | Dark Bluish Grey (72) | `4185b` | 33 × 2 |
-| 2 | Technic Axle 3 | Light Bluish Grey (71) | `4519` | 24 × 2 |
-| 44 | Technic Chain Tread 5 Wide | Black (0) | `57518` | 13 × 11, 14 × 11, 15 × 11, 16 × 11 |
-| 4 | Technic Sprocket Wheel 40.4 | Black (0) | `57519` | 12 × 2, 15 × 2 |
-| 8 | Technic Cross Block 1 x 2 (Axle/Pin) | Light Bluish Grey (71) | `6536` | 7 × 2, 8 × 2, 22 × 2, 25 × 2 |
-| 10 | Technic Pin Long with Friction and Slot | Blue (1) | `6558` | 3 × 2, 29 × 4, 30 × 4 |
-| 1 | Electric Mindstorms EV3 | White (15) | `95646` | 37 × 1 |
-| 1 | Electric Mindstorms EV3 Large Motor | White (15) | `95658` | 1 × 1 |
-| 1 | Electric Mindstorms EV3 Medium Motor | White (15) | `99455` | 23 × 1 |
+| × | LDraw | Colour · Farge · Цвет · Farbe | Part · Del · Деталь · Teil |
+|---:|---|---|---|
+| 30 | [2780](../../../../../studio/guides/own/parts/2780-0.webp) | Black (0) | Technic Pin with Friction and Slots |
+| 2 | [2815](../../../../../studio/guides/own/parts/2815-0.webp) | Black (0) | Technic Wedge Belt Wheel Tyre |
+| 2 | [32054](../../../../../studio/guides/own/parts/32054-4.webp) | Red (4) | Technic Pin Long with Stop Bush |
+| 4 | [32062](../../../../../studio/guides/own/parts/32062-4.webp) | Red (4) | Technic Axle 2 Notched |
+| 1 | [32073](../../../../../studio/guides/own/parts/32073-71.webp) | Grey (71) | Technic Axle 5 |
+| 6 | [32123a](../../../../../studio/guides/own/parts/32123a-14.webp) | Yellow (14) | Technic Bush 1/2 Smooth with Axle Hole Reduced |
+| 4 | [32278](../../../../../studio/guides/own/parts/32278-15.webp) | White (15) | Technic Beam 15 |
+| 2 | [32316](../../../../../studio/guides/own/parts/32316-71.webp) | Grey (71) | Technic Beam 5 |
+| 2 | [32523](../../../../../studio/guides/own/parts/32523-1.webp) | Blue (1) | Technic Beam 3 |
+| 4 | [32523](../../../../../studio/guides/own/parts/32523-2.webp) | Green (2) | Technic Beam 3 |
+| 4 | [32523](../../../../../studio/guides/own/parts/32523-4.webp) | Red (4) | Technic Beam 3 |
+| 1 | [32524](../../../../../studio/guides/own/parts/32524-71.webp) | Grey (71) | Technic Beam 7 |
+| 4 | [32525](../../../../../studio/guides/own/parts/32525-71.webp) | Grey (71) | Technic Beam 11 |
+| 2 | [32526](../../../../../studio/guides/own/parts/32526-15.webp) | White (15) | Technic Beam 3 x 5 Bent 90 |
+| 2 | [32556a](../../../../../studio/guides/own/parts/32556a-19.webp) | Tan (19) | Technic Pin Long without Friction with Single Slot |
+| 2 | [3705](../../../../../studio/guides/own/parts/3705-0.webp) | Black (0) | Technic Axle 4 |
+| 2 | [3708](../../../../../studio/guides/own/parts/3708-0.webp) | Black (0) | Technic Axle 12 |
+| 9 | [3713](../../../../../studio/guides/own/parts/3713-71.webp) | Grey (71) | Technic Bush with Two Flanges |
+| 2 | [3737](../../../../../studio/guides/own/parts/3737-0.webp) | Black (0) | Technic Axle 10 |
+| 6 | [40490](../../../../../studio/guides/own/parts/40490-71.webp) | Grey (71) | Technic Beam 9 |
+| 2 | [4185b](../../../../../studio/guides/own/parts/4185b-72.webp) | Dark grey (72) | Technic Wedge Belt Wheel - Reinforced |
+| 2 | [4519](../../../../../studio/guides/own/parts/4519-71.webp) | Grey (71) | Technic Axle 3 |
+| 44 | [57518](../../../../../studio/guides/own/parts/57518-0.webp) | Black (0) | Technic Chain Tread 5 Wide |
+| 4 | [57519](../../../../../studio/guides/own/parts/57519-0.webp) | Black (0) | Technic Sprocket Wheel 40.4 |
+| 4 | [62462](../../../../../studio/guides/own/parts/62462-71.webp) | Grey (71) | Technic Pin Joiner Round with Slot |
+| 8 | [6536](../../../../../studio/guides/own/parts/6536-71.webp) | Grey (71) | Technic Cross Block 1 x 2 (Axle/Pin) |
+| 10 | [6558](../../../../../studio/guides/own/parts/6558-1.webp) | Blue (1) | Technic Pin Long with Friction and Slot |
+| 1 | [95646](../../../../../studio/guides/own/parts/95646-15.webp) | White (15) | Electric Mindstorms EV3 |
+| 1 | [95658](../../../../../studio/guides/own/parts/95658-15.webp) | White (15) | Electric Mindstorms EV3 Large Motor |
+| 1 | [99455](../../../../../studio/guides/own/parts/99455-15.webp) | White (15) | Electric Mindstorms EV3 Medium Motor |

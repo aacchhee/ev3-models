@@ -13,6 +13,7 @@
       "1-16tang.dat",
       "1-16tndis.dat",
       "1-4chrd.dat",
+      "1-4con0.dat",
       "1-4con2.dat",
       "1-4con7.dat",
       "1-4con9.dat",
@@ -35,6 +36,7 @@
       "1-8chrd.dat",
       "1-8cyli.dat",
       "1-8cylo.dat",
+      "1-8cyls2.dat",
       "1-8edge.dat",
       "1-8ndis.dat",
       "1-8ring3.dat",
@@ -48,6 +50,11 @@
       "11034.dat",
       "11035.dat",
       "11036.dat",
+      "11142.dat",
+      "11143.dat",
+      "11177.dat",
+      "11178.dat",
+      "11186.dat",
       "2-4chrd.dat",
       "2-4con19.dat",
       "2-4cylc.dat",
@@ -82,6 +89,7 @@
       "32062.dat",
       "32073.dat",
       "32123a.dat",
+      "32316.dat",
       "32523.dat",
       "32524.dat",
       "32525.dat",
@@ -90,6 +98,11 @@
       "3708.dat",
       "3713.dat",
       "3737.dat",
+      "4-4con0.dat",
+      "4-4con1.dat",
+      "4-4con2.dat",
+      "4-4con3.dat",
+      "4-4con4.dat",
       "4-4con7.dat",
       "4-4con8.dat",
       "4-4cylc.dat",
@@ -154,8 +167,12 @@
       "5-8edge.dat",
       "54725.dat",
       "54732b.dat",
+      "56554.dat",
+      "56555.dat",
       "57518.dat",
       "57519.dat",
+      "62462.dat",
+      "64898.dat",
       "6536.dat",
       "6558.dat",
       "7-16cyli.dat",
@@ -169,7 +186,13 @@
       "8/3-8cyli.dat",
       "8/3-8cylo.dat",
       "8/3-8edge.dat",
+      "84728.dat",
+      "932.dat",
+      "933.dat",
+      "933c01.dat",
       "95646.dat",
+      "95646c01.dat",
+      "95656.dat",
       "95658.dat",
       "97622.dat",
       "99141c01.dat",
@@ -208,6 +231,7 @@
       "beamhole.dat",
       "box.dat",
       "box2-5.dat",
+      "box2-7.dat",
       "box2-9p.dat",
       "box3u2p.dat",
       "box3u5p.dat",
@@ -215,9 +239,11 @@
       "box4-1.dat",
       "box4-7a.dat",
       "box4.dat",
+      "box4o4a.dat",
       "box4o8a.dat",
       "box5-4a.dat",
       "box5.dat",
+      "bump5000.dat",
       "bush.dat",
       "bush0.dat",
       "bush0a.dat",
@@ -240,6 +266,7 @@
       "npeghol7a.dat",
       "npeghole.dat",
       "peghole.dat",
+      "r04o1000.dat",
       "rect.dat",
       "rect1.dat",
       "rect2a.dat",
@@ -248,6 +275,7 @@
       "s/11025s01.dat",
       "s/11025s02.dat",
       "s/11142s01.dat",
+      "s/32316s01.dat",
       "s/32523s01.dat",
       "s/32526s01.dat",
       "s/4185bs01.dat",
@@ -256,6 +284,8 @@
       "s/57518s02.dat",
       "s/57519s01.dat",
       "s/57519s02.dat",
+      "s/933s01.dat",
+      "s/933s02.dat",
       "s/99141s01.dat",
       "s/99141s02.dat",
       "s/99141s03.dat",
@@ -264,7 +294,9 @@
       "s/99550s01.dat",
       "s/99550s02.dat",
       "t04i2500.dat",
-      "t04o3333.dat"
+      "t04o3333.dat",
+      "tri3.dat",
+      "u9208.dat"
     ],
     "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt": [
       "2780.dat",
@@ -286,6 +318,7 @@
       "32556a.dat",
       "57518.dat",
       "57519.dat",
+      "box4o4a.dat",
       "confric5.dat",
       "confric6.dat",
       "confric8.dat",
@@ -349,9 +382,11 @@
       "box5.dat",
       "connect2.dat",
       "peghole.dat",
-      "rect.dat"
+      "rect.dat",
+      "tri3.dat"
     ],
     "Paul Easter [pneaster]": [
+      "1-8cyls2.dat",
       "1-8ring3.dat",
       "48/2-4edge.dat",
       "48/4-4cyli.dat",
@@ -360,12 +395,16 @@
       "t04o3333.dat"
     ],
     "Willy Tschager [Holly-Wood]": [
+      "1-4con0.dat",
       "1-4ring10.dat",
       "1-4ring17.dat",
       "1-4ring3.dat",
       "1-4ring4.dat",
       "2-4ring8.dat",
       "3-8ring2.dat",
+      "4-4con0.dat",
+      "4-4con2.dat",
+      "4-4con4.dat",
       "4-4ring12.dat",
       "4-4ring22.dat",
       "48/1-16cyli.dat",
@@ -376,6 +415,7 @@
       "48/2-4cyli.dat",
       "axl2hol2.dat",
       "beamhole.dat",
+      "box2-7.dat",
       "box2-9p.dat",
       "box3u5p.dat",
       "box4-7a.dat",
@@ -428,6 +468,7 @@
       "axl5hol8.dat",
       "axl5hol9.dat",
       "axleend2.dat",
+      "bump5000.dat",
       "connhole.dat"
     ],
     "Orion Pobursky [OrionP]": [
@@ -446,8 +487,14 @@
       "11034.dat",
       "11035.dat",
       "11036.dat",
+      "11142.dat",
+      "11143.dat",
+      "11177.dat",
+      "11178.dat",
+      "11186.dat",
       "2-4chrd.dat",
       "3-16ring2.dat",
+      "32316.dat",
       "32524.dat",
       "32525.dat",
       "48/1-16ring8.dat",
@@ -459,13 +506,23 @@
       "5-16cyli.dat",
       "5-16edge.dat",
       "54732b.dat",
+      "56554.dat",
+      "56555.dat",
+      "62462.dat",
+      "64898.dat",
       "8/1-4cyli.dat",
       "8/1-4edge.dat",
       "8/3-8chrd.dat",
       "8/3-8cyli.dat",
       "8/3-8cylo.dat",
       "8/3-8edge.dat",
+      "84728.dat",
+      "932.dat",
+      "933.dat",
+      "933c01.dat",
       "95646.dat",
+      "95646c01.dat",
+      "95656.dat",
       "95658.dat",
       "97622.dat",
       "99141c01.dat",
@@ -487,6 +544,7 @@
       "99555.dat",
       "99617.dat",
       "99617c01.dat",
+      "r04o1000.dat",
       "s/11025s01.dat",
       "s/11025s02.dat",
       "s/11142s01.dat",
@@ -494,13 +552,16 @@
       "s/32526s01.dat",
       "s/54732bs01.dat",
       "s/57518s01.dat",
+      "s/933s01.dat",
+      "s/933s02.dat",
       "s/99141s01.dat",
       "s/99141s02.dat",
       "s/99141s03.dat",
       "s/99143s01.dat",
       "s/99148s01.dat",
       "s/99550s01.dat",
-      "s/99550s02.dat"
+      "s/99550s02.dat",
+      "u9208.dat"
     ],
     "Steffen [Steffen]": [
       "4-4ring8.dat",
@@ -513,6 +574,7 @@
       "1-4con2.dat",
       "32062.dat",
       "32123a.dat",
+      "4-4con1.dat",
       "4-4con8.dat",
       "48/1-4con32.dat",
       "48/1-4ring13.dat",
@@ -527,6 +589,7 @@
       "3-16chrd.dat",
       "3-16cyls.dat",
       "3-8ring12.dat",
+      "4-4con3.dat",
       "4-4con7.dat",
       "box3u2p.dat"
     ],
@@ -553,6 +616,11 @@
       "1-16cyli.dat",
       "1-16edge.dat"
     ],
+    "Jens Brühl [jb70]": [
+      "connectring.dat",
+      "connectslit4.dat",
+      "s/32316s01.dat"
+    ],
     "Tim Gould [timgould]": [
       "1-8cylo.dat",
       "32523.dat",
@@ -567,10 +635,6 @@
       "4-4cylc.dat",
       "7-16ring3.dat"
     ],
-    "Jens Brühl [jb70]": [
-      "connectring.dat",
-      "connectslit4.dat"
-    ],
     "Ross Crawford [rosco]": [
       "40490.dat"
     ],
@@ -582,6 +646,9 @@
       "3-16tndis.dat",
       "npeghol18.dat"
     ],
+    "Tore Eriksson [Tore_Eriksson]": [
+      "box4-1.dat"
+    ],
     "Franklin W. Cain [fwcain]": [
       "1-4con7.dat",
       "1-4ring2.dat",
@@ -592,9 +659,6 @@
     "[PTadmin]": [
       "1-4con9.dat",
       "48/1-8edge.dat"
-    ],
-    "Tore Eriksson [Tore_Eriksson]": [
-      "box4-1.dat"
     ],
     "Kevin Clague [kclague]": [
       "54725.dat"
