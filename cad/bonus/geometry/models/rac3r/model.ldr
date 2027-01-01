@@ -268,7 +268,7 @@
 0 !BRICKSTUDIO ID 101
 1 0 120 30 -70 0 1 0 1 0 0 0 0 -1 6628.dat
 0 STEP
-0 // 32 | PDF 12-12 | Push each axle outwards through the hole right above the beam until its collar stops. Then put on the red bush from outside.
+0 // 32 | PDF 12-12 | One axle is shown in place. Push both out above the beam until the collars stop. Add the red bushes outside. Spin both axles and ease a bush out if it drags.
 0 !BRICKSTUDIO ID 102
 1 72 -147 40 -90 -1 0 0 0 1 0 0 0 -1 32209.dat
 0 !BRICKSTUDIO ID 103
@@ -278,7 +278,7 @@
 0 !BRICKSTUDIO ID 105
 1 4 140 40 -90 0 0 -1 0 1 0 1 0 0 3713.dat
 0 STEP
-0 // 33 | PDF 12-12 | Put the tyres on the rims first. Leave a tiny gap at the yellow half bush. Both wheels must spin freely.
+0 // 33 | PDF 12-12 | Fit tyres first, spokes in. Leave a sliver of space at the yellow half bush. Axle ends 8 mm out. Spin both wheels.
 0 !BRICKSTUDIO ID 106
 1 0 -170 40 -90 0 0 -1 0 1 0 1 0 0 56145.dat
 0 !BRICKSTUDIO ID 107
@@ -594,7 +594,7 @@
 0 STEP
 0 // 72 | PDF 23-23 | Press the end holes of the 13L beam onto the blue pins of the mirrors.
 0 STEP
-0 // 73 | PDF 24-24 | Wheels straight, rear cab beams outside arch. Lower blue pins between yellow half bushes, black into black Ls.
+0 // 73 | PDF 24-24 | Wheels straight, rear cab beams outside arch. Find the three yellow half bushes under the steering wheel. Lower blue pins between yellow half bushes, black into black Ls.
 0 STEP
 0 // 74 | PDF 24-24 | Turn the truck around and look from above. Push the four red pins outwards into the bent beams of the cab until their bushes touch the arch.
 0 STEP
