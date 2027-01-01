@@ -26,7 +26,11 @@ Fit the charged pack first. The small wheels go in front. Count holes from the r
 
 Clear 2 m by 1 m of smooth dry floor. Keep hands and hair clear. Press Back to stop.
 
-Centre the front wheels and start bends.py on the EV3. On Back 4 cm roll the car back 4 cm by hand within 5 s. Let go and stand clear.
+Model files below → bends.py → Open code in Brick Studio. Transfer to EV3. Unplug USB and the charger before starting.
+
+Mark a line 4 cm behind the front tyres. Straighten the wheels. On the EV3 choose File Navigation → PyRBF → Lesson. On Back 4 cm roll back to the line by hand within 5 s. Let go. Stand clear gives you 3 s to step away.
+
+Check A B means the hand roll failed. Check the cables. Power off, straighten the wheels and try again. Let go as soon as you reach the line.
 
 Look for two opposite bends and a short reverse. Stop if the car chatters, twists or shows Check wheels. Switch off and check both axles and the steering shaft.
 
@@ -46,7 +50,11 @@ Sett inn det ladede batteriet først. Småhjulene er foran. Tell hull bakfra hvi
 
 Rydd 2 × 1 m på tørt, glatt gulv. Hold hender og hår unna. Trykk Tilbake for å stoppe.
 
-Rett opp forhjulene og start bends.py på EV3. Ved Back 4 cm triller du bilen 4 cm bakover for hånd innen 5 s. Slipp og gå til siden.
+Modellfiler nederst → bends.py → Åpne kode i Brick Studio. Overfør til EV3. Trekk ut USB og ladekabel før start.
+
+Merk en strek 4 cm bak forhjulene. Rett opp hjulene. Velg File Navigation → PyRBF → Lesson på EV3. Ved Back 4 cm triller du bilen tilbake til streken for hånd innen 5 s. Slipp. Ved Stand clear har du 3 s til å gå til siden.
+
+Check A B betyr at rulleprøven mislyktes. Sjekk kablene. Slå av, rett opp hjulene og prøv igjen. Slipp straks ved streken.
 
 Se etter to motsatte svinger og en kort rygging. Stopp ved skrangling, vridning eller Check wheels. Slå av og sjekk begge aksler og styreakselen.
 
@@ -66,7 +74,11 @@ Se etter to motsatte svinger og en kort rygging. Stopp ved skrangling, vridning 
 
 Освободите 2 × 1 м сухого гладкого пола. Уберите руки и волосы. Для остановки нажмите «Назад».
 
-Выставьте передние колёса прямо и запустите bends.py на EV3. При надписи Back 4 cm за 5 с откатите машину рукой на 4 см назад. Отпустите и отойдите.
+Внизу в файлах модели выберите bends.py и «Открыть код» в Brick Studio. Перенесите на EV3. До старта отсоедините USB и зарядку.
+
+Проведите черту в 4 см позади передних колёс. Выровняйте колёса. На EV3 выберите File Navigation → PyRBF → Lesson. При Back 4 cm за 5 с откатите машину рукой до черты. Отпустите. При Stand clear отойдите за 3 с.
+
+При Check A B проверьте кабели. Выключите питание, выровняйте колёса и повторите проверку вручную. Отпустите машину у линии.
 
 Проверьте два противоположных поворота и короткий задний ход. При треске, перекосе или Check wheels остановитесь. Выключите питание и проверьте оси колёс и руля.
 
@@ -86,7 +98,11 @@ Setze zuerst den geladenen Akku ein. Die kleinen Räder sind vorn. Zähle die L�
 
 Räume 2 × 1 m glatten trockenen Boden frei. Halte Hände und Haare fern. Drücke zum Anhalten Zurück.
 
-Stelle die Vorderräder gerade und starte bends.py auf dem EV3. Bei Back 4 cm rolle das Auto von Hand binnen 5 s um 4 cm zurück. Lass los und tritt zur Seite.
+Modelldateien unten → bends.py → Code öffnen in Brick Studio. Übertrage auf den EV3. Ziehe USB und Ladekabel vor dem Start ab.
+
+Ziehe 4 cm hinter den Vorderrädern eine Linie. Stelle die Räder gerade. Wähle am EV3 File Navigation → PyRBF → Lesson. Bei Back 4 cm rolle das Auto von Hand binnen 5 s bis zur Linie zurück. Lass los. Bei Stand clear hast du 3 s zum Zurücktreten.
+
+Bei Check A B prüfe die Kabel. Schalte aus, richte die Räder gerade und wiederhole den Rolltest. Lasse an der Linie sofort los.
 
 Achte auf zwei Gegenkurven und eine kurze Rückfahrt. Halte bei Rattern, Verwindung oder Check wheels an. Schalte aus und prüfe Radachsen und Lenkachse.
 

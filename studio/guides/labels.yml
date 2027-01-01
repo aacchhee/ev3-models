@@ -248,6 +248,8 @@ colourRight: ["Right colour sensor", "Høyre fargesensor", "Правый дат�
 wireFlagCable: ["Medium motor cable for flag", "Kabel til flaggets mellomstore motor", "Кабель среднего мотора флага", "Kabel zum mittleren Flaggenmotor"]
 wireLeft: ["Left motor", "Venstre motor", "Левый мотор", "Linker Motor"]
 wireRight: ["Right motor", "Høyre motor", "Правый мотор", "Rechter Motor"]
+role-steering: ["Steering", "Styring", "Рулевое управление", "Lenkung"]
+role-drive: ["Drive", "Fremdrift", "Привод", "Antrieb"]
 role-left: ["Left drive", "Venstre drivmotor", "Левый привод", "Linker Antrieb"]
 role-right: ["Right drive", "Høyre drivmotor", "Правый привод", "Rechter Antrieb"]
 role-lift: ["Lift", "Løfter", "Подъёмник", "Heber"]
