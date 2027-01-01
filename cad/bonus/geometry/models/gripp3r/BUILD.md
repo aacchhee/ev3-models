@@ -8,7 +8,7 @@ Use one LEGO MINDSTORMS EV3 Home Edition set 31313. Use the rechargeable battery
 
 Use [model.ldr](model.ldr) for part positions and [plan.json](plan.json) for step order, views, cable paths and captions in English, Norwegian Bokmål, Russian and German. Each step has a source page. The short wiring test on LEGO page 23 is optional and the guide shows permanent connections only.
 
-Count each segmented rubber belt as one part. The touch sensor also counts as one. Its housing 99385c01 and captive button 99386 are drawn separately to show the red button released. The button slides inside its housing without a pin. A static connection graph can report it as a loose part. The four tyres around the load are a stretch fit.
+Count each segmented rubber belt as one part. The touch sensor also counts as one. Its housing 99385c01 and captive button 99386 are drawn separately to show the red button released. The button slides inside its housing without a pin. A static connection graph can report it as a loose part. The tyre bore has a radius of 13.6 mm. The upright reaches about 12.5 mm. Centre the stack by hand before taping the collar. Check alignment again after the pull.
 
 The tan bevel gear on the claw motor has its teeth towards the yellow half bush, as on LEGO page 6. [check_claw.py](check_claw.py) turns the motor from fully open to fully closed, about 160 degrees, and looks for parts in the way. `--step 1` checks every degree.
 

@@ -68,13 +68,39 @@ class GripperProgramTests(TestCase):
 
     def test_tracks_follow_channel_1(self):
         self.assertTrue(self.program.compile().startswith(b'LEGO'))
-        for key, left, right in ((0, 0, 0), (1, 6, 0), (2, -6, 0), (3, 0, 6), (4, 0, -6), (5, 6, 6),
+        for key, left, right in ((0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 0, 0), (5, 6, 6),
                                  (6, 0, 0), (7, 0, 0), (8, -6, -6)):
             data = self.run_with([[0, 0], [.15, key]])
             self.assertTrue(data['complete'])
             speeds = {tuple(speed) for speed in moves(data, 'BC')}
             self.assertEqual(speeds, {(left, right)} if left or right else set())
             self.assertEqual((data['angles']['A'], data['led']), (0, 'off'))
+
+    def test_empty_calibration_and_loaded_stroke_share_the_bound(self):
+        text = (ROOT/'robots/gripp3r/remote.py').read_text()
+        for stroke in (29, 30, 40, 54, 68, 69):
+            source = text.replace('CLOSE = 40', 'CLOSE = '+str(stroke))
+            program = Lesson(from_python(source, wrapper_module='studio'))
+            program.compile()
+            for signal in ('touch1', 'remote_4_4'):
+                for release in (False, True):
+                    events = {signal: [[0, 0], [.2, 1], [1.2, 0]]}
+                    if release:
+                        events.setdefault('remote_4_4', [[0, 0]]).append([1.5, 2])
+                    events['button0'] = [[0, 0], [3, CENTRE]]
+                    data = program.simulate(events, seconds=4)
+                    allowed = 30 <= stroke <= 68
+                    self.assertEqual(data['angles']['A'], (-4 if release else stroke) if allowed else 0)
+                    self.assertEqual(len(moves(data, 'A')), (1+release) if allowed else 0)
+
+    def test_two_thumbs_start_and_stop_both_tracks_together(self):
+        for first in (1, 3):
+            for gap in (.02, .2, .5):
+                keys = [[0, 0], [.15, first], [.15+gap, 5], [1, first], [1.6, 0]]
+                data = self.run_with(keys, stop=2)
+                self.assertEqual(moves(data, 'BC'), [[6, 6]])
+                self.assertEqual(data['angles']['B'], data['angles']['C'])
+                self.assertAlmostEqual(data['angles']['C'], 60*(.85-gap), delta=2)
 
     def test_one_stroke_then_open_with_held_keys(self):
         close = self.run_with(claw=[[0, 0], [.2, 1]], stop=6)

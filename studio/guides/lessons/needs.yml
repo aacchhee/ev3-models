@@ -195,6 +195,7 @@ gripp3r:
     - ["Leave earlier cables plugged in even when a close-up leaves them out.", "La kablene stå i selv om de ikke vises på et nærbilde.", "Не отключайте провода, даже если их не видно на крупном плане.", "Lass die Kabel eingesteckt, auch wenn sie in einer Nahaufnahme fehlen."]
   code:
     - ["Put two AAA batteries in the infrared remote (72156).", "Sett to AAA-batterier i IR-fjernkontrollen (72156).", "Вставьте две батарейки AAA в ИК-пульт (72156).", "Setze zwei AAA-Batterien in die Infrarot-Fernbedienung (72156) ein."]
+    - ["Bring a scale, string, small weights up to 150 g, a flat board, glue and a camera.", "Finn fram vekt, hyssing, lodd opptil 150 g, en flat plate, lim og kamera.", "Приготовьте весы, нитку, грузики до 150 г, дощечку, клей и камеру.", "Lege Waage, Schnur, Gewichte bis 150 g, ein flaches Brett, Kleber und Kamera bereit."]
     - ["Use a ruler, card, soft foam, tape, a smooth sheet and a heavy book. See PYTHON.md. Power off. Set 74 mm between rollers and check that the button is out.", "Bruk linjal, kartong, mykt skum, teip, et glatt ark og en tung bok. Se PYTHON.md. Slå av. Still inn 74 mm mellom rullene. Knappen skal være ute.", "Нужны линейка, картон, мягкий поролон, лента, гладкий лист и тяжёлая книга. См. PYTHON.md. Выключите питание. Между роликами 74 мм. Кнопка отпущена.", "Nimm Lineal, Karton, weichen Schaumstoff, Klebeband, glatte Folie und ein schweres Buch. Siehe PYTHON.md. Strom aus. Stelle 74 mm zwischen den Rollen ein. Der Knopf steht vor."]
 gyro-boy:
   base:

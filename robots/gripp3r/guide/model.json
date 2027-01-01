@@ -1743,10 +1743,10 @@
   },
   {
    "text": [
-    "Connect the right drive motor to C with a 25 cm cable.\nKeep the loop clear of the track.",
-    "Koble høyre drivmotor til C med en 25 cm kabel.\nHold løkken unna beltet.",
-    "Соедините правый мотор гусеницы с C кабелем 25 см.\nПетля не должна касаться гусеницы.",
-    "Verbinde den rechten Fahrmotor über ein 25-cm-Kabel mit C.\nHalte die Schlaufe von der Kette fern."
+    "Connect the right drive motor to C with a 25 cm cable.\nKeep the loop clear of the track.\nPass a strip of paper between B and C. If it catches, separate the loops and try again.",
+    "Koble høyre drivmotor til C med en 25 cm kabel.\nHold løkken unna beltet.\nFør en papirstrimmel mellom B og C. Henger den fast, skiller du løkkene og prøver igjen.",
+    "Соедините правый мотор гусеницы с C кабелем 25 см.\nПетля не должна касаться гусеницы.\nПроведите полоской бумаги между B и C. Если она застрянет, разведите петли и повторите проверку.",
+    "Verbinde den rechten Fahrmotor über ein 25-cm-Kabel mit C.\nHalte die Schlaufe von der Kette fern.\nSchiebe einen Papierstreifen zwischen B und C. Klemmt er, trenne die Schlaufen und prüfe erneut."
    ],
    "parts": "11145-0:1",
    "detail": 2,
@@ -3565,20 +3565,20 @@
   },
   {
    "text": [
-    "Press a blade into the cross hole.\nKeep the teeth on the side opposite the round hole of the red connector.",
-    "Skyv et blad inn i krysshullet.\nLa tennene vende bort fra det runde hullet i den røde koblingen.",
-    "Вставьте лезвие в крестовое отверстие.\nНаправьте зубцы в сторону от круглого отверстия красного соединителя.",
-    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen vom runden Loch des roten Verbinders weg."
+    "Press a blade into the cross hole.\nKeep the broad face of the blade parallel to the axis of the round hole.",
+    "Skyv et blad inn i krysshullet.\nHold flatsiden av bladet parallelt med aksen gjennom det runde hullet.",
+    "Вставьте лезвие в крестовое отверстие.\nПлоскость лопасти должна быть параллельна оси круглого отверстия.",
+    "Schiebe eine Klinge ins Kreuzloch.\nHalte die breite Blattseite parallel zur Achse des runden Lochs."
    ],
    "parts": "6536-4:1 98568p02-4:1",
    "page": 113
   },
   {
    "text": [
-    "Fit the block on the black pin with the blade pointing out to the side.",
-    "Sett klossen på den svarte pinnen med bladet utover til siden.",
-    "Наденьте блок на чёрный штифт лезвием в сторону.",
-    "Stecke den Block mit der Klinge zur Seite auf den schwarzen Stift."
+    "Fit the block on the black pin with the blade pointing out to the side.\nPoint the teeth towards the grey rim. The blade must clear the blue pin.",
+    "Sett klossen på den svarte pinnen med bladet utover til siden.\nLa tennene peke mot den grå felgen. Bladet må gå klar av den blå pinnen.",
+    "Наденьте блок на чёрный штифт лезвием в сторону.\nНаправьте зубцы к серому ободу. Лопасть не должна касаться синего штифта.",
+    "Stecke den Block mit der Klinge zur Seite auf den schwarzen Stift.\nDie Zähne zeigen zur grauen Felge. Das Blatt darf den blauen Stift nicht berühren."
    ],
    "parts": "",
    "page": 113
@@ -3595,10 +3595,30 @@
   },
   {
    "text": [
-    "Clip the block onto the outer blue pin.\nAim this blade up.",
-    "Fest klossen på den ytre blå pinnen.\nLa bladet peke opp.",
-    "Наденьте блок на крайний синий штифт.\nНаправьте лезвие вверх.",
-    "Stecke den Block auf den äußeren blauen Stift.\nRichte die Klinge nach oben."
+    "Clip the block onto the outer blue pin.\nPoint the blade up. Swing the block away from the grey rim.",
+    "Fest klossen på den ytre blå pinnen.\nLa bladet peke opp. Vri klossen bort fra den grå felgen.",
+    "Наденьте блок на крайний синий штифт.\nНаправьте лопасть вверх. Поверните блок в сторону от серого обода.",
+    "Stecke den Block auf den äußeren blauen Stift.\nRichte das Blatt nach oben. Drehe den Block von der grauen Felge weg."
+   ],
+   "parts": "",
+   "page": 113
+  },
+  {
+   "text": [
+    "Press a blade into the cross hole.\nKeep the broad face of the blade parallel to the axis of the round hole.",
+    "Skyv et blad inn i krysshullet.\nHold flatsiden av bladet parallelt med aksen gjennom det runde hullet.",
+    "Вставьте лезвие в крестовое отверстие.\nПлоскость лопасти должна быть параллельна оси круглого отверстия.",
+    "Schiebe eine Klinge ins Kreuzloch.\nHalte die breite Blattseite parallel zur Achse des runden Lochs."
+   ],
+   "parts": "6536-4:1 98568p02-4:1",
+   "page": 113
+  },
+  {
+   "text": [
+    "Fit the block on the black pin with the blade pointing out to the side.\nPoint the teeth towards the grey rim. The blade must clear the blue pin.",
+    "Sett klossen på den svarte pinnen med bladet utover til siden.\nLa tennene peke mot den grå felgen. Bladet må gå klar av den blå pinnen.",
+    "Наденьте блок на чёрный штифт лезвием в сторону.\nНаправьте зубцы к серому ободу. Лопасть не должна касаться синего штифта.",
+    "Stecke den Block mit der Klinge zur Seite auf den schwarzen Stift.\nDie Zähne zeigen zur grauen Felge. Das Blatt darf den blauen Stift nicht berühren."
    ],
    "parts": "",
    "page": 113
@@ -3615,60 +3635,40 @@
   },
   {
    "text": [
-    "Fit the block on the black pin with the blade pointing out to the side.",
-    "Sett klossen på den svarte pinnen med bladet utover til siden.",
-    "Наденьте блок на чёрный штифт лезвием в сторону.",
-    "Stecke den Block mit der Klinge zur Seite auf den schwarzen Stift."
+    "Clip the block onto the outer blue pin.\nPoint the blade up. Swing the block away from the grey rim.",
+    "Fest klossen på den ytre blå pinnen.\nLa bladet peke opp. Vri klossen bort fra den grå felgen.",
+    "Наденьте блок на крайний синий штифт.\nНаправьте лопасть вверх. Поверните блок в сторону от серого обода.",
+    "Stecke den Block auf den äußeren blauen Stift.\nRichte das Blatt nach oben. Drehe den Block von der grauen Felge weg."
    ],
    "parts": "",
    "page": 113
   },
   {
    "text": [
-    "Press a blade into the cross hole.\nKeep the teeth on the side opposite the round hole of the red connector.",
-    "Skyv et blad inn i krysshullet.\nLa tennene vende bort fra det runde hullet i den røde koblingen.",
-    "Вставьте лезвие в крестовое отверстие.\nНаправьте зубцы в сторону от круглого отверстия красного соединителя.",
-    "Schiebe eine Klinge ins Kreuzloch.\nDie Zähne zeigen vom runden Loch des roten Verbinders weg."
-   ],
-   "parts": "6536-4:1 98568p02-4:1",
-   "page": 113
-  },
-  {
-   "text": [
-    "Clip the block onto the outer blue pin.\nAim this blade up.",
-    "Fest klossen på den ytre blå pinnen.\nLa bladet peke opp.",
-    "Наденьте блок на крайний синий штифт.\nНаправьте лезвие вверх.",
-    "Stecke den Block auf den äußeren blauen Stift.\nRichte die Klinge nach oben."
-   ],
-   "parts": "",
-   "page": 113
-  },
-  {
-   "text": [
-    "Press the two outer blue pins into the holes at the back of the helmet.",
-    "Trykk de to ytterste blå pinnene inn i hullene bak på hjelmen.",
-    "Вставьте два крайних синих штифта в отверстия шлема сзади.",
-    "Drücke die beiden äußeren blauen Stifte in die Löcher hinten am Helm."
+    "Press the two outer blue pins into the holes at the back of the helmet.\nSlide paper between the rim and each block. If it catches, swing the block out a little more.",
+    "Trykk de to ytterste blå pinnene inn i hullene bak på hjelmen.\nSkyv papir mellom felgen og hver kloss. Sitter det fast, vri klossen litt lenger ut.",
+    "Вставьте два крайних синих штифта в отверстия шлема сзади.\nПросуньте бумагу между ободом и каждым блоком. Если она застрянет, поверните блок чуть дальше наружу.",
+    "Drücke die beiden äußeren blauen Stifte in die Löcher hinten am Helm.\nSchiebe Papier zwischen Felge und jeden Block. Klemmt es, drehe den Block etwas weiter nach außen."
    ],
    "parts": "",
    "page": 114
   },
   {
    "text": [
-    "Fit a blade into the angled socket in front of the crest.",
-    "Sett et blad i det skrå festet foran pynten.",
-    "Вставьте лезвие в наклонное гнездо перед гребнем.",
-    "Schiebe eine Klinge in die schräge Öffnung vor dem Kamm."
+    "Slide the blade into the angled socket. Leave about 1.2 mm at the base.",
+    "Skyv bladet inn i det skrå festet. La det være ca. 1,2 mm ved roten.",
+    "Вставьте лопасть в наклонное гнездо. Оставьте у основания зазор около 1,2 мм.",
+    "Schiebe das Blatt in die schräge Aufnahme. Lass am Ansatz etwa 1,2 mm frei."
    ],
    "parts": "98568p02-4:1",
    "page": 114
   },
   {
    "text": [
-    "Fit a blade into the angled socket in front of the crest.",
-    "Sett et blad i det skrå festet foran pynten.",
-    "Вставьте лезвие в наклонное гнездо перед гребнем.",
-    "Schiebe eine Klinge in die schräge Öffnung vor dem Kamm."
+    "Slide the blade into the angled socket. Leave about 1.2 mm at the base.\nSlide paper between each red tip and the white blade. If it catches, pull the red tip out a little.",
+    "Skyv bladet inn i det skrå festet. La det være ca. 1,2 mm ved roten.\nSkyv papir mellom hver rød spiss og det hvite bladet. Sitter det fast, trekk den røde spissen litt ut.",
+    "Вставьте лопасть в наклонное гнездо. Оставьте у основания зазор около 1,2 мм.\nПросуньте бумагу между каждым красным наконечником и белой лопастью. Если бумага застрянет, слегка вытяните красный наконечник.",
+    "Schiebe das Blatt in die schräge Aufnahme. Lass am Ansatz etwa 1,2 mm frei.\nSchiebe Papier zwischen jede rote Spitze und das weiße Blatt. Klemmt es, ziehe die rote Spitze etwas heraus."
    ],
    "parts": "98568p02-4:1",
    "page": 114
@@ -3794,10 +3794,10 @@
   },
   {
    "text": [
-    "Press the latches and unplug A, B and C at the motors.\nLeave them plugged into the EV3. They come off with the upper body.",
-    "Trykk på låsene og trekk ut A, B og C fra motorene.\nLa dem sitte i EV3. De løftes av sammen med overkroppen.",
-    "Нажмите на защёлки и выньте кабели A, B и C из моторов.\nВ блоке EV3 их не трогайте. Они снимаются вместе с верхней частью.",
-    "Drücke die Laschen und ziehe A, B und C an den Motoren ab.\nAm EV3 bleiben sie stecken. Sie gehen mit dem Oberkörper ab."
+    "Press the latches and unplug A, B and C at the motors.\nLeave them plugged into the EV3. They come off with the upper body.\nKeep all three free ends above the tracks. Check that no cable still joins the upper body to the base.",
+    "Trykk på låsene og trekk ut A, B og C fra motorene.\nLa dem sitte i EV3. De løftes av sammen med overkroppen.\nHold alle tre løse endene over beltene. Sjekk at ingen kabel fortsatt forbinder overdelen med understellet.",
+    "Нажмите на защёлки и выньте кабели A, B и C из моторов.\nВ блоке EV3 их не трогайте. Они снимаются вместе с верхней частью.\nДержите три свободных конца над гусеницами. Убедитесь, что провода больше не соединяют верхнюю часть с основанием.",
+    "Drücke die Laschen und ziehe A, B und C an den Motoren ab.\nAm EV3 bleiben sie stecken. Sie gehen mit dem Oberkörper ab.\nHalte alle drei losen Enden über den Ketten. Prüfe, dass kein Kabel mehr Oberteil und Fahrgestell verbindet."
    ],
    "parts": "",
    "detail": 3,
@@ -3827,10 +3827,10 @@
   },
   {
    "text": [
-    "Slide the base forwards until the blue pins slide out of both wrists.\nLift the whole upper body clear.",
-    "Skyv understellet frem til de blå pinnene er ute av begge håndleddene.\nLøft av hele overkroppen.",
-    "Сдвиньте шасси вперёд, чтобы оба запястья сошли с синих штифтов.\nСнимите верхнюю часть робота целиком.",
-    "Schiebe das Fahrgestell vor, bis beide Handgelenke von den blauen Stiften gleiten.\nHebe den ganzen Oberkörper ab."
+    "Support the upper body at the same angle.\nSlide the base forwards until both blue wrist pins are clear. Stop if a cable tightens.\nLift the whole upper body clear.",
+    "Støtt overdelen i samme vinkel.\nSkyv understellet frem til begge blå håndleddspinnene er fri. Stopp hvis en kabel strammes.\nLøft av hele overdelen.",
+    "Придерживайте верхнюю часть под тем же углом.\nСдвигайте основание вперёд до выхода обоих синих штифтов из запястий. Если провод натянется, остановитесь.\nСнимите всю верхнюю часть.",
+    "Halte das Oberteil im gleichen Winkel fest.\nSchiebe das Fahrgestell vor, bis beide blauen Stifte aus den Handgelenken gleiten. Stoppe, wenn ein Kabel spannt.\nHebe das ganze Oberteil ab."
    ],
    "parts": "",
    "detail": 1,
@@ -3868,10 +3868,10 @@
   },
   {
    "text": [
-    "Put everything back in reverse order.\nCheck A, B, C, 1 and 4 and keep all loops clear of the tracks.",
-    "Sett alt tilbake i motsatt rekkefølge.\nKontroller A, B, C, 1 og 4 og hold alle løkker unna beltene.",
-    "Соберите всё в обратном порядке.\nПроверьте разъёмы A, B, C, 1 и 4 и отведите кабели от гусениц.",
-    "Baue alles in umgekehrter Reihenfolge zusammen.\nPrüfe A, B, C, 1 und 4 und halte alle Schlaufen von den Ketten fern."
+    "Put everything back in reverse order.\nCheck A, B, C, 1 and 4 and keep all loops clear of the tracks.\nCheck the gaps again with the paper strip. Remove the paper before switching on.",
+    "Sett alt tilbake i motsatt rekkefølge.\nKontroller A, B, C, 1 og 4 og hold alle løkker unna beltene.\nSjekk åpningene med papirstrimmelen igjen. Fjern papiret før du slår på.",
+    "Соберите всё в обратном порядке.\nПроверьте разъёмы A, B, C, 1 и 4 и отведите кабели от гусениц.\nЕщё раз проверьте зазоры полоской бумаги. Уберите бумагу перед включением.",
+    "Baue alles in umgekehrter Reihenfolge zusammen.\nPrüfe A, B, C, 1 und 4 und halte alle Schlaufen von den Ketten fern.\nPrüfe die Abstände noch einmal mit dem Papierstreifen. Entferne das Papier vor dem Einschalten."
    ],
    "parts": "",
    "optional": 1
