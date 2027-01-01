@@ -1,0 +1,23 @@
+{
+  "id": "farmers-ferry",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "farmers-ferry",
+      "name": "Farmer’s ferry",
+      "kit": 45544,
+      "lesson": "farmers-ferry",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "2": "touch",
+        "3": "color"
+      },
+      "optional": ""
+    }
+  ]
+}

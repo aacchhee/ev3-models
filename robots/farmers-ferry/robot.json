@@ -1,0 +1,8 @@
+{
+  "name": "Farmer’s ferry",
+  "guide": "illustrated",
+  "model": "cad/variants/farmers-ferry/models/farmers-ferry/model.ldr",
+  "api": [
+    "farmers-ferry"
+  ]
+}
