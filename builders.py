@@ -69,16 +69,30 @@ class DroidBotModelC(Robot):
             hit = 0
             for _ in range(8):
                 if self.pressed():
-                    hit = 1
+                    hit = 2
                     break
                 self.drive(degrees=10, speed=10)
             if not hit:
-                for _ in range(18):
+                for _ in range(8):
+                    if self.pressed():
+                        hit = 2
+                        break
+                    self.drive(degrees=2, speed=6)
+            if not hit:
+                for _ in range(10):
                     if self.pressed():
                         hit = 1
                         break
                     self.drive(degrees=2, speed=6)
-            if hit or self.pressed():
+            if not hit and self.pressed():
+                hit = 1
+            if hit == 1:
+                self.wait(0.08)
+                if not self.pressed():
+                    hit = 2
+            if hit == 2:
+                self.show("Check bumper")
+            elif hit == 1:
                 self.drive(degrees=24, speed=-10)
                 blocked = self.pressed()
                 self.wait(0.15)

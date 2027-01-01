@@ -297,7 +297,7 @@ def cases(demo):
                                  "Advance the hands by 50 seconds", buttons=(2,))
     yield "droidbot-model-c", demo(test_sockets, "https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html",
                                 "Dock at 5 cm, back off and turn both empty sockets",
-                                {4: (16, [0] * 23 + [100, 0, 0, 0])}, buttons=(2, 0))
+                                {4: (16, [0] * 23 + [100, 100, 0, 0, 0])}, buttons=(2, 0))
     yield "ev3ram-card-dispenser", demo(deal, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/",
                                        "Feed two cards and centre the chute", {1: (29, [60, 55]), 2: (16, [0, 0])}, (2,))
     yield "ev3ram-card-shuffler", demo(shuffle_cards, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-shuffler/",

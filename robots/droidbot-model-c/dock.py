@@ -38,17 +38,29 @@ def lesson(robot: ClassroomRobot):
     else:
         # Raw B/C speeds. Stop short of the mark, then creep about 1 mm per check.
         hit = False
+        early = False
         for step in range(26):
             if not hit:
                 if robot.pressed(BUMPER, "pressed"):
                     hit = True
+                    if step <= 15:
+                        early = True
                 elif step < 8:
                     robot.drive(0, 10, "degrees", -10)
                 else:
                     robot.drive(0, 2, "degrees", -6)
         robot.stop_moving()
         # Read again even when the last step used up the distance allowance.
-        if hit or robot.pressed(BUMPER, "pressed"):
+        # At 94 degrees the wheels have covered only 46 mm of a 49–51 mm gap.
+        if not hit:
+            hit = robot.pressed(BUMPER, "pressed")
+        if hit and not early:
+            robot.wait(0.08)
+            if not robot.pressed(BUMPER, "pressed"):
+                early = True
+        if early:
+            robot.write("Check bumper", 1)
+        elif hit:
             robot.drive(0, 24, "degrees", 10)
             robot.stop_moving()
             released = robot.pressed(BUMPER, "released")

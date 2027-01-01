@@ -60,6 +60,24 @@ class ModelC(TestCase):
         self.assertFalse(package([100]))
         self.assertFalse(package([0, 100]))
 
+    def test_early_pulse_never_operates_the_sockets(self):
+        for step in range(27):
+            # Test a 20 ms pulse at every check through the final 116 degrees.
+            t = .85 + .1*min(step, 8) + max(step-8, 0)/30 - .005
+            sim = Simulator({"button0": [[.1, 2], [.35, 0]], "touch4": [[t, 1], [t+.02, 0]]})
+            result = Machine(PROGRAM, sim, 1).run(10)
+            commands = [e for e in result["events"] if e[1] == "move"]
+            self.assertEqual([e[2] for e in commands], ["BC"] * step)
+            self.assertIn("Check bumper", [e[2] for e in result["events"] if e[1] == "write"])
+            self.assertFalse(sim.running)
+            self.assertEqual(package([0] * (2+step) + [100, 0, 0]), [(6, -10, 10)] * min(step, 8) + [(6, -6, 2)] * max(step-8, 0))
+
+    def test_packaged_replay_confirms_the_press(self):
+        from examples.__main__ import replay
+        events = replay(MODEL).events
+        self.assertIn(("show", "Docked", 0), events)
+        self.assertEqual(moves(events)[-3:], [(6, 10, 24), (8, 10, 45), (1, -10, 45)])
+
     def test_three_docks_and_release(self):
         for gap, force, stroke in [(49, .6, 1), (50, .9, 1.6), (51, 1, 1.8)]:
             sim = Box(gap=gap, force=force, stroke=stroke)
@@ -75,7 +93,7 @@ class ModelC(TestCase):
             self.assertAlmostEqual(sim.position["D"], 45)
             self.assertFalse(sim.running)
         # 2 initial readings, 21 approach steps, contact at 102 degrees.
-        self.assertEqual(package([0] * 23 + [100, 0, 0, 0]),
+        self.assertEqual(package([0] * 23 + [100, 100, 0, 0, 0]),
                          [(6, -10, 10)] * 8 + [(6, -6, 2)] * 13 +
                          [(6, 10, 24), (8, 10, 45), (1, -10, 45)])
 
@@ -94,15 +112,15 @@ class ModelC(TestCase):
         # Only the last allowed step can reach this simulated switch.
         sim = Box(gap=54.8)
         self.assertEqual([e[2] for e in run(sim)], ["BC"] * 27 + ["D", "A"])
-        self.assertEqual(package([0] * 28 + [100, 0, 0, 0])[-3:],
+        self.assertEqual(package([0] * 28 + [100, 100, 0, 0, 0])[-3:],
                          [(6, 10, 24), (8, 10, 45), (1, -10, 45)])
-        for end in ([], [[2.5, 0], [2.7, 1]]):
+        for end in ([], [[2.6, 0], [2.74, 1]]):
             sim = Simulator({"button0": [[.25, 2], [.6, 0]], "touch4": [[2.3, 1], *end]})
             commands = run(sim)
             self.assertEqual(commands[-1][2:4], ["BC", [10, 10]])
             self.assertFalse(sim.running)
         for readings in ([100], [0, 100]):
-            self.assertEqual(package([0] * 23 + [100, *readings])[-1], (6, 10, 24))
+            self.assertEqual(package([0] * 23 + [100, 100, *readings])[-1], (6, 10, 24))
 
     def test_duplicate_roles_in_studio_inhibit_start(self):
         for old, new in [('LEFT_SOCKET = "D"', 'LEFT_SOCKET = "B"'),
