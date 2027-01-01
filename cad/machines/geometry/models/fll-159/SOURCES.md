@@ -2,32 +2,16 @@
 
 Our own design, checked in CAD, not built yet. The idea of a robot that collects table tennis balls in two lanes comes from [FLLCasts material 159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls), [160](https://www.fllcasts.com/materials/160-wro-better-robot-attachment) and [tutorial 168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3). Our chassis, lanes and paddle shaft are different. The balls stay on the floor. There are no belts and no raised container.
 
-## Fit checks
+## How the collector works
 
-1. **Paddles, steps 23 to 26.** In CAD the shaft turns through 360° without touching a wall, the divider, the stop beam or the EV3.
-2. **Gears.** Two gears with 12 teeth turn through a full tooth without overlap. The shaft stands 15° off the upright position of the paddles for that. In step 32 the shaft is turned a little until the gears mesh.
-3. **Balls.** A lane is 48 mm wide for a ball of 40 mm. A ball rolls from the front to the stop beam without touching another part. There the paddles pass it with at least 3 mm of room, so they can't jam it. A paddle that points down closes the lane.
-4. **Side walls and divider.** Each wall hangs on four pins in two rows. The divider sits on two pins in the L beam, the L beam on two pins in the stop beam.
-5. **Medium motor, steps 27 to 32.** Two pins hold it on two beams, four pins hold the beams on the frame, three pins hold the frame on the wall.
-6. **Shaft.** The gear and a bush stop it on the outside of the walls. Bushes, paddles and the sleeve fill the space between the walls.
-7. **Wheels, steps 13 to 15.** Each axle has a bush inside the motor and a bush outside the wheel. A third bush keeps the tyre 2 mm away from the motor.
-8. **Direction.** A positive speed on ports B and C drives with the paddles first. This follows from the pose of the motors. A negative speed on port D rolls the balls in and a positive speed pushes them out. This follows from the two gears.
-9. **Balance.** By calculation 25 % of the weight is on the steel ball. The robot tips forward at 0.45 g and backward at 1.3 g. The steel ball sits 3 mm higher than the wheels, so the robot leans back by 2°.
-10. **Cables.** The large motors need about 26 cm each, so 35 cm. The medium motor needs about 15 cm, so 25 cm. All plugs have room. Ports 1–4 are free at the back.
-11. **EV3.** The plain cover and the rechargeable battery both fit. The rear bar comes off straight back for a battery change.
+Use both paddle banks as one gate. The assembly drawing shows the meshed gears with the arms 15° from vertical. Step 70 shows the open position at 120°. Turn D by hand with the leads out. Set the long arms straight down with the short tips pointing to the EV3. This closes the two 48 mm lanes. Now swing the long arms forward to 30° above horizontal. This is open. The two gears reverse the rotation. D negative closes the gate and D positive opens it. B and C positive take the robot towards the balls.
 
-The grip of the paddles and their best speed need a real build. Try the direction at low speed first.
+Each 40 mm ball stays on the floor. The shaft is 64 mm ahead of the centre of the back stop. At rest the ball centre is about 40 mm behind and 34 mm below the shaft. The tips reach less than 29 mm. Raising the arms alone leaves the balls behind the shaft. Roll the chassis back with the gate raised. The 11L divider ends 28 mm beyond the shaft. The whole ball must pass it.
 
-## Rebuild
+## Offline checks
 
-Use Python 3.11 or newer with NumPy, Node 22.15 or newer and a scratch directory containing the [pinned LDraw ZIP](../../../prepare.py). From this folder run the following commands, substituting the path for SCRATCH.
+See the [two-ball test](../../../../../tests/test_twin_ball_collector.py). It follows each centre on a horizontal hard floor. Both balls must meet a closing paddle, meet the closed gate on the reverse test, and clear the divider after opening. Start the centres 29 and 31 mm ahead of the shaft. The two tracks have different rolling resistance. In 48 combinations of program, motor rate (72% or 125%), traction (80% or 100%), radius (19.8 or 20.2 mm) and angle offset (±6°), the last reverse covered at least 118 mm. Both rear edges finished over 58 mm forward of the shaft. Allow another 6 mm for play. These are calculations with inelastic contact. The balls must roll freely. Side drift, bounce, motor response at low battery and grip still need a floor test.
 
-```sh
-python -B assemble.py SCRATCH
-python -B ../../check.py SCRATCH/ldraw-library.zip model.ldr
-python -B ../check_fieldguide.py --replay SCRATCH fll-159
-python -B fit.py
-quarto render guide.qmd --to html
-```
+Two grey slotted tubes replace two pairs of bushes. The red joiner only connects the two ends in the middle. Each 10L wheel axle has an inside bush and two outer bushes. Two braced 11L beams take the place of a second large frame. This leaves two independent bays with a common shaft. Three black leads connect the drives on B and C and the gate on D. The centre paths are 32.56, 33.70 and 23.51 cm. Use 35, 35 and 25 cm. Release the rear support as a unit before changing the battery.
 
-All pictures are rendered from LDraw geometry. See the [counted inventory](parts.md) and the [kit comparison](kit.md). Keep the [part author notices and licences](credits.json).
+[Regenerate the guide](BUILD.md) · [Part and drawing credits](CREDITS.md)

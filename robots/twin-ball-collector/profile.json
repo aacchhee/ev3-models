@@ -1,0 +1,30 @@
+{
+  "id": "twin-ball-collector",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "twin-ball-collector",
+      "name": "Twin Ball Collector",
+      "kit": 45544,
+      "lesson": "twin-ball-collector",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "D": "medium"
+      },
+      "optional": "",
+      "roles": {
+        "B": "left",
+        "C": "right",
+        "D": "paddles"
+      },
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

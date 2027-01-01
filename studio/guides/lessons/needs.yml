@@ -591,6 +591,13 @@ geared-mantis:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
+twin-ball-collector:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Grundset 45544"]
+  cables:
+    - ["Two 35 cm leads and one 25 cm lead.", "To 35 cm kabler og én 25 cm kabel.", "Два кабеля 35 см и один 25 см.", "Zwei Kabel mit 35 cm und ein Kabel mit 25 cm."]
+  materials:
+    - ["Two 40 mm table tennis balls, ruler and removable tape.", "To 40 mm bordtennisballer, linjal og avtakbar teip.", "Два мяча для настольного тенниса 40 мм, линейка и съёмная лента.", "Zwei 40-mm-Tischtennisbälle, Lineal und ablösbares Klebeband."]
 low-tower-crane:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Grundset 45544"]

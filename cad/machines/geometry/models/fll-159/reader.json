@@ -1,495 +1,1080 @@
 {
- "kit": "45544,45560",
- "steps": [
-  {
-   "text": [
-    "Put the battery into the EV3. Lay it flat, screen up. Turn ports A–D towards you. This side is the front.",
-    "Sett batteriet i EV3-klossen. Legg den flatt med skjermen opp. Snu port A–D mot deg. Denne siden er fronten.",
-    "Вставьте батарею в блок EV3. Положите его плашмя экраном вверх. Поверните порты A–D к себе. Эта сторона — перёд.",
-    "Setze die Batterien oder den Akku in den EV3. Lege ihn flach hin, Display oben. Drehe die Anschlüsse A–D zu dir. Diese Seite ist vorn."
-   ],
-   "parts": {
-    "95646c01-15": 1
-   },
-   "pictures": [
-    "steps/01.png"
-   ]
-  },
-  {
-   "text": [
-    "The upper row on each side of the EV3 has three holes in front and three at the back. Push black pins into the first and third front hole and into the first back hole, counted from the front.",
-    "Den øverste raden på hver side av EV3-klossen har tre hull foran og tre bak. Skyv svarte pinner inn i det første og tredje hullet foran og i det første hullet bak, talt forfra.",
-    "В верхнем ряду на каждой стороне блока EV3 три отверстия спереди и три сзади. Вставьте чёрные штифты в первое и третье передние отверстия и в первое заднее, считая спереди.",
-    "Die obere Reihe hat auf jeder Seite des EV3 vorn drei Löcher und hinten drei. Stecke schwarze Stifte in das erste und dritte Loch vorn und in das erste Loch hinten, von vorn gezählt."
-   ],
-   "parts": {
-    "2780-0": 6
-   },
-   "pictures": [
-    "steps/02.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a white 15L beam onto the three pins on each side. It sticks out in front of the EV3. Count its holes from the front. The pins go into holes 9, 11 and 15.",
-    "Trykk en hvit 15L-bjelke på de tre pinnene på hver side. Den stikker ut foran EV3-klossen. Tell hullene forfra. Pinnene går i hull 9, 11 og 15.",
-    "С каждой стороны наденьте на три штифта белую балку 15L. Она выступает перед блоком EV3. Считайте отверстия спереди. Штифты входят в отверстия 9, 11 и 15.",
-    "Drücke auf jeder Seite einen weißen 15L-Balken auf die drei Stifte. Er steht vorn über den EV3 hinaus. Zähle die Löcher von vorn. Die Stifte gehören in Loch 9, 11 und 15."
-   ],
-   "parts": {
-    "32278-15": 2
-   },
-   "pictures": [
-    "steps/03.png"
-   ]
-  },
-  {
-   "text": [
-    "Push black pins from outside into holes 10, 12 and 14 of both white beams. Count from the front.",
-    "Skyv svarte pinner utenfra inn i hull 10, 12 og 14 i begge de hvite bjelkene. Tell forfra.",
-    "Снаружи вставьте чёрные штифты в отверстия 10, 12 и 14 обеих белых балок. Считайте спереди.",
-    "Stecke von außen schwarze Stifte in Loch 10, 12 und 14 beider weißer Balken. Zähle von vorn."
-   ],
-   "parts": {
-    "2780-0": 6
-   },
-   "pictures": [
-    "steps/04.png"
-   ]
-  },
-  {
-   "text": [
-    "Press the top hole of a grey 5L beam onto the front one of these pins on each side. The beam hangs down.",
-    "Trykk det øverste hullet i en grå 5L-bjelke på den fremste av disse pinnene på hver side. Bjelken henger ned.",
-    "С каждой стороны наденьте верхнее отверстие серой балки 5L на передний из этих штифтов. Балка висит вниз.",
-    "Drücke auf jeder Seite das oberste Loch eines grauen 5L-Balkens auf den vordersten dieser Stifte. Der Balken hängt nach unten."
-   ],
-   "parts": {
-    "32316-71": 2
-   },
-   "pictures": [
-    "steps/05.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a grey L beam onto the other two pins on each side. Its corner goes onto the front one, the long arm points down.",
-    "Trykk en grå L-bjelke på de to andre pinnene på hver side. Hjørnet skal på den fremste av dem, den lange armen peker ned.",
-    "На два других штифта с каждой стороны наденьте серую угловую балку. Угол идёт на передний из них, длинное плечо смотрит вниз.",
-    "Drücke auf jeder Seite einen grauen Winkelbalken auf die anderen zwei Stifte. Die Ecke kommt auf den vorderen, der lange Arm zeigt nach unten."
-   ],
-   "parts": {
-    "32526-71": 2
-   },
-   "pictures": [
-    "steps/06.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a black pin from outside into the lowest hole of all four grey beams.",
-    "Skyv en svart pinne utenfra inn i det nederste hullet i alle fire grå bjelkene.",
-    "Снаружи вставьте чёрный штифт в самое нижнее отверстие каждой из четырёх серых балок.",
-    "Stecke von außen einen schwarzen Stift in das unterste Loch aller vier grauen Balken."
-   ],
-   "parts": {
-    "2780-0": 4
-   },
-   "pictures": [
-    "steps/07.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a large motor onto the two lowest pins on each side. The pins go into the two round holes on top of the motor. The red hub points to the front.",
-    "Trykk en stor motor på de to nederste pinnene på hver side. Pinnene går i de to runde hullene øverst på motoren. Det røde navet peker framover.",
-    "С каждой стороны наденьте большой мотор на два нижних штифта. Они входят в два круглых отверстия сверху на моторе. Красная ступица смотрит вперёд.",
-    "Drücke auf jeder Seite einen großen Motor auf die zwei untersten Stifte. Sie gehören in die zwei runden Löcher oben am Motor. Die rote Nabe zeigt nach vorn."
-   ],
-   "parts": {
-    "95658-15": 2
-   },
-   "pictures": [
-    "steps/08.png"
-   ]
-  },
-  {
-   "text": [
-    "Build the rear bar on the table. Push a black pin from the front into both end holes of a white 15L beam.",
-    "Bygg den bakre bjelken på bordet. Skyv en svart pinne forfra inn i begge endehullene på en hvit 15L-bjelke.",
-    "Соберите заднюю балку на столе. Спереди вставьте чёрный штифт в оба крайних отверстия белой балки 15L.",
-    "Baue den hinteren Balken auf dem Tisch. Stecke von vorn einen schwarzen Stift in beide Endlöcher eines weißen 15L-Balkens."
-   ],
-   "parts": {
-    "32278-15": 1,
-    "2780-0": 2
-   },
-   "pictures": [
-    "steps/09.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a grey L beam onto each pin with the middle hole of its short arm. The corners are at the top. The long arms point to each other.",
-    "Trykk en grå L-bjelke på hver pinne med det midterste hullet i den korte armen. Hjørnene er øverst. De lange armene peker mot hverandre.",
-    "На каждый штифт наденьте серую угловую балку средним отверстием короткого плеча. Углы сверху. Длинные плечи смотрят друг на друга.",
-    "Drücke auf jeden Stift einen grauen Winkelbalken mit dem mittleren Loch des kurzen Arms. Die Ecken sind oben. Die langen Arme zeigen zueinander."
-   ],
-   "parts": {
-    "32526-71": 2
-   },
-   "pictures": [
-    "steps/10.png"
-   ]
-  },
-  {
-   "text": [
-    "Look at the back of both motors. Push black pins into the inner and the middle hole of the lower row. Press the rear bar onto these four pins, white beam at the back.",
-    "Se på baksiden av begge motorene. Skyv svarte pinner inn i det innerste og det midterste hullet i den nederste raden. Trykk den bakre bjelken på disse fire pinnene, med den hvite bjelken bakerst.",
-    "Посмотрите на моторы сзади. Вставьте чёрные штифты во внутреннее и среднее отверстия нижнего ряда. Наденьте на эти четыре штифта заднюю балку, белая балка сзади.",
-    "Schau von hinten auf beide Motoren. Stecke schwarze Stifte in das innere und das mittlere Loch der unteren Reihe. Drücke den hinteren Balken auf diese vier Stifte, der weiße Balken ist hinten."
-   ],
-   "parts": {
-    "2780-0": 4
-   },
-   "pictures": [
-    "steps/11.png"
-   ]
-  },
-  {
-   "text": [
-    "Push black pins from behind into the holes left and right of the middle hole of the white beam. Press the ball holder onto them, opening down. Press the steel ball in from below.",
-    "Skyv svarte pinner bakfra inn i hullene til venstre og høyre for midthullet i den hvite bjelken. Trykk kuleholderen på dem med åpningen ned. Trykk stålkulen inn nedenfra.",
-    "Сзади вставьте чёрные штифты в отверстия слева и справа от среднего отверстия белой балки. Наденьте на них держатель шара отверстием вниз. Снизу вдавите стальной шар.",
-    "Stecke von hinten schwarze Stifte in die Löcher links und rechts neben dem mittleren Loch des weißen Balkens. Drücke den Kugelhalter darauf, Öffnung nach unten. Drücke die Stahlkugel von unten hinein."
-   ],
-   "parts": {
-    "2780-0": 2,
-    "92911-72": 1,
-    "99948-80": 1
-   },
-   "pictures": [
-    "steps/12.png"
-   ]
-  },
-  {
-   "text": [
-    "Take two rims and two tyres. Pull a tyre onto each rim.",
-    "Ta to felger og to dekk. Trekk et dekk på hver felg.",
-    "Возьмите два диска и две шины. Наденьте на каждый диск шину.",
-    "Nimm zwei Felgen und zwei Reifen. Ziehe auf jede Felge einen Reifen."
-   ],
-   "parts": {
-    "56908-71": 2,
-    "41897-0": 2
-   },
-   "pictures": [
-    "steps/13.png"
-   ]
-  },
-  {
-   "text": [
-    "Build two wheels on the table. Slide a grey bush, a wheel and another grey bush onto each grey 9L axle. The round tube in the middle of the rim points to the outer end. About 3 mm of axle shows there.",
-    "Bygg to hjul på bordet. Tre en grå bøssing, et hjul og en grå bøssing til på hver grå 9L-aksel. Det runde røret midt i felgen peker mot den ytre enden. Der stikker omtrent 3 mm av akselen ut.",
-    "Соберите на столе два колеса. На каждую серую ось 9L наденьте серую втулку, колесо и ещё одну серую втулку. Круглая трубка в середине диска смотрит на наружный конец. Там видно около 3 мм оси.",
-    "Baue zwei Räder auf dem Tisch. Schiebe eine graue Buchse, ein Rad und noch eine graue Buchse auf jede graue 9L-Achse. Das runde Rohr in der Felgenmitte zeigt zum äußeren Ende. Dort schauen etwa 3 mm Achse heraus."
-   ],
-   "parts": {
-    "60485-71": 2,
-    "3713-71": 4
-   },
-   "pictures": [
-    "steps/14.png"
-   ]
-  },
-  {
-   "text": [
-    "Push each axle from outside through the red hub of a motor. Press a grey bush onto the inner end, tight against the hub. The wheels must turn freely and not touch the motors.",
-    "Skyv hver aksel utenfra gjennom det røde navet på en motor. Trykk en grå bøssing på den indre enden, helt inntil navet. Hjulene skal gå lett og ikke ta borti motorene.",
-    "Вставьте каждую ось снаружи насквозь в красную ступицу мотора. На внутренний конец наденьте серую втулку вплотную к ступице. Колёса должны легко вращаться и не касаться моторов.",
-    "Schiebe jede Achse von außen durch die rote Nabe eines Motors. Drücke eine graue Buchse auf das innere Ende, dicht an die Nabe. Die Räder müssen leicht laufen und dürfen die Motoren nicht berühren."
-   ],
-   "parts": {
-    "3713-71": 2
-   },
-   "pictures": [
-    "steps/15.png"
-   ]
-  },
-  {
-   "text": [
-    "Push black pins from outside into holes 1 and 5 of the white beams. Count from the front.",
-    "Skyv svarte pinner utenfra inn i hull 1 og 5 i de hvite bjelkene. Tell forfra.",
-    "Снаружи вставьте чёрные штифты в отверстия 1 и 5 белых балок. Считайте спереди.",
-    "Stecke von außen schwarze Stifte in Loch 1 und 5 der weißen Balken. Zähle von vorn."
-   ],
-   "parts": {
-    "2780-0": 4
-   },
-   "pictures": [
-    "steps/16.png"
-   ]
-  },
-  {
-   "text": [
-    "Look from behind. Connect the left motor to port B and the right motor to port C with the two 35 cm cables. Lead the cables up between the white beams and back over the motors.",
-    "Se bakfra. Koble den venstre motoren til port B og den høyre til port C med de to kablene på 35 cm. Legg kablene opp mellom de hvite bjelkene og bakover over motorene.",
-    "Смотрите сзади. Двумя кабелями 35 см подключите левый мотор к порту B, правый — к порту C. Проведите кабели вверх между белыми балками и назад над моторами.",
-    "Schau von hinten. Verbinde mit den zwei 35-cm-Kabeln den linken Motor mit Anschluss B und den rechten mit Anschluss C. Führe die Kabel zwischen den weißen Balken nach oben und über die Motoren nach hinten."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/17.png",
-    "steps/17-2.png"
-   ]
-  },
-  {
-   "text": [
-    "Hang a grey 5 × 7 frame upright on the two front pins on each side. Use the first and the third side hole of its upper edge. Push black pins from outside into the first two side holes of its lower edge.",
-    "Heng en grå 5 × 7-ramme på høykant på de to fremste pinnene på hver side. Bruk det første og det tredje sidehullet i overkanten. Skyv svarte pinner utenfra inn i de to første sidehullene i underkanten.",
-    "С каждой стороны повесьте на два передних штифта серую рамку 5 × 7 вертикально. Используйте первое и третье боковые отверстия верхнего края. Снаружи вставьте чёрные штифты в два первых боковых отверстия нижнего края.",
-    "Hänge auf jeder Seite einen grauen 5 × 7-Rahmen hochkant auf die zwei vorderen Stifte. Nimm das erste und das dritte Seitenloch des oberen Rands. Stecke von außen schwarze Stifte in die ersten zwei Seitenlöcher des unteren Rands."
-   ],
-   "parts": {
-    "64179-71": 2,
-    "2780-0": 4
-   },
-   "pictures": [
-    "steps/18.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a grey 5 × 11 frame upright onto the two pins on each side. Use the last two side holes of its upper edge. These frames are the side walls for the balls.",
-    "Trykk en grå 5 × 11-ramme på høykant på de to pinnene på hver side. Bruk de to bakerste sidehullene i overkanten. Rammene er sidevegger for ballene.",
-    "С каждой стороны наденьте на два штифта серую рамку 5 × 11 вертикально. Используйте два последних боковых отверстия верхнего края. Эти рамки служат боковыми стенками для мячей.",
-    "Drücke auf jeder Seite einen grauen 5 × 11-Rahmen hochkant auf die zwei Stifte. Nimm die zwei hintersten Seitenlöcher des oberen Rands. Diese Rahmen sind die Seitenwände für die Bälle."
-   ],
-   "parts": {
-    "64178-71": 2
-   },
-   "pictures": [
-    "steps/19.png"
-   ]
-  },
-  {
-   "text": [
-    "Build the ball stop on the table. Lay a white 15L beam across. Push black pins from above into holes 6 and 8 from the left. Press the short arm of a white L beam onto holes 6 to 8, long arm to the front.",
-    "Bygg ballstopperen på bordet. Legg en hvit 15L-bjelke på tvers. Skyv svarte pinner ovenfra inn i hull 6 og 8 fra venstre. Trykk den korte armen av en hvit L-bjelke på hull 6 til 8, med den lange armen framover.",
-    "Соберите упор для мячей на столе. Положите поперёк белую балку 15L. Сверху вставьте чёрные штифты в отверстия 6 и 8 слева. Наденьте короткое плечо белой угловой балки на отверстия 6–8, длинным плечом вперёд.",
-    "Baue den Ballstopper auf dem Tisch. Lege einen weißen 15L-Balken quer hin. Stecke von oben schwarze Stifte in Loch 6 und 8 von links. Drücke den kurzen Arm eines weißen Winkelbalkens auf Loch 6 bis 8, der lange Arm zeigt nach vorn."
-   ],
-   "parts": {
-    "32278-15": 1,
-    "2780-0": 2,
-    "32526-15": 1
-   },
-   "pictures": [
-    "steps/20.png"
-   ]
-  },
-  {
-   "text": [
-    "Push black pins from above into the third and the last hole of the long arm. Press a grey 11L beam onto them with holes 2 and 4, counted from the back. It divides the two lanes.",
-    "Skyv svarte pinner ovenfra inn i det tredje og det siste hullet i den lange armen. Trykk en grå 11L-bjelke på dem med hull 2 og 4, talt bakfra. Den skiller de to banene.",
-    "Сверху вставьте чёрные штифты в третье и последнее отверстия длинного плеча. Наденьте на них серую балку 11L отверстиями 2 и 4, считая сзади. Она разделяет две дорожки.",
-    "Stecke von oben schwarze Stifte in das dritte und das letzte Loch des langen Arms. Drücke einen grauen 11L-Balken mit Loch 2 und 4, von hinten gezählt, darauf. Er trennt die zwei Bahnen."
-   ],
-   "parts": {
-    "2780-0": 2,
-    "32525-71": 1
-   },
-   "pictures": [
-    "steps/21.png"
-   ]
-  },
-  {
-   "text": [
-    "Push black pins from above into both end holes of the white beam. Press the ball stop from below into the last hole under each side wall.",
-    "Skyv svarte pinner ovenfra inn i begge endehullene i den hvite bjelken. Trykk ballstopperen nedenfra inn i det bakerste hullet under hver sidevegg.",
-    "Сверху вставьте чёрные штифты в оба крайних отверстия белой балки. Снизу вдавите упор в последнее отверстие под каждой боковой стенкой.",
-    "Stecke von oben schwarze Stifte in beide Endlöcher des weißen Balkens. Drücke den Ballstopper von unten in das hinterste Loch unter jeder Seitenwand."
-   ],
-   "parts": {
-    "2780-0": 2
-   },
-   "pictures": [
-    "steps/22.png"
-   ]
-  },
-  {
-   "text": [
-    "Put a small black gear flush on the end of a grey 9L axle. Seen from the front, push it from the left through the first upper side hole of the wall. Thread on two grey bushes inside the wall.",
-    "Sett et lite svart tannhjul helt ytterst på en grå 9L-aksel. Sett forfra skyver du den fra venstre gjennom det første øvre sidehullet i veggen. Tre på to grå bøssinger innenfor veggen.",
-    "Наденьте маленькую чёрную шестерню вровень с концом серой оси 9L. Если смотреть спереди, вставьте ось слева через первое верхнее боковое отверстие стенки. С внутренней стороны стенки наденьте две серые втулки.",
-    "Stecke ein kleines schwarzes Zahnrad bündig auf das Ende einer grauen 9L-Achse. Schiebe sie von vorn gesehen von links durch das erste obere Seitenloch der Wand. Fädle innen an der Wand zwei graue Buchsen auf."
-   ],
-   "parts": {
-    "60485-71": 1,
-    "32270-0": 1,
-    "3713-71": 2
-   },
-   "pictures": [
-    "steps/23.png"
-   ]
-  },
-  {
-   "text": [
-    "Pull the axle back level with the last bush. In front of it, hold a red, a grey and a red small L beam and a bush in a row. Red points down, grey up. Push the axle through the cross holes and the bush.",
-    "Trekk akselen tilbake til den er jevn med den siste bøssingen. Hold en rød, en grå og en rød liten L-bjelke og en bøssing på rad foran den. Rød peker ned, grå opp. Skyv akselen gjennom krysshullene og bøssingen.",
-    "Оттяните ось назад вровень с последней втулкой. Держите перед ней в ряд красную, серую и красную маленькие угловые балки и втулку. Красные смотрят вниз, серая вверх. Проденьте ось через крестовые отверстия и втулку.",
-    "Ziehe die Achse zurück, bis sie bündig mit der letzten Buchse ist. Halte einen roten, einen grauen und einen roten kleinen Winkelbalken und eine Buchse in einer Reihe davor. Rot zeigt nach unten, Grau nach oben. Schiebe die Achse durch die Kreuzlöcher und die Buchse."
-   ],
-   "parts": {
-    "32140-4": 2,
-    "32140-71": 1,
-    "3713-71": 1
-   },
-   "pictures": [
-    "steps/24.png"
-   ]
-  },
-  {
-   "text": [
-    "Push the red sleeve halfway onto the end of the grey axle. Put a grey bush flush on the end of a black 8L axle. Push it from the right through the same hole of the other wall. Thread on two grey bushes.",
-    "Skyv den røde hylsen halvveis inn på enden av den grå akselen. Sett en grå bøssing helt ytterst på en svart 8L-aksel. Skyv den fra høyre gjennom det samme hullet i den andre veggen. Tre på to grå bøssinger.",
-    "Наденьте красную муфту до половины на конец серой оси. Наденьте серую втулку вровень с концом чёрной оси 8L. Вставьте её справа через такое же отверстие другой стенки. Наденьте две серые втулки.",
-    "Schiebe die rote Hülse halb auf das Ende der grauen Achse. Stecke eine graue Buchse bündig auf das Ende einer schwarzen 8L-Achse. Schiebe sie von rechts durch das gleiche Loch der anderen Wand. Fädle zwei graue Buchsen auf."
-   ],
-   "parts": {
-    "3707-0": 1,
-    "3713-71": 3,
-    "59443-4": 1
-   },
-   "pictures": [
-    "steps/25.png"
-   ]
-  },
-  {
-   "text": [
-    "Pull the black axle back the same way. Between the bushes and the sleeve, hold a red, a grey and a red small L beam. Red points down, grey up, as on the left. Push the axle through them and halfway into the sleeve.",
-    "Trekk den svarte akselen tilbake på samme måte. Hold en rød, en grå og en rød liten L-bjelke mellom bøssingene og hylsen. Rød peker ned, grå opp, som til venstre. Skyv akselen gjennom dem og halvveis inn i hylsen.",
-    "Так же оттяните чёрную ось назад. Держите между втулками и муфтой красную, серую и красную маленькие угловые балки. Красные смотрят вниз, серая вверх, как слева. Проденьте ось через них и вдвиньте до половины в муфту.",
-    "Ziehe die schwarze Achse genauso zurück. Halte einen roten, einen grauen und einen roten kleinen Winkelbalken zwischen die Buchsen und die Hülse. Rot zeigt nach unten, Grau nach oben, wie links. Schiebe die Achse hindurch und halb in die Hülse."
-   ],
-   "parts": {
-    "32140-4": 2,
-    "32140-71": 1
-   },
-   "pictures": [
-    "steps/26.png"
-   ]
-  },
-  {
-   "text": [
-    "On top of the left wall, count the holes from the front. Push the short ends of two long blue pins into holes 2 and 3. Push a black pin into hole 4.",
-    "Tell hullene på oversiden av den venstre veggen forfra. Skyv den korte enden av to lange blå pinner inn i hull 2 og 3. Skyv en svart pinne inn i hull 4.",
-    "Сверху на левой стенке считайте отверстия спереди. Вставьте два длинных синих штифта коротким концом в отверстия 2 и 3. Вставьте чёрный штифт в отверстие 4.",
-    "Zähle oben auf der linken Wand die Löcher von vorn. Stecke zwei lange blaue Stifte mit dem kurzen Ende in Loch 2 und 3. Stecke einen schwarzen Stift in Loch 4."
-   ],
-   "parts": {
-    "6558-1": 2,
-    "2780-0": 1
-   },
-   "pictures": [
-    "steps/27.png"
-   ]
-  },
-  {
-   "text": [
-    "Press a grey 5 × 7 frame flat onto the three pins. The hole in its rear corner goes onto the black pin. The frame sticks out to the left.",
-    "Trykk en grå 5 × 7-ramme flatt på de tre pinnene. Hullet i det bakre hjørnet skal på den svarte pinnen. Rammen stikker ut til venstre.",
-    "Наденьте плашмя на три штифта серую рамку 5 × 7. Отверстие в её заднем углу идёт на чёрный штифт. Рамка выступает влево.",
-    "Drücke einen grauen 5 × 7-Rahmen flach auf die drei Stifte. Das Loch in seiner hinteren Ecke kommt auf den schwarzen Stift. Der Rahmen steht nach links über."
-   ],
-   "parts": {
-    "64179-71": 1
-   },
-   "pictures": [
-    "steps/28.png"
-   ]
-  },
-  {
-   "text": [
-    "Build the motor unit on the table. Push black pins into two opposite round holes in the face of the medium motor. Press the middle hole of a grey 5L beam onto each pin.",
-    "Bygg motordelen på bordet. Skyv svarte pinner inn i to motstående runde hull i enden av den mellomstore motoren. Trykk det midterste hullet i en grå 5L-bjelke på hver pinne.",
-    "Соберите узел мотора на столе. Вставьте чёрные штифты в два противоположных круглых отверстия на торце среднего мотора. На каждый штифт наденьте среднее отверстие серой балки 5L.",
-    "Baue die Motoreinheit auf dem Tisch. Stecke schwarze Stifte in zwei gegenüberliegende runde Löcher in der Stirnseite des mittleren Motors. Drücke auf jeden Stift das mittlere Loch eines grauen 5L-Balkens."
-   ],
-   "parts": {
-    "99455-15": 1,
-    "2780-0": 2,
-    "32316-71": 2
-   },
-   "pictures": [
-    "steps/29.png"
-   ]
-  },
-  {
-   "text": [
-    "Push a black 4L axle into the red hub of the motor. Slide on a grey bush, a small black gear and another grey bush.",
-    "Skyv en svart 4L-aksel inn i det røde navet på motoren. Tre på en grå bøssing, et lite svart tannhjul og en grå bøssing til.",
-    "Вставьте чёрную ось 4L в красную ступицу мотора. Наденьте серую втулку, маленькую чёрную шестерню и ещё одну серую втулку.",
-    "Schiebe eine schwarze 4L-Achse in die rote Nabe des Motors. Schiebe eine graue Buchse, ein kleines schwarzes Zahnrad und noch eine graue Buchse auf."
-   ],
-   "parts": {
-    "3705-0": 1,
-    "3713-71": 2,
-    "32270-0": 1
-   },
-   "pictures": [
-    "steps/30.png"
-   ]
-  },
-  {
-   "text": [
-    "Push black pins from above into the second and third hole of the frame's outer edge.",
-    "Skyv svarte pinner ovenfra inn i det andre og tredje hullet i ytterkanten av rammen.",
-    "Сверху вставьте чёрные штифты во второе и третье отверстия наружного края рамки.",
-    "Stecke von oben schwarze Stifte in das zweite und dritte Loch des äußeren Rands des Rahmens."
-   ],
-   "parts": {
-    "2780-0": 2
-   },
-   "pictures": [
-    "steps/31.png"
-   ]
-  },
-  {
-   "text": [
-    "Lower the motor unit onto the four pins. Turn the paddle shaft a little until the two gears mesh. Press the grey 5L beams down onto the frame.",
-    "Senk motordelen ned på de fire pinnene. Drei skovlakselen litt til de to tannhjulene griper i hverandre. Trykk de grå 5L-bjelkene ned på rammen.",
-    "Опустите узел мотора на четыре штифта. Немного поверните вал с лопастями, чтобы обе шестерни зацепились. Прижмите серые балки 5L к рамке.",
-    "Senke die Motoreinheit auf die vier Stifte. Drehe die Schaufelwelle ein wenig, bis die zwei Zahnräder ineinandergreifen. Drücke die grauen 5L-Balken auf den Rahmen."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/32.png"
-   ]
-  },
-  {
-   "text": [
-    "Connect the medium motor to port D with the 25 cm cable. Lead the cable over the EV3, clear of the paddles.",
-    "Koble den mellomstore motoren til port D med kabelen på 25 cm. Legg kabelen over EV3-en, unna skovlene.",
-    "Подключите средний мотор к порту D кабелем 25 см. Проведите кабель над EV3, подальше от лопастей.",
-    "Verbinde den mittleren Motor mit dem 25-cm-Kabel mit Anschluss D. Führe das Kabel über den EV3, weg von den Schaufeln."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/33.png"
-   ]
-  },
-  {
-   "text": [
-    "Turn the shaft by hand. The paddles must not touch anything.",
-    "Drei akselen for hånd. Skovlene skal ikke ta borti noe.",
-    "Поверните вал рукой. Лопасти не должны ничего задевать.",
-    "Drehe die Welle von Hand. Die Schaufeln dürfen nichts berühren."
-   ],
-   "parts": {},
-   "pictures": [
-    "steps/34.png"
-   ]
-  }
- ]
+  "kit": "45544",
+  "steps": [
+    {
+      "parts": {
+        "95646c01-15": 1
+      },
+      "text": [
+        "Fit the rechargeable pack or six AA cells and the lid. Set the EV3 screen up. Face ports A–D towards you for the front.",
+        "Sett inn batteripakken eller seks AA-batterier med lokk. Legg EV3 med skjermen opp. Portene A–D mot deg er foran.",
+        "Вставь аккумулятор или шесть батареек AA с крышкой. Положи EV3 экраном вверх. Порты A–D обращены к тебе, это перед.",
+        "Setze den Akku oder sechs AA-Zellen mit Deckel ein. Lege den EV3 mit Bildschirm nach oben hin. Die Anschlüsse A–D zeigen zu dir und sind vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/1.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 3
+      },
+      "text": [
+        "Face the front. At top left use the outer holes of the front group and the first rear hole.",
+        "Se mot fronten. Bruk de to fremste ytterhullene og første bakre hull øverst til venstre.",
+        "Смотри спереди. Слева вверху займи крайние отверстия передней тройки и первое задней.",
+        "Von vorn gesehen links oben die äußeren Löcher der vorderen Dreiergruppe und das erste hintere belegen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/2.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 3
+      },
+      "text": [
+        "Repeat on the opposite side. Use the outer two holes of the front group and the first rear hole.",
+        "Gjenta på motsatt side. Bruk ytterhullene foran og første hull bak.",
+        "Повтори с другой стороны. Возьми крайние отверстия передней тройки и первое задней.",
+        "Gegenüber wiederholen. Äußere Löcher der vorderen Gruppe und erstes hinteres Loch verwenden."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/3.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 2
+      },
+      "text": [
+        "Fit a white 15L beam on each side. Let the front end stick out. Count from that end and use holes 9, 11 and 15.",
+        "Sett en hvit 15L-bjelke på hver side. La forenden stikke ut. Tell derfra og bruk hull 9, 11 og 15.",
+        "По бокам поставь белые балки 15L. Передние концы выступают. Считай от них и займи отверстия 9, 11 и 15.",
+        "Setze beidseits einen weißen 15L-Balken auf. Lass das vordere Ende überstehen. Zähle von dort und nimm Loch 9, 11 und 15."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/4.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 6
+      },
+      "text": [
+        "Push black pins from outside into holes 10, 12 and 14 of both white beams. Count from the front.",
+        "Skyv svarte pinner utenfra inn i hull 10, 12 og 14 i begge de hvite bjelkene. Tell forfra.",
+        "Снаружи вставьте чёрные штифты в отверстия 10, 12 и 14 обеих белых балок. Считайте спереди.",
+        "Stecke von außen schwarze Stifte in Loch 10, 12 und 14 beider weißer Balken. Zähle von vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/5.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32316-71": 2
+      },
+      "text": [
+        "Hang each grey 5L beam from its top hole on the front pin. Hold it straight until step 9.",
+        "Heng hver grå 5L-bjelke i øverste hull på fremste pinne. Hold den rett til trinn 9.",
+        "Подвесь каждую серую балку 5L за верхнее отверстие на передний штифт. Держи вертикально до шага 9.",
+        "Hänge jeden grauen 5L-Balken am oberen Loch auf den vorderen Stift. Halte ihn bis Schritt 9 senkrecht."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/6.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-71": 2
+      },
+      "text": [
+        "Press a grey L beam onto the other two pins on each side. Its corner goes onto the front one, the long arm points down.",
+        "Trykk en grå L-bjelke på de to andre pinnene på hver side. Hjørnet skal på den fremste av dem, den lange armen peker ned.",
+        "На два других штифта с каждой стороны наденьте серую угловую балку. Угол идёт на передний из них, длинное плечо смотрит вниз.",
+        "Drücke auf jeder Seite einen grauen Winkelbalken auf die anderen zwei Stifte. Die Ecke kommt auf den vorderen, der lange Arm zeigt nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/7.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Push a black pin from outside into the lowest hole of all four grey beams.",
+        "Skyv en svart pinne utenfra inn i det nederste hullet i alle fire grå bjelkene.",
+        "Снаружи вставьте чёрный штифт в самое нижнее отверстие каждой из четырёх серых балок.",
+        "Stecke von außen einen schwarzen Stift in das unterste Loch aller vier grauen Balken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/8.webp"
+      ]
+    },
+    {
+      "parts": {
+        "95658-15": 2
+      },
+      "text": [
+        "Press a large motor onto the two lowest pins on each side. The pins go into the two round holes on top of the motor. The red hub points to the front.",
+        "Trykk en stor motor på de to nederste pinnene på hver side. Pinnene går i de to runde hullene øverst på motoren. Det røde navet peker framover.",
+        "С каждой стороны наденьте большой мотор на два нижних штифта. Они входят в два круглых отверстия сверху на моторе. Красная ступица смотрит вперёд.",
+        "Drücke auf jeder Seite einen großen Motor auf die zwei untersten Stifte. Sie gehören in die zwei runden Löcher oben am Motor. Die rote Nabe zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/9.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "Start a separate white 15L beam on the table.",
+        "Legg en egen hvit 15L-bjelke på bordet.",
+        "Положи отдельно белую балку 15L.",
+        "Weißen 15L-Balken getrennt auf den Tisch legen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/10.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Push a black pin from the front into both end holes of a white 15L beam.",
+        "Skyv en svart pinne forfra inn i begge endehullene på en hvit 15L-bjelke.",
+        "Спереди вставьте чёрный штифт в оба крайних отверстия белой балки 15L.",
+        "Stecke von vorn einen schwarzen Stift in beide Endlöcher eines weißen 15L-Balkens."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/11.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 2
+      },
+      "text": [
+        "Fit both white L-beams by the middle of each short arm. Point the long arms towards each other. Support them until step 17.",
+        "Fest begge hvite L-bjelkene midt på den korte armen. La de lange armene peke mot hverandre. Støtt dem til trinn 17.",
+        "Поставь белые Г-балки на средние отверстия коротких плеч. Длинные плечи смотрят друг на друга. Поддерживай их до шага 17.",
+        "Setze beide weißen L-Balken am mittleren Loch des kurzen Arms auf. Die langen Arme zeigen zueinander. Stütze sie bis Schritt 17."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/12.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Push black pins from behind into the holes left and right of the middle hole of the white beam.",
+        "Skyv svarte pinner bakfra inn i hullene til venstre og høyre for midthullet i den hvite bjelken.",
+        "Сзади вставьте чёрные штифты в отверстия слева и справа от среднего отверстия белой балки.",
+        "Stecke von hinten schwarze Stifte in die Löcher links und rechts neben dem mittleren Loch des weißen Balkens."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/13.webp"
+      ]
+    },
+    {
+      "parts": {
+        "92911-72": 1
+      },
+      "text": [
+        "Press the holder over both pins. Its opening points down.",
+        "Trykk holderen over begge pinnene. Åpningen peker ned.",
+        "Надень держатель на оба штифта отверстием вниз.",
+        "Halter mit der Öffnung nach unten auf beide Stifte drücken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/14.webp"
+      ]
+    },
+    {
+      "parts": {
+        "99948-80": 1
+      },
+      "text": [
+        "Press in the steel ball. Check it rolls freely.",
+        "Trykk inn stålkulen. Sjekk at den ruller fritt.",
+        "Вставь стальной шарик. Проверь свободный ход.",
+        "Stahlkugel eindrücken. Sie muss frei rollen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/15.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Look at the back of both motors. Push black pins into the inner and the middle hole of the lower row.",
+        "Se på baksiden av begge motorene. Skyv svarte pinner inn i det innerste og det midterste hullet i den nederste raden.",
+        "Посмотрите на моторы сзади. Вставьте чёрные штифты во внутреннее и среднее отверстия нижнего ряда.",
+        "Schau von hinten auf beide Motoren. Stecke schwarze Stifte in das innere und das mittlere Loch der unteren Reihe."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/16.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Press the rear bar onto these four pins, white beam at the back.",
+        "Trykk den bakre bjelken på disse fire pinnene, med den hvite bjelken bakerst.",
+        "Наденьте на эти четыре штифта заднюю балку, белая балка сзади.",
+        "Drücke den hinteren Balken auf diese vier Stifte, der weiße Balken ist hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/17.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Push black pins from outside into holes 1 and 5 of the white beams. Count from the front.",
+        "Skyv svarte pinner utenfra inn i hull 1 og 5 i de hvite bjelkene. Tell forfra.",
+        "Снаружи вставьте чёрные штифты в отверстия 1 и 5 белых балок. Считайте спереди.",
+        "Stecke von außen schwarze Stifte in Loch 1 und 5 der weißen Balken. Zähle von vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/18.webp"
+      ]
+    },
+    {
+      "parts": {
+        "64179-71": 2
+      },
+      "text": [
+        "Hang a grey 5 × 7 frame upright on the two front pins on each side. Use the first and the third side hole of its upper edge.",
+        "Heng en grå 5 × 7-ramme på høykant på de to fremste pinnene på hver side. Bruk det første og det tredje sidehullet i overkanten.",
+        "С каждой стороны повесьте на два передних штифта серую рамку 5 × 7 вертикально. Используйте первое и третье боковые отверстия верхнего края.",
+        "Hänge auf jeder Seite einen grauen 5 × 7-Rahmen hochkant auf die zwei vorderen Stifte. Nimm das erste und das dritte Seitenloch des oberen Rands."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/19.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Use the two front sideways holes along each bottom edge.",
+        "Bruk de to fremste sidehullene i hver underkant.",
+        "Вставь в два передних боковых отверстия нижнего края каждой рамки.",
+        "Die beiden vorderen seitlichen Löcher jeder Unterkante nutzen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/20.webp"
+      ]
+    },
+    {
+      "parts": {
+        "64178-71": 1
+      },
+      "text": [
+        "Face the front. Fit the large frame on your left only. Use the last two side holes of its top edge.",
+        "Se mot fronten. Sett stor ramme bare til venstre. Bruk de to bakerste sidehullene øverst.",
+        "Смотри спереди. Поставь большую рамку только слева на два задних боковых отверстия верхнего края.",
+        "Von vorn gesehen großen Rahmen nur links auf die letzten beiden seitlichen Löcher oben stecken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/21.webp"
+      ]
+    },
+    {
+      "parts": {
+        "60485-71": 1
+      },
+      "text": [
+        "Start a grey 9L axle on the table.",
+        "Legg en grå 9L-aksel på bordet.",
+        "Положи серую ось 9L на стол.",
+        "Graue 9L-Achse auf den Tisch legen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/22.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32270-0": 1
+      },
+      "text": [
+        "Press the black 12T gear flush on the outside end.",
+        "Trykk det svarte 12T-hjulet i flukt med den ytre enden.",
+        "На внешний конец насади чёрную шестерню 12T заподлицо.",
+        "Schwarzes 12er-Zahnrad außen bündig aufschieben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/23.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "From outside use the first upper side hole from the front. Leave the gear free to spin. Support the other end until step 38.",
+        "Bruk det første øvre sidehullet forfra. Før akselen inn utenfra så hjulet kan dreie fritt. Støtt den andre enden til trinn 38.",
+        "Вставь ось снаружи в первое спереди верхнее боковое отверстие. Шестерня должна свободно вращаться. Поддерживай другой конец до шага 38.",
+        "Nimm von außen das erste obere Seitenloch von vorn. Das Zahnrad muss frei drehen. Stütze das andere Ende bis Schritt 38."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/24.webp"
+      ]
+    },
+    {
+      "parts": {
+        "62462-71": 1
+      },
+      "text": [
+        "Slide a grey tube with a slot along the axle to the frame. Support the shaft.",
+        "Skyv et grått rør med spor langs akselen til rammen. Støtt akselen.",
+        "Надвинь серую трубку с прорезью по оси до рамки. Поддерживай ось.",
+        "Schiebe ein graues Rohr mit Schlitz bis zum Rahmen auf die Achse. Stütze die Achse."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/25.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 3
+      },
+      "text": [
+        "Use the cross holes at the long ends. Point all three short feet down and back towards the EV3.",
+        "Bruk krysshullene i de lange endene. La alle tre korte føtter peke ned og bakover mot EV3.",
+        "Насади за крестовые отверстия длинных плеч. Все три короткие лапки внизу смотрят назад к EV3.",
+        "Kreuzlöcher an den langen Enden nutzen. Alle drei kurzen Füße unten nach hinten zum EV3 richten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/26.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Push the grey bush against the last paddle. Leave 8 mm free.",
+        "Skyv den grå hylsen mot siste skovl. La 8 mm være fri.",
+        "Прижми серую втулку к крайней лопасти. Оставь 8 мм.",
+        "Graue Buchse an die letzte Schaufel schieben. 8 mm frei lassen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/27.webp"
+      ]
+    },
+    {
+      "parts": {
+        "59443-4": 1
+      },
+      "text": [
+        "Push the middle sleeve halfway onto this end. Hold the gear still.",
+        "Skyv den midtre hylsen halvveis inn på enden. Hold tannhjulet stille.",
+        "Надвинь среднюю муфту до половины. Придерживай шестерню.",
+        "Mittlere Hülse zur Hälfte aufschieben. Zahnrad festhalten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/28.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3707-0": 1
+      },
+      "text": [
+        "Push the black 8L axle into the sleeve. Check 56 mm remains outside.",
+        "Skyv den svarte 8L-akselen inn i hylsen. Sjekk at 56 mm er fri.",
+        "Вставь чёрную ось 8L в муфту. Снаружи остаётся 56 мм.",
+        "Schwarze 8L-Achse in die Hülse schieben. 56 mm bleiben frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/29.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32140-4": 3
+      },
+      "text": [
+        "Fit the other three paddles exactly like the first three. All six feet must face the EV3 together.",
+        "Sett de tre andre skovlene likt med de første. Alle seks føtter skal peke mot EV3 samtidig.",
+        "Повтори с тремя другими лопастями. Все шесть лапок должны одновременно смотреть к EV3.",
+        "Weitere drei Schaufeln genauso aufstecken. Alle sechs Füße zeigen gleichzeitig zum EV3."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/30.webp"
+      ]
+    },
+    {
+      "parts": {
+        "62462-71": 1
+      },
+      "text": [
+        "Slide on the other grey tube with a slot. Leave 16 mm for the wall and bush.",
+        "Skyv på det andre grå røret med spor. La 16 mm være igjen til veggen og hylsen.",
+        "Надень вторую серую трубку с прорезью. Оставь 16 мм для стенки и втулки.",
+        "Schiebe das zweite graue Rohr mit Schlitz auf. Lasse 16 mm für Wand und Buchse frei."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/31.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 2
+      },
+      "text": [
+        "Lay two grey 11L beams parallel with two empty rows between them. Match both back ends.",
+        "Legg to grå 11L-bjelker parallelt med to tomme rader mellom. Rett inn bakkantene.",
+        "Положи параллельно две серые балки 11L с двумя пустыми рядами между ними. Выровняй задние концы.",
+        "Zwei graue 11L-Balken mit zwei freien Reihen dazwischen parallel ausrichten. Hinterenden bündig legen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/32.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 4
+      },
+      "text": [
+        "Push pins from the outside into holes 2 and 7 of both beams. Count from the back.",
+        "Sett pinner utenfra i hull 2 og 7 på begge bjelker. Tell bakfra.",
+        "Снаружи вставь штифты в отверстия 2 и 7 обеих балок. Считай сзади.",
+        "Von außen an beiden Balken Stifte in Loch 2 und 7 stecken. Von hinten zählen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/33.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32524-71": 2
+      },
+      "text": [
+        "Bridge the rows with two 7L beams. Use holes 3 and 6 from the top on each.",
+        "Sett to 7L-bjelker på tvers. Bruk hull 3 og 6 ovenfra i begge.",
+        "Соедини ряды двумя балками 7L. На каждой используй отверстия 3 и 6 сверху.",
+        "Beide Reihen mit zwei 7L-Balken verbinden. Jeweils Loch 3 und 6 von oben nutzen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/34.webp"
+      ]
+    },
+    {
+      "parts": {
+        "43093-1": 1
+      },
+      "text": [
+        "Insert the round end into the bottom hole of the rear upright from inside.",
+        "Sett den runde enden innenfra i nederste hull i den bakre stolpen.",
+        "Изнутри вставь круглый конец в нижнее отверстие задней стойки.",
+        "Rundes Ende von innen ins unterste Loch der hinteren Stütze stecken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/35.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6536-71": 1
+      },
+      "text": [
+        "Put the cross hole on the blue tip. Point the other end back with its hole facing down.",
+        "Sett krysshullet på den blå spissen. La den andre enden peke bakover med hullet ned.",
+        "Надень крестовое отверстие на синий конец. Поверни другой конец назад отверстием вниз.",
+        "Kreuzloch auf die blaue Spitze stecken. Anderes Ende nach hinten drehen. Loch zeigt nach unten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/36.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Slide the shaft through hole 9 in the upper rail from the back. Press holes 3 and 5 onto the frame pins.",
+        "Før akselen gjennom hull 9 i øvre skinne telt bakfra. Trykk hull 3 og 5 på rammepinnene.",
+        "Пропусти ось через отверстие 9 верхней балки, считая сзади. Надень отверстия 3 и 5 на штифты рамки.",
+        "Achse durch Loch 9 des oberen Balkens stecken, von hinten gezählt. Löcher 3 und 5 auf die Rahmenstifte drücken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/37.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Seat the outer bush. Leave just enough play for a free turn. Both rows must swing together.",
+        "Sett på ytterste hylse. La akselen dreie fritt med minst mulig slark. Begge rekker skal svinge sammen.",
+        "Надень наружную втулку. Оставь небольшой люфт для свободного хода. Ряды движутся вместе.",
+        "Äußere Buchse aufschieben. Nur so viel Spiel lassen, dass beide Reihen frei zusammen drehen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/38.webp"
+      ]
+    },
+    {
+      "parts": {
+        "56908-71": 1
+      },
+      "text": [
+        "Turn the long hub tube outwards. The short end will face the motor.",
+        "Vend det lange navrøret utover. Den korte enden skal mot motoren.",
+        "Поверни длинную трубку ступицы наружу. Короткая будет смотреть на мотор.",
+        "Drehe das lange Nabenrohr nach außen. Das kurze Ende zeigt später zum Motor."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/39.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41897-0": 1
+      },
+      "text": [
+        "Stretch the tyre over the rim. Seat both lips.",
+        "Trekk dekket over felgen. Fest begge kanter.",
+        "Натяни шину на диск. Расправь оба края.",
+        "Reifen über die Felge ziehen. Beide Ränder einsetzen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/40.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3737-0": 1
+      },
+      "text": [
+        "Push the black 10L axle through the hub. Leave 13 mm beyond the outer face of the tyre.",
+        "Skyv den svarte 10L-akselen gjennom navet. La 13 mm stikke ut forbi dekket på utsiden.",
+        "Вставь чёрную ось 10L в ступицу. С внешней стороны оставь 13 мм от края шины.",
+        "Stecke die schwarze 10L-Achse durch die Nabe. Sie ragt außen 13 mm über den Reifen hinaus."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/41.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 2
+      },
+      "text": [
+        "Push a grey bush against each side of the hub. About 11 mm sticks out past the outer bush.",
+        "Sett en grå hylse på hver side av navet. Omtrent 11 mm stikker ut forbi den ytterste hylsen.",
+        "Прижми по серой втулке к ступице с каждой стороны. За внешней втулкой осталось около 11 мм.",
+        "Drücke auf jeder Seite eine graue Buchse an die Nabe. Etwa 11 mm stehen über die äußere Buchse hinaus."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/42.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Slide the long end through the red motor hub. Keep the tyre clear of the motor.",
+        "Skyv den lange enden gjennom det røde navet. Hold dekket unna motoren.",
+        "Вставь длинный конец в красную ступицу. Шина не касается мотора.",
+        "Langes Ende durch die rote Motornabe schieben. Reifen vom Motor frei halten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/43.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Seat the inside bush against the motor hub. Spin the wheel by hand.",
+        "Skyv den indre hylsen inn mot navet. Drei hjulet for hånd.",
+        "Прижми внутреннюю втулку к ступице. Прокрути колесо рукой.",
+        "Innere Buchse an die Motornabe setzen. Rad von Hand drehen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/44.webp"
+      ]
+    },
+    {
+      "parts": {
+        "56908-71": 1
+      },
+      "text": [
+        "Turn the long hub tube outwards. The short end will face the motor.",
+        "Vend det lange navrøret utover. Den korte enden skal mot motoren.",
+        "Поверни длинную трубку ступицы наружу. Короткая будет смотреть на мотор.",
+        "Drehe das lange Nabenrohr nach außen. Das kurze Ende zeigt später zum Motor."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/45.webp"
+      ]
+    },
+    {
+      "parts": {
+        "41897-0": 1
+      },
+      "text": [
+        "Stretch the tyre over the rim. Seat both lips.",
+        "Trekk dekket over felgen. Fest begge kanter.",
+        "Натяни шину на диск. Расправь оба края.",
+        "Reifen über die Felge ziehen. Beide Ränder einsetzen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/46.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3737-0": 1
+      },
+      "text": [
+        "Push the black 10L axle through the hub. Leave 13 mm beyond the outer face of the tyre.",
+        "Skyv den svarte 10L-akselen gjennom navet. La 13 mm stikke ut forbi dekket på utsiden.",
+        "Вставь чёрную ось 10L в ступицу. С внешней стороны оставь 13 мм от края шины.",
+        "Stecke die schwarze 10L-Achse durch die Nabe. Sie ragt außen 13 mm über den Reifen hinaus."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/47.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 2
+      },
+      "text": [
+        "Push a grey bush against each side of the hub. About 11 mm sticks out past the outer bush.",
+        "Sett en grå hylse på hver side av navet. Omtrent 11 mm stikker ut forbi den ytterste hylsen.",
+        "Прижми по серой втулке к ступице с каждой стороны. За внешней втулкой осталось около 11 мм.",
+        "Drücke auf jeder Seite eine graue Buchse an die Nabe. Etwa 11 mm stehen über die äußere Buchse hinaus."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/48.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Slide the long end through the red motor hub. Keep the tyre clear of the motor.",
+        "Skyv den lange enden gjennom det røde navet. Hold dekket unna motoren.",
+        "Вставь длинный конец в красную ступицу. Шина не касается мотора.",
+        "Langes Ende durch die rote Motornabe schieben. Reifen vom Motor frei halten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/49.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 1
+      },
+      "text": [
+        "Seat the inside bush against the motor hub. Spin the wheel by hand.",
+        "Skyv den indre hylsen inn mot navet. Drei hjulet for hånd.",
+        "Прижми внутреннюю втулку к ступице. Прокрути колесо рукой.",
+        "Innere Buchse an die Motornabe setzen. Rad von Hand drehen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/50.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32278-15": 1
+      },
+      "text": [
+        "Build the ball stop on the table. Lay a white 15L beam across.",
+        "Bygg ballstopperen på bordet. Legg en hvit 15L-bjelke på tvers.",
+        "Соберите упор для мячей на столе. Положите поперёк белую балку 15L.",
+        "Baue den Ballstopper auf dem Tisch. Lege einen weißen 15L-Balken quer hin."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/51.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Use holes 6 and 8 from the left when facing the front.",
+        "Bruk hull 6 og 8 fra venstre sett forfra.",
+        "Если смотреть спереди, используй отверстия 6 и 8 слева.",
+        "Von vorne gesehen Loch 6 und 8 von links nutzen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/52.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32526-15": 1
+      },
+      "text": [
+        "Press the short arm over both pins. Point the long arm forwards.",
+        "Trykk den korte armen på begge pinnene. La den lange peke fremover.",
+        "Надень короткое плечо на оба штифта. Длинное направь вперёд.",
+        "Kurzen Schenkel auf beide Stifte setzen. Langer Schenkel zeigt nach vorn."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/53.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Use the third and fifth holes from the corner.",
+        "Bruk tredje og femte hull fra hjørnet.",
+        "Используй третье и пятое отверстия от угла.",
+        "Drittes und fünftes Loch von der Ecke nutzen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/54.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32525-71": 1
+      },
+      "text": [
+        "Press the grey divider on at holes 2 and 4 from the back.",
+        "Trykk på den grå skilleveggen i hull 2 og 4 bakfra.",
+        "Надень серый разделитель за отверстия 2 и 4 сзади.",
+        "Grauen Trenner bei Loch 2 und 4 von hinten aufsetzen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/55.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Insert a pin from above in each end of the white beam.",
+        "Sett en pinne ovenfra i hver ende av den hvite bjelken.",
+        "Вставь сверху по штифту в концы белой балки.",
+        "Von oben je einen Stift in die Endlöcher des weißen Balkens stecken."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/56.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Turn the paddles up. Lift the white beam from below with the divider under the middle sleeve. Seat the end pins in the wall and the grey connector.",
+        "Snu skovlene opp. Løft den hvite bjelken nedenfra med skillet under midtrøret. Sett endepinnene i veggen og den grå koblingen.",
+        "Подними лопасти. Подведи белую балку снизу так, чтобы перегородка была под средней муфтой. Вставь крайние штифты в стенку и серый соединитель.",
+        "Drehe die Schaufeln hoch. Hebe den weißen Balken mit der Trennwand unter der mittleren Hülse von unten an. Stecke die Endstifte in Wand und grauen Verbinder."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/57.webp"
+      ]
+    },
+    {
+      "parts": {
+        "6558-1": 2,
+        "2780-0": 1
+      },
+      "text": [
+        "Face the front. On the left frame push the short ends of the blue pins into top holes 2 and 3 from the front. Put black in hole 4.",
+        "Se mot fronten. På venstre ramme setter du de korte blå endene i hull 2 og 3 ovenfra, telt fra fronten. Sett svart i hull 4.",
+        "Смотри спереди. Вставь синие штифты коротким концом сверху в отверстия 2 и 3 левой рамки, считая спереди. Чёрный в отверстие 4.",
+        "Von vorn auf den Roboter schauen. Am linken Rahmen die kurzen blauen Enden von oben in Loch 2 und 3 von vorn stecken. Schwarz in Loch 4."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/58.webp"
+      ]
+    },
+    {
+      "parts": {
+        "64179-71": 1
+      },
+      "text": [
+        "Press a grey 5 × 7 frame flat onto the three pins. The hole in its rear corner goes onto the black pin. The frame sticks out to the left.",
+        "Trykk en grå 5 × 7-ramme flatt på de tre pinnene. Hullet i det bakre hjørnet skal på den svarte pinnen. Rammen stikker ut til venstre.",
+        "Наденьте плашмя на три штифта серую рамку 5 × 7. Отверстие в её заднем углу идёт на чёрный штифт. Рамка выступает влево.",
+        "Drücke einen grauen 5 × 7-Rahmen flach auf die drei Stifte. Das Loch in seiner hinteren Ecke kommt auf den schwarzen Stift. Der Rahmen steht nach links über."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/59.webp"
+      ]
+    },
+    {
+      "parts": {
+        "99455-15": 1
+      },
+      "text": [
+        "Stand the medium motor on end. The red hub points down. The cable socket is on top.",
+        "Sett den mellomstore motoren på høykant. Det røde navet peker ned. Kontakten er øverst.",
+        "Поставь средний мотор вертикально. Красная ступица внизу. Разъём сверху.",
+        "Stelle den mittleren Motor aufrecht. Die rote Nabe zeigt nach unten. Die Kabelbuchse ist oben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/60.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Use the two round holes beside the red hub.",
+        "Bruk de to runde hullene ved det røde navet.",
+        "Используй два круглых отверстия рядом с красной ступицей.",
+        "Beide runden Löcher neben der roten Nabe nutzen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/61.webp"
+      ]
+    },
+    {
+      "parts": {
+        "32316-71": 2
+      },
+      "text": [
+        "Press the middle of each 5L beam onto one pin. Keep the beams parallel.",
+        "Trykk midten av hver 5L-bjelke på en pinne. Hold bjelkene parallelle.",
+        "Надень каждую балку 5L средним отверстием. Балки параллельны.",
+        "Beide 5L-Balken jeweils mit dem Mittelloch aufstecken. Parallel halten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/62.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3705-0": 1
+      },
+      "text": [
+        "Push the black 4L axle into the red hub. Leave 24 mm out.",
+        "Sett den svarte 4L-akselen i navet. La 24 mm stå ut.",
+        "Вставь чёрную ось 4L в ступицу. Оставь снаружи 24 мм.",
+        "Schwarze 4L-Achse in die rote Nabe schieben. 24 mm herausstehen lassen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/63.webp"
+      ]
+    },
+    {
+      "parts": {
+        "3713-71": 2,
+        "32270-0": 1
+      },
+      "text": [
+        "Slide on a grey bush, the black 12T gear and another grey bush.",
+        "Skyv på en grå hylse, det svarte 12T-hjulet og en grå hylse til.",
+        "Надень серую втулку, чёрную шестерню 12T и ещё одну серую втулку.",
+        "Graue Buchse, schwarzes 12er-Zahnrad und weitere graue Buchse aufschieben."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/64.webp"
+      ]
+    },
+    {
+      "parts": {
+        "2780-0": 2
+      },
+      "text": [
+        "Push black pins from above into the second and third hole of the frame's outer edge.",
+        "Skyv svarte pinner ovenfra inn i det andre og tredje hullet i ytterkanten av rammen.",
+        "Сверху вставьте чёрные штифты во второе и третье отверстия наружного края рамки.",
+        "Stecke von oben schwarze Stifte in das zweite und dritte Loch des äußeren Rands des Rahmens."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/65.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Lower the motor unit onto the four pins. Turn the paddle shaft a little until the two gears mesh. Press the grey 5L beams down onto the frame.",
+        "Senk motordelen ned på de fire pinnene. Drei skovlakselen litt til de to tannhjulene griper i hverandre. Trykk de grå 5L-bjelkene ned på rammen.",
+        "Опустите узел мотора на четыре штифта. Немного поверните вал с лопастями, чтобы обе шестерни зацепились. Прижмите серые балки 5L к рамке.",
+        "Senke die Motoreinheit auf die vier Stifte. Drehe die Schaufelwelle ein wenig, bis die zwei Zahnräder ineinandergreifen. Drücke die grauen 5L-Balken auf den Rahmen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/66.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "From behind, connect the left motor to B with 35 cm. Follow the blue loop.",
+        "Sett bakfra, koble venstre motor til B med 35 cm. Følg den blå løkken.",
+        "Если смотреть сзади, подключи левый мотор к B кабелем 35 см. Следуй синей петле.",
+        "Von hinten linken Motor mit 35 cm an B anschließen. Blauer Schlaufe folgen."
+      ],
+      "cables": {
+        "11146": 1
+      },
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/67.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "From behind, connect the right motor to C with 35 cm. Keep the red loop clear of the tyre.",
+        "Sett bakfra, koble høyre motor til C med 35 cm. Hold den røde løkken unna dekket.",
+        "Если смотреть сзади, подключи правый мотор к C кабелем 35 см. Красная петля не касается шины.",
+        "Von hinten rechten Motor mit 35 cm an C anschließen. Rote Schlaufe vom Reifen fernhalten."
+      ],
+      "cables": {
+        "11146": 1
+      },
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/68.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Connect the medium motor to D with 25 cm. Keep the green loop above the paddles.",
+        "Koble den mellomstore motoren til D med 25 cm. Hold den grønne løkken over skovlene.",
+        "Подключи средний мотор к D кабелем 25 см. Зелёная петля выше лопастей.",
+        "Mittleren Motor mit 25 cm an D anschließen. Grüne Schlaufe über den Schaufeln halten."
+      ],
+      "cables": {
+        "11145": 1
+      },
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/69.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Switch off. See start.svg under Model files below. Raise both rows beside the divider to 120°. Keep USB, charger and keys clear.",
+        "Slå av. Se start.svg under Modellfiler nedenfor. Løft begge radene ved skilleveggen til 120°. Hold USB, lading og knapper fri.",
+        "Выключите питание. Откройте start.svg в файлах модели внизу. Поднимите оба ряда у перегородки до 120°. Оставьте доступ к USB, зарядке и кнопкам.",
+        "Ausschalten. Siehe start.svg unten bei Modelldateien. Beide Reihen neben dem Steg auf 120° heben. USB, Ladebuchse und Tasten frei lassen."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/70.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Switch off. For AA leave the bar and leads in place.\nFor the pack unplug B, C and D before turning the robot onto its side.\nPull the rear bar straight back for the pack only.",
+        "Slå av. For AA lar du bjelken og ledningene sitte.\nFor batteripakken, koble fra B, C og D før du legger roboten på siden.\nTrekk bjelken rett bakover bare for batteripakken.",
+        "Выключи питание. Для AA оставь балку и провода на месте.\nДля аккумулятора отсоедини B, C и D перед тем, как положить робота на бок.\nТолько для аккумулятора вытяни балку прямо назад.",
+        "Schalte aus. Für AA bleiben Balken und Kabel dran.\nFür den Akku ziehe B, C und D ab, bevor du den Roboter auf die Seite legst.\nZiehe den Balken nur für den Akku gerade nach hinten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/71.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "Release both catches.\nLift out the pack as shown. For AA lift just the lid.\nFit the pack or six AA cells and the lid. Check both catches.",
+        "Løsne begge låser.\nLøft ut pakken som vist. For AA løfter du bare lokket.\nSett inn pakken eller seks AA og lokket. Sjekk låsene.",
+        "Открой обе защёлки.\nСними аккумулятор, как на рисунке. Для AA сними только крышку.\nПоставь аккумулятор или шесть AA и крышку. Проверь защёлки.",
+        "Löse beide Rasten.\nHebe den Akku wie gezeigt heraus. Bei AA hebe nur den Deckel ab.\nSetze den Akku oder sechs AA und den Deckel ein. Prüfe beide Rasten."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/72.webp"
+      ]
+    },
+    {
+      "parts": {},
+      "text": [
+        "If you removed the bar, slide it onto all four pins.\nCheck B, C and D against 67–69. Reconnect any loose ends.",
+        "Om du tok av bjelken, skyv den på alle fire pinnene.\nSjekk B, C og D mot 67–69. Sett tilbake løse ender.",
+        "Если снимал балку, надень её на четыре штифта.\nСверь B, C и D с шагами 67–69. Подключи свободные концы.",
+        "Schiebe den abgenommenen Balken auf alle vier Stifte.\nPrüfe B, C und D wie in 67–69. Stecke lose Enden wieder ein."
+      ],
+      "cables": {},
+      "pictures": [
+        "../../../../../robots/twin-ball-collector/guide/73.webp"
+      ]
+    }
+  ]
 }

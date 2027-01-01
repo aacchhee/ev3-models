@@ -83,6 +83,7 @@ geared-mantis: core
 low-tower-crane: core
 one-motor-rover: core
 rope-maker: core
+twin-ball-collector: core
 chebyshev-wheelchair: core
 six-foot-crawler: core
 spirograph: core

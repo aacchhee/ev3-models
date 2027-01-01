@@ -120,7 +120,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |
 | [Trunk Lifter](robots/trunk-lifter) | Illustrated | [LDraw](cad/animals/geometry/models/fll-674/model.ldr) |
-| [Twin Ball Collector](robots/twin-ball-collector) | Work in progress | [LDraw](cad/machines/geometry/models/fll-159/model.ldr) |
+| [Twin Ball Collector](robots/twin-ball-collector) | Illustrated | [LDraw](cad/machines/geometry/models/fll-159/model.ldr) |
 | [Twin Deck](robots/twin-deck) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-403/model.ldr) |
 | [Twin Roller Rover](robots/twin-roller-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-338/model.ldr) |
 | [Twin Trail](robots/twin-trail) | Illustrated | [LDraw](cad/chassis/geometry/models/fll-642/model.ldr) |

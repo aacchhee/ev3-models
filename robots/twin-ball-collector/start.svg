@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710">
+<title>Twin Ball Collector · 70 · Andrey Chesnokov · CC BY-SA 4.0</title>
+<rect width="1200" height="710" fill="white"/>
+<defs>
+ <marker id="arr" markerWidth="9" markerHeight="8" orient="auto-start-reverse" refX="8" refY="4"><path d="M0 0L8 4L0 8Z" fill="#087d65"/></marker>
+ <g id="ball"><circle r="79" fill="#ffdb91" stroke="#95561a" stroke-width="3"/><path d="M-10 0H10M0 -10V10" fill="none" stroke="#95561a" stroke-width="2"/></g>
+</defs>
+<g font-family="DejaVu Sans,sans-serif" fill="#1a394d" text-anchor="middle" font-size="24">
+ <text x="42" y="45">70</text><text x="264" y="45">D · 120°</text><text x="674" y="48" font-size="22">2 × Ø 40 mm</text>
+ <path d="M566 38V650" stroke="#c6d4db" stroke-width="2"/>
+ <g transform="translate(0 28) scale(.925)">
+ <g stroke-linejoin="round" fill="none">
+  <path d="M52 602H520M252 220H510" stroke="#8196a3" stroke-width="3" stroke-dasharray="8 5"/>
+  <path d="M252 220V388H196" stroke="#edc1bc" stroke-width="50"/>
+  <path d="M252 220L397.49 136L425.49 184.5" stroke="#bc3529" stroke-width="50"/>
+  <path d="M252 220L397.49 136L425.49 184.5M252 220V388H196" stroke="#542725" stroke-width="2"/>
+  <path d="M252 445A225 225 0 0 0 446.856 107.5" stroke="#087d65" stroke-width="4" marker-end="url(#arr)"/>
+  <path d="M354 220A102 102 0 0 0 340.33 169" stroke="#17394c" stroke-width="2"/>
+ </g>
+ <circle cx="252" cy="220" r="14" fill="#fff" stroke="#67201b" stroke-width="4"/>
+ <path d="M324 237L336 204" stroke="#17394c" stroke-width="2"/><text x="319" y="265">30°</text>
+ <text x="493" y="312">120°</text>
+ <path d="M26 454H153V601H26Z" fill="#d9e0e4" stroke="#526e7b" stroke-width="3"/>
+ <text x="89" y="510">EV3</text><path d="M47 554H130" stroke="#087d65" stroke-width="4" marker-end="url(#arr)"/>
+ <circle cx="462" cy="462" r="137" fill="#ffdb91" fill-opacity=".38" stroke="#95561a" stroke-width="3" />
+ <text x="462" y="485">Ø 40</text>
+ <path d="M252 480V648M462 604V648" stroke="#47616e" stroke-width="2" stroke-dasharray="6 4"/>
+ <path d="M252 626H462" stroke="#087d65" stroke-width="3" marker-start="url(#arr)" marker-end="url(#arr)"/>
+ <text x="345" y="671">30 ± 1 mm</text>
+ </g>
+ <g fill="#dce4e9" stroke="#64808e" stroke-width="2">
+  <path d="M640 221H672V557H640Z M1088 221H1120V557H1088Z M864 189H896V525H864Z"/>
+  <path d="M640 541H1120V573H640Z"/>
+ </g>
+ <rect x="654" y="81" width="453" height="20" fill="#ffd575" stroke="#895e26" stroke-width="2"/>
+ <path d="M768 64H992M768 56V101M880 56V101M992 56V101" stroke="#163b46" stroke-width="4" fill="none"/>
+ <text x="824" y="47" font-size="21">28</text><text x="936" y="47" font-size="21">28</text><text x="1044" y="70" font-size="20">mm</text>
+ <path d="M880 101V189" stroke="#087d65" marker-start="url(#arr)" marker-end="url(#arr)" stroke-width="3"/>
+ <text x="885" y="152" font-size="21" stroke="white" stroke-width="6" paint-order="stroke">22</text>
+ <use href="#ball" x="768" y="181"/><use href="#ball" x="992" y="181"/>
+ <path d="M618 301H1142" stroke="#324857" stroke-width="13" stroke-linecap="round"/>
+ <g fill="none" stroke="#b63126" stroke-width="4" stroke-dasharray="9 4">
+  <path d="M736 315V188H832V315Z M928 315V188H1024V315Z"/>
+ </g>
+ <path d="M752 181H603V301H626M768 196V301M992 196V301" fill="none" stroke="#335769" stroke-dasharray="6 4" stroke-width="2"/>
+ <path d="M610 181V301M672 377H864M896 377H1088" stroke="#087d65" stroke-width="3" marker-start="url(#arr)" marker-end="url(#arr)"/>
+ <text transform="translate(600 240) rotate(-90)" font-size="19">30 ± 1</text>
+ <text x="768" y="410">48 mm</text><text x="992" y="410">48 mm</text>
+ <path d="M768 522V449M992 522V449" stroke="#087d65" stroke-width="5" marker-end="url(#arr)"/>
+ <text x="754" y="625">B</text><text x="880" y="625">EV3</text><text x="1006" y="625">C</text>
+ <text x="880" y="673">4 + 40 + 4 mm</text>
+</g>
+</svg>
