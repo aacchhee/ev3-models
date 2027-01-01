@@ -293,6 +293,11 @@ def flipper_sumo_core(robot):
                         running = 3
                     else:
                         running = 0
+    # The last permitted move can still reach the white strip.
+    if running == 1:
+        robot.wait(0.1)
+        if robot.reflection(3) >= 60:
+            running = 2
     if running == 3:
         robot.motor("A", degrees=8, speed=-10)
         if robot.reflection(3) >= 60:

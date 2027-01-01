@@ -596,22 +596,22 @@
       "text": [
         [
           "Slide the other 12-tooth gear between the tips.",
-          "Rest its smooth back against the first triangle.",
+          "Rest the smooth back against the inside of the triangle at the arrowhead.",
           "Hold the teeth together until step 47."
         ],
         [
           "Skyv det andre tannhjulet med 12 tenner inn mellom spissene.",
-          "Legg den glatte siden mot den første trekanten.",
+          "Legg den glatte baksiden mot innsiden av trekanten ved pilspissen.",
           "Hold tennene i inngrep til trinn 47."
         ],
         [
           "Вставьте вторую шестерню с 12 зубьями между вершинами.",
-          "Прижмите гладкой стороной к первому треугольнику.",
+          "Прижмите гладкую сторону изнутри к треугольнику у острия стрелки.",
           "Удерживайте зубья в зацеплении до шага 47."
         ],
         [
           "Schiebe das zweite Zahnrad mit 12 Zähnen zwischen die Spitzen.",
-          "Lege die glatte Seite an das erste Dreieck.",
+          "Lege die glatte Rückseite innen an das Dreieck an der Pfeilspitze.",
           "Halte die Zähne bis Schritt 47 im Eingriff."
         ]
       ],
@@ -2425,22 +2425,22 @@
       "text": [
         [
           "Lower the fork until both tips touch the floor.",
-          "Keep cable loops clear of the wheels and the 15° lift.",
+          "Keep both front loops 25 mm behind the tips, clear of tyres and fork.",
           "Use a dark mat with a bright edge on the floor."
         ],
         [
           "Senk gaffelen til begge spissene berører gulvet.",
-          "Hold kablene unna hjulene og gaffelens løft på 15°.",
+          "Hold begge fremre løkkene 25 mm bak spissene, klar av dekk og gaffel.",
           "Bruk en mørk matte med lys kant på gulvet."
         ],
         [
           "Опустите вилку до касания пола обоими концами.",
-          "Уберите кабели от колёс и оставьте место для подъёма на 15°.",
+          "Обе передние петли должны быть на 25 мм позади концов вилки, вдали от шин и вилки.",
           "Положите на пол тёмный коврик со светлым краем."
         ],
         [
           "Senke die Gabel, bis beide Spitzen den Boden berühren.",
-          "Halte die Kabel von den Rädern und dem Gabelhub von 15° fern.",
+          "Halte beide vorderen Schlaufen 25 mm hinter den Spitzen, frei von Reifen und Gabel.",
           "Lege eine dunkle Matte mit hellem Rand auf den Boden."
         ]
       ],
@@ -2544,6 +2544,165 @@
         ]
       ],
       "optional": 1
+    },
+    "lower-drives": {
+      "id": "lower-drives",
+      "sourceStep": "2, 1, 3, 4",
+      "refs": [],
+      "eye": [
+        -0.68,
+        -0.38,
+        1
+      ],
+      "join": [
+        22,
+        28,
+        86,
+        48,
+        21,
+        26,
+        27,
+        19,
+        20
+      ],
+      "slide": [
+        [
+          [
+            22,
+            28,
+            86,
+            48,
+            21,
+            26,
+            27,
+            19,
+            20
+          ],
+          [
+            0,
+            -198,
+            0
+          ],
+          [
+            [
+              -130,
+              -54,
+              80
+            ],
+            [
+              -130,
+              -54,
+              -80
+            ]
+          ]
+        ]
+      ],
+      "second": [
+        -0.9,
+        0.45,
+        -0.8
+      ],
+      "secondWhole": true,
+      "text": [
+        [
+          "Ask a helper to hold the red blocks square.",
+          "Lower both motors, hubs forward, over the blocks. Keep cable A between the motors.",
+          "Fit each block between the tabs. Hold until steps 24 and 25 lock both sides."
+        ],
+        [
+          "Be en hjelper holde de røde klossene i rett vinkel.",
+          "Senk begge motorene over klossene med navene frem. Hold kabel A mellom motorene.",
+          "Sett hver kloss mellom tappene. Hold til trinn 24 og 25 låser begge sider."
+        ],
+        [
+          "Попросите помощника держать красные блоки под прямым углом.",
+          "Опустите оба мотора на блоки ступицами вперёд. Кабель A оставьте между моторами.",
+          "Вставьте блоки между выступами. Держите до закрепления обеих сторон на шагах 24 и 25."
+        ],
+        [
+          "Lass dir helfen, die roten Blöcke im rechten Winkel zu halten.",
+          "Senke beide Motoren mit den Naben nach vorn über die Blöcke. Halte Kabel A dazwischen.",
+          "Setze jeden Block zwischen die Laschen. Bis zur Sicherung in Schritt 24 und 25 festhalten."
+        ]
+      ],
+      "routes": [
+        "A-loose"
+      ],
+      "fixedRoutes": [
+        "A-loose"
+      ]
+    },
+    "port-3": {
+      "id": "port-3",
+      "sourceStep": "41",
+      "refs": [
+        11
+      ],
+      "eye": [
+        1,
+        -0.61,
+        0.81
+      ],
+      "slide": [
+        [
+          [
+            11
+          ],
+          [
+            95,
+            0,
+            0
+          ],
+          [
+            [
+              60.0,
+              -256,
+              19
+            ]
+          ]
+        ]
+      ],
+      "text": [
+        [
+          "From the front, click the colour sensor cable into 3, latch up.",
+          "Lay the loop back along the side above the tyre, clear of the fork."
+        ],
+        [
+          "Klikk kabelen fra fargesensoren inn i 3 forfra med låsetappen opp.",
+          "Legg løkken bakover langs siden over dekket, klar av gaffelen."
+        ],
+        [
+          "Спереди вставьте кабель датчика цвета в порт 3 до щелчка, защёлкой вверх.",
+          "Уложите петлю назад вдоль борта над шиной подальше от вилки."
+        ],
+        [
+          "Stecke das Kabel des Farbsensors von vorn in Anschluss 3, bis die Lasche oben einrastet.",
+          "Lege die Schlaufe seitlich über dem Reifen nach hinten, weg von der Gabel."
+        ]
+      ],
+      "tags": {
+        "3": [
+          206,
+          -256,
+          19
+        ]
+      },
+      "routes": [
+        "A",
+        "B",
+        "C",
+        "3-end"
+      ],
+      "fixedRoutes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "second": [
+        0.51,
+        -0.49,
+        1
+      ]
     }
   },
   "finish": {
@@ -2612,5 +2771,215 @@
       ]
     },
     "optional": 1
+  },
+  "routes": {
+    "3": [
+      [
+        90,
+        -128,
+        86
+      ],
+      [
+        90,
+        -171,
+        86
+      ],
+      [
+        54,
+        -193,
+        144
+      ],
+      [
+        32,
+        -191,
+        172
+      ],
+      [
+        48,
+        -216,
+        208
+      ],
+      [
+        118,
+        -223,
+        192
+      ],
+      [
+        152,
+        -215,
+        144
+      ],
+      [
+        143,
+        -197,
+        42
+      ],
+      [
+        139,
+        -256,
+        19
+      ],
+      [
+        74,
+        -256,
+        19
+      ]
+    ],
+    "3-end": [
+      [
+        90,
+        -128,
+        86
+      ],
+      [
+        90,
+        -171,
+        86
+      ],
+      [
+        54,
+        -193,
+        144
+      ],
+      [
+        32,
+        -191,
+        172
+      ],
+      [
+        48,
+        -216,
+        208
+      ],
+      [
+        118,
+        -223,
+        192
+      ],
+      [
+        155,
+        -205,
+        145
+      ],
+      [
+        253,
+        -211,
+        94
+      ],
+      [
+        232,
+        -256,
+        19
+      ],
+      [
+        169,
+        -256,
+        19
+      ]
+    ],
+    "4": [
+      [
+        -24,
+        -340,
+        -80
+      ],
+      [
+        -88,
+        -340,
+        -80
+      ],
+      [
+        -130,
+        -272,
+        -158
+      ],
+      [
+        -54,
+        -223,
+        -216
+      ],
+      [
+        73,
+        -224,
+        -190
+      ],
+      [
+        145,
+        -228,
+        -101
+      ],
+      [
+        159,
+        -285,
+        -25
+      ],
+      [
+        142,
+        -256,
+        57
+      ],
+      [
+        110,
+        -256,
+        57
+      ],
+      [
+        74,
+        -256,
+        57
+      ]
+    ],
+    "4-end": [
+      [
+        -24,
+        -340,
+        -80
+      ],
+      [
+        -88,
+        -340,
+        -80
+      ],
+      [
+        -114,
+        -295,
+        -125
+      ],
+      [
+        -51,
+        -246,
+        -170
+      ],
+      [
+        82,
+        -224,
+        -162
+      ],
+      [
+        179,
+        -240,
+        -78
+      ],
+      [
+        282,
+        -243,
+        -82
+      ],
+      [
+        289,
+        -256,
+        57
+      ],
+      [
+        206,
+        -256,
+        57
+      ],
+      [
+        169,
+        -256,
+        57
+      ]
+    ]
   }
 }

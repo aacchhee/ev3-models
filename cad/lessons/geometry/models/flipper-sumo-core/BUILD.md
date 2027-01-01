@@ -16,6 +16,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **For the programs**
 
+- Before every run connect the EV3. Open Map ports, select this exact model, choose Use guide ports, then Read EV3 ports. Stop on any mismatch. Check motor sizes and sides by hand too. Run alone accepts either size.
 - Download ring.py and PYTHON.md from Model files at the bottom. Read the setup, then choose Open code in Brick Studio and open ring.py.
 - Fork A down, colour 3, ultrasound 4. Use one light cardboard target with a raised lip. The fork turns through 15°.
 - Use a clear, level floor. Press Centre within 5 s. Back stops the run. Switch off before touching the robot or resetting it.
@@ -28,6 +29,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Til programmene**
 
+- Koble til EV3 før hver kjøring. Åpne Velg porter, velg riktig modell og Bruk portene i veiledningen, så Les EV3-porter. Stopp ved avvik. Sjekk også motorstørrelser og sider selv. Kjør alene godtar begge størrelser.
 - Last ned ring.py og PYTHON.md fra Modellfiler nederst. Les oppsettet og åpne ring.py med Åpne kode i Brick Studio.
 - Gaffel A nede, farge 3, ultralyd 4. Bruk ett lett pappmål med hevet kant. Gaffelen dreier 15°.
 - Bruk et flatt, ryddig gulv. Trykk på midtknappen innen 5 s. Tilbake stopper programmet. Slå av før du tar på eller stiller inn roboten igjen.
@@ -40,6 +42,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Для программ**
 
+- Перед каждым пуском подключите EV3. Откройте «Настроить порты», выберите точную модель, «Как на схеме» и «Прочитать порты EV3». При несовпадении остановитесь. Проверьте размер и сторону каждого мотора вручную. Сам запуск допускает оба размера.
 - Скачайте ring.py и PYTHON.md в разделе «Файлы модели» внизу. Прочтите инструкцию и откройте ring.py кнопкой «Открыть код» в Brick Studio.
 - Вилка A опущена, цвет 3, ультразвук 4. Нужна одна лёгкая картонная цель с приподнятым краем. Вилка поворачивается на 15°.
 - Работайте на свободном ровном полу. За 5 с нажмите центр. Назад останавливает программу. Выключайте питание перед касанием или повторной установкой.
@@ -52,6 +55,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Für die Programme**
 
+- Verbinde vor jeder Fahrt den EV3. Öffne Anschlüsse zuordnen, wähle das genaue Modell, dann Anleitung übernehmen und EV3 auslesen. Bei Abweichungen stoppen. Prüfe auch Motorgrößen und Seiten selbst. Start allein akzeptiert beide Größen.
 - Lade unten unter Modelldateien ring.py und PYTHON.md herunter. Lies die Anleitung und öffne ring.py mit Code öffnen in Brick Studio.
 - Gabel A unten, Farbe 3, Ultraschall 4. Verwende ein leichtes Pappziel mit erhöhter Kante. Die Gabel dreht sich um 15°.
 - Nutze eine freie, ebene Bodenfläche. Drücke innerhalb von 5 s die Mitte. Zurück stoppt den Lauf. Schalte vor Berührung und Rückstellung aus.
@@ -680,27 +684,27 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Lower the pair over the medium motor with all hubs at the front and cable A between the motors.
-2. Nest each red block between the tabs under a large motor.
-3. Hold motors and blocks together until the axles in steps 24 and 25 lock both sides.
+1. Ask a helper to hold the red blocks square.
+2. Lower both motors, hubs forward, over the blocks. Keep cable A between the motors.
+3. Fit each block between the tabs. Hold until steps 24 and 25 lock both sides.
 
 **NB**
 
-1. Senk paret over den mellomstore motoren med alle røde nav foran og kabel A mellom motorene.
-2. Legg hver røde kloss mellom festene under en stor motor.
-3. Hold motorer og klosser sammen til akslene i trinn 24 og 25 låser begge sider.
+1. Be en hjelper holde de røde klossene i rett vinkel.
+2. Senk begge motorene over klossene med navene frem. Hold kabel A mellom motorene.
+3. Sett hver kloss mellom tappene. Hold til trinn 24 og 25 låser begge sider.
 
 **RU**
 
-1. Опустите пару на средний мотор. Все красные ступицы впереди, кабель A между моторами.
-2. Заведите каждый красный блок между выступами под большим мотором.
-3. Держите моторы и блоки вместе, пока не закрепите обе стороны осями в шагах 24 и 25.
+1. Попросите помощника держать красные блоки под прямым углом.
+2. Опустите оба мотора на блоки ступицами вперёд. Кабель A оставьте между моторами.
+3. Вставьте блоки между выступами. Держите до закрепления обеих сторон на шагах 24 и 25.
 
 **DE**
 
-1. Senke das Paar über den mittleren Motor, rote Naben vorn und Kabel A zwischen den Motoren.
-2. Jeder rote Block liegt zwischen den Laschen unter einem großen Motor.
-3. Halte Motoren und Blöcke zusammen, bis die Achsen in Schritt 24 und 25 beide Seiten sichern.
+1. Lass dir helfen, die roten Blöcke im rechten Winkel zu halten.
+2. Senke beide Motoren mit den Naben nach vorn über die Blöcke. Halte Kabel A dazwischen.
+3. Setze jeden Block zwischen die Laschen. Bis zur Sicherung in Schritt 24 und 25 festhalten.
 
 ### 24 / 112
 
@@ -1293,25 +1297,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Slide the other 12-tooth gear between the tips.
-2. Rest its smooth back against the first triangle.
+2. Rest the smooth back against the inside of the triangle at the arrowhead.
 3. Hold the teeth together until step 47.
 
 **NB**
 
 1. Skyv det andre tannhjulet med 12 tenner inn mellom spissene.
-2. Legg den glatte siden mot den første trekanten.
+2. Legg den glatte baksiden mot innsiden av trekanten ved pilspissen.
 3. Hold tennene i inngrep til trinn 47.
 
 **RU**
 
 1. Вставьте вторую шестерню с 12 зубьями между вершинами.
-2. Прижмите гладкой стороной к первому треугольнику.
+2. Прижмите гладкую сторону изнутри к треугольнику у острия стрелки.
 3. Удерживайте зубья в зацеплении до шага 47.
 
 **DE**
 
 1. Schiebe das zweite Zahnrad mit 12 Zähnen zwischen die Spitzen.
-2. Lege die glatte Seite an das erste Dreieck.
+2. Lege die glatte Rückseite innen an das Dreieck an der Pfeilspitze.
 3. Halte die Zähne bis Schritt 47 im Eingriff.
 
 ### 47 / 112
@@ -2731,22 +2735,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. From the front, click the colour sensor cable into 3, latch up.
-2. Keep the loop above the tyres and fork.
+2. Lay the loop back along the side above the tyre, clear of the fork.
 
 **NB**
 
 1. Klikk kabelen fra fargesensoren inn i 3 forfra med låsetappen opp.
-2. Hold løkken over dekkene og gaffelen.
+2. Legg løkken bakover langs siden over dekket, klar av gaffelen.
 
 **RU**
 
 1. Спереди вставьте кабель датчика цвета в порт 3 до щелчка, защёлкой вверх.
-2. Расположите петлю над шинами и вилкой.
+2. Уложите петлю назад вдоль борта над шиной подальше от вилки.
 
 **DE**
 
 1. Stecke das Kabel des Farbsensors von vorn in Anschluss 3, bis die Lasche oben einrastet.
-2. Die Schlaufe bleibt über Reifen und Gabel.
+2. Lege die Schlaufe seitlich über dem Reifen nach hinten, weg von der Gabel.
 
 ### 99 / 112
 
@@ -2807,25 +2811,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Lower the fork until both tips touch the floor.
-2. Keep cable loops clear of the wheels and the 15° lift.
+2. Keep both front loops 25 mm behind the tips, clear of tyres and fork.
 3. Use a dark mat with a bright edge on the floor.
 
 **NB**
 
 1. Senk gaffelen til begge spissene berører gulvet.
-2. Hold kablene unna hjulene og gaffelens løft på 15°.
+2. Hold begge fremre løkkene 25 mm bak spissene, klar av dekk og gaffel.
 3. Bruk en mørk matte med lys kant på gulvet.
 
 **RU**
 
 1. Опустите вилку до касания пола обоими концами.
-2. Уберите кабели от колёс и оставьте место для подъёма на 15°.
+2. Обе передние петли должны быть на 25 мм позади концов вилки, вдали от шин и вилки.
 3. Положите на пол тёмный коврик со светлым краем.
 
 **DE**
 
 1. Senke die Gabel, bis beide Spitzen den Boden berühren.
-2. Halte die Kabel von den Rädern und dem Gabelhub von 15° fern.
+2. Halte beide vorderen Schlaufen 25 mm hinter den Spitzen, frei von Reifen und Gabel.
 3. Lege eine dunkle Matte mit hellem Rand auf den Boden.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln

@@ -85,7 +85,7 @@ def export(folder, check, reuse_plates=False):
     info = yaml.safe_load((LESSONS / "needs.yml").read_text())[HERE.name]
     model = dict(name=profile["name"], variantOf="flipper-sumo", kit=str(profile["kit"]),
                  lesson=HERE.name, ports=profile["ports"], drive=profile["drive"], optional="",
-                 projects=[], replaceProjects=["ring", "radar", "shadow"], use=info["fit"] + info["code"], boxed=False,
+                 projects=[], replaceProjects=["core-entry", "core-lift", "core-border"], use=info["fit"] + info["code"], boxed=False,
                  credit=plan["reader"]["credit"], license=plan["reader"]["license"],
                  extra=guide["extra"], power=info["fit"][0], steps=[])
     if not reuse_plates:
