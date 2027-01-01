@@ -397,135 +397,6 @@
       ]
     },
     {
-      "id": "top",
-      "refs": [
-        55,
-        111
-      ],
-      "eye": [
-        0.74,
-        -0.54,
-        0.95
-      ],
-      "text": [
-        [
-          "Hold a 3-hole beam above each 5-hole beam.",
-          "Point both back and support the bridge through step 15."
-        ],
-        [
-          "Hold en bjelke med 3 hull over hver med 5 hull.",
-          "Pek begge bakover og støtt broen til og med trinn 15."
-        ],
-        [
-          "Над каждой балкой с 5 отверстиями держите балку с 3 отверстиями.",
-          "Направьте обе назад и держите мостик до конца шага 15."
-        ],
-        [
-          "Halte über jeden 5-Loch-Balken einen 3-Loch-Balken.",
-          "Richte beide nach hinten und stütze die Brücke bis zum Ende von Schritt 15."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            55,
-            111
-          ],
-          [
-            0,
-            -64,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "centre",
-      "refs": [
-        168
-      ],
-      "eye": [
-        0.5,
-        -0.67,
-        0.9
-      ],
-      "text": [
-        [
-          "Hold the bush between the middle holes for step 9.",
-          "Keep holding the loose bridge until step 15."
-        ],
-        [
-          "Hold hylsen mellom de midtre hullene til trinn 9.",
-          "Støtt den løse broen til trinn 15."
-        ],
-        [
-          "Держите втулку между средними отверстиями до шага 9.",
-          "Держите свободный мостик до шага 15."
-        ],
-        [
-          "Halte die Buchse bis Schritt 9 zwischen die mittleren Löcher.",
-          "Halte die lose Brücke bis Schritt 15."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            168
-          ],
-          [
-            0,
-            -50,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "short",
-      "refs": [
-        167
-      ],
-      "eye": [
-        1,
-        -0.4,
-        0.36
-      ],
-      "text": [
-        [
-          "Insert from the right until both axle ends are flush outside.",
-          "Centre the bush inside with half a beam width free on each side.",
-          "Keep holding the loose bridge until step 15."
-        ],
-        [
-          "Skyv inn fra høyre til begge akselender flukter med yttersidene.",
-          "Sentrer hylsen inni med en halv bjelkebredde fri på hver side.",
-          "Støtt den løse broen til trinn 15."
-        ],
-        [
-          "Вставьте ось справа заподлицо с обеими наружными гранями.",
-          "Внутри по обе стороны втулки оставьте зазоры в полтолщины балки.",
-          "Держите свободный мостик до шага 15."
-        ],
-        [
-          "Schiebe die Achse von rechts ein, bis beide Enden außen bündig sind.",
-          "Setze die Buchse innen mittig mit je einer halben Balkenbreite Abstand ein.",
-          "Halte die lose Brücke bis Schritt 15."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            167
-          ],
-          [
-            98,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
       "id": "tie-a",
       "refs": [
         58
@@ -574,20 +445,20 @@
       ],
       "text": [
         [
-          "From outside, slip the bottom hole over the long axle.",
-          "Keep the beam upright for the next pin."
+          "Slide hole 1 over the long axle from outside.",
+          "Press hole 2 onto the black pin."
         ],
         [
-          "Tre nederste hull på den lange akselen utenfra.",
-          "Hold bjelken loddrett til neste pinne."
+          "Tre hull 1 på den lange akselen utenfra.",
+          "Trykk hull 2 inn på den svarte pinnen."
         ],
         [
-          "Снаружи наденьте нижнее отверстие на длинную ось.",
-          "Держите балку вертикально до следующего штифта."
+          "Наденьте отверстие 1 на длинную ось снаружи.",
+          "Насадите отверстие 2 на чёрный штифт."
         ],
         [
-          "Stecke das unterste Loch von außen auf die lange Achse.",
-          "Halte den Balken für den nächsten Stift senkrecht."
+          "Schieb Loch 1 von außen auf die lange Achse.",
+          "Drück Loch 2 auf den schwarzen Stift."
         ]
       ],
       "pull": [
@@ -604,75 +475,30 @@
       ]
     },
     {
-      "id": "cap-a",
-      "refs": [
-        56
-      ],
-      "eye": [
-        -1,
-        -0.4,
-        0.36
-      ],
-      "text": [
-        [
-          "Push the long end from outside through the 7-hole beam into the 3-hole beam.",
-          "Keep the short beam pointing back.",
-          "Keep holding the loose bridge until step 15."
-        ],
-        [
-          "Skyv den lange enden utenfra gjennom bjelken med 7 hull og inn i den med 3 hull.",
-          "La den korte bjelken peke bakover.",
-          "Støtt den løse broen til trinn 15."
-        ],
-        [
-          "Вставьте длинный конец снаружи через балку с 7 отверстиями в балку с 3 отверстиями.",
-          "Короткая балка направлена назад.",
-          "Держите свободный мостик до шага 15."
-        ],
-        [
-          "Drücke das lange Ende von außen durch den 7-Loch-Balken in den 3-Loch-Balken.",
-          "Der kurze Balken zeigt nach hinten.",
-          "Halte die lose Brücke bis Schritt 15."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            56
-          ],
-          [
-            -78,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
       "id": "tall-b",
       "refs": [
         110
       ],
       "eye": [
-        1,
-        -0.4,
-        0.36
+        0.65,
+        -0.3,
+        -1
       ],
       "text": [
         [
-          "From outside, slip the bottom hole over the long axle.",
-          "Keep the beam upright for the next pin."
+          "Slide the bottom hole along the long axle to the 5-hole beam.",
+          "Hold it upright for the next pin."
         ],
         [
-          "Tre nederste hull på den lange akselen utenfra.",
-          "Hold bjelken loddrett til neste pinne."
+          "Tre nederste hull på den lange akselen helt inn til bjelken med 5 hull.",
+          "Hold bjelken loddrett til neste pinne er på plass."
         ],
         [
-          "Снаружи наденьте нижнее отверстие на длинную ось.",
-          "Держите балку вертикально до следующего штифта."
+          "Через нижнее отверстие надвиньте балку на длинную ось до балки с 5 отверстиями.",
+          "Держите вертикально до следующего штифта."
         ],
         [
-          "Stecke das unterste Loch von außen auf die lange Achse.",
+          "Schieb das unterste Loch auf der langen Achse bis zum 5-Loch-Balken.",
           "Halte den Balken für den nächsten Stift senkrecht."
         ]
       ],
@@ -682,7 +508,7 @@
             110
           ],
           [
-            103,
+            178,
             0,
             0
           ]
@@ -727,6 +553,157 @@
       ]
     },
     {
+      "id": "top-a",
+      "refs": [
+        55
+      ],
+      "eye": [
+        0.73,
+        -0.6,
+        -0.77
+      ],
+      "text": [
+        [
+          "Lower one 3-hole beam on the left, pointing back.",
+          "Hold it for the next pin."
+        ],
+        [
+          "Senk en bjelke med 3 hull på venstre side. Den peker bakover.",
+          "Hold den til neste pinne er på plass."
+        ],
+        [
+          "Опустите балку с 3 отверстиями слева. Направьте её назад.",
+          "Придержите её до следующего штифта."
+        ],
+        [
+          "Setze links einen 3-Loch-Balken von oben ein. Er zeigt nach hinten.",
+          "Halte ihn für den nächsten Stift fest."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            55
+          ],
+          [
+            0,
+            -74,
+            0
+          ]
+        ]
+      ],
+      "arrows": [
+        [
+          [
+            -30,
+            -138,
+            60
+          ],
+          [
+            -30,
+            -95,
+            60
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "cap-a",
+      "refs": [
+        56
+      ],
+      "eye": [
+        -1,
+        -0.4,
+        0.36
+      ],
+      "text": [
+        [
+          "Push the long end from outside through the 7-hole beam into the 3-hole beam.",
+          "Keep the short beam pointing back."
+        ],
+        [
+          "Skyv den lange enden utenfra gjennom bjelken med 7 hull og inn i den med 3 hull.",
+          "La den korte bjelken peke bakover."
+        ],
+        [
+          "Вставьте длинный конец снаружи через балку с 7 отверстиями в балку с 3 отверстиями.",
+          "Короткая балка направлена назад."
+        ],
+        [
+          "Drücke das lange Ende von außen durch den 7-Loch-Balken in den 3-Loch-Balken.",
+          "Der kurze Balken zeigt nach hinten."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            56
+          ],
+          [
+            -78,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "top-b",
+      "refs": [
+        111
+      ],
+      "eye": [
+        -0.73,
+        -0.6,
+        -0.77
+      ],
+      "text": [
+        [
+          "Lower one 3-hole beam on the right, pointing back.",
+          "Hold it for the next pin."
+        ],
+        [
+          "Senk en bjelke med 3 hull på høyre side. Den peker bakover.",
+          "Hold den til neste pinne er på plass."
+        ],
+        [
+          "Опустите балку с 3 отверстиями справа. Направьте её назад.",
+          "Придержите её до следующего штифта."
+        ],
+        [
+          "Setze rechts einen 3-Loch-Balken von oben ein. Er zeigt nach hinten.",
+          "Halte ihn für den nächsten Stift fest."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            111
+          ],
+          [
+            0,
+            -74,
+            0
+          ]
+        ]
+      ],
+      "arrows": [
+        [
+          [
+            30,
+            -138,
+            60
+          ],
+          [
+            30,
+            -95,
+            60
+          ]
+        ]
+      ]
+    },
+    {
       "id": "cap-b",
       "refs": [
         112
@@ -739,23 +716,19 @@
       "text": [
         [
           "Push the long end from outside through the 7-hole beam into the 3-hole beam.",
-          "Keep the short beam pointing back.",
-          "Now the bridge is secure."
+          "Keep the short beam pointing back."
         ],
         [
           "Skyv den lange enden utenfra gjennom bjelken med 7 hull og inn i den med 3 hull.",
-          "La den korte bjelken peke bakover.",
-          "Nå sitter broen fast."
+          "La den korte bjelken peke bakover."
         ],
         [
           "Вставьте длинный конец снаружи через балку с 7 отверстиями в балку с 3 отверстиями.",
-          "Короткая балка направлена назад.",
-          "Теперь мостик закреплён."
+          "Короткая балка направлена назад."
         ],
         [
           "Drücke das lange Ende von außen durch den 7-Loch-Balken in den 3-Loch-Balken.",
-          "Der kurze Balken zeigt nach hinten.",
-          "Jetzt sitzt die Brücke fest."
+          "Der kurze Balken zeigt nach hinten."
         ]
       ],
       "pull": [
@@ -765,6 +738,62 @@
           ],
           [
             78,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "short",
+      "refs": [
+        168,
+        167
+      ],
+      "eye": [
+        1,
+        -0.4,
+        0.36
+      ],
+      "text": [
+        [
+          "Start the axle in the right middle hole.",
+          "Slip on the bush and push through the other beam. Both ends sit flush.",
+          "Centre the bush. Leave half a beam width each side."
+        ],
+        [
+          "Start i det midtre hullet til høyre.",
+          "Tre på hylsen og skyv akselen gjennom den andre bjelken. Endene skal ligge i flukt.",
+          "Sentrer hylsen med en halv bjelkebredde fri på hver side."
+        ],
+        [
+          "Вставьте ось в среднее отверстие справа.",
+          "Наденьте втулку и продвиньте ось через вторую балку. Концы не выступают.",
+          "С каждой стороны втулки оставьте зазор в полширины балки."
+        ],
+        [
+          "Steck die Achse rechts ins mittlere Loch.",
+          "Schieb die Hülse auf und die Achse durch den anderen Balken. Beide Enden schließen bündig ab.",
+          "Lass neben der Hülse auf jeder Seite eine halbe Balkenbreite frei."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            168
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            167
+          ],
+          [
+            98,
             0,
             0
           ]
@@ -850,92 +879,6 @@
       ]
     },
     {
-      "id": "counter",
-      "refs": [
-        4
-      ],
-      "eye": [
-        1,
-        -0.4,
-        0.36
-      ],
-      "text": [
-        [
-          "From the right, push the axle through the back hole until flush inside.",
-          "Keep the shaft supported until the rail is on in step 31."
-        ],
-        [
-          "Skyv akselen fra høyre gjennom det bakerste hullet til den flukter på innsiden.",
-          "Støtt akselen til skinnen er på i trinn 31."
-        ],
-        [
-          "Справа вставьте ось в заднее отверстие заподлицо изнутри.",
-          "Обеспечьте опору оси до установки балки на шаге 31."
-        ],
-        [
-          "Schiebe die Achse von rechts durchs hinterste Loch, bis sie innen bündig ist.",
-          "Stütze die Achse bis zur Montage der Leiste in Schritt 31."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            4
-          ],
-          [
-            128,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "follower",
-      "refs": [
-        5
-      ],
-      "eye": [
-        1,
-        -0.4,
-        0.36
-      ],
-      "text": [
-        [
-          "From the right, slide the 16-tooth gear up to the top 3-hole beam.",
-          "Leave three widths outside.",
-          "Keep supporting the shaft as you lay the bridge down in step 20."
-        ],
-        [
-          "Skyv tannhjulet med 16 tenner fra høyre til øvre bjelke med 3 hull.",
-          "La tre bredder stå ut.",
-          "Støtt akselen mens du legger ned broen i trinn 20."
-        ],
-        [
-          "Справа сдвиньте шестерню на 16 зубьев до верхней балки с 3 отверстиями.",
-          "Снаружи оставьте три толщины балки.",
-          "Придерживайте ось, пока укладываете мостик на шаге 20."
-        ],
-        [
-          "Schiebe das Rad mit 16 Zähnen von rechts an den oberen 3-Loch-Balken.",
-          "Lass außen drei Breiten frei.",
-          "Stütze die Achse beim Ablegen der Brücke in Schritt 20."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            5
-          ],
-          [
-            100,
-            0,
-            0
-          ]
-        ]
-      ]
-    },
-    {
       "id": "motor",
       "refs": [
         1
@@ -947,23 +890,19 @@
       ],
       "text": [
         [
-          "Rest the bridge on its left side with the loose shaft pointing up.",
-          "Build the motor unit separately through step 27.",
-          "Point the red hub forward and the socket back."
+          "Set the bridge aside. Build the motor unit through step 27.",
+          "Red hub forward, socket back."
         ],
         [
-          "Legg broen på venstre side med den løse akselen opp.",
-          "Bygg motorenheten for seg til og med trinn 27.",
-          "Vend det røde navet framover og kontakten bakover."
+          "Legg broen til side. Bygg motorenheten til og med steg 27.",
+          "Rødt nav frem, kontakt bak."
         ],
         [
-          "Положите мостик на левый бок свободной осью вверх.",
-          "До конца шага 27 собирайте моторный узел отдельно.",
-          "Красная ступица впереди, разъём сзади."
+          "Отложите мостик. Соберите узел мотора до шага 27 включительно.",
+          "Красная ступица спереди, разъём сзади."
         ],
         [
-          "Lege die Brücke auf die linke Seite, die lose Achse zeigt nach oben.",
-          "Baue die Motoreinheit bis einschließlich Schritt 27 separat.",
+          "Leg die Brücke beiseite. Baue den Motorblock bis einschließlich Schritt 27.",
           "Rote Nabe nach vorn, Buchse nach hinten."
         ]
       ],
@@ -993,20 +932,20 @@
       ],
       "text": [
         [
-          "Push the long axle into the centre cross from the right.",
-          "Leave four widths on each side of the hub."
+          "Push the 12L axle into the centre cross from the right.",
+          "Centre it. Leave 36 mm on each side of the red hub."
         ],
         [
-          "Skyv den lange akselen inn fra høyre i krysset i midten.",
-          "La fire bredder stå ut på hver side av navet."
+          "Før 12L-akslingen inn i krysset i midten fra høyre.",
+          "Sentrer den. La 36 mm stå ut på hver side av det røde navet."
         ],
         [
-          "Справа введите длинную ось в центральную крестовину.",
-          "Оставьте по четыре толщины с каждой стороны ступицы."
+          "Справа вставьте ось 12L в центральный крест.",
+          "Выровняйте её. Оставьте по 36 мм с обеих сторон красной ступицы."
         ],
         [
-          "Schiebe die lange Achse von rechts ins mittlere Kreuz.",
-          "Lass auf jeder Seite der Nabe vier Breiten frei."
+          "Schiebe die 12L-Achse von rechts ins mittlere Kreuz.",
+          "Zentriere sie. Lass an jeder Seite der roten Nabe 36 mm frei."
         ]
       ],
       "pull": [
@@ -1032,21 +971,29 @@
       ],
       "eye": [
         -1,
-        -0.4,
-        0.36
+        -0.64,
+        0.68
       ],
       "text": [
         [
-          "Slide the bush from the left up to the hub."
+          "Slide the bush on from the left. Stop 4 mm short of the red hub.",
+          "Hold a yellow half bush beside the gap to check. Put it back.",
+          "Leave 24 mm of axle outside."
         ],
         [
-          "Skyv hylsen fra venstre til navet."
+          "Skyv hylsen inn fra venstre. Stopp 4 mm fra det røde navet.",
+          "Hold en gul halvhylse ved siden av gapet. Legg den tilbake.",
+          "La 24 mm av akslingen stå ut."
         ],
         [
-          "Слева сдвиньте втулку до ступицы."
+          "Наденьте втулку слева. Остановитесь в 4 мм от красной ступицы.",
+          "Приложите жёлтую полувтулку рядом с зазором. Уберите её.",
+          "Снаружи оставьте 24 мм оси."
         ],
         [
-          "Schiebe die Buchse von links bis an die Nabe."
+          "Schiebe die Hülse von links auf. Stoppe 4 mm vor der roten Nabe.",
+          "Halte eine gelbe Halbhülse neben die Lücke. Lege sie zurück.",
+          "Lass außen 24 mm Achse frei."
         ]
       ],
       "pull": [
@@ -1055,7 +1002,7 @@
             7
           ],
           [
-            -102,
+            -182,
             0,
             0
           ]
@@ -1073,21 +1020,25 @@
       ],
       "eye": [
         1,
-        -0.4,
-        0.36
+        -0.64,
+        0.68
       ],
       "text": [
         [
-          "Slide the other 16-tooth gear from the right to the hub."
+          "Slide the 16-tooth gear on from the right.",
+          "Leave the same 4 mm gap at the red hub and 24 mm outside."
         ],
         [
-          "Skyv det andre tannhjulet med 16 tenner fra høyre til navet."
+          "Skyv tannhjulet med 16 tenner inn fra høyre.",
+          "La det være 4 mm til det røde navet og 24 mm utenfor."
         ],
         [
-          "Справа сдвиньте вторую шестерню на 16 зубьев до ступицы."
+          "Справа наденьте шестерню с 16 зубьями.",
+          "Оставьте 4 мм до красной ступицы и 24 мм снаружи."
         ],
         [
-          "Schiebe das zweite Zahnrad mit 16 Zähnen von rechts zur Nabe."
+          "Schiebe das Zahnrad mit 16 Zähnen von rechts auf.",
+          "Lass wieder 4 mm Platz zur roten Nabe und 24 mm außen."
         ]
       ],
       "pull": [
@@ -1096,7 +1047,7 @@
             3
           ],
           [
-            102,
+            182,
             0,
             0
           ]
@@ -1143,7 +1094,7 @@
           ],
           [
             0,
-            60,
+            106,
             0
           ]
         ]
@@ -1153,6 +1104,32 @@
         2,
         7,
         3
+      ],
+      "arrows": [
+        [
+          [
+            -50,
+            9,
+            -200
+          ],
+          [
+            -50,
+            -62,
+            -200
+          ]
+        ],
+        [
+          [
+            -50,
+            9,
+            -160
+          ],
+          [
+            -50,
+            -62,
+            -160
+          ]
+        ]
       ]
     },
     {
@@ -1168,20 +1145,20 @@
       ],
       "text": [
         [
-          "From outside, press both long ends through the beam ends into the motor.",
-          "Leave the short ends for the side rail."
+          "Push the long ends through the outer holes into the motor.",
+          "Short ends out for the rail."
         ],
         [
-          "Trykk begge lange ender utenfra gjennom endene av bjelken og inn i motoren.",
-          "Spar de korte endene til sidebjelken."
+          "Trykk de lange endene gjennom ytterhullene inn i motoren.",
+          "Korte ender ut til bjelken."
         ],
         [
-          "Снаружи вставьте длинные концы через края балки в мотор.",
-          "Короткие концы нужны для боковой балки."
+          "Вставьте длинные концы через крайние отверстия в мотор.",
+          "Короткие наружу для балки."
         ],
         [
-          "Drücke beide langen Enden von außen durch die Balkenenden in den Motor.",
-          "Die kurzen Enden bleiben für die Seitenleiste frei."
+          "Drücke die langen Enden durch die äußeren Löcher in den Motor.",
+          "Kurze Enden nach außen für den Balken."
         ]
       ],
       "pull": [
@@ -1240,7 +1217,7 @@
           ],
           [
             0,
-            60,
+            106,
             0
           ]
         ]
@@ -1253,6 +1230,32 @@
         45,
         46,
         47
+      ],
+      "arrows": [
+        [
+          [
+            50,
+            9,
+            -200
+          ],
+          [
+            50,
+            -62,
+            -200
+          ]
+        ],
+        [
+          [
+            50,
+            9,
+            -160
+          ],
+          [
+            50,
+            -62,
+            -160
+          ]
+        ]
       ]
     },
     {
@@ -1268,20 +1271,20 @@
       ],
       "text": [
         [
-          "From outside, press both long ends through the beam ends into the motor.",
-          "Leave the short ends for the side rail."
+          "Push the long ends through the outer holes into the motor.",
+          "Short ends out for the rail."
         ],
         [
-          "Trykk begge lange ender utenfra gjennom endene av bjelken og inn i motoren.",
-          "Spar de korte endene til sidebjelken."
+          "Trykk de lange endene gjennom ytterhullene inn i motoren.",
+          "Korte ender ut til bjelken."
         ],
         [
-          "Снаружи вставьте длинные концы через края балки в мотор.",
-          "Короткие концы нужны для боковой балки."
+          "Вставьте длинные концы через крайние отверстия в мотор.",
+          "Короткие наружу для балки."
         ],
         [
-          "Drücke beide langen Enden von außen durch die Balkenenden in den Motor.",
-          "Die kurzen Enden bleiben für die Seitenleiste frei."
+          "Drücke die langen Enden durch die äußeren Löcher in den Motor.",
+          "Kurze Enden nach außen für den Balken."
         ]
       ],
       "pull": [
@@ -1309,57 +1312,46 @@
       ]
     },
     {
-      "id": "mesh",
-      "refs": [],
+      "id": "chassis-a",
+      "refs": [
+        40
+      ],
       "eye": [
-        0.8,
-        -0.8,
-        -0.4
+        -1,
+        -0.64,
+        0.68
       ],
       "text": [
         [
-          "Hold the shaft as you lift the bridge and bring the motor in from behind.",
-          "Mesh the two equal gears on the right.",
-          "Hold both units until step 31."
+          "From the left, slide hole 5 of the long beam onto the axle.",
+          "Count from the front. Press holes 12 and 14 onto the pins."
         ],
         [
-          "Hold akselen mens du løfter broen og fører motoren inn bakfra.",
-          "La de like tannhjulene på høyre side gripe i hverandre.",
-          "Hold begge delene til trinn 31."
+          "Skyv hull 5 i den lange bjelken inn på akslingen fra venstre.",
+          "Tell forfra. Trykk hull 12 og 14 på pinnene."
         ],
         [
-          "Придерживая ось, поднимите мостик и подведите мотор сзади.",
-          "Справа сцепите одинаковые шестерни.",
-          "Держите оба узла до шага 31."
+          "Слева наденьте длинную балку на ось пятым отверстием.",
+          "Считайте спереди. Наденьте отверстия 12 и 14 на штифты."
         ],
         [
-          "Halte die Achse beim Anheben der Brücke fest und führe den Motor von hinten heran.",
-          "Verzahne rechts die beiden gleichen Zahnräder.",
-          "Halte beide Gruppen bis Schritt 31."
+          "Schiebe Loch 5 des langen Balkens von links auf die Achse.",
+          "Zähle von vorn. Drücke die Löcher 12 und 14 auf die Stifte."
         ]
       ],
       "pull": [
         [
           [
-            1,
-            2,
-            7,
-            3,
-            45,
-            46,
-            47,
-            101,
-            102,
-            103
+            40
           ],
           [
+            -176,
             0,
-            0,
-            -105
+            0
           ]
         ]
       ],
-      "join": [
+      "only": [
         1,
         2,
         7,
@@ -1370,61 +1362,6 @@
         101,
         102,
         103
-      ],
-      "arrows": [
-        [
-          [
-            50,
-            -80,
-            -105
-          ],
-          [
-            50,
-            -80,
-            -14
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "chassis-a",
-      "refs": [
-        40
-      ],
-      "eye": [
-        -1,
-        -0.4,
-        0.36
-      ],
-      "text": [
-        [
-          "Slide the long beam in from outside over the shafts.",
-          "Press onto the blue pins. Leave one hole behind the last pin."
-        ],
-        [
-          "Skyv den lange bjelken utenfra over akslene.",
-          "Trykk på de blå pinnene. La ett hull stå bak siste pinne."
-        ],
-        [
-          "Наденьте длинную балку снаружи на оси.",
-          "Прижмите к синим штифтам. За последним оставьте одно отверстие."
-        ],
-        [
-          "Schiebe den langen Balken von außen über die Achsen.",
-          "Drücke ihn auf die blauen Stifte. Hinter dem letzten bleibt ein Loch frei."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            40
-          ],
-          [
-            -86,
-            0,
-            0
-          ]
-        ]
       ]
     },
     {
@@ -1466,6 +1403,195 @@
             0
           ]
         ]
+      ],
+      "only": [
+        1,
+        2,
+        7,
+        3,
+        45,
+        46,
+        47,
+        101,
+        102,
+        103,
+        40
+      ]
+    },
+    {
+      "id": "mesh",
+      "refs": [],
+      "eye": [
+        -1,
+        -0.48,
+        -0.71
+      ],
+      "text": [
+        [
+          "Bring the motor unit up to the bridge from the left.",
+          "Press the first hole onto the top blue pin.",
+          "Hold it square through 31. It can swing until the lower frames are on."
+        ],
+        [
+          "Før motorenheten mot broen fra venstre.",
+          "Trykk det første hullet på den øverste blå pinnen.",
+          "Hold broen rett til og med 31. Den kan svinge til de nedre rammene er på."
+        ],
+        [
+          "Подведите моторный узел к мостику слева.",
+          "Наденьте первое отверстие на верхний синий штифт.",
+          "До конца шага 31 держите мостик прямо. Без нижних рам он качается."
+        ],
+        [
+          "Führe den Motorblock von links an die Brücke.",
+          "Drücke das erste Loch auf den oberen blauen Stift.",
+          "Halte sie bis Ende 31 gerade. Bis die unteren Rahmen sitzen, kann sie schwenken."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            1,
+            2,
+            7,
+            3,
+            45,
+            46,
+            47,
+            101,
+            102,
+            103,
+            40,
+            12
+          ],
+          [
+            -146,
+            0,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        1,
+        2,
+        7,
+        3,
+        45,
+        46,
+        47,
+        101,
+        102,
+        103,
+        40,
+        12
+      ],
+      "arrows": [
+        [
+          [
+            -205,
+            -80,
+            60
+          ],
+          [
+            -80,
+            -80,
+            60
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "counter",
+      "refs": [
+        4,
+        5
+      ],
+      "eye": [
+        0.38,
+        -1,
+        0.62
+      ],
+      "text": [
+        [
+          "Slide the 16-tooth gear onto the 5L axle.",
+          "Leave one beam width at one end and three at the other."
+        ],
+        [
+          "Skyv tannhjulet med 16 tenner inn på 5L-akslingen.",
+          "La én bjelkebredde være fri i den ene enden og tre i den andre."
+        ],
+        [
+          "Наденьте шестерню с 16 зубьями на ось 5L.",
+          "Оставьте с одного конца одну толщину балки, с другого три."
+        ],
+        [
+          "Schiebe das Zahnrad mit 16 Zähnen auf die 5L-Achse.",
+          "Lass an einem Ende eine Balkenbreite frei, am anderen drei."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            5
+          ],
+          [
+            106,
+            0,
+            0
+          ]
+        ]
+      ],
+      "only": [],
+      "fixed": [
+        4
+      ]
+    },
+    {
+      "id": "follower",
+      "refs": [],
+      "eye": [
+        1,
+        -0.45,
+        -0.63
+      ],
+      "text": [
+        [
+          "From the right, put the short end into the rear hole of the top 3-hole beam.",
+          "Turn gently until the teeth mesh. The tip sits flush inside.",
+          "Support the axle until the rail is on."
+        ],
+        [
+          "Sett den korte enden fra høyre i det bakerste hullet i øvre 3-hullsbjelke.",
+          "Vri lett til tennene griper. Spissen flukter på innsiden.",
+          "Støtt akslingen til bjelken er på."
+        ],
+        [
+          "Справа вставьте короткий конец в заднее отверстие верхней балки с тремя отверстиями.",
+          "Слегка поверните до зацепления зубьев. Конец вровень с внутренней гранью.",
+          "Придерживайте ось до установки боковой балки."
+        ],
+        [
+          "Stecke das kurze Ende von rechts ins hintere Loch des oberen Dreierbalkens.",
+          "Drehe vorsichtig, bis die Zähne greifen. Die Spitze schließt innen bündig ab.",
+          "Stütze die Achse bis zum Einbau des Seitenbalkens."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            4,
+            5
+          ],
+          [
+            132,
+            0,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        4,
+        5
       ]
     },
     {
@@ -1475,29 +1601,29 @@
       ],
       "eye": [
         1,
-        -0.4,
-        0.36
+        -0.64,
+        0.68
       ],
       "text": [
         [
-          "Slide the long beam in from outside over the shafts.",
-          "Press onto the blue pins with one hole free at the back.",
-          "Release the shaft and check it turns freely."
+          "Fit the rail over both shafts and onto the pins. Last hole free.",
+          "Align both gears beside the rail. Do not squeeze them.",
+          "Turn one. The other must turn freely the opposite way. If not, check 19–21 and 30."
         ],
         [
-          "Skyv den lange bjelken utenfra over akslene.",
-          "Trykk på de blå pinnene med ett hull fritt bak.",
-          "Slipp akselen og sjekk at den går fritt."
+          "Sett bjelken på begge akslinger og pinnene. Siste hull fritt.",
+          "Rett inn begge tannhjulene ved bjelken. Ikke klem dem.",
+          "Vri det ene. Det andre skal gå lett motsatt vei. Hvis ikke, sjekk 19–21 og 30."
         ],
         [
-          "Наденьте длинную балку снаружи на оси.",
-          "Прижмите к синим штифтам, оставив сзади одно отверстие.",
-          "Отпустите ось и проверьте свободный ход."
+          "Наденьте балку на обе оси и штифты. Последнее отверстие свободно.",
+          "Выровняйте шестерни у балки. Не зажимайте их.",
+          "Поверните одну. Вторая должна легко идти в обратную сторону. Иначе проверьте 19–21 и 30."
         ],
         [
-          "Schiebe den langen Balken von außen über die Achsen.",
-          "Drücke die Leiste mit einem freien Loch hinten auf die blauen Stifte.",
-          "Lass die Achse los und prüfe, ob sie sich frei dreht."
+          "Setze den Balken auf beide Achsen und die Stifte. Letztes Loch frei.",
+          "Richte beide Zahnräder am Balken aus. Klemme sie nicht ein.",
+          "Drehe eins. Das andere muss leicht gegenläufig drehen. Sonst prüfe 19–21 und 30."
         ]
       ],
       "pull": [
@@ -1506,7 +1632,7 @@
             96
           ],
           [
-            86,
+            176,
             0,
             0
           ]
@@ -1603,20 +1729,20 @@
       ],
       "text": [
         [
-          "Hold the cup under the rear of the motor, opening down.",
-          "Support it until step 36."
+          "Set the motor unit aside. Work on the table.",
+          "Hold the cup with its opening down."
         ],
         [
-          "Hold koppen under motoren bak, med åpningen ned.",
-          "Støtt den til trinn 36."
+          "Legg motordelen til side. Bygg på bordet.",
+          "Hold koppen med åpningen ned."
         ],
         [
-          "Держите чашку под задней частью мотора отверстием вниз.",
-          "Поддерживайте до шага 36."
+          "Отложите узел с мотором. Собирайте на столе.",
+          "Держите чашку отверстием вниз."
         ],
         [
-          "Halte die Schale hinten unter den Motor, Öffnung nach unten.",
-          "Stütze sie bis Schritt 36."
+          "Leg die Motorgruppe beiseite. Bau auf dem Tisch.",
+          "Halte den Becher mit der Öffnung nach unten."
         ]
       ],
       "pull": [
@@ -1630,7 +1756,8 @@
             0
           ]
         ]
-      ]
+      ],
+      "only": []
     },
     {
       "id": "ball",
@@ -1667,8 +1794,25 @@
           ],
           [
             0,
-            60,
+            138,
             0
+          ]
+        ]
+      ],
+      "only": [
+        154
+      ],
+      "arrows": [
+        [
+          [
+            0,
+            125,
+            -200
+          ],
+          [
+            0,
+            87,
+            -200
           ]
         ]
       ]
@@ -1686,20 +1830,24 @@
       ],
       "text": [
         [
-          "From the right, centre both axles across the cup.",
-          "Keep them level until the lower rails hold them in steps 39 and 50."
+          "Push both axles through from the right.",
+          "Leave 32 mm each side from the flat faces by the holes.",
+          "Keep level until both rails are on at 50."
         ],
         [
-          "Sentrer begge akslene fra høyre gjennom koppen.",
-          "Hold dem vannrett til de nedre bjelkene holder dem i trinn 39 og 50."
+          "Skyv begge akslene gjennom fra høyre.",
+          "La 32 mm stå igjen på hver side fra flatene ved hullene.",
+          "Hold vannrett til begge skinnene er på i 50."
         ],
         [
-          "Справа вставьте обе оси через чашку симметрично.",
-          "Держите горизонтально до установки нижних балок на шагах 39 и 50."
+          "Вставьте обе оси справа.",
+          "Оставьте по 32 мм от плоских граней у отверстий с обеих сторон.",
+          "Держите ровно до установки второй балки в шаге 50."
         ],
         [
-          "Schiebe beide Achsen von rechts mittig durch die Schale.",
-          "Halte sie bis zu den unteren Leisten in Schritt 39 und 50 waagerecht."
+          "Schieb beide Achsen von rechts durch.",
+          "Ab den Flächen an den Löchern auf jeder Seite 32 mm frei lassen.",
+          "Bis zur zweiten Schiene in 50 waagerecht halten."
         ]
       ],
       "pull": [
@@ -1714,6 +1862,10 @@
             0
           ]
         ]
+      ],
+      "only": [
+        154,
+        155
       ]
     },
     {
@@ -1728,20 +1880,24 @@
       ],
       "text": [
         [
-          "From outside, slide a short beam onto both axles up to the cup.",
-          "Hold the cup while you work."
+          "Slide the short beam onto both axles from outside.",
+          "Leave 4 mm to the flat face of the cup. Compare with a yellow ring.",
+          "Hold the gap."
         ],
         [
-          "Skyv en kort bjelke utenfra langs begge aksler til koppen.",
-          "Støtt koppen mens du arbeider."
+          "Skyv den korte bjelken på begge akslene utenfra.",
+          "La det stå 4 mm til den flate siden på koppen. Sammenlign med en gul ring.",
+          "Hold avstanden."
         ],
         [
-          "Снаружи сдвиньте короткую балку по обеим осям до чашки.",
-          "Придерживайте чашку."
+          "Снаружи наденьте короткую балку на обе оси.",
+          "Оставьте 4 мм до плоской грани чашки. Сравните с толщиной жёлтого кольца.",
+          "Сохраните зазор."
         ],
         [
-          "Schiebe von außen einen kurzen Balken auf beiden Achsen bis zur Schale.",
-          "Halte die Schale dabei fest."
+          "Schieb den kurzen Balken von außen auf beide Achsen.",
+          "4 mm bis zur flachen Seite der Schale. Vergleiche mit einem gelben Ring.",
+          "Abstand halten."
         ]
       ],
       "pull": [
@@ -1755,6 +1911,12 @@
             0
           ]
         ]
+      ],
+      "only": [
+        154,
+        155,
+        156,
+        157
       ]
     },
     {
@@ -1796,6 +1958,13 @@
             0
           ]
         ]
+      ],
+      "only": [
+        154,
+        155,
+        156,
+        157,
+        81
       ]
     },
     {
@@ -1810,20 +1979,20 @@
       ],
       "text": [
         [
-          "Fit the long lower rail from outside over all three axles.",
-          "Use the front hole on the sensor axle."
+          "Left rail. Holes 1 and 3 from rear. Long end forward.",
+          "Slide up to the second beam. Leave 4 mm."
         ],
         [
-          "Sett den lange nedre bjelken utenfra på alle tre akslene.",
-          "Bruk fremste hull på sensorakselen."
+          "Venstre skinne. Hull 1 og 3 bakfra. Lang ende frem.",
+          "Skyv inn til den andre bjelken. La 4 mm stå igjen."
         ],
         [
-          "Снаружи наденьте длинную нижнюю балку на все три оси.",
-          "Переднее отверстие наденьте на ось датчика."
+          "Левая балка. Отверстия 1 и 3 сзади. Длинный конец вперёд.",
+          "Сдвиньте до второй короткой балки. Оставьте 4 мм."
         ],
         [
-          "Schiebe die lange untere Leiste von außen über alle drei Achsen.",
-          "Das vorderste Loch kommt auf die Sensorachse."
+          "Linke Schiene. Löcher 1 und 3 von hinten. Langes Ende vor.",
+          "Bis zum zweiten Balken schieben. 4 mm frei lassen."
         ]
       ],
       "pull": [
@@ -1837,6 +2006,14 @@
             0
           ]
         ]
+      ],
+      "only": [
+        154,
+        155,
+        156,
+        157,
+        81,
+        80
       ]
     },
     {
@@ -1847,35 +2024,59 @@
       ],
       "eye": [
         -1,
-        0.42,
-        -0.52
+        -0.5,
+        0.52
       ],
       "text": [
         [
-          "From outside, slide yellow rings onto the rear axles up to the rail."
+          "Both yellow rings against the left rail.",
+          "Slide the front hole onto the sensor axle up to the grey upright. Leave 16 mm.",
+          "Support rear axles until 50."
         ],
         [
-          "Skyv gule ringer utenfra inn på de bakre akslene til bjelken."
+          "Begge gule ringer inntil venstre skinne.",
+          "Fremste hull på sensorakselen inn til grå stolpe. La 16 mm stå igjen.",
+          "Støtt bakakslene til 50."
         ],
         [
-          "Снаружи наденьте жёлтые кольца на задние оси до балки."
+          "Оба жёлтых кольца вплотную к левой балке.",
+          "Крайнее переднее отверстие на ось датчика до серой стойки. Оставьте 16 мм.",
+          "Поддерживайте задние оси до шага 50."
         ],
         [
-          "Schiebe die gelben Ringe von außen auf die hinteren Achsen bis zur Leiste."
+          "Beide gelben Ringe bis an die linke Schiene.",
+          "Vorderstes Loch auf die Sensorachse bis zur grauen Stütze. 16 mm frei lassen.",
+          "Hintere Achsen bis 50 stützen."
         ]
       ],
       "pull": [
         [
           [
+            154,
+            155,
+            156,
+            157,
+            81,
+            80,
+            41,
             82,
             83
           ],
           [
-            -57,
+            -122,
             0,
             0
           ]
         ]
+      ],
+      "join": [
+        154,
+        155,
+        156,
+        157,
+        81,
+        80,
+        41
       ]
     },
     {
@@ -2049,71 +2250,31 @@
     {
       "id": "web-a",
       "refs": [
-        84
-      ],
-      "eye": [
-        0.65,
-        -0.95,
-        -0.56
-      ],
-      "text": [
-        [
-          "Hold the 9-hole beam five holes above the top rail.",
-          "Leave two holes beyond each row of pins."
-        ],
-        [
-          "Hold bjelken med 9 hull fem hull over øvre skinne.",
-          "La to hull stå utenfor hver pinnerekke."
-        ],
-        [
-          "Держите балку с 9 отверстиями на пять шагов выше верхней балки.",
-          "Оставьте по два отверстия за каждым рядом штифтов."
-        ],
-        [
-          "Halte den 9-Loch-Balken fünf Lochabstände über der oberen Leiste.",
-          "Lass an beiden Enden zwei Löcher über die Stifte hinausragen."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            84
-          ],
-          [
-            0,
-            -75,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "web-pins-a",
-      "refs": [
+        84,
         85,
         90
       ],
       "eye": [
-        -0.72,
         -1,
-        -0.5
+        -0.42,
+        -0.38
       ],
       "text": [
         [
-          "Press both pins into those holes from outside.",
-          "Keep holding the beam until the next step."
+          "Lay the 9-hole beam flat on the table.",
+          "Push pins into holes 3 and 7."
         ],
         [
-          "Trykk begge pinnene inn utenfra i disse hullene.",
-          "Hold bjelken til neste trinn."
+          "Legg bjelken med 9 hull flatt på bordet.",
+          "Trykk inn pinner i hull 3 og 7."
         ],
         [
-          "Снаружи вставьте оба штифта в эти отверстия.",
-          "Держите балку до следующего шага."
+          "Положи балку с 9 отверстиями на стол плашмя.",
+          "Вставь штифты в отверстия 3 и 7."
         ],
         [
-          "Drücke beide Stifte von außen in diese Löcher.",
-          "Halte den Balken bis zum nächsten Schritt fest."
+          "Lege den Balken mit 9 Löchern flach auf den Tisch.",
+          "Drücke Stifte in Loch 3 und 7."
         ]
       ],
       "pull": [
@@ -2123,40 +2284,44 @@
             90
           ],
           [
-            -54,
+            -55,
             0,
             0
           ]
         ]
+      ],
+      "only": [],
+      "fixed": [
+        84
       ]
     },
     {
-      "id": "posts-a",
+      "id": "web-pins-a",
       "refs": [
         48,
         51
       ],
       "eye": [
         -1,
-        -0.35,
-        -0.6
+        -0.24,
+        -0.62
       ],
       "text": [
         [
-          "From outside, press each 11-hole post onto three pins.",
-          "Leave one hole above the top pin."
+          "Press each red post onto a pin. Use hole 2 from the top.",
+          "Point both long ends the same way."
         ],
         [
-          "Trykk hver stolpe med 11 hull på tre pinner utenfra.",
-          "La ett hull stå fritt over øverste pinne."
+          "Trykk de røde stolpene på hver sin pinne. Bruk hull 2 ovenfra.",
+          "La begge lange ender peke samme vei."
         ],
         [
-          "Снаружи наденьте каждую стойку с 11 отверстиями на три штифта.",
-          "Над верхним штифтом оставьте одно отверстие."
+          "Надень красные стойки на штифты. Используй второе отверстие сверху.",
+          "Оба длинных конца направь в одну сторону."
         ],
         [
-          "Drücke jede 11-Loch-Stütze von außen auf drei Stifte.",
-          "Lass über dem obersten Stift ein Loch frei."
+          "Drücke jeden roten Pfosten auf einen Stift. Nimm Loch 2 von oben.",
+          "Beide langen Enden zeigen in die gleiche Richtung."
         ]
       ],
       "pull": [
@@ -2166,11 +2331,70 @@
             51
           ],
           [
-            -65,
+            -74,
             0,
             0
           ]
         ]
+      ],
+      "only": [
+        84,
+        85,
+        90
+      ]
+    },
+    {
+      "id": "posts-a",
+      "refs": [],
+      "eye": [
+        -1,
+        -0.4,
+        -0.64
+      ],
+      "text": [
+        [
+          "Hold the red posts outside, long ends down.",
+          "Start all four pins in holes 1 and 5 from the bottom.",
+          "Press both posts home."
+        ],
+        [
+          "Hold de røde stolpene ytterst med de lange endene ned.",
+          "Før alle fire pinnene inn i hull 1 og 5 nedenfra.",
+          "Trykk begge stolpene helt inn."
+        ],
+        [
+          "Красные стойки снаружи, длинные концы внизу.",
+          "Введи все четыре штифта в отверстия 1 и 5 снизу.",
+          "Прижми обе стойки до упора."
+        ],
+        [
+          "Rote Pfosten außen, lange Enden nach unten.",
+          "Setze alle vier Stifte in Loch 1 und 5 von unten an.",
+          "Drücke beide Pfosten ganz an."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            84,
+            85,
+            90,
+            48,
+            51
+          ],
+          [
+            -89,
+            0,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        84,
+        85,
+        90,
+        48,
+        51
       ]
     },
     {
@@ -2185,20 +2409,24 @@
       ],
       "text": [
         [
-          "From outside, slide a short beam onto both axles up to the cup.",
-          "Hold the cup while you work."
+          "Slide the short beam onto both axles from outside.",
+          "Leave 4 mm to the flat face of the cup. Compare with a yellow ring.",
+          "Hold the gap."
         ],
         [
-          "Skyv en kort bjelke utenfra langs begge aksler til koppen.",
-          "Støtt koppen mens du arbeider."
+          "Skyv den korte bjelken på begge akslene utenfra.",
+          "La det stå 4 mm til den flate siden på koppen. Sammenlign med en gul ring.",
+          "Hold avstanden."
         ],
         [
-          "Снаружи сдвиньте короткую балку по обеим осям до чашки.",
-          "Придерживайте чашку."
+          "Снаружи наденьте короткую балку на обе оси.",
+          "Оставьте 4 мм до плоской грани чашки. Сравните с толщиной жёлтого кольца.",
+          "Сохраните зазор."
         ],
         [
-          "Schiebe von außen einen kurzen Balken auf beiden Achsen bis zur Schale.",
-          "Halte die Schale dabei fest."
+          "Schieb den kurzen Balken von außen auf beide Achsen.",
+          "4 mm bis zur flachen Seite der Schale. Vergleiche mit einem gelben Ring.",
+          "Abstand halten."
         ]
       ],
       "pull": [
@@ -2268,19 +2496,19 @@
       "text": [
         [
           "Fit the long lower rail from outside over all three axles.",
-          "Use the front hole on the sensor axle."
+          "Front hole on the sensor axle. Keep the cup centred. Leave 4 mm for the yellow rings."
         ],
         [
           "Sett den lange nedre bjelken utenfra på alle tre akslene.",
-          "Bruk fremste hull på sensorakselen."
+          "Fremste hull på sensorakselen. Sentrer koppen. La 4 mm stå igjen til de gule ringene."
         ],
         [
           "Снаружи наденьте длинную нижнюю балку на все три оси.",
-          "Переднее отверстие наденьте на ось датчика."
+          "Переднее отверстие на ось датчика. Чашка по центру. Оставьте 4 мм для жёлтых колец."
         ],
         [
           "Schiebe die lange untere Leiste von außen über alle drei Achsen.",
-          "Das vorderste Loch kommt auf die Sensorachse."
+          "Vorderes Loch auf die Sensorachse. Schale mittig halten. 4 mm für die gelben Ringe frei lassen."
         ]
       ],
       "pull": [
@@ -2506,71 +2734,31 @@
     {
       "id": "web-b",
       "refs": [
-        142
-      ],
-      "eye": [
-        -0.65,
-        -0.95,
-        -0.56
-      ],
-      "text": [
-        [
-          "Hold the 9-hole beam five holes above the top rail.",
-          "Leave two holes beyond each row of pins."
-        ],
-        [
-          "Hold bjelken med 9 hull fem hull over øvre skinne.",
-          "La to hull stå utenfor hver pinnerekke."
-        ],
-        [
-          "Держите балку с 9 отверстиями на пять шагов выше верхней балки.",
-          "Оставьте по два отверстия за каждым рядом штифтов."
-        ],
-        [
-          "Halte den 9-Loch-Balken fünf Lochabstände über der oberen Leiste.",
-          "Lass an beiden Enden zwei Löcher über die Stifte hinausragen."
-        ]
-      ],
-      "pull": [
-        [
-          [
-            142
-          ],
-          [
-            0,
-            -75,
-            0
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "web-pins-b",
-      "refs": [
+        142,
         143,
         148
       ],
       "eye": [
-        0.72,
-        -1,
-        -0.5
+        1,
+        -0.42,
+        -0.38
       ],
       "text": [
         [
-          "Press both pins into those holes from outside.",
-          "Keep holding the beam until the next step."
+          "Lay the 9-hole beam flat on the table.",
+          "Push pins into holes 3 and 7."
         ],
         [
-          "Trykk begge pinnene inn utenfra i disse hullene.",
-          "Hold bjelken til neste trinn."
+          "Legg bjelken med 9 hull flatt på bordet.",
+          "Trykk inn pinner i hull 3 og 7."
         ],
         [
-          "Снаружи вставьте оба штифта в эти отверстия.",
-          "Держите балку до следующего шага."
+          "Положи балку с 9 отверстиями на стол плашмя.",
+          "Вставь штифты в отверстия 3 и 7."
         ],
         [
-          "Drücke beide Stifte von außen in diese Löcher.",
-          "Halte den Balken bis zum nächsten Schritt fest."
+          "Lege den Balken mit 9 Löchern flach auf den Tisch.",
+          "Drücke Stifte in Loch 3 und 7."
         ]
       ],
       "pull": [
@@ -2580,40 +2768,44 @@
             148
           ],
           [
-            54,
+            55,
             0,
             0
           ]
         ]
+      ],
+      "only": [],
+      "fixed": [
+        142
       ]
     },
     {
-      "id": "posts-b",
+      "id": "web-pins-b",
       "refs": [
         104,
         107
       ],
       "eye": [
         1,
-        -0.35,
-        -0.6
+        -0.24,
+        -0.62
       ],
       "text": [
         [
-          "From outside, press each 11-hole post onto three pins.",
-          "Leave one hole above the top pin."
+          "Press each red post onto a pin. Use hole 2 from the top.",
+          "Point both long ends the same way."
         ],
         [
-          "Trykk hver stolpe med 11 hull på tre pinner utenfra.",
-          "La ett hull stå fritt over øverste pinne."
+          "Trykk de røde stolpene på hver sin pinne. Bruk hull 2 ovenfra.",
+          "La begge lange ender peke samme vei."
         ],
         [
-          "Снаружи наденьте каждую стойку с 11 отверстиями на три штифта.",
-          "Над верхним штифтом оставьте одно отверстие."
+          "Надень красные стойки на штифты. Используй второе отверстие сверху.",
+          "Оба длинных конца направь в одну сторону."
         ],
         [
-          "Drücke jede 11-Loch-Stütze von außen auf drei Stifte.",
-          "Lass über dem obersten Stift ein Loch frei."
+          "Drücke jeden roten Pfosten auf einen Stift. Nimm Loch 2 von oben.",
+          "Beide langen Enden zeigen in die gleiche Richtung."
         ]
       ],
       "pull": [
@@ -2623,11 +2815,70 @@
             107
           ],
           [
-            65,
+            74,
             0,
             0
           ]
         ]
+      ],
+      "only": [
+        142,
+        143,
+        148
+      ]
+    },
+    {
+      "id": "posts-b",
+      "refs": [],
+      "eye": [
+        1,
+        -0.4,
+        -0.64
+      ],
+      "text": [
+        [
+          "Hold the red posts outside, long ends down.",
+          "Start all four pins in holes 1 and 5 from the bottom.",
+          "Press both posts home."
+        ],
+        [
+          "Hold de røde stolpene ytterst med de lange endene ned.",
+          "Før alle fire pinnene inn i hull 1 og 5 nedenfra.",
+          "Trykk begge stolpene helt inn."
+        ],
+        [
+          "Красные стойки снаружи, длинные концы внизу.",
+          "Введи все четыре штифта в отверстия 1 и 5 снизу.",
+          "Прижми обе стойки до упора."
+        ],
+        [
+          "Rote Pfosten außen, lange Enden nach unten.",
+          "Setze alle vier Stifte in Loch 1 und 5 von unten an.",
+          "Drücke beide Pfosten ganz an."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            142,
+            143,
+            148,
+            104,
+            107
+          ],
+          [
+            89,
+            0,
+            0
+          ]
+        ]
+      ],
+      "join": [
+        142,
+        143,
+        148,
+        104,
+        107
       ]
     },
     {
@@ -2888,7 +3139,7 @@
     {
       "id": "retainer-a",
       "refs": [
-        14
+        16
       ],
       "eye": [
         0.54,
@@ -2897,22 +3148,26 @@
       ],
       "text": [
         [
-          "Hold the axle and slide the bush from inside to the rail."
+          "Hold the axle. Slide the yellow ring from inside to the rail.",
+          "Leave 4 mm of axle sticking out inside."
         ],
         [
-          "Hold akselen og skyv hylsen innenfra til bjelken."
+          "Hold akselen. Skyv den gule ringen innenfra til bjelken.",
+          "La 4 mm av akselen stikke ut på innsiden."
         ],
         [
-          "Придержите ось и сдвиньте втулку изнутри до балки."
+          "Держите ось. Изнутри наденьте жёлтое кольцо до балки.",
+          "Оставьте внутри конец оси длиной 4 мм."
         ],
         [
-          "Halte die Achse und schiebe die Buchse von innen an die Leiste."
+          "Halte die Achse. Schiebe den gelben Ring von innen an den Balken.",
+          "Innen stehen 4 mm der Achse über."
         ]
       ],
       "pull": [
         [
           [
-            14
+            16
           ],
           [
             57,
@@ -2928,9 +3183,9 @@
         15
       ],
       "eye": [
-        -1,
-        -0.4,
-        0.36
+        -0.6,
+        -0.47,
+        0.8
       ],
       "text": [
         [
@@ -2956,7 +3211,7 @@
             15
           ],
           [
-            -156,
+            -200,
             0,
             0
           ]
@@ -2966,34 +3221,34 @@
     {
       "id": "wash-a",
       "refs": [
-        16
+        14
       ],
       "eye": [
-        -1,
-        -0.4,
-        0.36
+        -0.6,
+        -0.47,
+        0.8
       ],
       "text": [
         [
-          "Slide the yellow ring from outside up to the gear."
+          "Slide the grey bush from outside up to the gear. Keep the slight play."
         ],
         [
-          "Skyv den gule ringen utenfra til tannhjulet."
+          "Skyv den grå hylsen utenfra til tannhjulet. Behold litt slark."
         ],
         [
-          "Снаружи наденьте жёлтое кольцо до шестерни."
+          "Снаружи наденьте серую втулку до шестерни. Сохраните небольшой люфт."
         ],
         [
-          "Schiebe den gelben Ring von außen bis zum Zahnrad."
+          "Schiebe die graue Buchse von außen bis zum Zahnrad. Lass etwas Spiel."
         ]
       ],
       "pull": [
         [
           [
-            16
+            14
           ],
           [
-            -135,
+            -182,
             0,
             0
           ]
@@ -3006,7 +3261,7 @@
         17
       ],
       "eye": [
-        -1,
+        1,
         -0.4,
         0.36
       ],
@@ -3100,30 +3355,30 @@
       "id": "wheel-a",
       "refs": [],
       "eye": [
-        -1,
-        -0.4,
-        0.36
+        -0.6,
+        -0.47,
+        0.8
       ],
       "text": [
         [
-          "From outside, slide the wheel almost up to the yellow ring.",
-          "Leave about two widths beyond the tyre.",
-          "Check that the wheel turns freely."
+          "Slide the wheel on until the centre of the rim touches the grey bush.",
+          "About 18 mm of axle should stick out beyond the tyre.",
+          "Check that the gear has slight play and the wheel turns freely."
         ],
         [
-          "Skyv hjulet utenfra nesten til den gule ringen.",
-          "La omtrent to bredder stikke ut ved dekket.",
-          "Sjekk at hjulet går fritt."
+          "Skyv hjulet inn til midten av felgen møter den grå hylsen.",
+          "Omtrent 18 mm av akselen skal stikke ut forbi dekket.",
+          "Sjekk at tannhjulet har litt slark og at hjulet går fritt."
         ],
         [
-          "Снаружи наденьте колесо почти до жёлтого кольца.",
-          "За шиной оставьте около двух толщин.",
-          "Проверьте свободное вращение."
+          "Надвиньте колесо до касания ступицы с серой втулкой.",
+          "За шиной должно остаться около 18 мм оси.",
+          "Проверьте небольшой люфт шестерни и свободный ход колеса."
         ],
         [
-          "Schiebe das Rad von außen fast bis zum gelben Ring.",
-          "Lass etwa zwei Breiten über den Reifen hinausragen.",
-          "Prüfe den freien Lauf."
+          "Schiebe das Rad auf, bis die Felgenmitte die graue Buchse berührt.",
+          "Die Achse soll etwa 18 mm über den Reifen hinausragen.",
+          "Prüfe, ob das Zahnrad etwas Spiel hat und das Rad frei läuft."
         ]
       ],
       "pull": [
@@ -3133,7 +3388,7 @@
             18
           ],
           [
-            -135,
+            -198,
             0,
             0
           ]
@@ -3402,7 +3657,7 @@
     {
       "id": "retainer-b",
       "refs": [
-        30
+        32
       ],
       "eye": [
         -0.54,
@@ -3411,22 +3666,26 @@
       ],
       "text": [
         [
-          "Hold the axle and slide the bush from inside to the rail."
+          "Hold the axle. Slide the yellow ring from inside to the rail.",
+          "Leave 4 mm of axle sticking out inside."
         ],
         [
-          "Hold akselen og skyv hylsen innenfra til bjelken."
+          "Hold akselen. Skyv den gule ringen innenfra til bjelken.",
+          "La 4 mm av akselen stikke ut på innsiden."
         ],
         [
-          "Придержите ось и сдвиньте втулку изнутри до балки."
+          "Держите ось. Изнутри наденьте жёлтое кольцо до балки.",
+          "Оставьте внутри конец оси длиной 4 мм."
         ],
         [
-          "Halte die Achse und schiebe die Buchse von innen an die Leiste."
+          "Halte die Achse. Schiebe den gelben Ring von innen an den Balken.",
+          "Innen stehen 4 mm der Achse über."
         ]
       ],
       "pull": [
         [
           [
-            30
+            32
           ],
           [
             -57,
@@ -3442,9 +3701,9 @@
         31
       ],
       "eye": [
-        1,
-        -0.4,
-        0.36
+        0.6,
+        -0.47,
+        0.8
       ],
       "text": [
         [
@@ -3470,7 +3729,7 @@
             31
           ],
           [
-            156,
+            200,
             0,
             0
           ]
@@ -3480,34 +3739,34 @@
     {
       "id": "wash-b",
       "refs": [
-        32
+        30
       ],
       "eye": [
-        1,
-        -0.4,
-        0.36
+        0.6,
+        -0.47,
+        0.8
       ],
       "text": [
         [
-          "Slide the yellow ring from outside up to the gear."
+          "Slide the grey bush from outside up to the gear. Keep the slight play."
         ],
         [
-          "Skyv den gule ringen utenfra til tannhjulet."
+          "Skyv den grå hylsen utenfra til tannhjulet. Behold litt slark."
         ],
         [
-          "Снаружи наденьте жёлтое кольцо до шестерни."
+          "Снаружи наденьте серую втулку до шестерни. Сохраните небольшой люфт."
         ],
         [
-          "Schiebe den gelben Ring von außen bis zum Zahnrad."
+          "Schiebe die graue Buchse von außen bis zum Zahnrad. Lass etwas Spiel."
         ]
       ],
       "pull": [
         [
           [
-            32
+            30
           ],
           [
-            135,
+            182,
             0,
             0
           ]
@@ -3614,30 +3873,30 @@
       "id": "wheel-b",
       "refs": [],
       "eye": [
-        1,
-        -0.4,
-        0.36
+        0.6,
+        -0.47,
+        0.8
       ],
       "text": [
         [
-          "From outside, slide the wheel almost up to the yellow ring.",
-          "Leave about two widths beyond the tyre.",
-          "Check that the wheel turns freely."
+          "Slide the wheel on until the centre of the rim touches the grey bush.",
+          "About 18 mm of axle should stick out beyond the tyre.",
+          "Check that the gear has slight play and the wheel turns freely."
         ],
         [
-          "Skyv hjulet utenfra nesten til den gule ringen.",
-          "La omtrent to bredder stikke ut ved dekket.",
-          "Sjekk at hjulet går fritt."
+          "Skyv hjulet inn til midten av felgen møter den grå hylsen.",
+          "Omtrent 18 mm av akselen skal stikke ut forbi dekket.",
+          "Sjekk at tannhjulet har litt slark og at hjulet går fritt."
         ],
         [
-          "Снаружи наденьте колесо почти до жёлтого кольца.",
-          "За шиной оставьте около двух толщин.",
-          "Проверьте свободное вращение."
+          "Надвиньте колесо до касания ступицы с серой втулкой.",
+          "За шиной должно остаться около 18 мм оси.",
+          "Проверьте небольшой люфт шестерни и свободный ход колеса."
         ],
         [
-          "Schiebe das Rad von außen fast bis zum gelben Ring.",
-          "Lass etwa zwei Breiten über den Reifen hinausragen.",
-          "Prüfe den freien Lauf."
+          "Schiebe das Rad auf, bis die Felgenmitte die graue Buchse berührt.",
+          "Die Achse soll etwa 18 mm über den Reifen hinausragen.",
+          "Prüfe, ob das Zahnrad etwas Spiel hat und das Rad frei läuft."
         ]
       ],
       "pull": [
@@ -3647,7 +3906,7 @@
             34
           ],
           [
-            135,
+            198,
             0,
             0
           ]
@@ -3662,30 +3921,30 @@
       "id": "switch",
       "refs": [],
       "eye": [
-        0.27,
-        -0.81,
-        1
+        0.12,
+        -1,
+        -0.6
       ],
       "text": [
         [
-          "Support the frame upright with both tyres clear.",
-          "Turn the unplugged motor hub slowly by hand.",
-          "One arm must engage and the other lift clear."
+          "Support the frame with both tyres clear. Sensor ahead.",
+          "Turn the unplugged hub slowly until the left gears mesh.",
+          "The left tyre top moves towards the sensor. Right gears clear."
         ],
         [
-          "Støtt rammen oppreist med begge dekkene fri.",
-          "Drei navet på den frakoblede motoren sakte for hånd.",
-          "Den ene armen skal gripe inn og den andre løfte seg fri."
+          "Støtt rammen med begge dekk fri. Sensor foran.",
+          "Drei det frakoblede navet sakte til venstre tannhjul griper.",
+          "Toppen av venstre dekk går mot sensoren. Fri åpning til høyre."
         ],
         [
-          "Поставьте раму прямо на опору, колёса на весу.",
-          "Медленно поверните рукой ступицу отключённого мотора.",
-          "Один рычаг входит в зацепление, другой полностью отходит."
+          "Подоприте раму. Шины на весу, датчик впереди.",
+          "Медленно крутите отключённую ступицу до зацепления слева.",
+          "Верх левой шины идёт к датчику. Справа зазор."
         ],
         [
-          "Stütze den Rahmen aufrecht mit beiden Reifen in der Luft.",
-          "Drehe die Nabe des abgesteckten Motors langsam von Hand.",
-          "Ein Arm muss eingreifen und der andere ganz abheben."
+          "Stütz den Rahmen ab. Beide Reifen frei, Sensor vorn.",
+          "Dreh die abgesteckte Nabe langsam bis links die Zähne greifen.",
+          "Der linke Reifen läuft oben zum Sensor. Rechts bleibt Luft."
         ]
       ],
       "pull": []
@@ -3693,32 +3952,32 @@
     {
       "id": "switch-back",
       "eye": [
-        -0.55,
-        -0.8,
-        0.8
+        0.12,
+        -1,
+        -0.6
       ],
       "refs": [],
       "pull": [],
       "text": [
         [
-          "Reverse slowly until the other wheel drives forward.",
-          "Check the raised gear clears all teeth.",
-          "If tips meet, back off and recheck the blue pins."
+          "Turn the hub slowly the other way.",
+          "Now the right tyre top moves towards the sensor. Left gears clear.",
+          "Teeth meeting tip to tip? Back off and check the blue pins."
         ],
         [
-          "Snu sakte til det andre hjulet går fremover.",
-          "Sjekk at det løftede hjulet går klar av alle tennene.",
-          "Møtes tannspissene, gå tilbake og sjekk de blå pinnene."
+          "Drei navet sakte motsatt vei.",
+          "Nå går toppen av høyre dekk mot sensoren. Fri åpning til venstre.",
+          "Møtes tannspissene? Drei tilbake og sjekk de blå pinnene."
         ],
         [
-          "Медленно крутите обратно, пока второе колесо не пойдёт вперёд.",
-          "Проверьте зазор над всеми зубьями под поднятой шестернёй.",
-          "Если зубья упёрлись, отведите назад и проверьте синие штифты."
+          "Медленно крутите ступицу в другую сторону.",
+          "Верх правой шины идёт к датчику. Слева зазор.",
+          "Зубья упёрлись? Поверните назад и проверьте синие штифты."
         ],
         [
-          "Drehe langsam zurück, bis das andere Rad vorwärts läuft.",
-          "Prüfe den Abstand des angehobenen Rads zu allen Zähnen.",
-          "Stoßen Spitzen zusammen, drehe zurück und prüfe die blauen Stifte."
+          "Dreh die Nabe langsam zurück.",
+          "Nun läuft der rechte Reifen oben zum Sensor. Links bleibt Luft.",
+          "Zahn auf Zahn? Zurückdrehen und die blauen Stifte prüfen."
         ]
       ]
     },
@@ -4313,9 +4572,9 @@
         19
       ],
       "eye": [
-        -1,
-        -0.4,
-        0.36
+        -0.6,
+        -0.47,
+        0.8
       ],
       "text": [
         [
@@ -4341,7 +4600,7 @@
             19
           ],
           [
-            -53,
+            -110,
             0,
             0
           ]
@@ -5251,9 +5510,9 @@
         35
       ],
       "eye": [
-        1,
-        -0.4,
-        0.36
+        0.6,
+        -0.47,
+        0.8
       ],
       "text": [
         [
@@ -5279,7 +5538,7 @@
             35
           ],
           [
-            53,
+            110,
             0,
             0
           ]
@@ -6740,23 +6999,23 @@
       "text": [
         [
           "Off. Unplug both ends of B.",
-          "Stand and six marks per tyre (Projects).",
-          "Get switch.py from Model files at the bottom."
+          "Secure the stand as in Projects.",
+          "Six marks round each tyre edge. Keep tread centre clear."
         ],
         [
-          "Slå av. Trekk ut B i begge ender.",
-          "Støtte og seks merker per dekk (Prosjekter).",
-          "Hent switch.py fra Modellfiler nederst."
+          "Av. Trekk ut begge ender av B.",
+          "Fest stativet som i Prosjekter.",
+          "Seks merker langs hver dekkant. Hold midten fri."
         ],
         [
-          "Отключите питание и оба конца B.",
-          "Опора и шесть меток на шину — в проектах.",
-          "Внизу в «Файлах модели» возьмите switch.py."
+          "Выключите. Отключите оба конца B.",
+          "Закрепите опору по разделу «Проекты».",
+          "По шесть меток по краю шин. Середину оставьте чистой."
         ],
         [
-          "Strom aus. Zieh B an beiden Enden ab.",
-          "Ständer und sechs Marken je Reifen (Projekte).",
-          "Hol switch.py unten aus Modelldateien."
+          "Aus. B beidseitig abziehen.",
+          "Ständer wie in Projekte sichern.",
+          "Sechs Marken an jedem Reifenrand. Mitte frei lassen."
         ]
       ],
       "eye": [
@@ -6766,7 +7025,6 @@
       ],
       "pull": [],
       "routes": [
-        "B",
         "3",
         "2"
       ],
@@ -6783,24 +7041,24 @@
       "pull": [],
       "text": [
         [
-          "Off. Refit both ends of B on the stand.",
-          "Set stand = True. Run switch.py.",
-          "Tap right. Film six pairs. Centre stops."
+          "Off. On stand connect both ends of B.",
+          "Model files below → switch.py. Brick Studio → Open code.",
+          "stand = True. Run. Tap Right. Film 6 pairs. Centre stops."
         ],
         [
-          "Slå av. Koble B i begge ender på støtten.",
-          "Sett stand = True. Kjør switch.py.",
-          "Trykk høyre. Film seks par. Midten stopper."
+          "Av. På stativet kobler du til begge ender av B.",
+          "Modellfiler nederst → switch.py. Brick Studio → Åpne kode.",
+          "stand = True. Kjør. Trykk høyre. Film 6 par. Midten stopper."
         ],
         [
-          "Питание выключено. На опоре подключите оба конца B.",
-          "В switch.py задайте stand = True. Запустите.",
-          "Вправо. Снимите шесть пар. Центр — стоп."
+          "Выключите. На подставке подключите оба конца B.",
+          "Файлы модели внизу → switch.py. Brick Studio → Открыть код.",
+          "stand = True. Пуск. Вправо. Снимите 6 пар. Стоп — центр."
         ],
         [
-          "Strom aus. Steck B am Ständer beidseitig ein.",
-          "Setz stand = True. Starte switch.py.",
-          "Drück rechts. Filme sechs Paare. Mitte stoppt."
+          "Aus. Auf dem Ständer B beidseitig einstecken.",
+          "Modelldateien unten → switch.py. Brick Studio → Code öffnen.",
+          "stand = True. Start. Rechts drücken. 6 Paare filmen. Mitte stoppt."
         ]
       ],
       "routes": [
@@ -6821,24 +7079,24 @@
       "pull": [],
       "text": [
         [
-          "On level ground enter all four readings.",
-          "Set stand = False. Run switch.py and tap right.",
-          "Film 12 pairs. Aim for 147 mm."
+          "Model files below → switch.py. Brick Studio → Open code.",
+          "Enter 4 values from Projects. Floor → stand = False.",
+          "Run. Tap Right. Film 12 pairs beside a ruler."
         ],
         [
-          "På flatt gulv, legg inn alle fire målene.",
-          "Sett stand = False. Kjør switch.py og trykk høyre.",
-          "Film 12 par. Sikt mot 147 mm."
+          "Modellfiler nederst → switch.py. Brick Studio → Åpne kode.",
+          "Bruk 4 tall fra Prosjekter. Gulv → stand = False.",
+          "Kjør. Trykk høyre. Film 12 par ved en linjal."
         ],
         [
-          "На ровном полу введите четыре числа.",
-          "Задайте stand = False. Запустите switch.py. Вправо.",
-          "Снимите 12 пар. Цель — 147 мм."
+          "Файлы модели внизу → switch.py. Brick Studio → Открыть код.",
+          "Введите 4 числа из «Проектов». Пол → stand = False.",
+          "Запустите. Нажмите вправо. Снимите 12 пар рядом с линейкой."
         ],
         [
-          "Am ebenen Boden vier Messwerte eingeben.",
-          "Setz stand = False. Starte switch.py und drück rechts.",
-          "Filme 12 Paare. Ziel sind 147 mm."
+          "Modelldateien unten → switch.py. Brick Studio → Code öffnen.",
+          "4 Werte aus „Projekte“ eintragen. Boden → stand = False.",
+          "Starten. Rechts tippen. 12 Paare neben einem Lineal filmen."
         ]
       ],
       "routes": [
@@ -6984,16 +7242,22 @@
         "Schalte aus und ziehe B ab. Lass einen Erwachsenen zwei Leisten von 8 × 36 × 78 mm auf einem breiten Brett befestigen, Mitte zu Mitte 56 mm. Lege die unteren schwarzen Balken zwischen Kugel und Achse darauf. Sichere den Rahmen. Räder und Kugel hängen frei. Schneide je Reifen sechs helle Klebestreifen mit 4 × 8 mm zu. Falte sie wie bei 12, 2, 4, 6, 8 und 10 Uhr über die Außenkante. Lass die Lauffläche in der Mitte frei."
       ],
       [
-        "Power off. Remove both ends of B. Have an adult turn each wheel forward once by hand. From above keep the display and a mark on each tyre in sight throughout. Reject the run if any start is hidden. A stroke count alone proves nothing.",
-        "Slå av og trekk ut B i begge ender. La en voksen dreie hvert hjul én runde framover for hånd. Ovenfra må skjermen og ett merke på hvert dekk være synlige hele tiden. Forkast forsøket hvis en start er skjult. Antallet alene er ikke nok.",
-        "Выключите питание и отключите B с обоих концов. Пусть взрослый прокрутит каждое колесо вперёд на оборот. Сверху должны быть видны экран и хотя бы одна метка на каждой шине. Если пропустили начало движения, не берите этот опыт. Счётчика мало.",
-        "Schalte aus und zieh B an beiden Enden ab. Lass einen Erwachsenen jedes Rad einmal von Hand vorwärts drehen. Von oben müssen Anzeige und je eine Marke durchgehend sichtbar sein. Verwirf den Versuch, wenn ein Start verdeckt ist. Zählen allein reicht nicht."
+        "Power off. Remove both ends of B. Have an adult turn each wheel forward once by hand. From above keep the display and a mark on each tyre in sight throughout. Reject the run if any start is hidden. A stroke count alone proves nothing. Check for at least 1 mm on both sides of each tyre, including the marks. Stop for rubbing.",
+        "Slå av og trekk ut B i begge ender. La en voksen dreie hvert hjul én runde framover for hånd. Ovenfra må skjermen og ett merke på hvert dekk være synlige hele tiden. Forkast forsøket hvis en start er skjult. Antallet alene er ikke nok. Sjekk minst 1 mm klaring på begge sider av hvert dekk, også ved merkene. Stopp ved gnissing.",
+        "Выключите питание и отключите B с обоих концов. Пусть взрослый прокрутит каждое колесо вперёд на оборот. Сверху должны быть видны экран и хотя бы одна метка на каждой шине. Если пропустили начало движения, не берите этот опыт. Счётчика мало. Проверьте с обеих сторон каждой шины зазор от 1 мм, в том числе у меток. При трении остановитесь.",
+        "Schalte aus und zieh B an beiden Enden ab. Lass einen Erwachsenen jedes Rad einmal von Hand vorwärts drehen. Von oben müssen Anzeige und je eine Marke durchgehend sichtbar sein. Verwirf den Versuch, wenn ein Start verdeckt ist. Zählen allein reicht nicht. Prüfe an beiden Seiten jedes Reifens mindestens 1 mm Luft, auch an den Marken. Bei Reibung anhalten."
       ],
       [
-        "With power off reconnect both ends of B. Film the display and both tyres from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll.",
-        "Koble til B mens strømmen er av. Film skjermen og begge dekkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling.",
-        "При выключенном питании подключите B. Снимите экран и обе шины сверху во время проверки на опоре. Держитесь в стороне. Сначала левое колесо, потом правое. Пропустите первую пару. Для следующих пяти пар запишите угол перед стартом каждой шины и первое показание после. При пропуске или обратном ходе остановитесь.",
-        "Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Reifen von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf."
+        "With power off reconnect both ends of B. Film the display and both tyres from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll. Pair lengths change to try different teeth.",
+        "Koble til B mens strømmen er av. Film skjermen og begge dekkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling. Lengden på hvert par varierer for å prøve ulike tannstillinger.",
+        "При выключенном питании подключите B. Снимите экран и обе шины сверху во время проверки на опоре. Держитесь в стороне. Сначала левое колесо, потом правое. Пропустите первую пару. Для следующих пяти пар запишите угол перед стартом каждой шины и первое показание после. При пропуске или обратном ходе остановитесь. Длина ходов меняется для проверки разных положений зубьев.",
+        "Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Reifen von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf. Die Hublänge wechselt für verschiedene Zahnstellungen."
+      ],
+      [
+        "If the frame turns over 3° in a stroke the program stops. Switch off. Check the stand and the gap under both tyres.",
+        "Programmet stopper hvis rammen vrir seg over 3° i ett slag. Slå av. Sjekk stativet og klaringen under begge dekk.",
+        "Если рама за один ход повернётся больше чем на 3°, программа остановится. Выключите питание. Проверьте опору и зазор под обеими шинами.",
+        "Dreht sich der Rahmen in einem Hub um mehr als 3°, hält das Programm an. Schalte aus. Prüfe den Ständer und den Abstand unter beiden Reifen."
       ],
       [
         "For each side take the smallest “before” reading for left_min or right_min. Sort the five “after” readings. Put the middle one in left_slack or right_slack. Use all four values in each program. Keep to 0–110°. Repeat if a gap exceeds 10°.",
@@ -7002,10 +7266,10 @@
         "Nutze je Seite den kleinsten Wert davor für left_min oder right_min. Ordne die fünf Werte danach. Trage den mittleren als left_slack oder right_slack ein. Nutze alle vier Werte in jedem Programm. Bleibe bei 0–110°. Wiederhole bei Sprüngen über 10°."
       ],
       [
-        "Download the file under Model files and choose Open code in Brick Studio. Check the ports. Choose Run on robot to transfer and start after every edit. Keep still for one second after releasing right.",
-        "Last ned filen under Modellfiler og velg Åpne kode i Brick Studio. Sjekk portene. Velg Kjør på roboten for å overføre og starte etter hver endring. Hold i ro i ett sekund etter at du slipper høyre knapp.",
-        "Скачайте файл из раздела «Файлы модели» и выберите «Открыть код» в Brick Studio. Проверьте порты. После каждой правки выберите «Запуск на роботе» для передачи и запуска. Отпустив правую кнопку, секунду не двигайте модель.",
-        "Lade die Datei unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Prüfe die Anschlüsse. Wähle nach jeder Änderung „Auf Roboter starten“ zum Übertragen und Starten. Halte nach dem Loslassen der rechten Taste eine Sekunde still."
+        "Download the file under Model files and choose Open code in Brick Studio. Check the ports. Choose Run on robot to transfer and start after every edit. After releasing Right stay still for 5 seconds in square.py and 1 second in the others. Gyro moved? Restart on a steady floor.",
+        "Last ned filen under Modellfiler og velg Åpne kode i Brick Studio. Sjekk portene. Velg Kjør på roboten for å overføre og starte etter hver endring. Hold i ro når du slipper høyre knapp. Vent 5 sekunder i square.py og 1 sekund ellers. Gyro moved? Start på nytt på stødig gulv.",
+        "Скачайте файл из раздела «Файлы модели» и выберите «Открыть код» в Brick Studio. Проверьте порты. После каждой правки выберите «Запуск на роботе» для передачи и запуска. Отпустите правую кнопку и не двигайте робота 5 секунд в square.py и 1 секунду в других программах. Gyro moved? Запустите заново на устойчивой поверхности.",
+        "Lade die Datei unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Prüfe die Anschlüsse. Wähle nach jeder Änderung „Auf Roboter starten“ zum Übertragen und Starten. Nach dem Loslassen der rechten Taste stillhalten. Bei square.py 5 Sekunden, sonst 1 Sekunde. Gyro moved? Auf festem Boden neu starten."
       ],
       [
         "The gyro checks turns on the floor. If the rover fails to turn, B backs off and tries once more only with at least 40° free on the opposite side. Hold centre for any wrong movement. Switch off and unplug B before inspection.",
@@ -7106,7 +7370,8 @@
           690,
           290
         ]
-      }
+      },
+      "vertical": true
     },
     "spindle": {
       "section": {
@@ -7118,12 +7383,12 @@
         "eye": [
           0,
           -1,
-          0.05
+          -0.015
         ],
-        "scale": 3,
+        "scale": 4,
         "size": [
-          690,
-          290
+          1100,
+          350
         ],
         "motor": 1,
         "hub": "99617c01"
@@ -7289,7 +7554,7 @@
       "section": {
         "axle": 4,
         "parts": [
-          111
+          5
         ],
         "pins": [],
         "eye": [
@@ -7404,7 +7669,8 @@
           14,
           15,
           16,
-          17
+          17,
+          18
         ],
         "pins": [],
         "eye": [
@@ -7415,7 +7681,7 @@
         "scale": 2.5,
         "size": [
           710,
-          310
+          400
         ]
       }
     },
@@ -7539,7 +7805,8 @@
           30,
           31,
           32,
-          33
+          33,
+          34
         ],
         "pins": [],
         "eye": [
@@ -7550,7 +7817,7 @@
         "scale": 2.5,
         "size": [
           710,
-          310
+          400
         ]
       }
     },
@@ -7891,6 +8158,22 @@
           600
         ]
       }
+    },
+    "top-a": {
+      "showSeats": [
+        [
+          56,
+          55
+        ]
+      ]
+    },
+    "top-b": {
+      "showSeats": [
+        [
+          112,
+          111
+        ]
+      ]
     }
   },
   "cover": {

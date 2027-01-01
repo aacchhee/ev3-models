@@ -8,9 +8,9 @@ def lesson(robot: ClassroomRobot):
     RIGHT = "D"
     TABLE = "C"
     # Set both crank pins one hole forward, parallel to the rails. Whole turns from 1 to 7.
-    left = 2
-    right = 3
-    table = 5
+    left = 1
+    right = 2
+    table = 3
     rate = 90
     robot.motor_stop(LEFT)
     robot.motor_stop(RIGHT)
@@ -46,7 +46,7 @@ def lesson(robot: ClassroomRobot):
         robot.write(table, 8)
         # Forward circle intersection in pitches. Rotate back into the paper frame.
         last_x = 114
-        last_y = 34
+        last_y = 31
         sample = 1
         while sample <= 420 and safe:
             phase = 360 * sample / 420
@@ -62,7 +62,7 @@ def lesson(robot: ClassroomRobot):
             c = robot.math("cos", table * phase)
             s = robot.math("sin", table * phase)
             x = robot.round(114 + 24 * (px * c - pz * s))
-            y = robot.round(58 - 24 * (px * s + pz * c))
+            y = robot.round(55 - 24 * (px * s + pz * c))
             robot.line(last_x, last_y, x, y)
             last_x = x
             last_y = y
@@ -93,6 +93,9 @@ def lesson(robot: ClassroomRobot):
         robot.reset_degrees(TABLE)
         robot.reset_timer()
         phase = 0
+        high_a = 0
+        high_d = 0
+        high_c = 0
         old_a = 0
         old_d = 0
         old_c = 0
@@ -105,8 +108,12 @@ def lesson(robot: ClassroomRobot):
             c = robot.degrees(TABLE)
             if robot.button_is("center", "pressed") or now > 48:
                 safe = False
-            if a < -3 or d < -3 or c < -3:
+            # Check each shaft against its own furthest position.
+            if a < high_a - 3 or d < high_d - 3 or c < high_c - 3:
                 safe = False
+            high_a = max(a, high_a)
+            high_d = max(d, high_d)
+            high_c = max(c, high_c)
             if a > left * 360 + 4 or d > right * 360 + 4 or c > table * 360 + 4:
                 safe = False
             # The slowest shaft can delay the other two.
@@ -159,6 +166,7 @@ def lesson(robot: ClassroomRobot):
     robot.motor_stop(LEFT)
     robot.motor_stop(RIGHT)
     robot.motor_stop(TABLE)
+    overrun = False
     # Verify the braked shafts before asking the builder to lift the pen.
     if safe:
         for tick in range(10):
@@ -168,6 +176,13 @@ def lesson(robot: ClassroomRobot):
             a = robot.degrees(LEFT)
             d = robot.degrees(RIGHT)
             c = robot.degrees(TABLE)
+            if a > left * 360 + 4 or d > right * 360 + 4 or c > table * 360 + 4:
+                overrun = True
+            if a < high_a - 3 or d < high_d - 3 or c < high_c - 3:
+                safe = False
+            high_a = max(a, high_a)
+            high_d = max(d, high_d)
+            high_c = max(c, high_c)
             if a < left * 360 - 1 or a > left * 360 + 4:
                 safe = False
             if d < right * 360 - 1 or d > right * 360 + 4:
@@ -177,6 +192,8 @@ def lesson(robot: ClassroomRobot):
     robot.clear()
     if safe:
         robot.write("Lift pen")
+    elif overrun:
+        robot.write("Check overrun")
     else:
         robot.write("Stopped")
     robot.wait(5)

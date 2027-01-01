@@ -42,9 +42,9 @@
 <g transform="translate(142 821) scale(2)"><use href="#beam"/></g>
 <rect x="310" y="910" width="240" height="18" fill="#3484af"/>
 <rect x="310" y="928" width="240" height="54" rx="4" fill="#ed9c28"/>
-<path class="guide" d="M478 865V1001M550 881V1001"/>
-<path class="dim" d="M478 879H550M585 911V981"/>
-<text x="494" y="868">6</text><text x="609" y="956">6</text>
+<path class="guide" d="M478 865V1017M550 881V1017"/>
+<path class="dim" d="M478 1008H550M585 911V981"/>
+<text x="567" y="1016">6</text><text x="609" y="956">6</text>
 <rect x="699" y="861" width="109" height="18" fill="#3484af"/>
 <text x="830" y="878">1.5 mm</text>
 <rect x="699" y="919" width="109" height="54" rx="4" fill="#ed9c28"/>

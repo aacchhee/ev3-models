@@ -36,6 +36,7 @@ def combine():
              steps[55:69] + change["wheels"] + steps[87:])
     plan["steps"] = [change["changes"].get(s["id"],s) for s in steps]
     assert steps[100]["id"] == "ready" and steps[-1]["id"] == "reseat-brick"
+    plan["routes"].update(change["routes"])
     plan["steps"].append(change["finish"])
     (HERE / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1)+"\n")
     load(HERE)

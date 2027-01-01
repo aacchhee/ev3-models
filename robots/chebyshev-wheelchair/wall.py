@@ -89,7 +89,11 @@ def lesson(robot: ClassroomRobot):
         # A frozen, receding or implausible echo cannot certify a clear path.
         if safe and reference == 0:
             reference = gap
-            start_gap = gap
+            # Set the eyes 500 mm from the wall with a ruler.
+            start_gap = min(500, gap)
+            if gap < 470 or gap > 530:
+                echo_fault = True
+                safe = False
         # 0.50 mm/degree exceeds average travel. Retain 100 mm for
         # linkage ripple, stopping distance and space in front of the eyes.
         if safe and (left * 0.5 + 100 >= start_gap or right * 0.5 + 100 >= start_gap):

@@ -11,10 +11,10 @@
     "3": "touch"
   },
   "summary": [
-    "The last hole travels 64 mm almost straight. The black legs bring this path down to the floor.",
-    "Det siste hullet går 64 mm nesten rett. De svarte beina flytter banen ned til gulvet.",
-    "Крайнее отверстие проходит 64 мм почти по прямой. Чёрные ноги переносят эту траекторию на пол.",
-    "Das letzte Loch läuft 64 mm fast gerade. Die schwarzen Beine übertragen diese Bahn auf den Boden."
+    "One motor drives four feet. One pair lifts as the other pushes back.",
+    "Én motor driver fire føtter. Ett par løfter seg mens det andre skyver bakover.",
+    "Один мотор двигает четыре стопы. Одна пара поднимается, а другая отталкивается.",
+    "Ein Motor bewegt vier Füße. Ein Paar hebt ab, während das andere nach hinten schiebt."
   ],
   "use": [
     [
@@ -34,6 +34,18 @@
       "Øynene på 2 peker framover. Den store motoren på B driver bakakslingen. Gyroen på 1 måler sidehelling.",
       "Глаза на порту 2 смотрят вперёд. Большой мотор B вращает заднюю ось. Гироскоп на порту 1 измеряет боковой наклон.",
       "Die Augen an 2 zeigen nach vorn. Der große Motor an B treibt die hintere Achse an. Gyro 1 misst die seitliche Neigung."
+    ],
+    [
+      "Off. B unplugged. Lift the walker. Set both screen pins back as in 97 and both far pins forward as in 142. Set it down. Let go.",
+      "Slå av. Trekk ut B. Løft. Sett begge pinnene på skjermsiden bakover som i 97 og de to andre framover som i 142. Sett ned og slipp.",
+      "Выключите питание. Отключите B. Поднимите робота. Направьте оба штифта со стороны экрана назад, как в 97, а два дальних вперёд, как в 142. Поставьте и отпустите.",
+      "Ausschalten. B abziehen. Hebe den Roboter an. Stelle beide Stifte an der Bildschirmseite nach hinten wie in 97 und beide gegenüber nach vorn wie in 142. Absetzen und loslassen."
+    ],
+    [
+      "Compare both gaps between the stacked toes with a spare yellow half bush. Hold its 4 mm width alongside. Keep fingers out. Lift and turn the crank half a turn. Repeat. Under 4 mm? Stop. Check the ankle pins and axles. Remove any grip tape.",
+      "Se på begge mellomrommene mellom tærne. Hold en løs gul halv bøssing ved siden av. Den er 4 mm bred. Hold fingrene unna. Løft og drei sveiva en halv runde. Gjenta. Under 4 mm? Stopp. Sjekk pinner og aksler i anklene. Fjern eventuell griptape.",
+      "Проверьте оба зазора между носками. Держите рядом запасную жёлтую полувтулку шириной 4 мм. Берегите пальцы. Поднимите робота и поверните кривошип на пол-оборота. Повторите. Меньше 4 мм? Стоп. Проверьте штифты и оси лодыжек. Снимите ленту с подошв.",
+      "Prüfe beide Lücken zwischen den Fußspitzen. Halte eine lose gelbe Halbbuchse daneben. Sie ist 4 mm breit. Finger weg vom Spalt. Anheben und die Kurbel eine halbe Runde drehen. Wiederholen. Unter 4 mm? Stopp. Prüfe Stifte und Achsen der Knöchel. Entferne Haftband von den Sohlen."
     ],
     [
       "Try without the cup. In 144 hold each ankle and rock the toe. If it clicks, seat both blue ankle pins and the grey cross axle again. If it scrapes, check that both short arms point up. Repeat by hand before plugging in B.",
@@ -106,10 +118,10 @@
     },
     {
       "text": [
-        "Hold the 3L axles in holes 2 and 9.\nLeave the backs flush.",
-        "Hold 3L akslingene i hull 2 og 9.\nLa baksiden være plan.",
-        "Придерживайте оси 3L в отверстиях 2 и 9.\nТорцы сзади должны быть заподлицо.",
-        "Halte die 3L Achsen in Loch 2 und 9.\nHinten schließen sie bündig ab."
+        "Hold the 3L axles in holes 2 and 9.\nKeep the backs flush. Hold until both sensors are on.",
+        "Hold 3L akslingene i hull 2 og 9.\nHold baksidene i flukt til begge sensorene er på.",
+        "Придерживайте оси 3L в отверстиях 2 и 9.\nДержите торцы сзади заподлицо до установки обоих датчиков.",
+        "Halte die 3L Achsen in Loch 2 und 9.\nHalte die Enden hinten bündig, bis beide Sensoren sitzen."
       ],
       "parts": "4519-71:2"
     },
@@ -502,39 +514,30 @@
     },
     {
       "text": [
-        "Hold the distance sensor between the beams.\nIts eyes look forward and its socket faces the motor.",
-        "Hold avstandssensoren mellom bjelkene.\nØynene ser framover og kontakten vender mot motoren.",
-        "Держите датчик расстояния между балками.\nГлаза смотрят вперёд, разъём к мотору.",
-        "Halte den Abstandssensor zwischen die Balken.\nDie Augen schauen nach vorn und die Buchse zum Motor."
+        "Start the 8L axle in the last hole of the near 9L beam and through the 5L.\nLift a 3L beam from below. Push through its rear hole.\nStop flush with its inner face.",
+        "Start 8L-akslingen i siste hull i den nærmeste 9L-bjelken og gjennom 5L.\nLøft en 3L-bjelke nedenfra. Skyv gjennom det bakre hullet.\nStopp i flukt med innsiden.",
+        "Вставьте ось 8L в крайнее отверстие ближней балки 9L и в балку 5L.\nПоднимите балку 3L снизу. Продвиньте ось в заднее отверстие.\nКонец вровень с внутренней стороной.",
+        "Stecke die 8L-Achse ins letzte Loch des nahen 9L-Balkens und durch den 5L-Balken.\nHebe einen 3L-Balken von unten an. Schiebe die Achse durchs hintere Loch.\nStoppe bündig mit der Innenseite."
       ],
-      "parts": "95652-15:1"
+      "parts": "3707-0:1 32523-0:1"
     },
     {
       "text": [
-        "Slide a 3L beam up each side of the sensor foot.\nHold both 5L beams straight and align all holes.",
-        "Skyv en 3L bjelke opp på hver side av sensorfoten.\nHold begge 5L-bjelkene rette og rett inn hullene.",
-        "Подведите снизу по балке 3L с каждой стороны ножки датчика.\nДержите обе балки 5L прямо и совместите отверстия.",
-        "Schiebe je einen 3L Balken von unten neben den Sensorfuß.\nHalte beide 5L-Balken gerade und richte die Löcher aus."
+        "Lower the sensor. Eyes forward, socket towards the motor.\nPush the axle through its foot. Lift the other 3L from below.\nPush through its rear hole and both far beams. Centre the axle.",
+        "Senk sensoren. Øynene frem, kontakten mot motoren.\nSkyv akslingen gjennom foten. Løft den andre 3L-bjelken nedenfra.\nSkyv gjennom det bakre hullet og begge bjelkene på motsatt side. Sentrer akslingen.",
+        "Опустите датчик. Глаза вперёд, разъём к мотору.\nПродвиньте ось через ножку. Поднимите вторую балку 3L снизу.\nПроведите ось через заднее отверстие и обе дальние балки. Выровняйте ось.",
+        "Senke den Sensor ab. Augen nach vorn, Buchse zum Motor.\nSchiebe die Achse durch den Fuß. Hebe den zweiten 3L-Balken von unten an.\nSchiebe sie durchs hintere Loch und die beiden fernen Balken. Zentriere die Achse."
       ],
-      "parts": "32523-0:2"
+      "parts": "95652-15:1 32523-0:1"
     },
     {
       "text": [
-        "Centre the 8L axle at the back through seven layers.\nCentre the 6L axle at the front through five layers.",
-        "Sentrer 8L akslingen bak gjennom sju lag.\nSentrer 6L akslingen foran gjennom fem lag.",
-        "Выровняйте заднюю ось 8L в семи слоях.\nВыровняйте переднюю ось 6L в пяти слоях.",
-        "Zentriere die hintere 8L Achse durch sieben Lagen.\nZentriere die vordere 6L Achse durch fünf Lagen."
+        "Line up the five front holes.\nCentre the 6L axle at the front through five layers.",
+        "Rett inn de fem hullene foran.\nSentrer 6L akslingen foran gjennom fem lag.",
+        "Совместите пять передних отверстий.\nВыровняйте переднюю ось 6L в пяти слоях.",
+        "Richte die fünf vorderen Löcher aus.\nZentriere die vordere 6L Achse durch fünf Lagen."
       ],
-      "parts": "3707-0:1 3706-0:1"
-    },
-    {
-      "text": [
-        "Slide a thin bush onto each tip.",
-        "Skyv en tynn bøssing på hver spiss.",
-        "Наденьте тонкую втулку на каждый конец.",
-        "Schiebe eine dünne Buchse auf jede Spitze."
-      ],
-      "parts": "32123-14:2"
+      "parts": "3706-0:1"
     },
     {
       "text": [
@@ -547,19 +550,28 @@
     },
     {
       "text": [
-        "Push one 9L axle through the motor and one through hole 3 from the rear of each grey rail.\nCentre both with one pitch showing at each end.\nCentre the 10L axle in hole 7 from the rear with 1½ pitches at each end.",
-        "Før én 9L-aksel gjennom motoren og én gjennom hull 3 bakfra på hver grå skinne.\nSentrer begge med én hulldeling ut på hver side.\nSentrer 10L-akselen i hull 7 bakfra med 1½ hulldeling ut på hver side.",
-        "Вставьте одну ось 9L в мотор, вторую в отверстие 3 сзади на каждой серой рейке.\nВыровняйте обе оси, оставив по одному шагу с каждого конца.\nВыровняйте ось 10L в отверстии 7 сзади, оставив по 1½ шага с каждого конца.",
-        "Schiebe eine 9L-Achse durch den Motor und eine durch Loch 3 von hinten an jeder grauen Schiene.\nZentriere beide mit je einem Lochabstand Überstand an jedem Ende.\nZentriere die 10L-Achse in Loch 7 von hinten mit je 1½ Lochabständen Überstand."
+        "Slide a thin bush onto each tip.",
+        "Skyv en tynn bøssing på hver spiss.",
+        "Наденьте тонкую втулку на каждый конец.",
+        "Schiebe eine dünne Buchse auf jede Spitze."
+      ],
+      "parts": "32123-14:2"
+    },
+    {
+      "text": [
+        "9L in motor and hole 3 from rear. Leave 8 mm each end.\n10L in hole 7 from rear. Leave 12 mm each end.\nRest the frame with the shafts level. Check again at each join.",
+        "9L i motor og hull 3 bakfra. La 8 mm stå ut på hver side.\n10L i hull 7 bakfra. La 12 mm stå ut på hver side.\nLegg rammen med akslene vannrett. Sjekk før hver side festes.",
+        "Оси 9L в мотор и отверстие 3 сзади. Оставьте по 8 мм с концов.\nОсь 10L в отверстие 7 сзади. Оставьте по 12 мм с концов.\nПоложите раму так, чтобы оси были горизонтальны. Перед установкой каждой стороны проверьте концы.",
+        "9L in Motor und Loch 3 von hinten. Je 8 mm Überstand.\n10L in Loch 7 von hinten. Je 12 mm Überstand.\nLeg den Rahmen mit waagerechten Achsen ab. Prüfe sie vor jeder Montage."
       ],
       "parts": "60485-71:2 3737-0:1"
     },
     {
       "text": [
-        "Fit the rechargeable pack or six AA cells first.\nWith ports A–D facing the eyes, press the four back holes onto the pins.\nPlug the lead from step 5 into 3 now. Tape the loop behind the gyro, clear of the legs.",
-        "Sett først inn batteripakken eller seks AA-batterier.\nVend A–D mot øynene og trykk de fire hullene på baksiden på pinnene.\nSett kabelen fra trinn 5 i port 3 nå. Teip løkken bak gyroen, unna beina.",
-        "Установите аккумулятор или шесть батареек AA.\nПоверните порты A–D к глазам и насадите блок на четыре штифта задней стороной.\nСразу подключите провод из шага 5 к порту 3. Закрепите петлю лентой за гироскопом вдали от ног.",
-        "Setze zuerst den Akku oder sechs AA-Zellen ein.\nRichte A–D zu den Augen und drücke die vier Löcher der Rückseite auf die Pins.\nStecke das Kabel aus Schritt 5 jetzt in 3. Klebe die Schlaufe hinter dem Gyro fern der Beine fest."
+        "Fit the pack or six AA cells.\nA–D toward the eyes. Press the back onto all four pins.\nPlug the lead from 5 into 3. Keep it behind the gyro.",
+        "Sett inn batteripakken eller seks AA-batterier.\nA–D mot øynene. Trykk baksiden på alle fire pinnene.\nSett ledningen fra 5 i 3. Hold den bak gyroen.",
+        "Установите аккумулятор или шесть батареек AA.\nПорты A–D к глазам. Прижмите заднюю стенку к четырём штифтам.\nПодключите провод из шага 5 к порту 3 за гироскопом.",
+        "Akku oder sechs AA-Zellen einsetzen.\nA–D zu den Augen. Drücke die Rückseite auf alle vier Stifte.\nStecke das Kabel aus 5 in 3. Halte es hinter dem Kreisel."
       ],
       "parts": "95646-15:1"
     },
@@ -862,19 +874,19 @@
     },
     {
       "text": [
-        "Start the rear foot.\nPut long ends through the bottom corners from outside.",
-        "Start med bakfoten.\nFør langendene utenfra gjennom de nederste hjørnene.",
-        "Начните заднюю стопу.\nПроденьте длинные концы снаружи через нижние углы.",
-        "Beginne mit dem hinteren Fuß.\nStecke die langen Enden von außen durch die unteren Ecken."
+        "Rear foot. Push the long ends of both pins in from the back.\nThe bent beam will face the other foot.",
+        "Bakre fot. Skyv de lange pinneendene inn bakfra.\nDen bøyde bjelken skal vende mot den andre foten.",
+        "Задняя стопа. Вставьте оба штифта сзади длинными концами вперёд.\nИзогнутая балка будет обращена к другой стопе.",
+        "Hinterer Fuß. Schieb die langen Stiftenden von hinten hinein.\nDer gebogene Balken zeigt später zum anderen Fuß."
       ],
       "parts": "6558-1:2"
     },
     {
       "text": [
-        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.",
-        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.",
-        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.",
-        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte."
+        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.\nThe ring marks the free toe. It reaches under the EV3.",
+        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.\nRingen viser tåspissen. Den skal inn under EV3.",
+        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.\nКольцо отмечает носок. Он заходит под EV3.",
+        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.\nDer Ring zeigt die Fußspitze. Sie reicht unter den EV3."
       ],
       "parts": "41239-72:1"
     },
@@ -907,19 +919,19 @@
     },
     {
       "text": [
-        "Start the front foot.\nPut long ends through the bottom corners from outside.",
-        "Start med forfoten.\nFør langendene utenfra gjennom de nederste hjørnene.",
-        "Начните переднюю стопу.\nПроденьте длинные концы снаружи через нижние углы.",
-        "Beginne mit dem vorderen Fuß.\nStecke die langen Enden von außen durch die unteren Ecken."
+        "Front foot. Push the long ends in from the front, by the eyes.\nThe bent beams will face each other.",
+        "Fremre fot. Skyv de lange endene inn forfra, ved øynene.\nDe bøyde bjelkene skal vende mot hverandre.",
+        "Передняя стопа. Вставьте штифты спереди, со стороны глаз, длинными концами вперёд.\nИзогнутые балки будут обращены друг к другу.",
+        "Vorderer Fuß. Schieb die langen Enden von vorn bei den Augen hinein.\nDie gebogenen Balken zeigen später zueinander."
       ],
       "parts": "6558-1:2"
     },
     {
       "text": [
-        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.",
-        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.",
-        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.",
-        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte."
+        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.\nThe ring marks the free toe. It reaches under the EV3.",
+        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.\nRingen viser tåspissen. Den skal inn under EV3.",
+        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.\nКольцо отмечает носок. Он заходит под EV3.",
+        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.\nDer Ring zeigt die Fußspitze. Sie reicht unter den EV3."
       ],
       "parts": "41239-72:1"
     },
@@ -943,19 +955,19 @@
     },
     {
       "text": [
-        "Fit the bent beam over both heel pins, short end up.\nPass a 3L axle through the cross and sole, ends flush.\nAsk a helper to hold the far ends of all three shafts steady for the join.",
-        "Trykk vinkelbjelken på hælpinnene med kort ende opp.\nFør en 3L-aksel gjennom krysset og sålen. Endene skal flukte.\nBe noen holde de tre akslene i ro i motsatt ende når du setter på siden.",
-        "Наденьте угловую балку на штифты пятки коротким плечом вверх.\nВставьте ось 3L через крест в подошву заподлицо.\nПопросите помощника придержать дальние концы трёх осей при установке боковины.",
-        "Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.\nSchiebe die 3L-Achse bündig durch Kreuz und Sohle.\nBitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten."
+        "Bent beam on heel pins. Short end up.\n3L through cross and sole. Both ends flush.\nHelper checks 52 and braces far ends.",
+        "Vinkelbjelke på hælpinnene. Kort ende opp.\n3L gjennom kors og såle. Endene i flukt.\nEn hjelper sjekker 52 og støtter motsatt side.",
+        "Уголок на штифты пятки. Короткий конец вверх.\nОсь 3L в крест и подошву заподлицо.\nПомощник проверяет шаг 52 и придерживает дальние концы осей.",
+        "Winkel auf die Fersenstifte. Kurzes Ende hoch.\n3L durch Kreuz und Sohle. Enden bündig.\nHelfer prüft 52 und stützt die Gegenseite."
       ],
       "parts": "32271-71:1 4519-71:1"
     },
     {
       "text": [
-        "Lift the feet. Point both crank pins away from the eyes.\nBefore pressing, line up both red crosses and the rear pin.\nUse the next-to-last hole of the front rocker. Press straight on.",
-        "Løft føttene. La begge sveivtappene peke bort fra øynene.\nRett inn begge røde kryss og den bakre pinnen før du trykker.\nBruk nest siste hull i fremre vippearm. Trykk rett på.",
-        "Поднимите стопы. Направьте оба пальца кривошипов от глаз.\nПеред нажатием совместите оба красных креста и задний штифт.\nИспользуйте предпоследнее отверстие переднего коромысла. Нажмите без перекоса.",
-        "Hebe die Füße an. Beide Kurbelzapfen zeigen von den Augen weg.\nRichte vor dem Andrücken beide roten Kreuze und den hinteren Pin aus.\nNimm das vorletzte Loch der vorderen Schwinge. Schiebe die Seite gerade auf."
+        "Lift the feet. Point both crank pins away from the eyes.\nInside view. Brace both ends. Align two crosses and the rear pin.\nPress straight into the second-last front rocker hole.",
+        "Løft føttene. La begge sveivtappene peke bort fra øynene.\nSett innenfra. Støtt endene. Treff begge kryss og bakre pinne.\nTrykk rett inn i nest siste hull i fremre vippearm.",
+        "Поднимите стопы. Направьте оба пальца кривошипов от глаз.\nВид изнутри. Подоприте концы. Совместите оба креста и задний штифт.\nВставьте прямо в предпоследнее отверстие переднего коромысла.",
+        "Hebe die Füße an. Beide Kurbelzapfen zeigen von den Augen weg.\nInnenansicht. Enden stützen. Beide Kreuze und hinteren Stift ausrichten.\nDrücke gerade ins vorletzte Loch der vorderen Schwinge."
       ],
       "parts": ""
     },
@@ -1267,19 +1279,19 @@
     },
     {
       "text": [
-        "Start the rear foot.\nPut long ends through the bottom corners from outside.",
-        "Start med bakfoten.\nFør langendene utenfra gjennom de nederste hjørnene.",
-        "Начните заднюю стопу.\nПроденьте длинные концы снаружи через нижние углы.",
-        "Beginne mit dem hinteren Fuß.\nStecke die langen Enden von außen durch die unteren Ecken."
+        "Rear foot. Push the long ends of both pins in from the back.\nThe bent beam will face the other foot.",
+        "Bakre fot. Skyv de lange pinneendene inn bakfra.\nDen bøyde bjelken skal vende mot den andre foten.",
+        "Задняя стопа. Вставьте оба штифта сзади длинными концами вперёд.\nИзогнутая балка будет обращена к другой стопе.",
+        "Hinterer Fuß. Schieb die langen Stiftenden von hinten hinein.\nDer gebogene Balken zeigt später zum anderen Fuß."
       ],
       "parts": "6558-1:2"
     },
     {
       "text": [
-        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.",
-        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.",
-        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.",
-        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte."
+        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.\nThe ring marks the free toe. It reaches under the EV3.",
+        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.\nRingen viser tåspissen. Den skal inn under EV3.",
+        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.\nКольцо отмечает носок. Он заходит под EV3.",
+        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.\nDer Ring zeigt die Fußspitze. Sie reicht unter den EV3."
       ],
       "parts": "41239-72:1"
     },
@@ -1312,19 +1324,19 @@
     },
     {
       "text": [
-        "Start the front foot.\nPut long ends through the bottom corners from outside.",
-        "Start med forfoten.\nFør langendene utenfra gjennom de nederste hjørnene.",
-        "Начните переднюю стопу.\nПроденьте длинные концы снаружи через нижние углы.",
-        "Beginne mit dem vorderen Fuß.\nStecke die langen Enden von außen durch die unteren Ecken."
+        "Front foot. Push the long ends in from the front, by the eyes.\nThe bent beams will face each other.",
+        "Fremre fot. Skyv de lange endene inn forfra, ved øynene.\nDe bøyde bjelkene skal vende mot hverandre.",
+        "Передняя стопа. Вставьте штифты спереди, со стороны глаз, длинными концами вперёд.\nИзогнутые балки будут обращены друг к другу.",
+        "Vorderer Fuß. Schieb die langen Enden von vorn bei den Augen hinein.\nDie gebogenen Balken zeigen später zueinander."
       ],
       "parts": "6558-1:2"
     },
     {
       "text": [
-        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.",
-        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.",
-        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.",
-        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte."
+        "From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.\nThe ring marks the free toe. It reaches under the EV3.",
+        "Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.\nRingen viser tåspissen. Den skal inn under EV3.",
+        "От внешней пятки отсчитайте отверстия 2 и 6 на балке 13L. Наденьте их на штифты.\nКольцо отмечает носок. Он заходит под EV3.",
+        "Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.\nDer Ring zeigt die Fußspitze. Sie reicht unter den EV3."
       ],
       "parts": "41239-72:1"
     },
@@ -1348,19 +1360,19 @@
     },
     {
       "text": [
-        "Fit the bent beam over both heel pins, short end up.\nPass a 3L axle through the cross and sole, ends flush.\nAsk a helper to hold the far ends of all three shafts steady for the join.",
-        "Trykk vinkelbjelken på hælpinnene med kort ende opp.\nFør en 3L-aksel gjennom krysset og sålen. Endene skal flukte.\nBe noen holde de tre akslene i ro i motsatt ende når du setter på siden.",
-        "Наденьте угловую балку на штифты пятки коротким плечом вверх.\nВставьте ось 3L через крест в подошву заподлицо.\nПопросите помощника придержать дальние концы трёх осей при установке боковины.",
-        "Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.\nSchiebe die 3L-Achse bündig durch Kreuz und Sohle.\nBitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten."
+        "Bent beam on heel pins. Short end up.\n3L through cross and sole. Both ends flush.\nHelper checks 52 and braces far ends.",
+        "Vinkelbjelke på hælpinnene. Kort ende opp.\n3L gjennom kors og såle. Endene i flukt.\nEn hjelper sjekker 52 og støtter motsatt side.",
+        "Уголок на штифты пятки. Короткий конец вверх.\nОсь 3L в крест и подошву заподлицо.\nПомощник проверяет шаг 52 и придерживает дальние концы осей.",
+        "Winkel auf die Fersenstifte. Kurzes Ende hoch.\n3L durch Kreuz und Sohle. Enden bündig.\nHelfer prüft 52 und stützt die Gegenseite."
       ],
       "parts": "32271-71:1 4519-71:1"
     },
     {
       "text": [
-        "Keep the first pair low. Point both new crank pins toward the eyes.\nBefore pressing, line up both red crosses and the rear pin.\nUse the next-to-last hole of the front rocker. Press straight on.",
-        "Hold første par nede. Pek begge nye sveivtapper mot øynene.\nRett inn begge røde kryss og den bakre pinnen før du trykker.\nBruk nest siste hull i fremre vippearm. Trykk rett på.",
-        "Первая пара внизу. Направьте оба новых пальца к глазам.\nПеред нажатием совместите оба красных креста и задний штифт.\nИспользуйте предпоследнее отверстие переднего коромысла. Нажмите без перекоса.",
-        "Halte das erste Paar unten. Beide neuen Zapfen zeigen zu den Augen.\nRichte vor dem Andrücken beide roten Kreuze und den hinteren Pin aus.\nNimm das vorletzte Loch der vorderen Schwinge. Schiebe die Seite gerade auf."
+        "Keep the first pair low. Point both new crank pins toward the eyes.\nInside view. Brace both ends. Align two crosses and the rear pin.\nPress straight into the second-last front rocker hole.",
+        "Hold første par nede. Pek begge nye sveivtapper mot øynene.\nSett innenfra. Støtt endene. Treff begge kryss og bakre pinne.\nTrykk rett inn i nest siste hull i fremre vippearm.",
+        "Первая пара внизу. Направьте оба новых пальца к глазам.\nВид изнутри. Подоприте концы. Совместите оба креста и задний штифт.\nВставьте прямо в предпоследнее отверстие переднего коромысла.",
+        "Halte das erste Paar unten. Beide neuen Zapfen zeigen zu den Augen.\nInnenansicht. Enden stützen. Beide Kreuze und hinteren Stift ausrichten.\nDrücke gerade ins vorletzte Loch der vorderen Schwinge."
       ],
       "parts": ""
     },
@@ -1375,19 +1387,19 @@
     },
     {
       "text": [
-        "Power off. Check the lead. Turn by hand once in the air, then on the floor.\nWatch both exchanges. Feet must clear each other and the EV3.\nIf they catch or twist, reseat the pins and cross axle.",
-        "Strøm av. Sjekk kabelen. Drei for hånd én runde i lufta, så på gulvet.\nSe begge skiftene. Føttene må gå klar av hverandre og EV3.\nVed vridning eller stopp, sett pinnene og tverrakselen inn igjen.",
-        "Отключи питание. Проверь кабель. Вручную сделай оборот на весу, потом на полу.\nПроверь обе смены опоры. Стопы не задевают друг друга и EV3.\nЕсли цепляются или разворачиваются, вставь штифты и поперечную ось заново.",
-        "Strom aus. Prüfe das Kabel. Dreh von Hand einmal angehoben und einmal am Boden.\nPrüfe beide Wechsel. Die Füße dürfen weder einander noch den EV3 berühren.\nBei Klemmen oder Verdrehen Stifte und Querachse neu einsetzen."
+        "Off. Unplug B. Nudge the circled bush farthest from a post.\nKeep fingers outside. Pause and switch ends before a post nears.\nTurn once lifted, once on the floor. Stop for rubbing or toe gaps under 4 mm. See Projects.",
+        "Av. Trekk ut B. Skyv på hylsen i ring lengst fra en stolpe.\nHold fingrene utenfor. Stans og bytt ende før stolpen kommer nær.\nDrei én gang løftet og én på gulvet. Stopp ved gnissing eller tågap under 4 mm. Se Prosjekter.",
+        "Выключите. Отключите B. Толкните отмеченную втулку дальше от стойки.\nПальцы снаружи. Заранее остановитесь и смените конец.\nСделайте по обороту на весу и на полу. При трении или зазоре между носками меньше 4 мм остановитесь. См. «Проекты».",
+        "Aus. B abziehen. Die markierte Buchse weiter weg vom Pfosten anschieben.\nFinger außen lassen. Rechtzeitig anhalten und das Ende wechseln.\nEine Runde angehoben, eine am Boden. Bei Reiben oder unter 4 mm Zehenabstand anhalten. Siehe Projekte."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Watch one rod tip. It travels nearly straight, then lifts.\nAt the bottom the crank pin moves toward the eyes while the feet sweep back.",
-        "Følg stangtoppen. Den går nesten rett og løftes så.\nNederst går sveivtappen mot øynene mens føttene går bakover.",
-        "Проследите за концом тяги. Он идёт почти прямо, затем поднимается.\nВнизу ось кривошипа идёт к глазам, а стопы назад.",
-        "Folge dem Stangenende. Es läuft fast gerade und hebt dann ab.\nUnten läuft der Zapfen zu den Augen, die Füße streichen zurück."
+        "Watch the circled tip. It travels back almost level, then rises to return.\nWhen the crank pin is lowest it moves toward the eyes. The planted foot moves back.",
+        "Se på enden i ringen. Den går nesten vannrett bakover og løftes på vei tilbake.\nNår veivtappen er nederst, går den mot øynene. Foten på gulvet går bakover.",
+        "Следите за концом в кружке. Он идёт назад почти горизонтально и поднимается на обратном пути.\nВ нижней точке палец кривошипа идёт к глазам. Опорная стопа идёт назад.",
+        "Beobachte das eingekreiste Ende. Es läuft fast waagerecht zurück und hebt sich auf dem Rückweg.\nAm tiefsten Punkt läuft der Kurbelstift zu den Augen. Der belastete Fuß bewegt sich zurück."
       ],
       "parts": ""
     },
@@ -1402,10 +1414,10 @@
     },
     {
       "text": [
-        "Connect the lower gyro to 1 with 25 cm.\nKeep the loop behind the EV3, inside the legs.",
-        "Koble gyroen nederst til 1 med 25 cm.\nHold buen bak EV3, innenfor beina.",
-        "Нижний гироскоп подключите к 1 кабелем 25 см.\nОставьте петлю за EV3 между ногами.",
-        "Verbinde den unteren Gyrosensor mit 1 über 25 cm.\nHalte die Schlaufe hinter dem EV3 zwischen den Beinen."
+        "Connect the lower gyro to 1 with 25 cm.\nBend the loop back behind the EV3, between the legs. Keep it above the bottom edge of the EV3.",
+        "Koble gyroen nederst til 1 med 25 cm.\nBøy løkken bakover bak EV3, mellom beina. Hold den over underkanten av EV3.",
+        "Нижний гироскоп подключите к 1 кабелем 25 см.\nОтведите петлю назад между ногами за EV3. Держите её выше нижнего края EV3.",
+        "Verbinde den unteren Gyrosensor mit 1 über 25 cm.\nBiege die Schlaufe nach hinten zwischen die Beine. Bleib über der Unterkante des EV3."
       ],
       "parts": ""
     },
@@ -1420,57 +1432,57 @@
     },
     {
       "text": [
-        "Connect the eyes to 2. Lay the 35 cm lead flat on the battery side of the motor.\nTape slack to fixed parts only, clear of cranks and the charger.\nTurn by hand again before switching on.",
-        "Koble øynene til 2. Legg kabelen på 35 cm flatt på batterisiden av motoren.\nTeip slakk til faste deler, unna sveiver og ladekontakt.\nDrei for hånd før du slår på.",
-        "Подключите глаза к порту 2. Уложите провод 35 см плашмя вдоль мотора со стороны батареи.\nЗакрепите запас лентой на раме вдали от кривошипов и зарядного гнезда.\nПеред включением снова проверните вручную.",
-        "Verbinde die Augen mit 2. Lege das 35 cm lange Kabel flach an die Akkuseite des Motors.\nKlebe lose Bögen am festen Rahmen fern von Kurbeln und Ladebuchse fest.\nDrehe vor dem Einschalten von Hand."
+        "Eyes to 2, 35 cm. Lay flat on the battery side of the motor.\nTape loops to the cases. Keep all slack above the bottom of the EV3, between the legs.\nPower off. Unplug B. Repeat 144. Check loops again, then reconnect B.",
+        "Øynene til 2, 35 cm. Legg flatt på motorsiden mot batteriet.\nTeip løkkene til husene. Hold all slakk mellom beina, over underkanten av EV3.\nStrøm av. Trekk ut B. Gjenta 144. Sjekk løkkene igjen og koble til B.",
+        "От глаз к 2, 35 см. Уложите провод плашмя на мотор со стороны батареи.\nПриклейте петли к корпусам. Уберите слабину между ногами выше нижнего края EV3.\nПитание выключено. Отключите B. Повторите 144. Проверьте петли и подключите B.",
+        "Augen an 2, 35 cm. Flach an die Batterieseite des Motors legen.\nKlebe die Schlaufen an den Gehäusen fest. Halte sie zwischen den Beinen über der EV3-Unterkante.\nStrom aus. Zieh B ab. Wiederhole 144. Prüfe die Schlaufen und steck B wieder ein."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Only for cup.py after two empty walks. No water.\nLay the card on the flat motor top, clear of the raised edge.\nTape both sides of the dry cup to the motor across the card.",
-        "Kun til cup.py etter to turer uten last. Ikke bruk vann.\nLegg kortet på den flate motortoppen innenfor kanten.\nTeip begge sider av det tørre begeret til motoren over kortet.",
-        "Только для cup.py после двух проходов без груза. Без воды.\nПоложите карточку на плоскую часть мотора до выступа.\nЗакрепите сухой стакан с двух сторон лентой через карточку к мотору.",
-        "Nur für cup.py nach zwei Läufen ohne Last. Kein Wasser.\nLege die Karte auf die flache Motorfläche vor der erhöhten Kante.\nKlebe den trockenen Becher beidseitig über die Karte am Motor fest."
+        "First walk? Skip to 151. After two empty walks, power off. Clear 400 mm.\nLay the card on the flat motor top, clear of the raised edge.\nTape the dry cup on both sides. Leave the cable tape in place.",
+        "Første tur? Gå til 151. Etter to turer uten kopp, slå av. Rydd 400 mm.\nLegg kortet på den flate motortoppen innenfor kanten.\nTeip den tørre koppen på begge sider. La kabelteipen sitte.",
+        "Первый запуск? К шагу 151. После двух проходов без стакана выключите питание. Освободите 400 мм.\nПоложите карточку на плоскую часть мотора до выступа.\nПриклейте сухой стаканчик с двух сторон. Не сдвигайте ленту кабеля.",
+        "Erster Lauf? Weiter bei 151. Nach zwei leeren Läufen ausschalten. 400 mm freihalten.\nLege die Karte auf die flache Motorfläche vor der erhöhten Kante.\nTrockenen Becher beidseitig festkleben. Kabelband sitzen lassen."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Run distance.py on a clear level floor without the cup.\nHands clear. Tap Left (up) for a quarter turn.\nBackwards or stuck? Press red. Do not restart. Only after forward travel, reset as in Projects.",
-        "Kjør distance.py på flatt, fritt gulv uten kopp.\nHendene unna. Trykk venstre (opp) for en kvart runde.\nBakover eller fast? Trykk rødt. Ikke start igjen. Bare ved framgang går du til nullstilling i Prosjekter.",
-        "Запусти distance.py на свободном ровном полу без стаканчика.\nУбери руки. Нажми влево (вверх) для четверти оборота.\nЗастрял или пошёл назад? Нажми красную кнопку. Не перезапускай. Только после движения вперёд переходи к настройке в проектах.",
-        "Starte distance.py auf ebenem, freiem Boden ohne Becher.\nHände weg. Drück links (oben) für eine Vierteldrehung.\nRückwärts oder fest? Drück Rot. Kein Neustart. Nur bei Vorwärtsfahrt weiter zum Zurücksetzen in den Projekten."
+        "No cup. Model files below → distance.py. Brick Studio → Open code.\nClear floor. Run and tap Left (up) for ¼ turn. Stand clear.\nBackwards or stuck? Red stop. Only continue with about 32 mm forward and Est. mm. See Projects.",
+        "Uten kopp. Modellfiler nederst → distance.py. Brick Studio → Åpne kode.\nFritt gulv. Kjør og trykk venstre (opp) for ¼ runde. Hold avstand.\nBakover eller fast? Rød stopp. Fortsett bare med ca. 32 mm frem og Est. mm. Se Prosjekter.",
+        "Без стакана. Файлы модели внизу → distance.py. Brick Studio → Открыть код.\nНа свободном полу запустите и нажмите влево (вверх) на ¼ оборота. Отойдите.\nНазад или заело? Красный стоп. Для продолжения нужны около 32 мм вперёд и Est. mm. См. «Проекты».",
+        "Ohne Becher. Modelldateien unten → distance.py. Brick Studio → Code öffnen.\nFreier Boden. Starten und links (oben) für ¼ Runde drücken. Abstand halten.\nRückwärts oder fest? Roter Stopp. Nur mit etwa 32 mm vorwärts und Est. mm weiter. Siehe Projekte."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Switch off and remove the cup.\nUnclip B, 1, 2 and 3 at the brick. Free any tape on the case.",
-        "Slå av og ta av begeret.\nLøsne B, 1, 2 og 3 på EV3. Ta av teip på huset.",
-        "Выключите питание и снимите стакан.\nОтсоедините B, 1, 2 и 3 от блока. Снимите ленту с корпуса.",
-        "Schalte aus und nimm den Becher ab.\nLöse B, 1, 2 und 3 am EV3. Entferne das Klebeband am Gehäuse."
+        "Off. Remove cup and card.\nUnclip B, 1, 2 and 3 at the brick. Free case tape.\nHold plugs clear. A helper supports the frame, feet off the table.",
+        "Slå av. Ta av kopp og kort.\nLøsne B, 1, 2 og 3 på EV3 og teip på huset.\nHold pluggene unna. En hjelper holder rammen med føttene over bordet.",
+        "Выключите. Снимите стакан и картон.\nОтсоедините B, 1, 2 и 3 от EV3. Снимите ленту с корпуса.\nУберите штекеры в стороны. Помощник держит раму на весу.",
+        "Aus. Becher und Karte abnehmen.\nB, 1, 2 und 3 am EV3 lösen. Klebeband vom Gehäuse abziehen.\nStecker beiseite. Helfer hält Rahmen mit den Füßen über dem Tisch."
       ],
       "parts": "",
       "optional": 1
     },
     {
       "text": [
-        "Support the frame with the screen side feet down as in 97.\nRemove the thin bush from step 98.\nPull that whole side straight off the shafts.",
-        "Støtt rammen med føttene på skjermsiden nede som i 97.\nTa av den tynne bøssingen fra trinn 98.\nTrekk hele siden rett av akslingene.",
-        "Поддержите раму, опустив стопы со стороны экрана как на шаге 97.\nСнимите тонкую втулку шага 98.\nСтяните всю боковину прямо с осей.",
-        "Stütze den Rahmen wie in Schritt 97 mit den Füßen auf der Displayseite unten ab.\nEntferne die dünne Buchse aus Schritt 98.\nZiehe die ganze Seite gerade ab."
+        "Screen cranks to rear as in 97.\nNudge the circled bush up about 6 mm from outside.\nEqual gaps at both EV3 ends? Hold there.",
+        "Sveivene på skjermsiden bakover som i 97.\nSkyv hylsen i ringen ca. 6 mm opp fra utsiden.\nLik åpning i begge ender av EV3? Hold der.",
+        "Кривошипы со стороны экрана назад, как в шаге 97.\nСнаружи поднимите отмеченную втулку примерно на 6 мм.\nРавные зазоры по краям EV3? Удерживайте так.",
+        "Kurbeln auf der Displayseite wie in 97 nach hinten.\nMarkierte Buchse von außen etwa 6 mm anheben.\nGleiche Lücken an beiden EV3-Enden? So halten."
       ],
       "parts": "",
       "optional": 1
     },
     {
       "text": [
-        "Pull the EV3 sideways off its four pins.\nFit the pack or six AA cells and close the cover.\nRepeat 53, 97–98 and 144–149.",
-        "Trekk EV3 sidelengs av de fire pinnene.\nSett inn pakken eller seks AA-batterier og lukk dekselet.\nGjenta 53, 97–98 og 144–149.",
-        "Снимите EV3 с четырёх штифтов вбок.\nУстановите аккумулятор или шесть элементов AA и закройте крышку.\nПовторите 53, 97–98 и 144–149.",
-        "Ziehe den EV3 seitlich von vier Stiften.\nSetze Akku oder sechs AA-Zellen ein und schließe den Deckel.\nWiederhole 53, 97–98 und 144–149."
+        "Helper pushes from behind. Take EV3 straight out. If it catches, re-centre.\nChange pack or 6 AAs and lid. Refit on four pins as in 53.\nReset as in 97. Repeat 144–149. Reconnect only at EV3.",
+        "Hjelperen skyver bakfra. Ta EV3 rett ut. Hekter den? Sentrer igjen.\nBytt batteri eller 6 AA med lokk. Tilbake på fire pinner som i 53.\nStill som i 97. Gjenta 144–149. Koble bare til på EV3.",
+        "Помощник давит сзади. Выньте EV3 прямо на себя. Заедает? Выровняйте.\nЗамените аккумулятор или 6 AA с крышкой. Верните на четыре штифта по шагу 53.\nВерните позу 97. Повторите 144–149. Подключайте только к EV3.",
+        "Helfer drückt von hinten. EV3 gerade herausnehmen. Hakt er, neu ausrichten.\nAkku oder 6 AA mit Deckel wechseln. Wie in 53 auf vier Stifte setzen.\nStellung wie in 97. Wiederhole 144–149. Nur am EV3 anschließen."
       ],
       "parts": "",
       "optional": 1

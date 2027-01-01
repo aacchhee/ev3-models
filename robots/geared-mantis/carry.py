@@ -8,25 +8,62 @@ LEFT = "C"
 
 @classroom
 def lesson(robot: ClassroomRobot):
-    # Start with the right arm straight ahead and the pads empty.
-    robot.reset_degrees(JAWS)
+    # Check distinct motor ports before the first move.
+    robot.wheels(LEFT, JAWS)
+    robot.wheels(RIGHT, JAWS)
+    robot.wheels(LEFT, RIGHT)
+    robot.move_brake("brake")
+    robot.motor_brake(JAWS, "brake")
+    # Set the right arm straight ahead with empty pads before starting.
+    robot.write("Right arm straight?", 1)
+    robot.write("Pads empty?", 2)
+    robot.write("Centre if ready", 3)
+    robot.write("Hold Left to stop", 4)
     robot.reset_timer()
-    robot.motor_start_at(JAWS, 3)
-    while robot.degrees(JAWS) < 4 and robot.timer() < 0.45:
-        robot.wait(0.01)
-    robot.motor_stop(JAWS)
-    angle = robot.degrees(JAWS)
-
-    # Prove free travel beyond the accepted loaded range before pickup.
-    ok = angle >= 4 and angle <= 5
+    ok = robot.button_is("left", "released")
+    fresh = False
+    ready = False
+    while ok and not ready and robot.timer() < 15:
+        if robot.button_is("center", "released"):
+            fresh = True
+        elif fresh:
+            ready = True
+        if robot.button_is("left"):
+            ok = False
+        robot.wait(0.025)
+    while ok and robot.button_is("center") and robot.timer() < 17:
+        if robot.button_is("left"):
+            ok = False
+        robot.wait(0.025)
+    if not ready or robot.button_is("center") or robot.button_is("left"):
+        ok = False
+    robot.clear()
+    robot.reset_degrees(JAWS)
+    # Stop early and check the settled reading before opening.
+    if ok:
+        robot.reset_timer()
+        robot.motor_start_at(JAWS, 3)
+        while ok and robot.degrees(JAWS) < 3 and robot.timer() < 0.65:
+            if robot.button_is("left"):
+                ok = False
+            robot.wait(0.005)
+        robot.motor_stop(JAWS)
+        robot.wait(0.16)
+        angle = robot.degrees(JAWS)
+        if angle < 3 or angle > 7 or robot.button_is("left"):
+            ok = False
     if ok:
         robot.reset_timer()
         robot.motor_start_at(JAWS, -4)
-        while robot.degrees(JAWS) > -8 and robot.timer() < 0.45:
-            robot.wait(0.01)
+        while ok and robot.degrees(JAWS) > -7 and robot.timer() < 0.65:
+            if robot.button_is("left"):
+                ok = False
+            robot.wait(0.005)
         robot.motor_stop(JAWS)
+        robot.wait(0.16)
         angle = robot.degrees(JAWS)
-        ok = angle >= -11 and angle <= -8
+        if angle < -12 or angle > -7 or robot.button_is("left"):
+            ok = False
     if ok:
         robot.reset_degrees(LEFT)
         robot.reset_degrees(RIGHT)
@@ -39,48 +76,92 @@ def lesson(robot: ClassroomRobot):
             robot.wait(0.02)
             left = robot.degrees(LEFT)
             right = robot.degrees(RIGHT)
-            ok = left >= 0 and right >= 0 and abs(left - right) <= 6
+            if robot.button_is("left") or robot.degrees(JAWS) < -12 or robot.degrees(JAWS) > -7:
+                ok = False
+            if left < 0 or right < 0 or abs(left - right) > 6:
+                ok = False
         robot.motor_stop(LEFT)
         robot.motor_stop(RIGHT)
-        if ok:
-            ok = left >= 74 and right >= 74
+        robot.wait(0.16)
+        left = robot.degrees(LEFT)
+        right = robot.degrees(RIGHT)
+        if left < 74 or right < 74 or left > 86 or right > 86 or abs(left - right) > 6:
+            ok = False
+        if robot.button_is("left") or robot.degrees(JAWS) < -12 or robot.degrees(JAWS) > -7:
+            ok = False
+    # Take up play well before reaching the paper.
     if ok:
-        # Take up play in the closing direction. Use a short, low-power squeeze.
-        robot.wait(0.2)
-
         robot.reset_timer()
         robot.motor_start_at(JAWS, 3)
-        while robot.degrees(JAWS) < -3 and robot.timer() < 0.45:
-            robot.wait(0.01)
+        while ok and robot.degrees(JAWS) < -5 and robot.timer() < 0.65:
+            if robot.button_is("left"):
+                ok = False
+            robot.wait(0.005)
         robot.motor_stop(JAWS)
+        robot.wait(0.16)
         angle = robot.degrees(JAWS)
-
-        ok = angle >= -3 and angle <= -2
+        if angle < -5 or angle > -1 or robot.button_is("left"):
+            ok = False
     if ok:
         robot.reset_timer()
         robot.motor_power(JAWS, 9)
-        while robot.degrees(JAWS) < 3 and robot.timer() < 0.23:
-            robot.wait(0.005)
-        robot.motor_stop(JAWS)
-        robot.wait(0.2)
+        while ok and robot.timer() < 0.23:
+            if robot.degrees(JAWS) >= 3 or robot.button_is("left"):
+                robot.motor_stop(JAWS)
+                ok = False
+            else:
+                robot.wait(0.005)
+        # The last wait can cross the timer limit. Read once more under load.
+        if ok:
+            if robot.degrees(JAWS) >= 3:
+                ok = False
+            robot.motor_stop(JAWS)
+        # Keep any observed empty reading through the brake and settling time.
+        for sample in range(20):
+            if robot.degrees(JAWS) >= 3 or robot.button_is("left"):
+                ok = False
+            robot.wait(0.01)
         grip = robot.degrees(JAWS)
-        ok = grip >= -1 and grip <= 2 and robot.button_is("right", "released")
+        if grip < -1 or grip > 2 or robot.button_is("right") or robot.button_is("left"):
+            ok = False
     if ok:
-        # Tug only the long paper tail. Press and release Right only if it holds.
+        # Require a fresh press after the paper passes a gentle pull.
+        robot.write("Tug tail. Holds?", 2)
         robot.led("orange")
+        # Give the pull its own interval before offering confirmation.
+        for sample in range(20):
+            if robot.button_is("left") or robot.button_is("right") or robot.degrees(JAWS) != grip:
+                ok = False
+            robot.wait(0.025)
+        if robot.button_is("left") or robot.button_is("right") or robot.degrees(JAWS) != grip:
+            ok = False
+    if ok:
+        robot.write("Right if yes", 3)
         robot.reset_timer()
         held = False
-        while not held and robot.timer() < 8:
-            held = robot.button_is("right", "pressed")
-            robot.wait(0.04)
+        while ok and not held and robot.timer() < 8:
+            if robot.button_is("left") or robot.degrees(JAWS) != grip:
+                ok = False
+            held = robot.button_is("right")
+            robot.wait(0.025)
         robot.reset_timer()
-        while robot.button_is("right", "pressed") and robot.timer() < 2:
-            robot.wait(0.04)
-        robot.wait(0.4)
-        ok = held and robot.button_is("right", "released") and robot.degrees(JAWS) == grip
+        while ok and robot.button_is("right") and robot.timer() < 2:
+            if robot.button_is("left") or robot.degrees(JAWS) != grip:
+                ok = False
+            robot.wait(0.025)
+        if not held or robot.button_is("right"):
+            ok = False
+        # Latch even a temporary opening or stop request before motion.
+        for sample in range(16):
+            if robot.button_is("left") or robot.button_is("right") or robot.degrees(JAWS) != grip:
+                ok = False
+            robot.wait(0.025)
+        if ok:
+            robot.clear()
+            robot.led("green")
+        if robot.button_is("left") or robot.button_is("right") or robot.degrees(JAWS) != grip:
+            ok = False
     if ok:
-        robot.led("green")
-
         robot.reset_degrees(LEFT)
         robot.reset_degrees(RIGHT)
         robot.reset_timer()
@@ -92,19 +173,31 @@ def lesson(robot: ClassroomRobot):
             robot.wait(0.02)
             left = -robot.degrees(LEFT)
             right = -robot.degrees(RIGHT)
-            ok = robot.degrees(JAWS) == grip and left >= 0 and right >= 0 and abs(left - right) <= 6
+            if robot.button_is("left") or robot.degrees(JAWS) != grip:
+                ok = False
+            if left < 0 or right < 0 or abs(left - right) > 6:
+                ok = False
         robot.motor_stop(LEFT)
         robot.motor_stop(RIGHT)
-        if ok:
-            ok = left >= 112 and right >= 112
+        robot.wait(0.16)
+        left = -robot.degrees(LEFT)
+        right = -robot.degrees(RIGHT)
+        if left < 112 or right < 112 or left > 124 or right > 124 or abs(left - right) > 6:
+            ok = False
+        if robot.button_is("left") or robot.degrees(JAWS) != grip:
+            ok = False
     if ok:
         robot.reset_timer()
         robot.motor_start_at(JAWS, -4)
-        while robot.degrees(JAWS) > -8 and robot.timer() < 0.45:
-            robot.wait(0.01)
+        while ok and robot.degrees(JAWS) > -7 and robot.timer() < 0.65:
+            if robot.button_is("left"):
+                ok = False
+            robot.wait(0.005)
         robot.motor_stop(JAWS)
+        robot.wait(0.16)
         angle = robot.degrees(JAWS)
-        ok = angle >= -11 and angle <= -8
+        if angle < -12 or angle > -7 or robot.button_is("left"):
+            ok = False
     if ok:
         robot.reset_degrees(LEFT)
         robot.reset_degrees(RIGHT)
@@ -117,17 +210,27 @@ def lesson(robot: ClassroomRobot):
             robot.wait(0.02)
             left = -robot.degrees(LEFT)
             right = -robot.degrees(RIGHT)
-            ok = left >= 0 and right >= 0 and abs(left - right) <= 6
+            if robot.button_is("left") or robot.degrees(JAWS) < -12 or robot.degrees(JAWS) > -7:
+                ok = False
+            if left < 0 or right < 0 or abs(left - right) > 6:
+                ok = False
         robot.motor_stop(LEFT)
         robot.motor_stop(RIGHT)
-        if ok:
-            ok = left >= 59 and right >= 59
-
-    if not ok:
-        robot.led("red")
+        robot.wait(0.16)
+        left = -robot.degrees(LEFT)
+        right = -robot.degrees(RIGHT)
+        if left < 59 or right < 59 or left > 71 or right > 71 or abs(left - right) > 6:
+            ok = False
+        if robot.button_is("left") or robot.degrees(JAWS) < -12 or robot.degrees(JAWS) > -7:
+            ok = False
     robot.motor_stop(JAWS)
     robot.motor_stop(LEFT)
     robot.motor_stop(RIGHT)
+    if ok:
+        robot.led("green")
+    else:
+        robot.led("red")
+        robot.write("Stop. Check setup", 2)
 
 
 if __name__ == "__main__":

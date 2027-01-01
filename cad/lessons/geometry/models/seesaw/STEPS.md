@@ -150,27 +150,27 @@ Page 3 of the author's guide.
 
 **EN**
 
-1. Press a grey 9-hole beam onto the two black pins on each side, with its first and third holes from the top. Push a grey pin into the fifth and the seventh hole of each beam, from the outside.
-2. The author's page shows hole 4. By our calculation the arm would then be about 2 mm too short.
-3. Short of six grey pins? Point the white beam away from you. On each rider use black pins in both fifth holes and the left seventh hole. Keep the right seventh pin grey.
+1. Fit both grey 9-hole beams on the side pins using holes 1 and 3 from the top.
+2. From outside put grey pins in holes 5 and 7 on both sides. Count from the top.
+3. Short of six grey pins for the pair? With the white beam pointing away, keep only the right pin in hole 7 grey on each rider. Use black for the other three.
 
 **NB**
 
-1. Trykk en grå bjelke med 9 hull på de to svarte pinnene på hver side, med hull 1 og 3 ovenfra. Skyv en grå pinne inn i hull 5 og hull 7 på hver bjelke, utenfra.
-2. Siden til forfatteren viser hull 4. Etter våre beregninger ville armen da bli omtrent 2 mm for kort.
-3. Mangler du seks grå pinner? La den hvite bjelken peke fra deg. På hver figur bruker du svarte pinner i begge hull 5 og venstre hull 7. Bruk grå i høyre hull 7.
+1. Fest begge grå 9-hullsbjelkene på sidepinnene i hull 1 og 3 ovenfra.
+2. Sett grå pinner utenfra i hull 5 og 7 på begge sider. Tell ovenfra.
+3. Mangler du seks grå pinner til paret? La den hvite bjelken peke fra deg. På hver figur skal bare pinnen i høyre hull 7 være grå. Bruk svarte i de tre andre.
 
 **RU**
 
-1. С каждой стороны наденьте на два чёрных штифта серую балку на 9 отверстий: отверстиями 1 и 3 сверху. В отверстия 5 и 7 каждой балки вставьте снаружи по серому штифту.
-2. На странице автора показано отверстие 4. По нашим расчётам, тогда рука была бы примерно на 2 мм короче, чем нужно.
-3. Не хватает шести серых штифтов? Направьте белую балку от себя. На каждой фигурке поставьте чёрные в оба отверстия 5 и в левое отверстие 7. В правое отверстие 7 поставьте серый.
+1. Наденьте обе серые балки с 9 отверстиями на боковые штифты через отверстия 1 и 3 сверху.
+2. Снаружи вставьте серые штифты в отверстия 5 и 7 с обеих сторон. Считайте сверху.
+3. Не хватает шести серых штифтов на двоих? Направьте белую балку от себя. У каждого оставьте серый штифт только справа в отверстии 7. Остальные три замените чёрными.
 
 **DE**
 
-1. Drücke auf jeder Seite einen grauen 9-Loch-Balken auf die zwei schwarzen Stifte, mit den Löchern 1 und 3 von oben. Stecke in Loch 5 und Loch 7 jedes Balkens von außen je einen grauen Stift.
-2. Die Seite des Autors zeigt Loch 4. Nach unserer Berechnung wäre der Arm dann etwa 2 mm zu kurz.
-3. Fehlen sechs graue Stifte? Richte den weißen Balken von dir weg. Nimm bei jeder Figur schwarze Stifte in beiden Löchern 5 und links in Loch 7. Rechts in Loch 7 bleibt der graue Stift.
+1. Stecke beide grauen 9-Loch-Balken mit Loch 1 und 3 von oben auf die seitlichen Stifte.
+2. Stecke außen auf beiden Seiten graue Stifte in Loch 5 und 7. Zähle von oben.
+3. Fehlen sechs graue Stifte für beide Figuren? Der weiße Balken zeigt von dir weg. Lass bei jeder Figur nur den rechten Stift in Loch 7 grau. Nimm für die anderen drei schwarze.
 
 40490-71 × 2 3673-71 × 4
 
@@ -680,23 +680,27 @@ Page 7 of the author's guide.
 
 **EN**
 
-1. Build a second rider in exactly the same way, steps 1 to 22.
-2. Repeat the same choice at step 6 before turning the rider around. Compare both riders with power off. They must move equally freely.
+1. Repeat steps 1–22 for the second rider.
+2. Before turning it around, match the pin colours at step 6 on both riders. Both white beams point away.
+3. With power off check that both riders move equally freely.
 
 **NB**
 
-1. Bygg en figur til på nøyaktig samme måte, trinn 1 til 22.
-2. Velg samme pinner i trinn 6 før du snur figuren. Sammenlign begge figurene med strømmen av. De må bevege seg like lett.
+1. Gjenta trinn 1–22 for figur nummer to.
+2. Før du snur den, sammenligner du pinnefargene i trinn 6 på begge figurene. Begge hvite bjelker peker fra deg.
+3. Slå av og sjekk at begge figurene beveger seg like lett.
 
 **RU**
 
-1. Соберите вторую фигурку точно так же, шаги 1–22.
-2. До разворота фигурки повторите выбор штифтов на шаге 6. При выключенном питании сравните обе фигурки. Они должны двигаться одинаково легко.
+1. Повторите шаги 1–22 для второй фигурки.
+2. До разворота сравните цвета штифтов из шага 6 на обеих фигурках. Обе белые балки направлены от вас.
+3. При выключенном питании проверьте, что обе фигурки движутся одинаково свободно.
 
 **DE**
 
-1. Baue eine zweite Figur genau gleich, Schritte 1 bis 22.
-2. Wähle in Schritt 6 dieselben Stifte, bevor du die Figur umdrehst. Vergleiche beide Figuren bei ausgeschaltetem Motor. Sie müssen sich gleich leicht bewegen.
+1. Wiederhole die Schritte 1–22 für die zweite Figur.
+2. Vergleiche vor dem Umdrehen die Stiftfarben aus Schritt 6 an beiden Figuren. Beide weißen Balken zeigen von dir weg.
+3. Prüfe ohne Strom, ob sich beide Figuren gleich leicht bewegen.
 
 95658-15 × 1 32009-71 × 2 6558-1 × 10 32009-15 × 1 32278-15 × 1 2780-0 × 18 40490-71 × 2 3673-71 × 8 43093-1 × 4 32524-71 × 8 32316-71 × 2 32523-71 × 4 32526-71 × 4 32073-71 × 1 3713-71 × 1 59443-4 × 2 3749-19 × 2 32140-71 × 2
 
@@ -1242,25 +1246,21 @@ Page 15 of the author's guide.
 
 1. Switch off. Keep fingers clear of the pivot. Both legs must swing freely. Never force them against a stop.
 2. For the 16° start and the blocks, see Projects.
-3. Page 16 is for reference only.
 
 **NB**
 
 1. Slå av. Hold fingrene unna akslingen. Begge beina må svinge fritt. Ikke press mot endestoppene.
 2. Se Prosjekter for start ved 16° og klossene.
-3. Side 16 er bare til sammenligning.
 
 **RU**
 
 1. Выключите питание. Держите пальцы подальше от оси. Ноги должны двигаться свободно. Не давите на упоры.
 2. Начальный угол 16° и подставки описаны в разделе «Проекты».
-3. Страница 16 дана только для сравнения.
 
 **DE**
 
 1. Schalte aus. Halte die Finger vom Drehpunkt fern. Beide Beine müssen frei schwingen. Drücke sie nie gegen einen Anschlag.
 2. Siehe Projekte für den Start bei 16° und die Klötze.
-3. Seite 16 dient nur zum Vergleich.
 
 
 

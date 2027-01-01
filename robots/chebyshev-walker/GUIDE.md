@@ -20,6 +20,10 @@ For distance.py use a 500 mm ruler and a camera.
 
 The eyes on 2 face forward. The large motor on B drives the rear axle. Gyro 1 measures sideways tilt.
 
+Off. B unplugged. Lift the walker. Set both screen pins back as in 97 and both far pins forward as in 142. Set it down. Let go.
+
+Compare both gaps between the stacked toes with a spare yellow half bush. Hold its 4 mm width alongside. Keep fingers out. Lift and turn the crank half a turn. Repeat. Under 4 mm? Stop. Check the ankle pins and axles. Remove any grip tape.
+
 Try without the cup. In 144 hold each ankle and rock the toe. If it clicks, seat both blue ankle pins and the grey cross axle again. If it scrapes, check that both short arms point up. Repeat by hand before plugging in B.
 
 Switch off before charging. The socket is below ports 1–4. Hold the loops clear. To swap the pack or six AA cells see 152–154.
@@ -60,7 +64,7 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 ![3](guide/3.webp)
 
 1. Hold the 3L axles in holes 2 and 9.
-2. Leave the backs flush.
+2. Keep the backs flush. Hold until both sensors are on.
 
 ## 4 / 151
 
@@ -420,29 +424,31 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ## 47 / 151
 
-<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
+<img src="../../studio/guides/own/parts/3707-0.webp" width="73" alt="3707"> **1×** 3707 <img src="../../studio/guides/length-8.svg" width="25" alt="8">  <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
 ![47](guide/47.webp)
 
-1. Hold the distance sensor between the beams.
-2. Its eyes look forward and its socket faces the motor.
+1. Start the 8L axle in the last hole of the near 9L beam and through the 5L.
+2. Lift a 3L beam from below. Push through its rear hole.
+3. Stop flush with its inner face.
 
 ## 48 / 151
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652  <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
 ![48](guide/48.webp)
 
-1. Slide a 3L beam up each side of the sensor foot.
-2. Hold both 5L beams straight and align all holes.
+1. Lower the sensor. Eyes forward, socket towards the motor.
+2. Push the axle through its foot. Lift the other 3L from below.
+3. Push through its rear hole and both far beams. Centre the axle.
 
 ## 49 / 151
 
-<img src="../../studio/guides/own/parts/3707-0.webp" width="73" alt="3707"> **1×** 3707 <img src="../../studio/guides/length-8.svg" width="25" alt="8">  <img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
+<img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
 
 ![49](guide/49.webp)
 
-1. Centre the 8L axle at the back through seven layers.
+1. Line up the five front holes.
 2. Centre the 6L axle at the front through five layers.
 
 ## 50 / 151
@@ -467,9 +473,9 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![52](guide/52.webp)
 
-1. Push one 9L axle through the motor and one through hole 3 from the rear of each grey rail.
-2. Centre both with one pitch showing at each end.
-3. Centre the 10L axle in hole 7 from the rear with 1½ pitches at each end.
+1. 9L in motor and hole 3 from rear. Leave 8 mm each end.
+2. 10L in hole 7 from rear. Leave 12 mm each end.
+3. Rest the frame with the shafts level. Check again at each join.
 
 ## 53 / 151
 
@@ -477,9 +483,9 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![53](guide/53.webp)
 
-1. Fit the rechargeable pack or six AA cells first.
-2. With ports A–D facing the eyes, press the four back holes onto the pins.
-3. Plug the lead from step 5 into 3 now. Tape the loop behind the gyro, clear of the legs.
+1. Fit the pack or six AA cells.
+2. A–D toward the eyes. Press the back onto all four pins.
+3. Plug the lead from 5 into 3. Keep it behind the gyro.
 
 ## 54 / 151
 
@@ -779,8 +785,8 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![87](guide/87.webp)
 
-1. Start the rear foot.
-2. Put long ends through the bottom corners from outside.
+1. Rear foot. Push the long ends of both pins in from the back.
+2. The bent beam will face the other foot.
 
 ## 88 / 151
 
@@ -789,6 +795,7 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 ![88](guide/88.webp)
 
 1. From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.
+2. The ring marks the free toe. It reaches under the EV3.
 
 ## 89 / 151
 
@@ -825,8 +832,8 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![92](guide/92.webp)
 
-1. Start the front foot.
-2. Put long ends through the bottom corners from outside.
+1. Front foot. Push the long ends in from the front, by the eyes.
+2. The bent beams will face each other.
 
 ## 93 / 151
 
@@ -835,6 +842,7 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 ![93](guide/93.webp)
 
 1. From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.
+2. The ring marks the free toe. It reaches under the EV3.
 
 ## 94 / 151
 
@@ -862,17 +870,17 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![96](guide/96.webp)
 
-1. Fit the bent beam over both heel pins, short end up.
-2. Pass a 3L axle through the cross and sole, ends flush.
-3. Ask a helper to hold the far ends of all three shafts steady for the join.
+1. Bent beam on heel pins. Short end up.
+2. 3L through cross and sole. Both ends flush.
+3. Helper checks 52 and braces far ends.
 
 ## 97 / 151
 
 ![97](guide/97.webp)
 
 1. Lift the feet. Point both crank pins away from the eyes.
-2. Before pressing, line up both red crosses and the rear pin.
-3. Use the next-to-last hole of the front rocker. Press straight on.
+2. Inside view. Brace both ends. Align two crosses and the rear pin.
+3. Press straight into the second-last front rocker hole.
 
 ## 98 / 151
 
@@ -1181,8 +1189,8 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![132](guide/132.webp)
 
-1. Start the rear foot.
-2. Put long ends through the bottom corners from outside.
+1. Rear foot. Push the long ends of both pins in from the back.
+2. The bent beam will face the other foot.
 
 ## 133 / 151
 
@@ -1191,6 +1199,7 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 ![133](guide/133.webp)
 
 1. From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.
+2. The ring marks the free toe. It reaches under the EV3.
 
 ## 134 / 151
 
@@ -1227,8 +1236,8 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![137](guide/137.webp)
 
-1. Start the front foot.
-2. Put long ends through the bottom corners from outside.
+1. Front foot. Push the long ends in from the front, by the eyes.
+2. The bent beams will face each other.
 
 ## 138 / 151
 
@@ -1237,6 +1246,7 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 ![138](guide/138.webp)
 
 1. From the outer heel count holes 2 and 6 of a 13L beam. Press them onto the pins.
+2. The ring marks the free toe. It reaches under the EV3.
 
 ## 139 / 151
 
@@ -1264,17 +1274,17 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![141](guide/141.webp)
 
-1. Fit the bent beam over both heel pins, short end up.
-2. Pass a 3L axle through the cross and sole, ends flush.
-3. Ask a helper to hold the far ends of all three shafts steady for the join.
+1. Bent beam on heel pins. Short end up.
+2. 3L through cross and sole. Both ends flush.
+3. Helper checks 52 and braces far ends.
 
 ## 142 / 151
 
 ![142](guide/142.webp)
 
 1. Keep the first pair low. Point both new crank pins toward the eyes.
-2. Before pressing, line up both red crosses and the rear pin.
-3. Use the next-to-last hole of the front rocker. Press straight on.
+2. Inside view. Brace both ends. Align two crosses and the rear pin.
+3. Press straight into the second-last front rocker hole.
 
 ## 143 / 151
 
@@ -1289,16 +1299,16 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![144](guide/144.webp)
 
-1. Power off. Check the lead. Turn by hand once in the air, then on the floor.
-2. Watch both exchanges. Feet must clear each other and the EV3.
-3. If they catch or twist, reseat the pins and cross axle.
+1. Off. Unplug B. Nudge the circled bush farthest from a post.
+2. Keep fingers outside. Pause and switch ends before a post nears.
+3. Turn once lifted, once on the floor. Stop for rubbing or toe gaps under 4 mm. See Projects.
 
 ## 145 / 151
 
 ![145](guide/145.webp)
 
-1. Watch one rod tip. It travels nearly straight, then lifts.
-2. At the bottom the crank pin moves toward the eyes while the feet sweep back.
+1. Watch the circled tip. It travels back almost level, then rises to return.
+2. When the crank pin is lowest it moves toward the eyes. The planted foot moves back.
 
 ## 146 / 151
 
@@ -1313,7 +1323,7 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 ![147](guide/147.webp)
 
 1. Connect the lower gyro to 1 with 25 cm.
-2. Keep the loop behind the EV3, inside the legs.
+2. Bend the loop back behind the EV3, between the legs. Keep it above the bottom edge of the EV3.
 
 ## 148 / 151
 
@@ -1327,25 +1337,25 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![149](guide/149.webp)
 
-1. Connect the eyes to 2. Lay the 35 cm lead flat on the battery side of the motor.
-2. Tape slack to fixed parts only, clear of cranks and the charger.
-3. Turn by hand again before switching on.
+1. Eyes to 2, 35 cm. Lay flat on the battery side of the motor.
+2. Tape loops to the cases. Keep all slack above the bottom of the EV3, between the legs.
+3. Power off. Unplug B. Repeat 144. Check loops again, then reconnect B.
 
 ## 150 / 151
 
 ![150](guide/150.webp)
 
-1. Only for cup.py after two empty walks. No water.
+1. First walk? Skip to 151. After two empty walks, power off. Clear 400 mm.
 2. Lay the card on the flat motor top, clear of the raised edge.
-3. Tape both sides of the dry cup to the motor across the card.
+3. Tape the dry cup on both sides. Leave the cable tape in place.
 
 ## 151 / 151
 
 ![151](guide/151.webp)
 
-1. Run distance.py on a clear level floor without the cup.
-2. Hands clear. Tap Left (up) for a quarter turn.
-3. Backwards or stuck? Press red. Do not restart. Only after forward travel, reset as in Projects.
+1. No cup. Model files below → distance.py. Brick Studio → Open code.
+2. Clear floor. Run and tap Left (up) for ¼ turn. Stand clear.
+3. Backwards or stuck? Red stop. Only continue with about 32 mm forward and Est. mm. See Projects.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 
@@ -1355,34 +1365,41 @@ Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0, 4.0) · P. L. Cheby
 
 ![152](guide/152.webp)
 
-1. Switch off and remove the cup.
-2. Unclip B, 1, 2 and 3 at the brick. Free any tape on the case.
+1. Off. Remove cup and card.
+2. Unclip B, 1, 2 and 3 at the brick. Free case tape.
+3. Hold plugs clear. A helper supports the frame, feet off the table.
 
 ## 153 · 2 / 3
 
 ![153](guide/153.webp)
 
-1. Support the frame with the screen side feet down as in 97.
-2. Remove the thin bush from step 98.
-3. Pull that whole side straight off the shafts.
+1. Screen cranks to rear as in 97.
+2. Nudge the circled bush up about 6 mm from outside.
+3. Equal gaps at both EV3 ends? Hold there.
 
 ## 154 · 3 / 3
 
 ![154](guide/154.webp)
 
-1. Pull the EV3 sideways off its four pins.
-2. Fit the pack or six AA cells and close the cover.
-3. Repeat 53, 97–98 and 144–149.
+1. Helper pushes from behind. Take EV3 straight out. If it catches, re-centre.
+2. Change pack or 6 AAs and lid. Refit on four pins as in 53.
+3. Reset as in 97. Repeat 144–149. Reconnect only at EV3.
 
 ## Projects
+
+Off. B unplugged. Lift the walker. Set both screen pins back as in 97 and both far pins forward as in 142. Set it down. Let go.
+
+Compare both gaps between the stacked toes with a spare yellow half bush. Hold its 4 mm width alongside. Keep fingers out. Lift and turn the crank half a turn. Repeat. Under 4 mm? Stop. Check the ankle pins and axles. Remove any grip tape.
+
+Try without the cup. In 144 hold each ankle and rock the toe. If it clicks, seat both blue ankle pins and the grey cross axle again. If it scrapes, check that both short arms point up. Repeat by hand before plugging in B.
 
 ### Measure a step
 
 Download distance.py under Model files at the bottom of the page. In Brick Studio choose Open code.
 
-Only after the eyes went forward, switch off and unplug B. With feet clear, set both screen cranks back and both opposite cranks toward the eyes. Reconnect B. On the floor start distance.py again and tap Right. Film two free walks beside a 500 mm ruler.
+After Left, check for forward travel and Est. mm. Switch off and unplug B. Stopped mm or no progress? Check for rubbing. Repeat from 144 and retry Left. After a good trial lift the feet. Set the screen cranks back and the opposite ones towards the eyes. Reconnect B. On the floor restart distance.py and tap Right. Film two free walks beside a 500 mm ruler.
 
-Each time check for six exchanges and at least 300 mm at the same frame pin. Ideal distance is 384 mm. Repeat 144 with grip tape and remove it if a foot catches. Divide travel by three for stride_mm.
+Count only walks ending with Est. mm and Motor deg of at least 1080. Each needs six exchanges and at least 300 mm at the same frame pin. Ideal is 384 mm. For stride_mm divide the average of both walks by three. If the feet slip, try grip tape. Repeat 144. Remove tape if a foot catches.
 
 ### Stop before a wall
 
@@ -1396,9 +1413,9 @@ Check for a gap below 180 mm. It also stops on echo loss, little progress, the d
 
 Download cup.py under Model files at the bottom of the page. In Brick Studio choose Open code.
 
-Fit the dry cup as in step 150. Press and release Right. Keep still for four seconds.
+Switch off. Move away from the wall to a level floor. Leave 400 mm clear ahead of the eyes. Fit the dry cup as in 150. Run cup.py. Tap Right. Let go and stand clear during the four-second wait.
 
-Does the cup stay put for two turns? A roll over 6° stops the walk. Read the peak within 25 seconds.
+Does the cup stay put for two turns? Peak deg is the largest sideways tilt from the start. Over 6° stops the walk. Read within 25 seconds.
 
 ## Model files
 

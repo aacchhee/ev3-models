@@ -966,25 +966,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Keep the gear flat on the table until the bushes lock it in step 32.
+1. Keep the gear flat until step 32.
 2. Fit a grey 13L beam on the red axles and another across it on the grey ones.
 3. Align all three centre holes.
 
 **NB**
 
-1. La tannhjulet ligge flatt på bordet til bøssingene låser i trinn 32.
+1. La tannhjulet ligge flatt til trinn 32.
 2. Tre en grå 13L-bjelke på de røde akslene og en til på tvers på de grå.
 3. Rett inn alle tre midthullene.
 
 **RU**
 
-1. Оставьте шестерню на столе до установки втулок в шаге 32.
+1. Оставьте шестерню на столе до шага 32.
 2. Наденьте серую балку 13L на красные оси и вторую поперёк на серые.
 3. Совместите три центральных отверстия.
 
 **DE**
 
-1. Lass das Zahnrad bis zu den Buchsen in Schritt 32 flach auf dem Tisch.
+1. Lass das Zahnrad bis Schritt 32 flach liegen.
 2. Setze einen grauen 13L-Balken auf die roten Achsen und einen quer dazu auf die grauen.
 3. Richte alle drei Mittellöcher aus.
 
@@ -1057,25 +1057,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Push a grey bush onto an 8L axle flush with the end.
-2. Slide the axle through both beams and the gear from outside.
+2. Pinch the layers and lift the wheel. Push the axle through the centre from outside.
 3. Push a second bush up to the gear and leave three holes free.
 
 **NB**
 
 1. Skyv en grå bøssing inn på en 8L-aksling i flukt med enden.
-2. Skyv akslingen gjennom begge bjelkene og tannhjulet utenfra.
+2. Klem lagene sammen og løft hjulet. Skyv akselen gjennom midten utenfra.
 3. Skyv en bøssing til inn mot tannhjulet og la tre hull stikke ut.
 
 **RU**
 
 1. Наденьте серую втулку на ось 8L заподлицо с концом.
-2. Снаружи проденьте ось через обе балки и шестерню.
+2. Сожмите слои и поднимите колесо. Вставьте ось в центр снаружи.
 3. Прижмите вторую втулку к шестерне и оставьте три шага оси свободными.
 
 **DE**
 
 1. Schiebe eine graue Buchse bündig auf das Ende einer 8L-Achse.
-2. Schiebe die Achse von außen durch beide Balken und das Zahnrad.
+2. Drücke die Lagen zusammen und hebe das Rad an. Schiebe die Achse von außen durch die Mitte.
 3. Schiebe eine zweite Buchse bis ans Zahnrad und lass drei Löcher überstehen.
 
 ### 33 / 37
@@ -1093,25 +1093,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Build a second wheel in the same way.
 2. Start with the gear, the four short axles and the two crossed beams.
-3. Keep the gear down on the table until step 35 locks the beams.
+3. Keep the gear down until step 35.
 
 **NB**
 
 1. Bygg et hjul til på samme måte.
 2. Start med tannhjulet, de fire korte akslene og de to kryssede bjelkene.
-3. La tannhjulet ligge nederst på bordet til trinn 35 låser bjelkene.
+3. La tannhjulet ligge nederst til trinn 35.
 
 **RU**
 
 1. Так же соберите второе колесо.
 2. Начните с шестерни, четырёх коротких осей и двух скрещённых балок.
-3. Оставьте колесо на столе шестернёй вниз до закрепления балок на шаге 35.
+3. Положите шестернёй вниз до шага 35.
 
 **DE**
 
 1. Baue ein zweites Rad auf dieselbe Weise.
 2. Beginne mit dem Zahnrad, den vier kurzen Achsen und den zwei gekreuzten Balken.
-3. Lass das Rad mit dem Zahnrad unten auf dem Tisch, bis Schritt 35 die Balken sichert.
+3. Bis Schritt 35 bleibt das Zahnrad unten.
 
 ### 34 / 37
 
@@ -1151,25 +1151,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Press on the two red and two blue feet.
-2. Push the 8L axle with its bush through the middle.
+2. Hold the layers together. Lift the wheel and push the 8L axle with its bush through the centre.
 3. Slide the second bush on, tight against the gear.
 
 **NB**
 
 1. Trykk på de to røde og de to blå føttene.
-2. Skyv 8L-akselen med bøssingen gjennom midten.
+2. Hold lagene sammen. Løft hjulet og skyv 8L-akselen med bøssingen gjennom midten.
 3. Skyv på den andre bøssingen, tett inntil tannhjulet.
 
 **RU**
 
 1. Наденьте две красные и две синие ступни.
-2. Вставьте ось 8L с втулкой через середину.
+2. Сожмите слои. Поднимите колесо и вставьте ось 8L со втулкой в центр.
 3. Наденьте вторую втулку вплотную к шестерне.
 
 **DE**
 
 1. Drücke die zwei roten und zwei blauen Füße auf.
-2. Schiebe die 8L-Achse mit ihrer Buchse durch die Mitte.
+2. Halte die Lagen zusammen. Hebe das Rad an und stecke die 8L-Achse mit Buchse durch die Mitte.
 3. Schiebe die zweite Buchse dicht an das Zahnrad.
 
 ### 36 / 37

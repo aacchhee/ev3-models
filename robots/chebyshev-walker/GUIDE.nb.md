@@ -20,6 +20,10 @@ Til distance.py trenger du en linjal på 500 mm og et kamera.
 
 Øynene på 2 peker framover. Den store motoren på B driver bakakslingen. Gyroen på 1 måler sidehelling.
 
+Slå av. Trekk ut B. Løft. Sett begge pinnene på skjermsiden bakover som i 97 og de to andre framover som i 142. Sett ned og slipp.
+
+Se på begge mellomrommene mellom tærne. Hold en løs gul halv bøssing ved siden av. Den er 4 mm bred. Hold fingrene unna. Løft og drei sveiva en halv runde. Gjenta. Under 4 mm? Stopp. Sjekk pinner og aksler i anklene. Fjern eventuell griptape.
+
 Prøv uten kopp. I 144 holder du ankelen og vipper på tåen. Ved klikk trykker du inn de to blå ankelpinnene og den grå kryssakselen på nytt. Hvis det skraper, sjekk at begge korte armer peker opp. Prøv for hånd før du kobler til B.
 
 Slå av før lading. Kontakten er under port 1–4. Hold kablene unna. Se 152–154 for å bytte batteripakke eller seks AA-batterier.
@@ -60,7 +64,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 ![3](guide/3.webp)
 
 1. Hold 3L akslingene i hull 2 og 9.
-2. La baksiden være plan.
+2. Hold baksidene i flukt til begge sensorene er på.
 
 ## 4 / 151
 
@@ -420,29 +424,31 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ## 47 / 151
 
-<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
+<img src="../../studio/guides/own/parts/3707-0.webp" width="73" alt="3707"> **1×** 3707 <img src="../../studio/guides/length-8.svg" width="25" alt="8">  <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
 ![47](guide/47.webp)
 
-1. Hold avstandssensoren mellom bjelkene.
-2. Øynene ser framover og kontakten vender mot motoren.
+1. Start 8L-akslingen i siste hull i den nærmeste 9L-bjelken og gjennom 5L.
+2. Løft en 3L-bjelke nedenfra. Skyv gjennom det bakre hullet.
+3. Stopp i flukt med innsiden.
 
 ## 48 / 151
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652  <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
 ![48](guide/48.webp)
 
-1. Skyv en 3L bjelke opp på hver side av sensorfoten.
-2. Hold begge 5L-bjelkene rette og rett inn hullene.
+1. Senk sensoren. Øynene frem, kontakten mot motoren.
+2. Skyv akslingen gjennom foten. Løft den andre 3L-bjelken nedenfra.
+3. Skyv gjennom det bakre hullet og begge bjelkene på motsatt side. Sentrer akslingen.
 
 ## 49 / 151
 
-<img src="../../studio/guides/own/parts/3707-0.webp" width="73" alt="3707"> **1×** 3707 <img src="../../studio/guides/length-8.svg" width="25" alt="8">  <img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
+<img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
 
 ![49](guide/49.webp)
 
-1. Sentrer 8L akslingen bak gjennom sju lag.
+1. Rett inn de fem hullene foran.
 2. Sentrer 6L akslingen foran gjennom fem lag.
 
 ## 50 / 151
@@ -467,9 +473,9 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![52](guide/52.webp)
 
-1. Før én 9L-aksel gjennom motoren og én gjennom hull 3 bakfra på hver grå skinne.
-2. Sentrer begge med én hulldeling ut på hver side.
-3. Sentrer 10L-akselen i hull 7 bakfra med 1½ hulldeling ut på hver side.
+1. 9L i motor og hull 3 bakfra. La 8 mm stå ut på hver side.
+2. 10L i hull 7 bakfra. La 12 mm stå ut på hver side.
+3. Legg rammen med akslene vannrett. Sjekk før hver side festes.
 
 ## 53 / 151
 
@@ -477,9 +483,9 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![53](guide/53.webp)
 
-1. Sett først inn batteripakken eller seks AA-batterier.
-2. Vend A–D mot øynene og trykk de fire hullene på baksiden på pinnene.
-3. Sett kabelen fra trinn 5 i port 3 nå. Teip løkken bak gyroen, unna beina.
+1. Sett inn batteripakken eller seks AA-batterier.
+2. A–D mot øynene. Trykk baksiden på alle fire pinnene.
+3. Sett ledningen fra 5 i 3. Hold den bak gyroen.
 
 ## 54 / 151
 
@@ -779,8 +785,8 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![87](guide/87.webp)
 
-1. Start med bakfoten.
-2. Før langendene utenfra gjennom de nederste hjørnene.
+1. Bakre fot. Skyv de lange pinneendene inn bakfra.
+2. Den bøyde bjelken skal vende mot den andre foten.
 
 ## 88 / 151
 
@@ -789,6 +795,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 ![88](guide/88.webp)
 
 1. Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.
+2. Ringen viser tåspissen. Den skal inn under EV3.
 
 ## 89 / 151
 
@@ -825,8 +832,8 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![92](guide/92.webp)
 
-1. Start med forfoten.
-2. Før langendene utenfra gjennom de nederste hjørnene.
+1. Fremre fot. Skyv de lange endene inn forfra, ved øynene.
+2. De bøyde bjelkene skal vende mot hverandre.
 
 ## 93 / 151
 
@@ -835,6 +842,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 ![93](guide/93.webp)
 
 1. Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.
+2. Ringen viser tåspissen. Den skal inn under EV3.
 
 ## 94 / 151
 
@@ -862,17 +870,17 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![96](guide/96.webp)
 
-1. Trykk vinkelbjelken på hælpinnene med kort ende opp.
-2. Før en 3L-aksel gjennom krysset og sålen. Endene skal flukte.
-3. Be noen holde de tre akslene i ro i motsatt ende når du setter på siden.
+1. Vinkelbjelke på hælpinnene. Kort ende opp.
+2. 3L gjennom kors og såle. Endene i flukt.
+3. En hjelper sjekker 52 og støtter motsatt side.
 
 ## 97 / 151
 
 ![97](guide/97.webp)
 
 1. Løft føttene. La begge sveivtappene peke bort fra øynene.
-2. Rett inn begge røde kryss og den bakre pinnen før du trykker.
-3. Bruk nest siste hull i fremre vippearm. Trykk rett på.
+2. Sett innenfra. Støtt endene. Treff begge kryss og bakre pinne.
+3. Trykk rett inn i nest siste hull i fremre vippearm.
 
 ## 98 / 151
 
@@ -1181,8 +1189,8 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![132](guide/132.webp)
 
-1. Start med bakfoten.
-2. Før langendene utenfra gjennom de nederste hjørnene.
+1. Bakre fot. Skyv de lange pinneendene inn bakfra.
+2. Den bøyde bjelken skal vende mot den andre foten.
 
 ## 133 / 151
 
@@ -1191,6 +1199,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 ![133](guide/133.webp)
 
 1. Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.
+2. Ringen viser tåspissen. Den skal inn under EV3.
 
 ## 134 / 151
 
@@ -1227,8 +1236,8 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![137](guide/137.webp)
 
-1. Start med forfoten.
-2. Før langendene utenfra gjennom de nederste hjørnene.
+1. Fremre fot. Skyv de lange endene inn forfra, ved øynene.
+2. De bøyde bjelkene skal vende mot hverandre.
 
 ## 138 / 151
 
@@ -1237,6 +1246,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 ![138](guide/138.webp)
 
 1. Tell hull 2 og 6 på en 13L-bjelke fra hælen ytterst. Trykk dem på pinnene.
+2. Ringen viser tåspissen. Den skal inn under EV3.
 
 ## 139 / 151
 
@@ -1264,17 +1274,17 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![141](guide/141.webp)
 
-1. Trykk vinkelbjelken på hælpinnene med kort ende opp.
-2. Før en 3L-aksel gjennom krysset og sålen. Endene skal flukte.
-3. Be noen holde de tre akslene i ro i motsatt ende når du setter på siden.
+1. Vinkelbjelke på hælpinnene. Kort ende opp.
+2. 3L gjennom kors og såle. Endene i flukt.
+3. En hjelper sjekker 52 og støtter motsatt side.
 
 ## 142 / 151
 
 ![142](guide/142.webp)
 
 1. Hold første par nede. Pek begge nye sveivtapper mot øynene.
-2. Rett inn begge røde kryss og den bakre pinnen før du trykker.
-3. Bruk nest siste hull i fremre vippearm. Trykk rett på.
+2. Sett innenfra. Støtt endene. Treff begge kryss og bakre pinne.
+3. Trykk rett inn i nest siste hull i fremre vippearm.
 
 ## 143 / 151
 
@@ -1289,16 +1299,16 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![144](guide/144.webp)
 
-1. Strøm av. Sjekk kabelen. Drei for hånd én runde i lufta, så på gulvet.
-2. Se begge skiftene. Føttene må gå klar av hverandre og EV3.
-3. Ved vridning eller stopp, sett pinnene og tverrakselen inn igjen.
+1. Av. Trekk ut B. Skyv på hylsen i ring lengst fra en stolpe.
+2. Hold fingrene utenfor. Stans og bytt ende før stolpen kommer nær.
+3. Drei én gang løftet og én på gulvet. Stopp ved gnissing eller tågap under 4 mm. Se Prosjekter.
 
 ## 145 / 151
 
 ![145](guide/145.webp)
 
-1. Følg stangtoppen. Den går nesten rett og løftes så.
-2. Nederst går sveivtappen mot øynene mens føttene går bakover.
+1. Se på enden i ringen. Den går nesten vannrett bakover og løftes på vei tilbake.
+2. Når veivtappen er nederst, går den mot øynene. Foten på gulvet går bakover.
 
 ## 146 / 151
 
@@ -1313,7 +1323,7 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 ![147](guide/147.webp)
 
 1. Koble gyroen nederst til 1 med 25 cm.
-2. Hold buen bak EV3, innenfor beina.
+2. Bøy løkken bakover bak EV3, mellom beina. Hold den over underkanten av EV3.
 
 ## 148 / 151
 
@@ -1327,25 +1337,25 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![149](guide/149.webp)
 
-1. Koble øynene til 2. Legg kabelen på 35 cm flatt på batterisiden av motoren.
-2. Teip slakk til faste deler, unna sveiver og ladekontakt.
-3. Drei for hånd før du slår på.
+1. Øynene til 2, 35 cm. Legg flatt på motorsiden mot batteriet.
+2. Teip løkkene til husene. Hold all slakk mellom beina, over underkanten av EV3.
+3. Strøm av. Trekk ut B. Gjenta 144. Sjekk løkkene igjen og koble til B.
 
 ## 150 / 151
 
 ![150](guide/150.webp)
 
-1. Kun til cup.py etter to turer uten last. Ikke bruk vann.
+1. Første tur? Gå til 151. Etter to turer uten kopp, slå av. Rydd 400 mm.
 2. Legg kortet på den flate motortoppen innenfor kanten.
-3. Teip begge sider av det tørre begeret til motoren over kortet.
+3. Teip den tørre koppen på begge sider. La kabelteipen sitte.
 
 ## 151 / 151
 
 ![151](guide/151.webp)
 
-1. Kjør distance.py på flatt, fritt gulv uten kopp.
-2. Hendene unna. Trykk venstre (opp) for en kvart runde.
-3. Bakover eller fast? Trykk rødt. Ikke start igjen. Bare ved framgang går du til nullstilling i Prosjekter.
+1. Uten kopp. Modellfiler nederst → distance.py. Brick Studio → Åpne kode.
+2. Fritt gulv. Kjør og trykk venstre (opp) for ¼ runde. Hold avstand.
+3. Bakover eller fast? Rød stopp. Fortsett bare med ca. 32 mm frem og Est. mm. Se Prosjekter.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 
@@ -1355,34 +1365,41 @@ Tegnet av Brick Studio med deler fra LDraw.org (CC BY 2.0, 4.0) · P. L. Chebysh
 
 ![152](guide/152.webp)
 
-1. Slå av og ta av begeret.
-2. Løsne B, 1, 2 og 3 på EV3. Ta av teip på huset.
+1. Slå av. Ta av kopp og kort.
+2. Løsne B, 1, 2 og 3 på EV3 og teip på huset.
+3. Hold pluggene unna. En hjelper holder rammen med føttene over bordet.
 
 ## 153 · 2 / 3
 
 ![153](guide/153.webp)
 
-1. Støtt rammen med føttene på skjermsiden nede som i 97.
-2. Ta av den tynne bøssingen fra trinn 98.
-3. Trekk hele siden rett av akslingene.
+1. Sveivene på skjermsiden bakover som i 97.
+2. Skyv hylsen i ringen ca. 6 mm opp fra utsiden.
+3. Lik åpning i begge ender av EV3? Hold der.
 
 ## 154 · 3 / 3
 
 ![154](guide/154.webp)
 
-1. Trekk EV3 sidelengs av de fire pinnene.
-2. Sett inn pakken eller seks AA-batterier og lukk dekselet.
-3. Gjenta 53, 97–98 og 144–149.
+1. Hjelperen skyver bakfra. Ta EV3 rett ut. Hekter den? Sentrer igjen.
+2. Bytt batteri eller 6 AA med lokk. Tilbake på fire pinner som i 53.
+3. Still som i 97. Gjenta 144–149. Koble bare til på EV3.
 
 ## Prosjekter
+
+Slå av. Trekk ut B. Løft. Sett begge pinnene på skjermsiden bakover som i 97 og de to andre framover som i 142. Sett ned og slipp.
+
+Se på begge mellomrommene mellom tærne. Hold en løs gul halv bøssing ved siden av. Den er 4 mm bred. Hold fingrene unna. Løft og drei sveiva en halv runde. Gjenta. Under 4 mm? Stopp. Sjekk pinner og aksler i anklene. Fjern eventuell griptape.
+
+Prøv uten kopp. I 144 holder du ankelen og vipper på tåen. Ved klikk trykker du inn de to blå ankelpinnene og den grå kryssakselen på nytt. Hvis det skraper, sjekk at begge korte armer peker opp. Prøv for hånd før du kobler til B.
 
 ### Mål et skritt
 
 Last ned distance.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
 
-Bare hvis øynene gikk framover, slå av og trekk ut B. Løft føttene. Sett begge sveivene ved skjermen bakover og de to andre mot øynene. Koble til B. På gulvet starter du distance.py på nytt og trykker høyre. Film to frie turer ved en 500 mm linjal.
+Etter venstre må du se bevegelse fremover og Est. mm. Slå av og trekk ut B. Stopped mm eller ingen fremdrift? Se etter gnissing. Gjenta fra 144 og prøv venstre igjen. Etter en god prøve løfter du føttene. Sett sveivene ved skjermen bakover og de andre mot øynene. Koble til B. På gulvet starter du distance.py igjen og trykker høyre. Film to frie turer ved en 500 mm linjal.
 
-Sjekk seks skift og minst 300 mm målt ved samme rammepinne hver gang. Ideelt 384 mm. Gjenta 144 med friksjonsteip og ta den av hvis en fot hekter. Del veien på tre for stride_mm.
+Bruk bare turer med Est. mm og minst 1080 under Motor deg. Hver tur må ha seks skift og minst 300 mm ved samme rammepinne. Målet er 384 mm. Del snittet av de to turene på tre for stride_mm. Glir føttene? Prøv friksjonsteip. Gjenta 144. Ta av teipen hvis en fot hekter.
 
 ### Stopp foran veggen
 
@@ -1396,9 +1413,9 @@ Sjekk om avstanden er under 180 mm. Den stopper også ved tapt ekko, liten framd
 
 Last ned cup.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
 
-Fest det tørre begeret som i trinn 150. Trykk og slipp høyre. Hold i ro i fire sekunder.
+Slå av. Flytt bort fra veggen til flatt gulv. La det være 400 mm fritt foran øynene. Fest den tørre koppen som i 150. Kjør cup.py. Trykk høyre. Slipp og gå unna mens den venter i fire sekunder.
 
-Sitter begeret fast i to runder? Over 6° stopper maskinen. Les av største vinkel innen 25 sekunder.
+Står begeret i to runder? Peak deg er største helling til siden fra startstillingen. Over 6° stopper turen. Les av innen 25 sekunder.
 
 ## Modellfiler
 

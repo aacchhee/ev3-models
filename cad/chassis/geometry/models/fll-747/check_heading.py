@@ -13,7 +13,8 @@ _, image, ports = compiled(project)
 
 def run(trace):
     result = project.simulate({'angle2': trace}, 20)
-    assert result['complete']
+    if not (result['complete']):
+        raise AssertionError("result['complete']")
     return result['events']
 
 
@@ -27,18 +28,26 @@ def success(events):
 
 for yaw in (5, -5):
     steps = run([[0, 0], [6.01, yaw], [6.4, 0], [6.8, 6], [7.1, 12], [7.6, 6], [7.9, 0]])
-    assert success(steps)
-    assert outputs(steps)[0] == ([7, -7] if yaw > 0 else [-7, 7])
+    if not (success(steps)):
+        raise AssertionError('success(steps)')
+    if not (outputs(steps)[0] == ([7, -7] if yaw > 0 else [-7, 7])):
+        raise AssertionError('outputs(steps)[0] == ([7, -7] if yaw > 0 else [-7, 7])')
 for fault in ([[0, 0]], [[0, 0], [1.2, 3]], [[0, 0], [6.01, 40]], [[0, 0], [6.01, -6]]):
     events = run(fault)
-    assert not success(events) and len(outputs(events)) <= 7
+    if not (not success(events) and len(outputs(events)) <= 7):
+        raise AssertionError('not success(events) and len(outputs(events)) <= 7')
 for drift in (-3, -1, 1, 3):
     rising = [[n/10, round(drift*n/10)] for n in range(61)]
     for trace in (rising, [[0, 0], [2.8, drift*3], [4.1, 0]]):
         steps = run(trace)
         if success(steps) or outputs(steps):
             raise RuntimeError(("drifting start", drift, steps))
-print("Eight drifting starts stopped before the first pulse.")
+for fault in ([[0, 0]], [[0, 0]] + [[6.37+i*.2, (i+1)%2] for i in range(23)],
+              [[0, 0]] + [[6.45+i*.2, -5*(i+1)] for i in range(8)]):
+    events = run(fault)
+    if not (not success(events) and len(outputs(events)) <= 3):
+        raise AssertionError('not success(events) and len(outputs(events)) <= 3')
+print("Eight drifting starts and three stuck or wrong-way turns stopped.")
 print(len(image), "bytes. Both disturbances corrected. Four faults stopped.")
 
 
@@ -48,6 +57,7 @@ def course(voltage, friction, load, offset, backlash, drift, lever, pitch, late=
     gain = voltage / 7.4 * friction * load
     yaw = offset
     target = hits = stage = travel = peak = old = stuck = direction = extra = 0
+    best, stale, anchor = 99, 0, 0
     speed = 170 * 6
     for index in range(34):
         observed = round(yaw + drift * index / 24)
@@ -56,10 +66,15 @@ def course(voltage, friction, load, offset, backlash, drift, lever, pitch, late=
         if stuck and extra < .2:
             extra += .04
         old = observed
-        if abs(observed) > 32 or stuck >= 7:
+        if abs(error) <= 2 or abs(error) <= best - 2:
+            best, stale, anchor = abs(error), 0, round(travel)
+        else:
+            stale += 1
+        if abs(observed) > 32 or stale >= 6 or abs(error) > best + 3 or abs(round(travel) - anchor) >= 16:
             return False, index, peak, yaw
         if abs(error) <= 2:
             hits += 1
+            best = 99
             if hits == 3:
                 stage += 1
                 if stage == 3:
@@ -67,6 +82,7 @@ def course(voltage, friction, load, offset, backlash, drift, lever, pitch, late=
                 target = 12 if stage == 1 else 0
                 hits = 0
                 old = 99
+                best = 99
             continue
         hits = 0
         sign = -1 if error > 0 else 1

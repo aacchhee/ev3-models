@@ -9676,19 +9676,23 @@
       "text": [
         [
           "Connect the right drive motor to C with a 25 cm cable.",
-          "Keep the loop clear of the track."
+          "Keep the loop clear of the track.",
+          "Pass a strip of paper between B and C. If it catches, separate the loops and try again."
         ],
         [
           "Koble høyre drivmotor til C med en 25 cm kabel.",
-          "Hold løkken unna beltet."
+          "Hold løkken unna beltet.",
+          "Før en papirstrimmel mellom B og C. Henger den fast, skiller du løkkene og prøver igjen."
         ],
         [
           "Соедините правый мотор гусеницы с C кабелем 25 см.",
-          "Петля не должна касаться гусеницы."
+          "Петля не должна касаться гусеницы.",
+          "Проведите полоской бумаги между B и C. Если она застрянет, разведите петли и повторите проверку."
         ],
         [
           "Verbinde den rechten Fahrmotor über ein 25-cm-Kabel mit C.",
-          "Halte die Schlaufe von der Kette fern."
+          "Halte die Schlaufe von der Kette fern.",
+          "Schiebe einen Papierstreifen zwischen B und C. Klemmt er, trenne die Schlaufen und prüfe erneut."
         ]
       ],
       "eye": [
@@ -19142,19 +19146,19 @@
       "text": [
         [
           "Press a blade into the cross hole.",
-          "Keep the teeth on the side opposite the round hole of the red connector."
+          "Keep the broad face of the blade parallel to the axis of the round hole."
         ],
         [
           "Skyv et blad inn i krysshullet.",
-          "La tennene vende bort fra det runde hullet i den røde koblingen."
+          "Hold flatsiden av bladet parallelt med aksen gjennom det runde hullet."
         ],
         [
           "Вставьте лезвие в крестовое отверстие.",
-          "Направьте зубцы в сторону от круглого отверстия красного соединителя."
+          "Плоскость лопасти должна быть параллельна оси круглого отверстия."
         ],
         [
           "Schiebe eine Klinge ins Kreuzloch.",
-          "Die Zähne zeigen vom runden Loch des roten Verbinders weg."
+          "Halte die breite Blattseite parallel zur Achse des runden Lochs."
         ]
       ],
       "eye": [
@@ -19182,16 +19186,20 @@
       "refs": [],
       "text": [
         [
-          "Fit the block on the black pin with the blade pointing out to the side."
+          "Fit the block on the black pin with the blade pointing out to the side.",
+          "Point the teeth towards the grey rim. The blade must clear the blue pin."
         ],
         [
-          "Sett klossen på den svarte pinnen med bladet utover til siden."
+          "Sett klossen på den svarte pinnen med bladet utover til siden.",
+          "La tennene peke mot den grå felgen. Bladet må gå klar av den blå pinnen."
         ],
         [
-          "Наденьте блок на чёрный штифт лезвием в сторону."
+          "Наденьте блок на чёрный штифт лезвием в сторону.",
+          "Направьте зубцы к серому ободу. Лопасть не должна касаться синего штифта."
         ],
         [
-          "Stecke den Block mit der Klinge zur Seite auf den schwarzen Stift."
+          "Stecke den Block mit der Klinge zur Seite auf den schwarzen Stift.",
+          "Die Zähne zeigen zur grauen Felge. Das Blatt darf den blauen Stift nicht berühren."
         ]
       ],
       "eye": [
@@ -19248,8 +19256,8 @@
             525
           ],
           [
-            -33.9366734172436,
-            -61.223379499757705,
+            -44.05242737348863,
+            -54.40021730198796,
             0.0
           ]
         ]
@@ -19262,24 +19270,24 @@
       "text": [
         [
           "Clip the block onto the outer blue pin.",
-          "Aim this blade up."
+          "Point the blade up. Swing the block away from the grey rim."
         ],
         [
           "Fest klossen på den ytre blå pinnen.",
-          "La bladet peke opp."
+          "La bladet peke opp. Vri klossen bort fra den grå felgen."
         ],
         [
           "Наденьте блок на крайний синий штифт.",
-          "Направьте лезвие вверх."
+          "Направьте лопасть вверх. Поверните блок в сторону от серого обода."
         ],
         [
           "Stecke den Block auf den äußeren blauen Stift.",
-          "Richte die Klinge nach oben."
+          "Richte das Blatt nach oben. Drehe den Block von der grauen Felge weg."
         ]
       ],
       "eye": [
-        -0.45,
-        -0.65,
+        -1.0,
+        -0.24,
         -1
       ],
       "only": [
@@ -19306,19 +19314,19 @@
       "text": [
         [
           "Press a blade into the cross hole.",
-          "Keep the teeth on the side opposite the round hole of the red connector."
+          "Keep the broad face of the blade parallel to the axis of the round hole."
         ],
         [
           "Skyv et blad inn i krysshullet.",
-          "La tennene vende bort fra det runde hullet i den røde koblingen."
+          "Hold flatsiden av bladet parallelt med aksen gjennom det runde hullet."
         ],
         [
           "Вставьте лезвие в крестовое отверстие.",
-          "Направьте зубцы в сторону от круглого отверстия красного соединителя."
+          "Плоскость лопасти должна быть параллельна оси круглого отверстия."
         ],
         [
           "Schiebe eine Klinge ins Kreuzloch.",
-          "Die Zähne zeigen vom runden Loch des roten Verbinders weg."
+          "Halte die breite Blattseite parallel zur Achse des runden Lochs."
         ]
       ],
       "eye": [
@@ -19346,16 +19354,20 @@
       "refs": [],
       "text": [
         [
-          "Fit the block on the black pin with the blade pointing out to the side."
+          "Fit the block on the black pin with the blade pointing out to the side.",
+          "Point the teeth towards the grey rim. The blade must clear the blue pin."
         ],
         [
-          "Sett klossen på den svarte pinnen med bladet utover til siden."
+          "Sett klossen på den svarte pinnen med bladet utover til siden.",
+          "La tennene peke mot den grå felgen. Bladet må gå klar av den blå pinnen."
         ],
         [
-          "Наденьте блок на чёрный штифт лезвием в сторону."
+          "Наденьте блок на чёрный штифт лезвием в сторону.",
+          "Направьте зубцы к серому ободу. Лопасть не должна касаться синего штифта."
         ],
         [
-          "Stecke den Block mit der Klinge zur Seite auf den schwarzen Stift."
+          "Stecke den Block mit der Klinge zur Seite auf den schwarzen Stift.",
+          "Die Zähne zeigen zur grauen Felge. Das Blatt darf den blauen Stift nicht berühren."
         ]
       ],
       "eye": [
@@ -19416,8 +19428,8 @@
             529
           ],
           [
-            33.9366734172436,
-            -61.223379499757705,
+            44.05242737348863,
+            -54.40021730198796,
             0.0
           ]
         ]
@@ -19430,24 +19442,24 @@
       "text": [
         [
           "Clip the block onto the outer blue pin.",
-          "Aim this blade up."
+          "Point the blade up. Swing the block away from the grey rim."
         ],
         [
           "Fest klossen på den ytre blå pinnen.",
-          "La bladet peke opp."
+          "La bladet peke opp. Vri klossen bort fra den grå felgen."
         ],
         [
           "Наденьте блок на крайний синий штифт.",
-          "Направьте лезвие вверх."
+          "Направьте лопасть вверх. Поверните блок в сторону от серого обода."
         ],
         [
           "Stecke den Block auf den äußeren blauen Stift.",
-          "Richte die Klinge nach oben."
+          "Richte das Blatt nach oben. Drehe den Block von der grauen Felge weg."
         ]
       ],
       "eye": [
-        0.45,
-        -0.65,
+        1.0,
+        -0.24,
         -1
       ],
       "only": [
@@ -19474,16 +19486,20 @@
       "refs": [],
       "text": [
         [
-          "Press the two outer blue pins into the holes at the back of the helmet."
+          "Press the two outer blue pins into the holes at the back of the helmet.",
+          "Slide paper between the rim and each block. If it catches, swing the block out a little more."
         ],
         [
-          "Trykk de to ytterste blå pinnene inn i hullene bak på hjelmen."
+          "Trykk de to ytterste blå pinnene inn i hullene bak på hjelmen.",
+          "Skyv papir mellom felgen og hver kloss. Sitter det fast, vri klossen litt lenger ut."
         ],
         [
-          "Вставьте два крайних синих штифта в отверстия шлема сзади."
+          "Вставьте два крайних синих штифта в отверстия шлема сзади.",
+          "Просуньте бумагу между ободом и каждым блоком. Если она застрянет, поверните блок чуть дальше наружу."
         ],
         [
-          "Drücke die beiden äußeren blauen Stifte in die Löcher hinten am Helm."
+          "Drücke die beiden äußeren blauen Stifte in die Löcher hinten am Helm.",
+          "Schiebe Papier zwischen Felge und jeden Block. Klemmt es, drehe den Block etwas weiter nach außen."
         ]
       ],
       "eye": [
@@ -19543,16 +19559,16 @@
       ],
       "text": [
         [
-          "Fit a blade into the angled socket in front of the crest."
+          "Slide the blade into the angled socket. Leave about 1.2 mm at the base."
         ],
         [
-          "Sett et blad i det skrå festet foran pynten."
+          "Skyv bladet inn i det skrå festet. La det være ca. 1,2 mm ved roten."
         ],
         [
-          "Вставьте лезвие в наклонное гнездо перед гребнем."
+          "Вставьте лопасть в наклонное гнездо. Оставьте у основания зазор около 1,2 мм."
         ],
         [
-          "Schiebe eine Klinge in die schräge Öffnung vor dem Kamm."
+          "Schiebe das Blatt in die schräge Aufnahme. Lass am Ansatz etwa 1,2 mm frei."
         ]
       ],
       "eye": [
@@ -19624,16 +19640,20 @@
       ],
       "text": [
         [
-          "Fit a blade into the angled socket in front of the crest."
+          "Slide the blade into the angled socket. Leave about 1.2 mm at the base.",
+          "Slide paper between each red tip and the white blade. If it catches, pull the red tip out a little."
         ],
         [
-          "Sett et blad i det skrå festet foran pynten."
+          "Skyv bladet inn i det skrå festet. La det være ca. 1,2 mm ved roten.",
+          "Skyv papir mellom hver rød spiss og det hvite bladet. Sitter det fast, trekk den røde spissen litt ut."
         ],
         [
-          "Вставьте лезвие в наклонное гнездо перед гребнем."
+          "Вставьте лопасть в наклонное гнездо. Оставьте у основания зазор около 1,2 мм.",
+          "Просуньте бумагу между каждым красным наконечником и белой лопастью. Если бумага застрянет, слегка вытяните красный наконечник."
         ],
         [
-          "Schiebe eine Klinge in die schräge Öffnung vor dem Kamm."
+          "Schiebe das Blatt in die schräge Aufnahme. Lass am Ansatz etwa 1,2 mm frei.",
+          "Schiebe Papier zwischen jede rote Spitze und das weiße Blatt. Klemmt es, ziehe die rote Spitze etwas heraus."
         ]
       ],
       "eye": [
@@ -20994,19 +21014,23 @@
       "text": [
         [
           "Press the latches and unplug A, B and C at the motors.",
-          "Leave them plugged into the EV3. They come off with the upper body."
+          "Leave them plugged into the EV3. They come off with the upper body.",
+          "Keep all three free ends above the tracks. Check that no cable still joins the upper body to the base."
         ],
         [
           "Trykk på låsene og trekk ut A, B og C fra motorene.",
-          "La dem sitte i EV3. De løftes av sammen med overkroppen."
+          "La dem sitte i EV3. De løftes av sammen med overkroppen.",
+          "Hold alle tre løse endene over beltene. Sjekk at ingen kabel fortsatt forbinder overdelen med understellet."
         ],
         [
           "Нажмите на защёлки и выньте кабели A, B и C из моторов.",
-          "В блоке EV3 их не трогайте. Они снимаются вместе с верхней частью."
+          "В блоке EV3 их не трогайте. Они снимаются вместе с верхней частью.",
+          "Держите три свободных конца над гусеницами. Убедитесь, что провода больше не соединяют верхнюю часть с основанием."
         ],
         [
           "Drücke die Laschen und ziehe A, B und C an den Motoren ab.",
-          "Am EV3 bleiben sie stecken. Sie gehen mit dem Oberkörper ab."
+          "Am EV3 bleiben sie stecken. Sie gehen mit dem Oberkörper ab.",
+          "Halte alle drei losen Enden über den Ketten. Prüfe, dass kein Kabel mehr Oberteil und Fahrgestell verbindet."
         ]
       ],
       "eye": [
@@ -21242,20 +21266,24 @@
       "refs": [],
       "text": [
         [
-          "Slide the base forwards until the blue pins slide out of both wrists.",
+          "Support the upper body at the same angle.",
+          "Slide the base forwards until both blue wrist pins are clear. Stop if a cable tightens.",
           "Lift the whole upper body clear."
         ],
         [
-          "Skyv understellet frem til de blå pinnene er ute av begge håndleddene.",
-          "Løft av hele overkroppen."
+          "Støtt overdelen i samme vinkel.",
+          "Skyv understellet frem til begge blå håndleddspinnene er fri. Stopp hvis en kabel strammes.",
+          "Løft av hele overdelen."
         ],
         [
-          "Сдвиньте шасси вперёд, чтобы оба запястья сошли с синих штифтов.",
-          "Снимите верхнюю часть робота целиком."
+          "Придерживайте верхнюю часть под тем же углом.",
+          "Сдвигайте основание вперёд до выхода обоих синих штифтов из запястий. Если провод натянется, остановитесь.",
+          "Снимите всю верхнюю часть."
         ],
         [
-          "Schiebe das Fahrgestell vor, bis beide Handgelenke von den blauen Stiften gleiten.",
-          "Hebe den ganzen Oberkörper ab."
+          "Halte das Oberteil im gleichen Winkel fest.",
+          "Schiebe das Fahrgestell vor, bis beide blauen Stifte aus den Handgelenken gleiten. Stoppe, wenn ein Kabel spannt.",
+          "Hebe das ganze Oberteil ab."
         ]
       ],
       "eye": [
@@ -21813,19 +21841,23 @@
       "text": [
         [
           "Put everything back in reverse order.",
-          "Check A, B, C, 1 and 4 and keep all loops clear of the tracks."
+          "Check A, B, C, 1 and 4 and keep all loops clear of the tracks.",
+          "Check the gaps again with the paper strip. Remove the paper before switching on."
         ],
         [
           "Sett alt tilbake i motsatt rekkefølge.",
-          "Kontroller A, B, C, 1 og 4 og hold alle løkker unna beltene."
+          "Kontroller A, B, C, 1 og 4 og hold alle løkker unna beltene.",
+          "Sjekk åpningene med papirstrimmelen igjen. Fjern papiret før du slår på."
         ],
         [
           "Соберите всё в обратном порядке.",
-          "Проверьте разъёмы A, B, C, 1 и 4 и отведите кабели от гусениц."
+          "Проверьте разъёмы A, B, C, 1 и 4 и отведите кабели от гусениц.",
+          "Ещё раз проверьте зазоры полоской бумаги. Уберите бумагу перед включением."
         ],
         [
           "Baue alles in umgekehrter Reihenfolge zusammen.",
-          "Prüfe A, B, C, 1 und 4 und halte alle Schlaufen von den Ketten fern."
+          "Prüfe A, B, C, 1 und 4 und halte alle Schlaufen von den Ketten fern.",
+          "Prüfe die Abstände noch einmal mit dem Papierstreifen. Entferne das Papier vor dem Einschalten."
         ]
       ],
       "eye": [

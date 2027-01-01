@@ -1,4 +1,4 @@
-# Reviewed model inputs: efa63eb5384dd90d14684836bc302f7ae7dc775a2c5155d1afbf58c818321c65
+# Reviewed model inputs: 7ba3bd20dd6cd28dcf525ecf69a1919be53e06af528d1298b03ddeb1757c68b1
 # In model.ldr the 41897 tyres are centred at z = ±170 LDU.
 # Use the Core Set wiring in profile.json. Estimate offsets from the
 # 95650 lenses and 95652 transducers, with the range beam centred.

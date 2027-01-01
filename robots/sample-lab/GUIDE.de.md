@@ -10,12 +10,15 @@
 
 Wie dick ist der Schaum unter 100 g? Die Augen messen die Höhe der Schachtel darauf.
 
-Ein Satz 45544 und ein Kabel mit 50 cm. Papier, Bleistift, Lineal, Papierklebeband, Küchenwaage, Schieblehre und vier feste Anschläge von 10 × 10 × 6 mm.
+Ein Satz 45544 und ein Kabel mit 50 cm.
+Papier, Bleistift, Lineal, Papierklebeband, Küchenwaage, Schieblehre und vier feste Anschläge von 10 × 10 × 6 mm. Nimm ein flaches Buch von mindestens 10 mm Dicke. Feste Pappe eignet sich für die Schachtel und ebenes Holz für Klötze und Anschläge. Lege feste Pappe bereit, 22 × 42 mm. Lass einen Erwachsenen sie mit der Schere zuschneiden.
 Eine feste Schachtel mit Deckel, 96 × 96 × 20 mm. Befestige flache Gewichte innen für insgesamt 100 ± 1 g. Zwei feste Quadrate mit Seite 60 mm, Höhe 12 und 36 mm auf 0,25 mm genau. Zwei federnde Schaumquadrate mit Seite 60 mm, Höhe 16 und 40 mm.
 
 Vergleiche zuerst zwei bekannte Höhen. Miss jede Probe zweimal und prüfe nochmals den niedrigen Block.
 
-Arbeite mit einem Erwachsenen. Nimm trockenen, ebenen, schnell rückfedernden Schaum. Halte die Schachtel waagerecht. Bei Kontakt mit einem Anschlag abbrechen.
+Mit einem Erwachsenen arbeiten. Trockenen, flachen Schaum nehmen. Vor dem nächsten Versuch die Ausgangshöhe prüfen. Jedes Mal alle vier Ecken prüfen. Bei Schieflage, Kontakt mit einem Anschlag oder unter 10 mm abbrechen.
+
+Check echo bedeutet fehlender oder falscher Abstand. Unsteady bedeutet mehr als 3 mm Streuung. Moved bedeutet mehr als 2 mm Änderung beim 12-mm-Block. Check height bedeutet unter 10 mm oder mehr als 3 mm über der gewählten Starthöhe. Bei Widerspruch zum Lineal abbrechen. Nach jedem Fehler beim ersten Block neu beginnen.
 
 Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
@@ -208,30 +211,29 @@ Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Cod
 
 ## 22 / 66
 
-<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
-
-![22](guide/22.webp)
-
-1. Schieb den Sensor mit den Augen zum Fuß auf den Stift.
-2. Richte sein mittleres Loch an der Ecke aus.
-
-## 23 / 66
-
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![23](guide/23.webp)
+![22](guide/22.webp)
 
 1. Bau die rechte Seite getrennt und spiegelverkehrt.
 2. Der lange Schenkel zeigt nach oben, der kurze nach hinten.
 
-## 24 / 66
+## 23 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![24](guide/24.webp)
+![23](guide/23.webp)
 
 1. Zähl von der Ecke aufwärts. Besetz Loch 1, 2 und 4.
 2. Steck auch hinten ins letzte Loch einen Stift.
+
+## 24 / 66
+
+<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+
+![24](guide/24.webp)
+
+1. Zähl von vorn. Drück Loch 8 und 10 auf die unteren Stifte.
 
 ## 25 / 66
 
@@ -239,132 +241,134 @@ Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Cod
 
 ![25](guide/25.webp)
 
-1. Zähl von vorn. Drück Loch 8 und 10 auf die unteren Stifte.
-
-## 26 / 66
-
-<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
-
-![26](guide/26.webp)
-
 1. Zähl von unten. Steck Loch 1 und 3 auf die freien Stifte.
 2. Die langen Balken bilden ein T.
 
-## 27 / 66
+## 26 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![27](guide/27.webp)
+![26](guide/26.webp)
 
 1. Wende das Seitenteil.
 2. Steck Stifte in Loch 1 und 3 vom oberen Ende des Pfostens.
 
-## 28 / 66
+## 27 / 66
 
 <img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-![28](guide/28.webp)
+![27](guide/27.webp)
 
 1. Nimm Loch 2 und 4 des grauen Balkens von unten.
 2. Drei Löcher stehen oben über.
 
-## 29 / 66
+## 28 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![29](guide/29.webp)
+![28](guide/28.webp)
 
 1. Wende das Seitenteil.
 2. Besetz das erste und dritte Loch über dem Pfosten.
 
-## 30 / 66
+## 29 / 66
 
 <img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-![30](guide/30.webp)
+![29](guide/29.webp)
 
 1. Drück Loch 1 und 3 des roten Balkens von unten gezählt auf die Stifte.
 2. Halte den Pfosten gerade.
 
-## 31 / 66
+## 30 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![31](guide/31.webp)
+![30](guide/30.webp)
 
 1. Wende das Seitenteil.
 2. Besetz Loch 1 und 3 von oben am roten Balken.
 
-## 32 / 66
+## 31 / 66
 
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![32](guide/32.webp)
+![31](guide/31.webp)
 
 1. Der kurze Schenkel zeigt nach hinten.
 2. Zähl von der Ecke abwärts und steck Loch 2 und 4 auf.
 
-## 33 / 66
+## 32 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![33](guide/33.webp)
+![32](guide/32.webp)
 
 1. Wende das Seitenteil.
 2. Setz einen Stift in die Ecke und einen ans hintere Ende.
 
-## 34 / 66
+## 33 / 66
 
 <img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **1×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-![34](guide/34.webp)
+![33](guide/33.webp)
 
 1. Steck von hinten gezählt Loch 1 und 3 auf.
 2. Das lange Ende zeigt nach vorn.
 
-## 35 / 66
+## 34 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![35](guide/35.webp)
+![34](guide/34.webp)
 
 1. Wende das Seitenteil.
 2. Zähl von vorn und besetz Loch 2 und 4.
 
-## 36 / 66
+## 35 / 66
 
 <img src="../../studio/guides/own/parts/40490-71.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
-![36](guide/36.webp)
+![35](guide/35.webp)
 
 1. Nimm Loch 1 und 3 von hinten.
 2. Lass fünf Löcher vor dem roten Balken überstehen.
 
-## 37 / 66
+## 36 / 66
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![37](guide/37.webp)
+![36](guide/36.webp)
 
 1. Wende das Seitenteil.
 2. Besetz Loch 3 und 5 von vorn.
 
-## 38 / 66
+## 37 / 66
 
 <img src="../../studio/guides/own/parts/32526-15.webp" width="73" alt="32526"> **1×** 32526
 
-![38](guide/38.webp)
+![37](guide/37.webp)
 
 1. Der kurze Schenkel zeigt vorn nach oben.
 2. Zähl von der Ecke und setz Loch 3 und 5 auf.
+
+## 38 / 66
+
+<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
+
+![38](guide/38.webp)
+
+1. Leg die linke Seite auf ein mindestens 10 mm dickes Buch. Lass das obere Ende überstehen.
+2. Schiebe den Sensor auf den Stift. Augen zum Fuß.
+3. Mittleres Loch an der Ecke ausrichten. Bis 40 stützen.
 
 ## 39 / 66
 
 ![39](guide/39.webp)
 
-1. Lass die linke Seite flach liegen.
-2. Richtet zu zweit alle fünf blauen Spitzen an der rechten Seite aus.
-3. Drückt die Seiten gleichmäßig zusammen.
+1. Lege die linke Seite auf ein mindestens 10 mm dickes Buch. Augen über den Rand.
+2. Ein Helfer stützt den grauen Balken und den Sensor.
+3. Fünf blaue Spitzen ausrichten. Rechte Seite gleichmäßig aufdrücken.
 
 ## 40 / 66
 
@@ -372,49 +376,51 @@ Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Cod
 
 ![40](guide/40.webp)
 
-1. Schieb die Achse durch die grauen Enden, weißen Ecken und das mittlere Sensorloch.
-2. Beide Enden schließen bündig ab.
+1. Durch graue Enden, weiße Ecken und mittleres Sensorloch schieben.
+2. Klemmt die Achse auf halbem Weg, sanft bis ins Kreuz drehen.
+3. Beide Enden bündig.
 
 ## 41 / 66
 
-<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **1×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **2×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
 ![41](guide/41.webp)
 
-1. Schieb eine graue Achse durch beide vorderen Fußlöcher.
-2. Richte sie mittig aus.
+1. Lass den Turm auf dem Buch liegen.
+2. Leg zwei graue 9L-Achsen nebeneinander auf den Tisch.
 
 ## 42 / 66
 
-<img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **1×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
 
 ![42](guide/42.webp)
 
-1. Setz die zweite Achse mittig in die hinteren Löcher.
+1. Steck eine graue Buchse bündig auf jedes linke Ende.
 
 ## 43 / 66
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
 ![43](guide/43.webp)
 
-1. Schieb von links beide Ringe bis zum weißen Fuß.
+1. Schieb die weiße Schiene von rechts auf.
+2. Nimm die beiden Endlöcher. Schieb bis zu den grauen Buchsen.
 
 ## 44 / 66
 
-<img src="../../studio/guides/own/parts/32278-15.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
 
 ![44](guide/44.webp)
 
-1. Schieb beide Endlöcher gleichzeitig auf die Achsen.
+1. Schieb zwei weitere Buchsen von rechts bis an die Schiene.
 
 ## 45 / 66
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
-
 ![45](guide/45.webp)
 
-1. Schieb links je einen Ring bündig auf jedes Ende.
+1. Lass den Turm vom Buch heben.
+2. Schieb beide Achsen von links durch die Endlöcher beider Füße.
+3. Bis zu den Buchsen schieben. Rechts bleiben drei Lochbreiten frei.
 
 ## 46 / 66
 
@@ -489,16 +495,17 @@ Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Cod
 
 ![54](guide/54.webp)
 
-1. Schließ die Augen mit 50 cm an 4 an.
-2. Leg die Schlaufe nach rechts. Unter den Augen bleibt alles frei.
+1. Stütze die Augen von unten, wenn du das 50-cm-Kabel einsteckst.
+2. Schließe es an 4 an. Folge der violetten Linie.
+3. Schlaufe nach rechts. Halte den Platz unter den Augen frei.
 
 ## 55 / 66
 
 ![55](guide/55.webp)
 
-1. Kleb alle vier weißen Füße auf dem ebenen Tisch fest.
-2. Markiere auf Papier den Punkt unter der Mitte zwischen den Augen.
-3. Kleb das Papier fest.
+1. Klebe Papier und alle vier weißen Füße auf einen ebenen Tisch.
+2. Finde die Mitte der Vorderachse.
+3. Miss 64 mm im rechten Winkel nach vorn. Das Kreuz liegt unter den Augen.
 
 ## 56 / 66
 
@@ -520,57 +527,57 @@ Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Cod
 
 ![58](guide/58.webp)
 
-1. Bereite zwei feste Quadrate mit 60 mm Seitenlänge vor, 12 und 36 mm hoch.
-2. Prüfe beide mit der Schieblehre.
-3. Markiere zwei 60-mm-Schaumquadrate, 16 und 40 mm hoch, mit A und B.
+1. Feste Quadrate 60 mm. Höhen 12 und 36 mm mit Messschieber prüfen.
+2. Prüfe beide Messkanten. Siehe Projekte → Vier Ecken.
+3. Schaumquadrate 60 mm. A und B markieren. Höhen 16 und 40 mm.
 
 ## 59 / 66
 
 ![59](guide/59.webp)
 
-1. Hol height.py unten bei Modelldateien.
-2. Wähle in Brick Studio „Code öffnen“ und starte.
-3. Die Mitte bricht ab. Pro Abfrage hast du eine Minute.
+1. Modelldateien unten → height.py. Brick Studio → Code öffnen. Start.
+2. 1 min je Antwort. Mitte bricht ab. Beim Loslassen ¼ s drücken.
+3. Kein Keep clear? Abbrechen. Abheben. Schaum erholen lassen. Neustart. Kein Doppeldruck.
 
 ## 60 / 66
 
 ![60](guide/60.webp)
 
-1. Leg den 12-mm-Block mittig auf. Senk die Schachtel sanft darauf.
-2. Prüfe den Abstand zu allen Anschlägen. Hände weg, rechts drücken.
-3. Auf Aufforderung mit dem 36-mm-Block wiederholen.
+1. 12 mm mittig. Schachtel eben aufsetzen. Alle Ecken frei?
+2. Nur beim ersten Druck. Rechts bei ursprünglich 16 mm für A, links bei 40.
+3. Auf Lift warten. Wiederhole mit 36 mm. Ab jetzt immer rechts.
 
 ## 61 / 66
 
 ![61](guide/61.webp)
 
-1. Nimm statt des Blocks A. Senk die Schachtel waagerecht ab.
-2. Bei Schieflage oder Kontakt mit einem Anschlag abbrechen.
-3. Sonst loslassen und sofort rechts drücken. Sechs Sekunden zurücktreten.
+1. Lege A mittig hin. Helfer stellt die Skala links auf. Null auf dem Papier. Abstand halten.
+2. Sanft absenken. Zugleich loslassen und rechts tippen. Ruler ready für 5 s.
+3. Bei Read ruler laut vorlesen. Unterkante sofort ablesen. Zu spät, schief oder am Anschlag? Abbrechen.
 
 ## 62 / 66
 
 ![62](guide/62.webp)
 
-1. Notiere die Höhe unter Last in mm.
-2. Wiederhole 61 für B, dann nochmals für A und B wie angezeigt.
-3. Heb die Schachtel dazwischen ab.
+1. Bei Lift Box abheben. Last A oder Last B mit dem Lineal vergleichen.
+2. Bei über 3 mm Unterschied, über Ausgangshöhe oder unter 10 mm abbrechen.
+3. 61 mit B, A, B wiederholen. Vor jeder Wiederholung vollständig zurückfedern lassen.
 
 ## 63 / 66
 
 ![63](guide/63.webp)
 
-1. Prüfe noch einmal den 12-mm-Block wie in 60.
-2. Lies die beiden Mittelwerte ab. Welche Probe ist unter 100 g dicker?
-3. Nimm die Schachtel ab.
+1. 12 mm mit rechts erneut prüfen. Bei Lift die Schachtel abnehmen.
+2. Die beiden A-Werte dürfen höchstens 3 mm auseinanderliegen. Ebenso die B-Werte.
+3. Vergleiche die Mittelwerte. Too close heißt weniger als 16 mm Unterschied.
 
 ## 64 / 66
 
 ![64](guide/64.webp)
 
-1. Kein Wertepaar? Lass das Ergebnis offen.
-2. Prüfe Turm, Last und ebenen Stand.
-3. Wenn der Schaum zurückfedert, vertausche A und B und wiederhole 59–63.
+1. Kein Paar? Prüfe Lage, Echo und 100 g. Unter 10 mm? Nimm festeren Schaum gleicher Höhe.
+2. Auch am Lineal zu knapp? Schreib es auf. Probiere festeren Schaum mit 40 mm Höhe.
+3. Lass ihn sich erholen. Wiederhole ab 59. Tausche die Etiketten und wähle in 60 die neue Höhe für A.
 
 ## Batterien wechseln
 
@@ -580,7 +587,7 @@ Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Cod
 
 1. Schalte aus. Zieh 4 ab und dreh den EV3 um.
 2. Zieh die beiden grauen Füße mit Stiften ab.
-3. Drück die Rasten und heb den Akku heraus.
+3. Rasten drücken. Akku herausheben oder AA-Deckel und alte Zellen entfernen.
 
 ## 66 / 66
 
@@ -598,7 +605,7 @@ Arbeite in 55–58 ohne Strom.
 
 Setz die Schachtel erst auf die Anschläge, dann auf den 12-mm-Block. Prüfe jede Ecke mit einem Papierstreifen.
 
-Erst klemmt das Papier an allen Anschlägen. Mit dem Block gleitet es frei.
+Das Papier soll an allen vier Anschlägen klemmen und mit einem Block frei gleiten. Schneide mit einem Erwachsenen eine feste Karte von 22 × 42 mm zu. Übertrage Millimeter vom Lineal ab einer Ecke auf beide Kanten. Markiere Vorder- und Rückseite. Stelle die Null links auf das Papier mit Abstand zur Schachtel. Lies die Unterkante ab. Kurze Kante senkrecht für den 12-mm-Block und den 16-mm-Schaum. Drehe und wende die Karte für den 36-mm-Block und den 40-mm-Schaum, auch nach dem Tausch der Buchstaben. Ragt die Karte über den Deckel, brich ab und wiederhole mit der kurzen Kante senkrecht.
 
 ### Höhe unter Last
 
@@ -612,8 +619,12 @@ Die Werte jedes Paars dürfen höchstens 3 mm abweichen. Zwischen den Mittelwert
 
 Lade height.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
-Warte, bis der Schaum wieder hochkommt. Vertausche A und B und wiederhole 59–63 mit derselben Schachtel.
+Lass den Schaum zurückfedern. Tausche A und B. Wiederhole 59–63 mit derselben Schachtel. Beim ersten Block links drücken, wenn A jetzt mit 40 mm beginnt. Dann rechts.
 
 Dieselbe Probe sollte unter dem neuen Namen gewinnen. Prüfe sonst die Neigung.
+
+## Modelldateien
+
+[height.py](height.py) · [SOURCES](../../cad/machines/geometry/models/fll-748/SOURCES.md)
 
 Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Model inspired by Fllcasts · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)

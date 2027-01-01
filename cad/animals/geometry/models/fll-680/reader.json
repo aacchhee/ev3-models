@@ -458,10 +458,10 @@
         "6536-71": 2
       },
       "text": [
-        "Press the blocks on from behind. Put the cross holes near the middle facing up.\nHold the loose shelf level until step 84.",
-        "Trykk klossene på bakfra. La krysshullene vende opp inn mot midten.\nHold den løse hyllen vannrett til trinn 84.",
-        "Прижмите блоки сзади. Крестовые отверстия ближе к середине смотрят вверх.\nДержите полку ровно до шага 84.",
-        "Drücke die Verbinder von hinten auf. Die Kreuzlöcher liegen innen und zeigen nach oben.\nHalte die lose Ablage bis Schritt 84 waagerecht."
+        "Press the blocks on from behind. Put the cross holes near the middle facing up.\nHold the loose blocks level until step 84.",
+        "Trykk klossene på bakfra. La krysshullene vende opp inn mot midten.\nHold de løse klossene vannrett til trinn 84.",
+        "Прижмите блоки сзади. Крестовые отверстия ближе к середине смотрят вверх.\nДержите свободные блоки ровно до шага 84.",
+        "Drücke die Verbinder von hinten auf. Die Kreuzlöcher liegen innen und zeigen nach oben.\nHalte die losen Blöcke bis Schritt 84 waagerecht."
       ],
       "cables": {},
       "pictures": [
@@ -547,10 +547,10 @@
     {
       "parts": {},
       "text": [
-        "Push the wheels on from outside, cross holes towards the motors.",
-        "Skyv hjulene inn utenfra med krysshullene mot motorene.",
-        "Наденьте колёса снаружи крестовыми отверстиями к моторам.",
-        "Schiebe die Räder von außen mit den Kreuzlöchern zu den Motoren auf."
+        "Point the cross holes towards the motors.\nSlide each rim up to its inner bush.",
+        "Vend krysshullene mot motorene.\nSkyv hver felg inn til den indre bøssingen.",
+        "Направьте крестовые отверстия к моторам.\nНадвиньте каждый обод до внутренней втулки.",
+        "Richte die Kreuzlöcher zu den Motoren.\nSchiebe jede Felge bis an die innere Buchse."
       ],
       "cables": {},
       "pictures": [
@@ -930,10 +930,10 @@
     {
       "parts": {},
       "text": [
-        "Turn the 7L axle a little by hand. The two gears turn opposite ways.\nSet the right arm straight again.",
-        "Drei 7L-akselen litt for hånd. Tannhjulene går hver sin vei.\nRett høyre arm frem igjen.",
-        "Слегка поверните ось 7L рукой. Шестерни вращаются в разные стороны.\nСнова направьте правую лапу прямо.",
-        "Drehe die 7L-Achse leicht von Hand. Die Zahnräder drehen sich gegeneinander.\nRichte den rechten Arm wieder gerade aus."
+        "Turn the 7L axle a little by hand. The pads move together.\nSet the right arm straight ahead again.",
+        "Drei 7L-akselen litt for hånd. Putene går mot hverandre.\nRett høyre arm fremover igjen.",
+        "Немного поверните ось 7L рукой. Подушечки сблизятся.\nСнова направьте правую лапу прямо вперёд.",
+        "Drehe die 7L-Achse leicht von Hand. Die Polster nähern sich.\nRichte den rechten Arm wieder gerade nach vorn."
       ],
       "cables": {},
       "pictures": [
@@ -1345,10 +1345,10 @@
     {
       "parts": {},
       "text": [
-        "Point the right arm straight ahead. Keep fingers clear.\nTry snap.py under Model files at the bottom. Use Open code in Brick Studio.\nTell us how your build went.",
-        "Rett høyre arm fremover. Hold fingrene unna.\nPrøv snap.py under Modellfiler nederst. Bruk Åpne kode i Brick Studio.\nFortell hvordan det gikk å bygge.",
-        "Направьте правую лапу прямо. Уберите пальцы.\nПопробуйте snap.py в разделе «Файлы модели» внизу. Нажмите «Открыть код» в Brick Studio.\nРасскажите, как прошла сборка.",
-        "Richte den rechten Arm gerade nach vorn. Halte die Finger fern.\nTeste snap.py unter Modelldateien unten. Wähle Code öffnen in Brick Studio.\nBerichte uns, wie der Bau lief."
+        "Switch off and straighten the right arm as in 63 before each run.\nCheck 38 mm between the centres of the two front yellow rings before placing the ball for carry.py.\nTell us how your build went.",
+        "Slå av og rett høyre arm som i 63 før hver tur.\nSjekk 38 mm mellom sentrene i de to fremste gule ringene før du legger ut kulen for carry.py.\nFortell hvordan det gikk å bygge.",
+        "Перед каждым запуском выключите питание и выпрямите правую лапу как на шаге 63.\nПеред установкой шарика для carry.py проверьте расстояние между центрами двух передних жёлтых колец в 38 мм.\nРасскажите, как прошла сборка.",
+        "Schalte vor jedem Lauf aus und richte den rechten Arm wie in 63 gerade aus.\nPrüfe vor dem Einlegen der Kugel für carry.py den Abstand der beiden vorderen gelben Ringe von Mitte zu Mitte auf 38 mm.\nBerichte uns, wie der Bau lief."
       ],
       "cables": {},
       "pictures": [
@@ -1358,10 +1358,10 @@
     {
       "parts": {},
       "text": [
-        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.\nThe next two pictures omit the four loose leads. Leave them on the motors and sensor.",
-        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.\nDe to batteribildene skjuler de fire løse ledningene. La dem sitte på motorene og sensoren.",
-        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.\nНа двух рисунках замены нет четырёх проводов. Оставьте их на моторах и датчике.",
-        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab.\nBeide Batteriebilder lassen die vier losen Kabel weg. Lass sie an Motoren und Sensor."
+        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.\nBoth battery pictures hide the four leads. Leave the far ends connected.",
+        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.\nBegge batteribildene skjuler de fire kablene. La de andre endene stå i.",
+        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.\nНа обоих рисунках замены батареи не показаны четыре кабеля. Оставьте дальние концы подключёнными.",
+        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab.\nBeide Akkubilder blenden die vier Kabel aus. Lass die anderen Enden eingesteckt."
       ],
       "cables": {},
       "pictures": [
@@ -1371,10 +1371,10 @@
     {
       "parts": {},
       "text": [
-        "Lift the EV3 straight off the pins. Change the battery.\nRefit the EV3 with its two side pins, then the brace. Reconnect the leads as in steps 87–90.",
-        "Løft EV3 rett opp fra pinnene. Bytt batteri.\nSett EV3 tilbake med de to sidepinnene, så staget. Koble til som i trinn 87–90.",
-        "Поднимите EV3 со штифтов. Замените батарею.\nВерните EV3 с двумя боковыми штифтами, затем распорку. Подключите кабели как на шагах 87–90.",
-        "Hebe den EV3 gerade von den Stiften. Wechsle den Akku oder die Batterien.\nSetze den EV3 mit seinen zwei Seitenstiften wieder ein, dann die Strebe. Verbinde die Kabel wie in Schritt 87–90."
+        "Lift the EV3 with both side pins.\nChange the pack or the AA cells.\nRefit the brick and brace before wiring as in 87–90.",
+        "Løft EV3 med begge sidepinnene.\nBytt batteripakken eller AA-batteriene.\nSett EV3 og støtten på plass før du kobler som i 87–90.",
+        "Поднимите EV3 с обоими боковыми штифтами.\nЗамените аккумулятор или батарейки AA.\nВерните EV3 и распорку на место и подключите кабели как на шагах 87–90.",
+        "Hebe den EV3 mit beiden seitlichen Stiften ab.\nTausche den Akku oder die AA-Zellen.\nSetze EV3 und Strebe ein und verbinde die Kabel wie in 87–90."
       ],
       "cables": {},
       "pictures": [

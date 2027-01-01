@@ -90,11 +90,17 @@ def annotate(pixels, labels):
     return np.asarray(image)
 
 
-def step_plan():
-    """The plan with its cable views. buildsteps.py reads the plan without them."""
+def legacy_steps(views=False):
+    """Resolve named views before sending the old renderer its positional steps."""
     steps = [dict(step) for step in book["steps"]]
-    for number, extra in book["drawing"].items():
-        steps[int(number)-1].update(extra)
+    ids = [step.pop("id") for step in steps]
+    if len(set(ids)) != len(ids) or not all(re.fullmatch(r"[a-z][a-z0-9-]*", i) for i in ids):
+        raise ValueError("Invalid or duplicate step ID")
+    by_id = dict(zip(ids, steps))
+    for key, extra in book["drawing"].items():
+        step = by_id[key]
+        if views:
+            step.update(extra)
     return steps
 
 
@@ -153,7 +159,7 @@ def details(step, file, source):
 def open_battery(job):
     """The EV3 in the hand with its lid taken off. Both cables stay in."""
     n, file, eye, rows, before, new, *_ = job
-    spec = book["drawing"][str(n)]
+    spec = book["drawing"][book["steps"][n-1]["id"]]
     pose, brick = spec["pose"], parts[EV3-1]
     turn = np.reshape(brick[3], (3, 3))
     lid = move(["99143", 71, (np.array(brick[2]) + turn @ [0, 90, 0]).tolist(), brick[3]], pose)
@@ -196,7 +202,7 @@ def arm_options(source, file):
 
 def draw(folder, output, only):
     import prepare
-    plan = step_plan()
+    plan = legacy_steps(views=True)
     wanted = set(range(1, len(plan)+1)) | {0}
     if only:
         wanted = set()
@@ -260,7 +266,8 @@ def texts():
     with TemporaryDirectory() as tmp:
         folder = Path(tmp) / "seesaw"
         folder.mkdir()
-        for name in ("plan.json", "model.ldr", "sights.json", "views.json"):
+        (folder / "plan.json").write_text(json.dumps(dict(book, steps=legacy_steps())), encoding="utf8")
+        for name in ("model.ldr", "sights.json", "views.json"):
             shutil.copyfile(HERE / name, folder / name)
         with patch.object(sheets, "HERE", folder.parent), patch.object(sys, "argv", ["buildsteps.py", "seesaw"]), redirect_stdout(StringIO()):
             sheets.main()

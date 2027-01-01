@@ -4492,6 +4492,18 @@
      "Richte die drei Kreuzlöcher aufeinander aus.",
      "Halte die lose Halterung fest, bis die Achse sie in Schritt 76 sichert."
     ]
+   ],
+   "second": [
+    0.34,
+    -1,
+    -0.54
+   ],
+   "secondFocus": [
+    [
+     110,
+     -163,
+     10
+    ]
    ]
   },
   {

@@ -2068,7 +2068,7 @@
         "25 cm · Linker Einzug → A"
       ],
       "parts": "11145-0:1",
-      "detail": 1
+      "detail": 2
     },
     {
       "text": [
@@ -2078,17 +2078,17 @@
         "50 cm · Rechter Einzug → D"
       ],
       "parts": "11147-0:1",
-      "detail": 1
+      "detail": 2
     },
     {
       "text": [
-        "35 cm · Touch sensor → 4\nTip the frame to reach the socket.\nSet upright. Model files below → FEED.md. Fit both gates. Open code → lesson.py.",
-        "35 cm · Trykksensor → 4\nVipp rammen for å nå kontakten.\nSett opp modellen. Modellfiler nederst → FEED.md. Monter begge sperrene. Åpne kode → lesson.py.",
-        "35 см · Датчик касания → 4\nНаклоните раму, чтобы добраться до разъёма.\nПоставьте прямо. Файлы модели внизу → FEED.md. Поставьте обе заслонки. Открыть код → lesson.py.",
-        "35 cm · Berührungssensor → 4\nKippe den Rahmen, damit du die Buchse erreichst.\nStelle das Modell auf. Modelldateien unten → FEED.md. Montiere beide Sperren. Code öffnen → lesson.py."
+        "Switch off and tip the frame to reach the touch sensor.\nConnect the touch sensor to port 4 with the 35 cm lead.\nStand it upright. See Projects for the port check, FEED.md and lesson.py.",
+        "Slå av og vipp rammen slik at du når trykksensoren.\nKoble trykksensoren til port 4 med kabelen på 35 cm.\nSett den opp igjen. Se Prosjekter for portkontrollen, FEED.md og lesson.py.",
+        "Выключите питание и наклоните раму, чтобы добраться до датчика касания.\nСоедините датчик касания с портом 4 кабелем 35 см.\nПоставьте модель на основание. В разделе «Проекты» найдите проверку портов, FEED.md и lesson.py.",
+        "Schalte aus und kippe den Rahmen, um den Berührungssensor zu erreichen.\nVerbinde den Berührungssensor über das 35-cm-Kabel mit Anschluss 4.\nStelle das Modell aufrecht hin. Unter Projekte findest du die Anschlussprüfung, FEED.md und lesson.py."
       ],
       "parts": "11146-0:1",
-      "detail": 1
+      "detail": 3
     },
     {
       "text": [

@@ -21,6 +21,7 @@ out=build/walker/draw/im-possible-too
 python tools/prepare_drawings.py
 python cad/step_plan.py "$d"
 python "$m/buildsteps.py" im-possible-too --draw build/lib --output "$out"
+python "$d/draw_options.py" build/lib "$out"
 python "$m/buildsteps.py" im-possible-too --draw build/lib --output "$out" --visibility
 python "$m/buildsteps.py" im-possible-too --check
 python "$d/check_build.py"

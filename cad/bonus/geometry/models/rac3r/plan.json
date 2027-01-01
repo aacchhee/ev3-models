@@ -3738,20 +3738,20 @@
    ],
    "text": [
     [
-     "Push each axle outwards through the hole right above the beam until its collar stops.",
-     "Then put on the red bush from outside."
+     "One axle is shown in place. Push both out above the beam until the collars stop.",
+     "Add the red bushes outside. Spin both axles and ease a bush out if it drags."
     ],
     [
-     "Skyv hver aksel utover gjennom hullet rett over bjelken til kragen stopper.",
-     "Sett så på den røde bøssingen fra utsiden."
+     "Én aksel er vist på plass. Skyv begge utover rett over bjelken til kragene stopper.",
+     "Sett de røde bøssingene på utsiden. Snurr akslene og løsne bøssingen litt hvis det går tregt."
     ],
     [
-     "Проденьте каждую ось изнутри наружу через отверстие прямо над балкой, до упора.",
-     "Затем снаружи наденьте красную втулку."
+     "Одна ось уже на месте. Вставьте обе изнутри в отверстия сразу над балкой до упора.",
+     "Наденьте красные втулки снаружи. Прокрутите оси и чуть отодвиньте втулку, если ось идёт туго."
     ],
     [
-     "Schiebe jede Achse nach außen durch das Loch direkt über dem Träger, bis ihr Bund anliegt.",
-     "Stecke dann von außen die rote Buchse auf."
+     "Eine Achse sitzt schon. Schiebe beide direkt über dem Träger nach außen bis zum Bund.",
+     "Setze die roten Buchsen außen auf. Drehe beide Achsen und lockere die Buchse, wenn die Achse klemmt."
     ]
    ],
    "eye": [
@@ -3792,7 +3792,7 @@
       104
      ],
      [
-      -105,
+      0,
       0,
       0
      ]
@@ -3821,24 +3821,24 @@
    ],
    "text": [
     [
-     "Put the tyres on the rims first.",
-     "Leave a tiny gap at the yellow half bush.",
-     "Both wheels must spin freely."
+     "Fit tyres first, spokes in.",
+     "Leave a sliver of space at the yellow half bush.",
+     "Axle ends 8 mm out. Spin both wheels."
     ],
     [
-     "Sett dekkene på felgene først.",
-     "La det være en liten glipe ved den gule halvbøssingen.",
-     "Begge hjulene skal snurre fritt."
+     "Sett på dekkene med eikene inn.",
+     "La det stå en liten glipe ved gul halvbøssing.",
+     "Akselender 8 mm ut. Snurr begge hjul."
     ],
     [
-     "Сначала наденьте шины на диски.",
-     "У жёлтой полувтулки оставьте маленький зазор.",
-     "Оба колеса должны свободно вращаться."
+     "Наденьте шины, спицы внутрь.",
+     "Оставьте зазор у жёлтой полувтулки.",
+     "Оси выступают на 8 мм. Прокрутите колёса."
     ],
     [
-     "Ziehe zuerst die Reifen auf die Felgen.",
-     "Lass an der gelben Halbbuchse einen winzigen Spalt.",
-     "Beide Räder müssen sich frei drehen."
+     "Reifen aufziehen, Speichen nach innen.",
+     "Etwas Luft an der gelben Halbbuchse lassen.",
+     "Achsenden 8 mm heraus. Beide Räder drehen."
     ]
    ],
    "eye": [
@@ -6424,18 +6424,22 @@
    "text": [
     [
      "Wheels straight, rear cab beams outside arch.",
+     "Find the three yellow half bushes under the steering wheel.",
      "Lower blue pins between yellow half bushes, black into black Ls."
     ],
     [
      "Rette hjul, bakre bjelker utenfor buen.",
+     "Finn de tre gule halvbøssingene under rattet.",
      "Senk blå pinner mellom gule halvbøssinger, svarte i svarte L-bjelker."
     ],
     [
      "Колёса прямо, задние балки снаружи дуги.",
+     "Найдите три жёлтые полувтулки под рулём.",
      "Опустите синие штифты между жёлтыми полувтулками, чёрные в чёрные уголки."
     ],
     [
      "Räder gerade, hintere Träger außen am Bogen.",
+     "Suche die drei gelben Halbbuchsen unter dem Lenkrad.",
      "Blau zwischen gelbe Halbbuchsen senken, Schwarz in schwarze L-Träger."
     ]
    ],
@@ -9365,7 +9369,47 @@
     12,
     12
    ],
-   "focus": 30
+   "focus": 30,
+   "DETAILS": [
+    [
+     [
+      0.6,
+      -0.45,
+      -1
+     ],
+     [
+      96,
+      98,
+      100
+     ],
+     103,
+     105
+    ]
+   ],
+   "PULL": {
+    "a": [
+     [
+      [
+       104
+      ],
+      [
+       -105,
+       0,
+       0
+      ]
+     ],
+     [
+      [
+       105
+      ],
+      [
+       90,
+       0,
+       0
+      ]
+     ]
+    ]
+   }
   },
   "front-wheels": {
    "pages": [

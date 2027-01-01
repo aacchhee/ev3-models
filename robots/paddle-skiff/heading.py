@@ -29,6 +29,10 @@ def lesson(robot: ClassroomRobot):
         count = 0
         old = 0
         stuck = 0
+        best = 99
+        stale = 0
+        left = robot.degrees(LEFT)
+        right = robot.degrees(RIGHT)
         # A motor may start late. Lengthen the pulse until the skiff turns.
         extra = 0
         while count < 34 and stage < 3:
@@ -42,15 +46,27 @@ def lesson(robot: ClassroomRobot):
             else:
                 stuck = 0
             old = yaw
-            if yaw < -32 or yaw > 32 or stuck >= 7:
+            # A flickering gyro is not evidence of a turn. Compare the
+            # requested correction with both actual shaft displacements.
+            if abs(error) <= 2 or abs(error) <= best - 2:
+                best = abs(error)
+                stale = 0
+                left = robot.degrees(LEFT)
+                right = robot.degrees(RIGHT)
+            else:
+                stale += 1
+            if (abs(yaw) > 32 or stale >= 6 or abs(error) > best + 3 or
+                    abs(robot.degrees(LEFT) - left) >= 16 or abs(robot.degrees(RIGHT) - right) >= 16):
                 count = 34
             elif error >= -2 and error <= 2:
                 stable += 1
+                best = 99
                 robot.wait(0.12)
                 if stable == 3:
                     stage += 1
                     stable = 0
                     old = 99
+                    best = 99
                     if stage == 1:
                         target = 12
                         robot.write("Turn 12", 2)

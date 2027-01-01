@@ -490,27 +490,29 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=12) · 2 × `32209:72` · 2 × `3713:4`
 
-**EN** · Push each axle outwards through the hole right above the beam until its collar stops. Then put on the red bush from outside.
+**EN** · One axle is shown in place. Push both out above the beam until the collars stop. Add the red bushes outside. Spin both axles and ease a bush out if it drags.
 
-**NB** · Skyv hver aksel utover gjennom hullet rett over bjelken til kragen stopper. Sett så på den røde bøssingen fra utsiden.
+**NB** · Én aksel er vist på plass. Skyv begge utover rett over bjelken til kragene stopper. Sett de røde bøssingene på utsiden. Snurr akslene og løsne bøssingen litt hvis det går tregt.
 
-**RU** · Проденьте каждую ось изнутри наружу через отверстие прямо над балкой, до упора. Затем снаружи наденьте красную втулку.
+**RU** · Одна ось уже на месте. Вставьте обе изнутри в отверстия сразу над балкой до упора. Наденьте красные втулки снаружи. Прокрутите оси и чуть отодвиньте втулку, если ось идёт туго.
 
-**DE** · Schiebe jede Achse nach außen durch das Loch direkt über dem Träger, bis ihr Bund anliegt. Stecke dann von außen die rote Buchse auf.
+**DE** · Eine Achse sitzt schon. Schiebe beide direkt über dem Träger nach außen bis zum Bund. Setze die roten Buchsen außen auf. Drehe beide Achsen und lockere die Buchse, wenn die Achse klemmt.
 
 ![RAC3R (RAC3 TRUCK) · 32](steps/rac3r-32.png)
+
+![RAC3R (RAC3 TRUCK) · 32a](steps/rac3r-32a.png)
 
 ## 33 / 99
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=12) · 2 × `32123b:14` · 2 × `44309:256` · 2 × `56145:0`
 
-**EN** · Put the tyres on the rims first. Leave a tiny gap at the yellow half bush. Both wheels must spin freely.
+**EN** · Fit tyres first, spokes in. Leave a sliver of space at the yellow half bush. Axle ends 8 mm out. Spin both wheels.
 
-**NB** · Sett dekkene på felgene først. La det være en liten glipe ved den gule halvbøssingen. Begge hjulene skal snurre fritt.
+**NB** · Sett på dekkene med eikene inn. La det stå en liten glipe ved gul halvbøssing. Akselender 8 mm ut. Snurr begge hjul.
 
-**RU** · Сначала наденьте шины на диски. У жёлтой полувтулки оставьте маленький зазор. Оба колеса должны свободно вращаться.
+**RU** · Наденьте шины, спицы внутрь. Оставьте зазор у жёлтой полувтулки. Оси выступают на 8 мм. Прокрутите колёса.
 
-**DE** · Ziehe zuerst die Reifen auf die Felgen. Lass an der gelben Halbbuchse einen winzigen Spalt. Beide Räder müssen sich frei drehen.
+**DE** · Reifen aufziehen, Speichen nach innen. Etwas Luft an der gelben Halbbuchse lassen. Achsenden 8 mm heraus. Beide Räder drehen.
 
 ![RAC3R (RAC3 TRUCK) · 33](steps/rac3r-33.png)
 
@@ -1112,13 +1114,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=24)
 
-**EN** · Wheels straight, rear cab beams outside arch. Lower blue pins between yellow half bushes, black into black Ls.
+**EN** · Wheels straight, rear cab beams outside arch. Find the three yellow half bushes under the steering wheel. Lower blue pins between yellow half bushes, black into black Ls.
 
-**NB** · Rette hjul, bakre bjelker utenfor buen. Senk blå pinner mellom gule halvbøssinger, svarte i svarte L-bjelker.
+**NB** · Rette hjul, bakre bjelker utenfor buen. Finn de tre gule halvbøssingene under rattet. Senk blå pinner mellom gule halvbøssinger, svarte i svarte L-bjelker.
 
-**RU** · Колёса прямо, задние балки снаружи дуги. Опустите синие штифты между жёлтыми полувтулками, чёрные в чёрные уголки.
+**RU** · Колёса прямо, задние балки снаружи дуги. Найдите три жёлтые полувтулки под рулём. Опустите синие штифты между жёлтыми полувтулками, чёрные в чёрные уголки.
 
-**DE** · Räder gerade, hintere Träger außen am Bogen. Blau zwischen gelbe Halbbuchsen senken, Schwarz in schwarze L-Träger.
+**DE** · Räder gerade, hintere Träger außen am Bogen. Suche die drei gelben Halbbuchsen unter dem Lenkrad. Blau zwischen gelbe Halbbuchsen senken, Schwarz in schwarze L-Träger.
 
 ![RAC3R (RAC3 TRUCK) · 73](steps/rac3r-73.png)
 

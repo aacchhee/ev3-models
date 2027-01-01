@@ -244,6 +244,14 @@ def service(step,index):
         if not offset:
             ends = ends[::-1]
     arrow(ImageDraw.Draw(image), *map(project, ends))
+    if step['id'].startswith('lid'):
+        from battery_detail import cells
+        inset = cells()
+        width, height = image.size
+        plate = Image.new('RGB', (width + inset.width + 24, height), 'white')
+        plate.paste(image)
+        plate.paste(inset, (width + 24, (height - inset.height) // 2))
+        image = plate
     return heading(image,index)
 
 

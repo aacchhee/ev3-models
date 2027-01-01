@@ -28,6 +28,8 @@ Put a straight black stripe 20 mm wide on a light floor. Line up the colour sens
 
 Stand a parked robot at the other end with two stiff card faces 160 × 120 mm, upright and square to the lane. Centre them 116 mm above the floor and 60 mm apart.
 
+Fold two card spacers 60 mm deep. Tape them to the outer edges of the back card. Add loose paper loops as guides. Slide the front card up and down in them.
+
 Tape the back card to that robot. Slide the front card straight up by a tab only at «Lift flag». Keep hands above the beam.
 
 Start 250 mm from the front card, measured from the eyes. Run relay.py and tap the rear bumper at «Tap bumper». Release within 0.4 s.
@@ -51,6 +53,8 @@ Last ned relay.py fra Modellfiler nederst på siden og velg Åpne kode i Brick S
 Legg en rett, svart stripe på 20 mm på et lyst gulv. Sett fargesensoren på venstre kant med svart til høyre.
 
 Sett en parkert robot i enden med to stive kartongplater på 160 × 120 mm, loddrett og på tvers av banen. Sett midten 116 mm over gulvet og platene 60 mm fra hverandre.
+
+Brett to avstandsstykker av kartong, 60 mm dype. Teip dem langs ytterkantene på bakplaten. Lag løse papirløkker og skyv frontplaten opp og ned i dem.
 
 Fest den bakerste platen til roboten med teip. Trekk den fremste rett opp etter en flik først ved «Lift flag». Hold hendene over strålen.
 
@@ -76,6 +80,8 @@ Gi neste lag papirstafettpinnen ved «Pass baton». Bare flagget deres skal gi s
 
 На другом конце поставьте робота с двумя жёсткими картонками 160 × 120 мм поперёк дорожки. Закрепите их вертикально с центром в 116 мм над полом, одну за другой через 60 мм.
 
+Согните две картонные распорки глубиной 60 мм. Приклейте их по краям задней карточки. Сделайте свободные петли из бумаги. Проверьте, что передняя карточка ходит в них вверх и вниз.
+
 Приклейте заднюю картонку к роботу. Только по сигналу «Lift flag» поднимите переднюю за язычок строго вверх. Держите руки выше луча.
 
 Отмерьте от глазков 250 мм до передней картонки. Запустите relay.py и по сигналу «Tap bumper» нажмите задний бампер. Отпустите за 0,4 с.
@@ -99,6 +105,8 @@ Lade relay.py unten auf der Seite unter Modelldateien herunter und wähle in Bri
 Klebe einen geraden, 20 mm breiten schwarzen Streifen auf hellen Boden. Setze den Farbsensor auf die linke Kante, Schwarz rechts.
 
 Stelle ans Ende einen geparkten Roboter mit zwei festen Kartons von 160 × 120 mm senkrecht und quer zur Bahn. Ihre Mitte liegt 116 mm über dem Boden, ihr Abstand beträgt 60 mm.
+
+Falte zwei 60 mm tiefe Abstandhalter aus Karton. Klebe sie außen an die hintere Karte. Schiebe die vordere Karte in lockeren Papierschlaufen auf und ab.
 
 Klebe die hintere Karte am Roboter fest. Ziehe die vordere erst bei „Lift flag“ an einer Lasche gerade hoch. Halte die Hände über dem Strahl.
 
@@ -1085,9 +1093,9 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 **DE**
 
-1. Nimm zwei Kabel mit 35 cm, Rastnasen oben.
-2. Von hinten gesehen gehört der linke Motor neben Anschluss 1 an B und der rechte neben 4 an C.
-3. Führe B über den vorderen Rahmen und zwischen EV3 und Balken nach unten. Lege C um die rechte Spitze.
+1. Zwei Kabel, je 35 cm. Rastnasen oben.
+2. Von hinten links neben 1 an B, rechts neben 4 an C.
+3. Führe B über den Frontrahmen zwischen EV3 und Balken. Lege C um die rechte Spitze.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
@@ -1491,27 +1499,27 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Switch off and unplug the charger.
-2. Ask a helper to hold both motors, underside towards you.
-3. Press the two catches and lift out the pack or lid.
+1. Switch off and unplug the charger. Ask a helper to hold both motors, underside towards you.
+2. Press both catches. Lift out the pack.
+3. For AA, lift the lid edge only 9 mm. Slide it 2 mm towards the catches, then lift it off.
 
 **NB**
 
-1. Slå av og ta ut ladekabelen.
-2. Be en hjelper holde begge motorene med undersiden mot deg.
-3. Trykk på begge låsene og løft ut batteriet eller lokket.
+1. Slå av og ta ut ladekabelen. Be en hjelper holde begge motorene med undersiden mot deg.
+2. Trykk inn begge låsene. Løft ut batteriet.
+3. For AA løfter du lokket bare 9 mm ved låsene. Skyv det 2 mm mot låsene og løft det av.
 
 **RU**
 
-1. Выключите питание и отсоедините зарядный кабель.
-2. Попросите помощника держать машину за оба мотора днищем к вам.
-3. Нажмите на обе защёлки и выньте аккумулятор или крышку.
+1. Выключите питание и отсоедините зарядный кабель. Попросите помощника держать машину за оба мотора днищем к вам.
+2. Нажмите обе защёлки. Снимите аккумулятор.
+3. У крышки AA приподнимите край у защёлок только на 9 мм. Сдвиньте её к защёлкам на 2 мм и снимите.
 
 **DE**
 
-1. Schalte aus und ziehe das Ladekabel ab.
-2. Lass jemanden beide Motoren halten, Unterseite zu dir.
-3. Drücke beide Laschen und hebe Akku oder Deckel ab.
+1. Schalte aus und ziehe das Ladekabel ab. Lass jemanden beide Motoren halten, Unterseite zu dir.
+2. Drücke beide Laschen. Hebe den Akku ab.
+3. Hebe den AA-Deckel an den Laschen nur 9 mm an. Schiebe ihn 2 mm zu den Laschen und nimm ihn ab.
 
 ### 2.2
 
@@ -1520,25 +1528,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Use the charged pack or insert six matching AA cells by the + and − marks.
-2. Hook in the pack or lid opposite the catches and click it shut.
+2. Hook in the pack or lid opposite the catches. Keep the AA lid low, with a 9 mm gap at the catches. Press shut.
 3. Check both catches and roll the ball by hand.
 
 **NB**
 
 1. Bruk det ladede batteriet eller sett inn seks like AA-batterier etter + og −.
-2. Hekt fast batteriet eller lokket på motsatt side av låsene og trykk til det klikker.
+2. Hekt fast batteriet eller lokket på motsatt side av låsene. Hold AA-lokket lavt med 9 mm åpning ved låsene. Trykk til det klikker.
 3. Sjekk begge låsene og rull kula for hånd.
 
 **RU**
 
 1. Возьмите заряженный аккумулятор или установите шесть одинаковых батареек AA по отметкам + и −.
-2. Зацепите аккумулятор или крышку напротив защёлок и прижмите до щелчка.
+2. Заведите крючки аккумулятора или крышки напротив защёлок. Оставьте у защёлок крышки AA зазор 9 мм. Прижмите до щелчка.
 3. Проверьте обе защёлки и прокрутите шарик рукой.
 
 **DE**
 
 1. Nimm den geladenen Akku oder lege sechs gleiche AA-Zellen nach + und − ein.
-2. Hake Akku oder Deckel gegenüber den Laschen ein und drücke das gewählte Teil fest, bis es einrastet.
+2. Hake Akku oder Deckel gegenüber den Laschen ein. Halte den AA-Deckel flach mit 9 mm Abstand an den Laschen. Drücke ihn zu.
 3. Prüfe beide Laschen und drehe die Kugel von Hand.
 
 Model inspired by Fllcasts. Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)

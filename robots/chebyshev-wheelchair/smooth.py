@@ -58,17 +58,38 @@ def lesson(robot: ClassroomRobot):
     end_left = 720
     end_right = 720
     first = 0
+    # Use a trimmed starting range as well as trimmed moving readings.
+    total = 0
+    low = 2401
+    high = 0
+    for tick in range(9):
+        if safe:
+            gap = robot.distance(EYES, "mm")
+            if gap < 600 or gap > 850:
+                safe = False
+                echo_fault = True
+            if robot.button_is("center", "pressed"):
+                safe = False
+                stopped = True
+            low = min(low, gap)
+            high = max(high, gap)
+            total = total + gap
+            if safe:
+                robot.wait(0.02)
     if safe:
-        first = robot.distance(EYES, "mm")
-        if first < 600 or first > 850:
-            safe = False
-            echo_fault = True
+        first = robot.round((total - low - high) / 7)
+    robot.reset_timer()
     a = 0
     b = 0
     c = 0
     d = 0
     mark = 0
     sample = 0
+    boundary = 90
+    seen = 0
+    total = 0
+    low = 2401
+    high = 0
     while safe and (left < end_left - 1 or right < end_right - 1):
         now = robot.timer()
         left = 0 - robot.degrees(LEFT)
@@ -106,24 +127,36 @@ def lesson(robot: ClassroomRobot):
                 safe = False
             reference = gap
             checkpoint = left
-        # Equal time windows. Use the same first two seconds on both turns.
-        if sample == 0 and demand >= 45:
-            a = first - gap
-            mark = gap
-            sample = 1
-        if sample == 1 and demand >= 90:
-            b = mark - gap
-            sample = 2
-        if sample == 2 and demand >= 360:
-            mark = gap
-            sample = 3
-        if sample == 3 and demand >= 405:
-            c = mark - gap
-            mark = gap
-            sample = 4
-        if sample == 4 and demand >= 450:
-            d = mark - gap
-            sample = 5
+        # Estimate each shared boundary from a centred 200 ms window.
+        # Only the display uses this estimate. The wall checks use every raw echo.
+        if safe and sample < 5 and demand >= boundary - rate * 0.1:
+            if demand <= boundary + rate * 0.1:
+                seen = seen + 1
+                total = total + gap
+                low = min(low, gap)
+                high = max(high, gap)
+            elif seen < 3:
+                safe = False
+                echo_fault = True
+            else:
+                mean_gap = robot.round((total - low - high) / (seen - 2))
+                if sample == 0:
+                    a = first - mean_gap
+                if sample == 1:
+                    b = mark - mean_gap
+                if sample == 3:
+                    c = mark - mean_gap
+                if sample == 4:
+                    d = mark - mean_gap
+                mark = mean_gap
+                sample = sample + 1
+                boundary = boundary + 90
+                if sample == 2:
+                    boundary = 360
+                seen = 0
+                total = 0
+                low = 2401
+                high = 0
         # Second turn. Convert desired wheel angle into hand angle every 15 degrees.
         if demand > 360:
             phase = demand - 360

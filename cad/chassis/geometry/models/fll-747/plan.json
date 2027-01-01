@@ -2260,22 +2260,22 @@
       ],
       "text": [
         [
-          "Keep the gear flat on the table until the bushes lock it in step 32.",
+          "Keep the gear flat until step 32.",
           "Fit a grey 13L beam on the red axles and another across it on the grey ones.",
           "Align all three centre holes."
         ],
         [
-          "La tannhjulet ligge flatt på bordet til bøssingene låser i trinn 32.",
+          "La tannhjulet ligge flatt til trinn 32.",
           "Tre en grå 13L-bjelke på de røde akslene og en til på tvers på de grå.",
           "Rett inn alle tre midthullene."
         ],
         [
-          "Оставьте шестерню на столе до установки втулок в шаге 32.",
+          "Оставьте шестерню на столе до шага 32.",
           "Наденьте серую балку 13L на красные оси и вторую поперёк на серые.",
           "Совместите три центральных отверстия."
         ],
         [
-          "Lass das Zahnrad bis zu den Buchsen in Schritt 32 flach auf dem Tisch.",
+          "Lass das Zahnrad bis Schritt 32 flach liegen.",
           "Setze einen grauen 13L-Balken auf die roten Achsen und einen quer dazu auf die grauen.",
           "Richte alle drei Mittellöcher aus."
         ]
@@ -2543,22 +2543,22 @@
       "text": [
         [
           "Push a grey bush onto an 8L axle flush with the end.",
-          "Slide the axle through both beams and the gear from outside.",
+          "Pinch the layers and lift the wheel. Push the axle through the centre from outside.",
           "Push a second bush up to the gear and leave three holes free."
         ],
         [
           "Skyv en grå bøssing inn på en 8L-aksling i flukt med enden.",
-          "Skyv akslingen gjennom begge bjelkene og tannhjulet utenfra.",
+          "Klem lagene sammen og løft hjulet. Skyv akselen gjennom midten utenfra.",
           "Skyv en bøssing til inn mot tannhjulet og la tre hull stikke ut."
         ],
         [
           "Наденьте серую втулку на ось 8L заподлицо с концом.",
-          "Снаружи проденьте ось через обе балки и шестерню.",
+          "Сожмите слои и поднимите колесо. Вставьте ось в центр снаружи.",
           "Прижмите вторую втулку к шестерне и оставьте три шага оси свободными."
         ],
         [
           "Schiebe eine graue Buchse bündig auf das Ende einer 8L-Achse.",
-          "Schiebe die Achse von außen durch beide Balken und das Zahnrad.",
+          "Drücke die Lagen zusammen und hebe das Rad an. Schiebe die Achse von außen durch die Mitte.",
           "Schiebe eine zweite Buchse bis ans Zahnrad und lass drei Löcher überstehen."
         ]
       ],
@@ -2627,22 +2627,22 @@
         [
           "Build a second wheel in the same way.",
           "Start with the gear, the four short axles and the two crossed beams.",
-          "Keep the gear down on the table until step 35 locks the beams."
+          "Keep the gear down until step 35."
         ],
         [
           "Bygg et hjul til på samme måte.",
           "Start med tannhjulet, de fire korte akslene og de to kryssede bjelkene.",
-          "La tannhjulet ligge nederst på bordet til trinn 35 låser bjelkene."
+          "La tannhjulet ligge nederst til trinn 35."
         ],
         [
           "Так же соберите второе колесо.",
           "Начните с шестерни, четырёх коротких осей и двух скрещённых балок.",
-          "Оставьте колесо на столе шестернёй вниз до закрепления балок на шаге 35."
+          "Положите шестернёй вниз до шага 35."
         ],
         [
           "Baue ein zweites Rad auf dieselbe Weise.",
           "Beginne mit dem Zahnrad, den vier kurzen Achsen und den zwei gekreuzten Balken.",
-          "Lass das Rad mit dem Zahnrad unten auf dem Tisch, bis Schritt 35 die Balken sichert."
+          "Bis Schritt 35 bleibt das Zahnrad unten."
         ]
       ],
       "pull": [
@@ -2843,22 +2843,22 @@
       "text": [
         [
           "Press on the two red and two blue feet.",
-          "Push the 8L axle with its bush through the middle.",
+          "Hold the layers together. Lift the wheel and push the 8L axle with its bush through the centre.",
           "Slide the second bush on, tight against the gear."
         ],
         [
           "Trykk på de to røde og de to blå føttene.",
-          "Skyv 8L-akselen med bøssingen gjennom midten.",
+          "Hold lagene sammen. Løft hjulet og skyv 8L-akselen med bøssingen gjennom midten.",
           "Skyv på den andre bøssingen, tett inntil tannhjulet."
         ],
         [
           "Наденьте две красные и две синие ступни.",
-          "Вставьте ось 8L с втулкой через середину.",
+          "Сожмите слои. Поднимите колесо и вставьте ось 8L со втулкой в центр.",
           "Наденьте вторую втулку вплотную к шестерне."
         ],
         [
           "Drücke die zwei roten und zwei blauen Füße auf.",
-          "Schiebe die 8L-Achse mit ihrer Buchse durch die Mitte.",
+          "Halte die Lagen zusammen. Hebe das Rad an und stecke die 8L-Achse mit Buchse durch die Mitte.",
           "Schiebe die zweite Buchse dicht an das Zahnrad."
         ]
       ],

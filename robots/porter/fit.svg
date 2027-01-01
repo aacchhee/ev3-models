@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390">
+<title>Porter · 39 · 51–52</title>
+<defs>
+ <style>text{font:600 22px sans-serif;fill:#123149} .axle{fill:#263442} .part{fill:#cf352f;stroke:#8b2322;stroke-width:2} .arrow{fill:none;stroke:#00776b;stroke-width:5;marker-end:url(#arrow)}</style>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#00776b" d="M0 0L10 5L0 10Z"/></marker>
+ <g id="wheel">
+  <rect width="94" height="174" rx="16" fill="#263442"/>
+  <path d="M0 29H94V145H0Z" fill="#9daebb"/>
+  <path d="M0 40H59V134H0Z" fill="#f4f8fb" stroke="#5a7180" stroke-width="2"/>
+  <rect x="29" y="71" width="65" height="32" rx="4" fill="#6b8291"/>
+  <path d="M29 87H94" stroke="white" stroke-width="13"/>
+  <path class="arrow" d="M18 205H112"/>
+ </g>
+</defs>
+<rect width="960" height="390" rx="18" fill="#f4f8fb"/>
+<path d="M488 26V363" stroke="#b7c9d5" stroke-width="2"/>
+<text x="27" y="45">39</text>
+<text x="515" y="45">51–52</text>
+<g transform="translate(36 65)">
+ <rect x="142" y="4" width="138" height="88" rx="13" fill="#aebfcd"/>
+ <path d="M85 39H151M273 39H339M210 145V218" stroke="#1671c3" stroke-width="19"/>
+ <path class="part" d="M60 19H109V146H60Z M312 19H361V146H312Z M186 102H235V166H186Z"/>
+ <path d="M85 39H155M268 39H339M210 143V202" stroke="#1671c3" stroke-width="13"/>
+ <path class="arrow" d="M18 39H52M403 39H370M210 249V211"/>
+ <rect x="17" y="124" width="377" height="16" rx="6" class="axle"/>
+ <path class="arrow" d="M12 178H119"/>
+ <text x="35" y="216">6L</text>
+ <text x="289" y="232">3 ×</text>
+ <rect x="341" y="217" width="54" height="13" rx="4" fill="#1671c3"/>
+ <path d="M365 212V235" stroke="#124d8d" stroke-width="6"/>
+</g>
+<use href="#wheel" x="527" y="95"/>
+<use href="#wheel" transform="translate(916 95) scale(-1 1)"/>
+<rect x="644" y="175" width="156" height="14" rx="4" class="axle"/>
+<rect x="685" y="139" width="74" height="86" rx="8" fill="#94a6b7"/>
+<path class="arrow" d="M678 260Q724 318 769 260"/>
+</svg>

@@ -16,6 +16,8 @@
 
 ![52](porter-ready.png)
 
+![39 · 51–52](fit.svg)
+
 ![A · D · 4](leads.svg)
 
 ![A · D · 4](porter-ends.png)
@@ -48,9 +50,9 @@ Fit the charged pack or six AA cells at 30. Follow 34 for the spacer. If already
 
 Charge on the cart below 1–4. For AA, switch off. Support both halves. Unclip A at the motor. Pull the wheel and motor unit straight down off the four blue pins as one piece. Slide off the 7L beam. Change the cells and reverse the steps.
 
-Take A (25 cm, medium) down inside the rail. Clip it into the rear-facing socket under the EV3. Avoid the wheels. Take D (35 cm, large) and 4 (50 cm, infrared) outside opposite handles. Secure slack on the fixed rails. Leave soft loops at the joints, clear of the feet. Check a full crank turn and both steering extremes by hand. Fit the pads and follow Projects. Stop for any snag, slipping or lift of a large wheel. Match each plug catch to the slot. Use soft ties on fixed rails. Keep the buttons, display, USB and charger clear.
+Take A (25 cm, medium) down inside the rail. Clip it into the rear-facing socket under the EV3. Avoid the wheels. Take D (35 cm, large) and 4 (50 cm, infrared) outside opposite handles. Secure slack on the fixed rails. Leave soft loops at the joints, clear of the feet. Check a full crank turn and both steering extremes by hand. Fit the pads and follow Projects. Stop for any snag, slipping or lift of a large wheel. Match each plug catch to the slot. Use soft ties on fixed rails. Keep the buttons, display, USB and charger clear. Tuck loop A and both ties inside the rail.
 
-Stick a soft foam disc (12 mm across, 4 mm thick) on the outside of each small hub. Centre it over the pin. Under each foot bridge the two black beams with a firm rubber sole, 22 mm across, 20 mm along and 6 mm thick including tape. Start 10 mm ahead of the rear blue pin centre. Both toes face the cart. Use removable tape. Reject loose pads.
+Each sole totals 6 mm with the plate, rubber and tape. Stick a soft foam disc (12 mm across, 4 mm thick) on the outside of each small hub. Centre it over the pin. Under each foot bridge the two black beams with a firm rubber sole, 22 mm across, 20 mm along and 6 mm thick including the plate and tape. Start 10 mm ahead of the rear blue pin centre. Both toes face the cart. Use removable tape. Reject loose pads.
 
 Ask an adult for two flat, stiff plastic plates, 22 × 20 × 1.5 mm with smooth edges. Put one between each foot and its rubber. Use 4.5 mm for rubber and tape together. Keep the 6 mm beyond the last hole flat under load. Mark the wheel axle and check progress after a whole crank turn. The first step can go backwards.
 
@@ -74,9 +76,9 @@ Sett inn det ladede batteriet eller seks AA-batterier i trinn 30. Følg 34 for a
 
 Lad på vogna under 1–4. For AA, slå av. Støtt begge deler. Koble fra A ved motoren. Trekk hjul og motor samlet rett ned fra de fire blå pinnene. Ta av 7L-bjelken. Bytt celler og sett alt tilbake i motsatt rekkefølge.
 
-Før A (25 cm, mellomstor) ned på innsiden av skinnen og inn i kontakten som vender bakover under EV3. Unngå hjulene. Før D (35 cm, stor) og 4 (50 cm, IR) utenpå hvert sitt håndtak. Fest slakk på de faste skinnene med myke buer ved leddene, unna føttene. Drei sveiven en hel runde for hånd på begge styreutslag. Monter putene og følg Prosjekter. Stopp hvis noe hekter seg, glir eller løfter et stort hjul. Rett låsetappen mot sporet. Bruk myke bånd på faste skinner. Hold knapper, skjerm, USB og ladekontakt fri.
+Før A (25 cm, mellomstor) ned på innsiden av skinnen og inn i kontakten som vender bakover under EV3. Unngå hjulene. Før D (35 cm, stor) og 4 (50 cm, IR) utenpå hvert sitt håndtak. Fest slakk på de faste skinnene med myke buer ved leddene, unna føttene. Drei sveiven en hel runde for hånd på begge styreutslag. Monter putene og følg Prosjekter. Stopp hvis noe hekter seg, glir eller løfter et stort hjul. Rett låsetappen mot sporet. Bruk myke bånd på faste skinner. Hold knapper, skjerm, USB og ladekontakt fri. Legg løkke A og begge festene på innsiden av skinnen.
 
-Fest en myk skumskive (12 mm i diameter, 4 mm tykk) midt over pinnen utenpå hvert lite nav. Fest en fast gummisåle under begge svarte bjelker på hver fot. Den skal være 22 mm bred, 20 mm lang og 6 mm tykk med teip. Begynn 10 mm foran midten av den bakre blå pinnen. Tærne peker mot vogna. Bruk avtakbar teip. Stopp hvis noe løsner.
+Hver såle er 6 mm med plate, gummi og teip. Fest en myk skumskive (12 mm i diameter, 4 mm tykk) midt over pinnen utenpå hvert lite nav. Fest en fast gummisåle under begge svarte bjelker på hver fot. Den skal være 22 mm bred, 20 mm lang og 6 mm tykk med plate og teip. Begynn 10 mm foran midten av den bakre blå pinnen. Tærne peker mot vogna. Bruk avtakbar teip. Stopp hvis noe løsner.
 
 Be en voksen om to stive plastplater på 22 × 20 × 1,5 mm med glatte kanter. Legg én mellom hver fot og gummien. Bruk 4,5 mm til gummi og teip til sammen. De 6 mm foran siste hull skal holde seg flate under belastning. Merk hjulakselen og sjekk fremdriften etter en hel omdreining. Første skritt kan gå bakover.
 
@@ -100,9 +102,9 @@ Start Porter. Ved oransje lys, hold midtknappen inne i et halvt sekund og slipp 
 
 Заряжайте на тележке под портами 1–4. Для замены AA выключите питание. Поддерживайте обе части. Отключите A у мотора. Стяните блок колёс с мотором с четырёх синих штифтов строго вниз. Снимите балку 7L. Замените батарейки и соберите в обратном порядке.
 
-Проведите A (25 см, средний мотор) вниз с внутренней стороны балки. Вставьте в гнездо под EV3, обращённое назад. Не касайтесь колёс. D (35 см, большой мотор) и 4 (50 см, ИК) проведите снаружи по разным ручкам. Закрепите лишний провод на неподвижных балках, оставив петли у шарниров вдали от ступней. Вручную сделайте полный оборот кривошипа при обоих крайних положениях руля. Установите накладки и следуйте разделу проектов. При зацепе, проскальзывании или подъёме большого колеса остановитесь. Совместите защёлку штекера с пазом. На неподвижных балках используйте мягкие завязки. Оставьте открытыми кнопки, экран, USB и гнездо зарядки.
+Проведите A (25 см, средний мотор) вниз с внутренней стороны балки. Вставьте в гнездо под EV3, обращённое назад. Не касайтесь колёс. D (35 см, большой мотор) и 4 (50 см, ИК) проведите снаружи по разным ручкам. Закрепите лишний провод на неподвижных балках, оставив петли у шарниров вдали от ступней. Вручную сделайте полный оборот кривошипа при обоих крайних положениях руля. Установите накладки и следуйте разделу проектов. При зацепе, проскальзывании или подъёме большого колеса остановитесь. Совместите защёлку штекера с пазом. На неподвижных балках используйте мягкие завязки. Оставьте открытыми кнопки, экран, USB и гнездо зарядки. Спрячьте петлю A и обе завязки с внутренней стороны балки.
 
-Приклейте снаружи каждой маленькой ступицы мягкий диск диаметром 12 мм и толщиной 4 мм. Центр над штифтом. Под обе чёрные балки каждой стопы приклейте плотную резину шириной 22 мм, длиной 20 мм и толщиной 6 мм вместе со съёмной лентой. Начните в 10 мм перед центром заднего синего штифта. Носки направлены к тележке. Проверьте крепление.
+Толщина подошвы с пластиной, резиной и лентой составляет 6 мм. Приклейте снаружи каждой маленькой ступицы мягкий диск диаметром 12 мм и толщиной 4 мм. Центр над штифтом. Под обе чёрные балки каждой стопы приклейте плотную резину шириной 22 мм, длиной 20 мм и толщиной 6 мм вместе с пластиной и съёмной лентой. Начните в 10 мм перед центром заднего синего штифта. Носки направлены к тележке. Проверьте крепление.
 
 Попросите взрослого подготовить две жёсткие пластиковые пластинки 22 × 20 × 1,5 мм с гладкими краями. Вставьте по одной между стопой и резиной. На резину и ленту вместе оставьте 4,5 мм. Последние 6 мм за крайним отверстием не должны загибаться под нагрузкой. Отметьте ось колёс и проверьте продвижение после полного оборота кривошипа. Первый шаг может быть назад.
 
@@ -126,9 +128,9 @@ Setze in Schritt 30 den geladenen Akku oder sechs AA-Zellen ein. Baue den Abstan
 
 Lade am Wagen unter 1–4. Schalte zum Wechseln der AA-Zellen aus. Stütze beide Teile. Ziehe A am Motor ab. Ziehe Räder und Motor zusammen gerade nach unten von den vier blauen Stiften. Nimm den 7L-Balken ab. Wechsle die Zellen und baue alles in umgekehrter Reihenfolge ein.
 
-Führe A (25 cm, mittel) innen am Holm nach unten in die nach hinten gerichtete Buchse unter dem EV3. Meide die Räder. Lege D (35 cm, groß) und 4 (50 cm, IR) außen an je einem Griff entlang. Befestige lose Längen an festen Schienen mit Schlaufen an den Gelenken, fern der Füße. Drehe die Kurbel an beiden Lenkausschlägen von Hand ganz herum. Montiere die Polster und folge den Projekten. Bei Haken, Rutschen oder abhebendem großem Rad sofort stoppen. Richte die Rastnase auf den Schlitz aus. Befestige die Kabel mit weichen Bändern an den festen Streben. Halte Tasten, Display, USB und Ladebuchse frei.
+Führe A (25 cm, mittel) innen am Holm nach unten in die nach hinten gerichtete Buchse unter dem EV3. Meide die Räder. Lege D (35 cm, groß) und 4 (50 cm, IR) außen an je einem Griff entlang. Befestige lose Längen an festen Schienen mit Schlaufen an den Gelenken, fern der Füße. Drehe die Kurbel an beiden Lenkausschlägen von Hand ganz herum. Montiere die Polster und folge den Projekten. Bei Haken, Rutschen oder abhebendem großem Rad sofort stoppen. Richte die Rastnase auf den Schlitz aus. Befestige die Kabel mit weichen Bändern an den festen Streben. Halte Tasten, Display, USB und Ladebuchse frei. Lege die Schlaufe A und beide Bänder innen an den Holm.
 
-Klebe außen mittig über den Stift jeder kleinen Nabe eine weiche Schaumstoffscheibe (Ø 12 mm, 4 mm dick). Klebe unter beide schwarzen Balken jedes Fußes eine feste Gummisohle. Breite 22 mm, Länge 20 mm, mit ablösbarem Klebeband 6 mm dick. Beginne 10 mm vor der Mitte des hinteren blauen Stifts. Die Zehen zeigen zum Wagen. Prüfe den Halt.
+Jede Sohle ist mit Platte, Gummi und Klebeband insgesamt 6 mm dick. Klebe außen mittig über den Stift jeder kleinen Nabe eine weiche Schaumstoffscheibe (Ø 12 mm, 4 mm dick). Klebe unter beide schwarzen Balken jedes Fußes eine feste Gummisohle. Breite 22 mm, Länge 20 mm, mit Platte und ablösbarem Klebeband 6 mm dick. Beginne 10 mm vor der Mitte des hinteren blauen Stifts. Die Zehen zeigen zum Wagen. Prüfe den Halt.
 
 Bitte einen Erwachsenen um zwei steife Kunststoffplatten von 22 × 20 × 1,5 mm mit glatten Kanten. Lege je eine zwischen Fuß und Gummi. Nimm für Gummi und Klebeband zusammen 4,5 mm. Die 6 mm vor dem letzten Loch müssen unter Last flach bleiben. Markiere die Radachse und prüfe den Fortschritt nach einer vollen Kurbelumdrehung. Der erste Schritt kann rückwärts gehen.
 

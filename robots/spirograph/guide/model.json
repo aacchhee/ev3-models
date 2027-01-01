@@ -29,16 +29,16 @@
       "Halte Haare, Hände und Ärmel von den beweglichen Armen fern. Halte die Mitte zum Stoppen gedrückt. Zieh vor Änderungen die Kabel ab."
     ],
     [
-      "Look from the cables towards the paper. Black leads follow coloured routes. Blue A goes to the higher left motor, green D to the lower right and orange C to the table.",
-      "Se fra kablene mot papiret. Fargene viser de svarte ledningene. Blå A går til øvre venstre motor, grønn D til nedre høyre og oransje C til skiven.",
-      "Смотри от кабелей к бумаге. Цвет показывает путь чёрного провода. Синий A идёт к верхнему левому мотору, зелёный D к нижнему правому, оранжевый C к диску.",
-      "Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller."
+      "Look from the cables towards the paper. Black leads follow coloured routes. Blue A goes to the higher left motor, green D to the lower right and orange C to the table. Keep spare paper and blue strips for the pen test. Use a line 1 mm wide or less. For gaps check for rocking card or a sticking pen. Try another pen if needed.",
+      "Se fra kablene mot papiret. Fargene viser de svarte ledningene. Blå A går til øvre venstre motor, grønn D til nedre høyre og oransje C til skiven. Ha ekstra ark og blå strimler til pennetesten. Streken skal være høyst 1 mm bred. Ved brudd sjekk om pappen vipper eller pennen sitter fast. Prøv en annen penn.",
+      "Смотри от кабелей к бумаге. Цвет показывает путь чёрного провода. Синий A идёт к верхнему левому мотору, зелёный D к нижнему правому, оранжевый C к диску. Оставь запасной лист и синие полоски для пробы. Толщина линии до 1 мм. Если есть разрывы, проверь, не качается ли картон и свободно ли ходит перо. Попробуй другое перо.",
+      "Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller. Lege ein Probeblatt und weitere blaue Streifen bereit. Die Linie darf bis zu 1 mm breit sein. Bei Lücken prüfe, ob die Pappe wackelt oder der Stift klemmt. Probiere einen anderen Stift."
     ],
     [
-      "Stop, unplug and remove the pen. Check both marks. If the tooth dot moved, refit the card and repeat 62. Replace loose tape. Use fresh paper. Repeat 63 and 80–84. Start without the pen.",
-      "Stopp, trekk ut kablene og ta ut pennen. Sjekk begge merkene. Har prikken flyttet seg, fest pappen på nytt og gjenta 62. Bytt løs teip. Bruk nytt papir. Gjenta 63 og 80–84. Start uten penn.",
-      "Останови модель, отсоедини кабели и вынь перо. Проверь обе метки. Если точка сместилась, закрепи картон заново и повтори 62. Замени отставшую ленту. Возьми новую бумагу. Повтори 63 и 80–84. Запусти без пера.",
-      "Stopp, Kabel abziehen und Stift herausnehmen. Prüfe beide Marken. Bei verschobenem Punkt Karton neu befestigen und 62 wiederholen. Lose Streifen ersetzen. Nimm neues Papier. Wiederhole 63 und 80–84. Starte ohne Stift."
+      "When the motors stop, lift the pen. For surprise.py copy the counts before pressing Centre. Switch off and unplug at the motors. Before peeling the paper check the tooth dot and all four lines. Reject any shift. For a moved dot refit the card and repeat 62. Renew loose tape. For new drawings use fresh paper. Repeat 63 and 80–84. Skip 81 for the same tested pen. Start without the pen.",
+      "Når motorene stopper, løft ut pennen. For surprise.py, skriv ned tallene før du trykker i midten. Slå av og koble fra ved motorene. Før du tar av papiret, sjekk tannprikken og alle fire streker. Forkast tegningen hvis noe flyttet seg. Ved flyttet prikk, fest pappen igjen og gjenta 62. Bytt løs teip. Bruk nytt papir til nye tegninger. Gjenta 63 og 80–84. Hopp over 81 med samme testede penn. Start uten penn.",
+      "Когда моторы встанут, вынь перо. В surprise.py запиши числа до нажатия средней кнопки. Выключи питание и вынь штекеры из моторов. До снятия бумаги проверь точку на зубце и четыре линии. Любой сдвиг портит рисунок. Если сдвинулась точка, закрепи картон заново и повтори 62. Замени отставшую ленту. Для нового рисунка возьми чистую бумагу. Повтори 63 и 80–84. Если перо то же и уже проверено, пропусти 81. Начинай без пера.",
+      "Bei Stillstand Stift herausnehmen. Bei surprise.py vor dem Druck auf die Mitteltaste die Zahlen abschreiben. Ausschalten und an den Motoren abstecken. Prüfe vor dem Ablösen des Papiers den Zahnpunkt und alle vier Striche. Verwirf verschobene Bilder. Wenn der Punkt wandert, befestige die Pappe neu und wiederhole 62. Ersetze loses Band. Nimm für jede Zeichnung neues Papier. Wiederhole 63 und 80–84. Mit demselben geprüften Stift überspringe 81. Starte ohne Stift."
     ],
     [
       "Charge below ports 1–4. Change the pack or six AA cells from underneath in steps 86–87.",
@@ -47,34 +47,10 @@
       "Lade unter Anschluss 1–4. Wechsle den Akku oder sechs AA-Zellen von unten in Schritt 86–87."
     ],
     [
-      "Download clover.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
-      "Last ned clover.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
-      "Скачайте clover.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
-      "Lade clover.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
-    ],
-    [
-      "Download rosette.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
-      "Last ned rosette.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
-      "Скачайте rosette.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
-      "Lade rosette.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
-    ],
-    [
-      "Download orbit.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
-      "Last ned orbit.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
-      "Скачайте orbit.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
-      "Lade orbit.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
-    ],
-    [
-      "Download numbers.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
-      "Last ned numbers.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
-      "Скачайте numbers.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
-      "Lade numbers.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
-    ],
-    [
-      "Download surprise.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
-      "Last ned surprise.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.",
-      "Скачайте surprise.py из раздела «Файлы модели» внизу страницы. В Brick Studio выберите «Открыть код».",
-      "Lade surprise.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
+      "Before the first drawing and after changing ports, leave the pen out. Get numbers.py from Model files below. In Brick Studio choose Open code. In every file keep LEFT, RIGHT and TABLE set to your ports. In numbers.py use the starting counts 1, 2 and 3. Run it. Check the screen shows 1, 2 and 3. At Ready? RIGHT tap Right. From above with paper ahead, the high left pin turns clockwise once, the low right pin turns anticlockwise twice and the paper turns clockwise three times. Hold centre if a support lifts or a count is wrong. Switch off and unplug before correcting. Check the marks, reset at 80 and reconnect. Open clover.py the same way. With each new pen try 85 on spare paper. Compare the ends with a 1 mm mark on a ruler. The line must join within one nib width. No breaks or shifted marks. Switch off and unplug. If the sleeve moves or sticks, refit it and test again. Repeat on fresh paper after resetting at 63 and 80–84. Then try orbit.py.",
+      "Før første tegning og etter portbytte skal pennen være ute. Hent numbers.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio. Bruk dine porter for LEFT, RIGHT og TABLE i alle filene. Bruk starttallene 1, 2 og 3 i numbers.py. Kjør filen. Sjekk at skjermen viser 1, 2 og 3. Ved Ready? RIGHT trykk høyre. Se ovenfra med papiret foran. Den høye venstre tappen går én gang med klokka, den lave høyre to ganger mot klokka og arket tre ganger med klokka. Hold midtknappen hvis en støtte løfter seg eller antallet er feil. Slå av og trekk ut kablene før retting. Sjekk merkene, still inn som i 80 og koble til. Åpne clover.py på samme måte. Prøv 85 på prøvepapir med hver ny tusj. Sammenlign endene med 1 mm på en linjal. De skal møtes innen én strekbredde. Ingen brudd eller forskjøvne merker. Slå av og koble fra. Glir hylsen eller sitter den fast, tilpass og prøv igjen. Gjenta på nytt papir etter 63 og 80–84. Prøv så orbit.py.",
+      "Перед первым рисунком и после смены портов оставь перо снаружи. Скачай numbers.py из «Файлов модели» внизу. В Brick Studio выбери «Открыть код». В каждом файле укажи свои порты LEFT, RIGHT и TABLE. В numbers.py оставь начальные числа 1, 2 и 3. Запусти файл. Проверь, что на экране 1, 2 и 3. При Ready? RIGHT нажми вправо. Смотри сверху, лист впереди. Высокий левый штифт идёт один раз по часовой стрелке, низкий правый два раза против, лист три раза по часовой. Если опора поднялась или число оборотов неверно, держи центр. Перед исправлением выключи и отсоедини кабели. Проверь метки, повтори 80 и подключи кабели. Так же открой clover.py. Для каждого нового пера проверь 85 на черновике. Сравни концы с делением 1 мм на линейке. Они должны сойтись в пределах ширины линии. Без разрывов и сдвигов меток. Выключи и отсоедини провода. Если трубка сползла или заела, подгони её и проверь снова. Повтори на свежем листе после 63 и 80–84. Затем попробуй orbit.py.",
+      "Vor der ersten Zeichnung und nach jedem Portwechsel bleibt der Stift draußen. Lade numbers.py unten aus Modelldateien. Wähle in Brick Studio „Code öffnen“. Verwende in jeder Datei deine Anschlüsse für LEFT, RIGHT und TABLE. Nimm in numbers.py die Startzahlen 1, 2 und 3. Starte die Datei. Prüfe, ob 1, 2 und 3 angezeigt werden. Bei Ready? RIGHT rechts drücken. Schau von oben mit dem Papier vorn. Der hohe linke Stift dreht sich einmal rechtsherum, der niedrige rechte zweimal linksherum und das Papier dreimal rechtsherum. Hebt sich eine Stütze oder stimmt die Zahl nicht, halte Mitte. Vor Korrekturen ausschalten und Kabel abziehen. Prüfe die Marken, wiederhole 80 und stecke die Kabel ein. Öffne clover.py genauso. Probiere 85 mit jedem neuen Stift auf Probepapier. Vergleiche die Enden mit 1 mm am Lineal. Sie müssen sich innerhalb einer Strichbreite treffen. Keine Lücken oder verschobenen Marken. Ausschalten und abstecken. Rutscht oder klemmt die Hülse, passe sie an und teste erneut. Wiederhole nach 63 und 80–84 mit frischem Papier. Probiere dann orbit.py."
     ]
   ],
   "credit": [
@@ -182,87 +158,6 @@
     },
     {
       "text": [
-        "From the left slide both axles into holes 5 and 7 from the top of the left leg.\nLeave 1½ widths inside. Hold them there for the bushes.",
-        "Skyv begge akslene fra venstre inn i hull 5 og 7 ovenfra i venstre bein.\nLa 1½ bredde stå inn. Hold akslene der til hylsene er på.",
-        "Слева вставь оси в отверстия 5 и 7 сверху на левой ножке.\nОставь внутри 1½ ширины балки. Придержи оси до установки втулок.",
-        "Schieb beide Achsen von links in Loch 5 und 7 von oben am linken Bein.\nLass innen 1½ Breiten frei. Halt die Achsen für die Hülsen fest."
-      ],
-      "parts": "44294-71:2"
-    },
-    {
-      "text": [
-        "From inside, push both bushes up to the leg.\nHalf a width still shows on each tip.",
-        "Skyv begge hylsene inn mot beinet fra innsiden.\nEn halv bredde er fortsatt synlig på hver spiss.",
-        "Изнутри надень обе втулки вплотную к ножке.\nНа каждом конце видно ещё полширины балки.",
-        "Schieb beide Hülsen von innen bis ans Bein.\nAn jedem Ende bleibt eine halbe Breite sichtbar."
-      ],
-      "parts": "3713-71:2"
-    },
-    {
-      "text": [
-        "Slide a black beam onto both axles from outside.\nUse its end holes. Hold the stack until step 15.",
-        "Tre en svart bjelke på begge akslene utenfra.\nBruk endehullene. Hold delene sammen til trinn 15.",
-        "Снаружи надень чёрную балку на обе оси.\nИспользуй крайние отверстия. Держи детали вместе до шага 15.",
-        "Schieb einen schwarzen Balken von außen auf beide Achsen.\nNimm die Endlöcher. Halte alles bis Schritt 15 zusammen."
-      ],
-      "parts": "32523-0:1"
-    },
-    {
-      "text": [
-        "Slide a black beam onto both axles from outside.\nUse its end holes. Hold the stack until step 15.",
-        "Tre en svart bjelke på begge akslene utenfra.\nBruk endehullene. Hold delene sammen til trinn 15.",
-        "Снаружи надень чёрную балку на обе оси.\nИспользуй крайние отверстия. Держи детали вместе до шага 15.",
-        "Schieb einen schwarzen Balken von außen auf beide Achsen.\nNimm die Endlöcher. Halte alles bis Schritt 15 zusammen."
-      ],
-      "parts": "32523-0:1"
-    },
-    {
-      "text": [
-        "Slide both rails onto the axles from outside.\nUse hole 2 from the front on each rail. Point the long ends back.",
-        "Tre begge skinnene på akslene utenfra.\nBruk hull 2 forfra på hver skinne. La de lange endene peke bakover.",
-        "Снаружи надень обе рейки на оси.\nИспользуй отверстие 2 спереди на каждой рейке. Направь длинные концы назад.",
-        "Schieb beide Schienen von außen auf die Achsen.\nNimm jeweils Loch 2 von vorn. Die langen Enden zeigen nach hinten."
-      ],
-      "parts": "40490-0:2"
-    },
-    {
-      "text": [
-        "Fit both bushes from outside.\nLeave half a width on each end of each axle.\nHold the rails until step 28. They can still swing.",
-        "Sett på begge hylsene utenfra.\nLa en halv bredde stå igjen i hver ende av begge akslene.\nHold skinnene til trinn 28. De kan fortsatt svinge.",
-        "Снаружи надень обе втулки.\nОставь по половине ширины балки на обоих концах каждой оси.\nПридерживай балки до шага 28. Они пока могут качаться.",
-        "Setz beide Hülsen von außen auf.\nLass an jedem Achsende eine halbe Breite frei.\nHalte die Schienen bis Schritt 28 fest. Sie können noch schwenken."
-      ],
-      "parts": "3713-71:2"
-    },
-    {
-      "text": [
-        "Push the pins from outside into holes 5 and 7 from the top of the right leg.",
-        "Skyv pinnene utenfra inn i hull 5 og 7 ovenfra i høyre bein.",
-        "Снаружи вставь штифты в отверстия 5 и 7 сверху на правой ножке.",
-        "Drück die Stifte von außen in Loch 5 und 7 von oben am rechten Bein."
-      ],
-      "parts": "2780-0:2"
-    },
-    {
-      "text": [
-        "Press the rails onto the pins from outside in hole 2 from the front.\nPoint them back. Hold them level until step 39.",
-        "Trykk skinnene på pinnene utenfra i hull 2 forfra.\nPek dem bakover. Hold dem vannrett til trinn 39.",
-        "Снаружи надень рейки на штифты отверстием 2 спереди.\nНаправь их назад. Держи горизонтально до шага 39.",
-        "Drück die Schienen von außen mit Loch 2 von vorn auf die Stifte.\nSie zeigen nach hinten. Halte sie bis Schritt 39 waagerecht."
-      ],
-      "parts": "40490-0:2"
-    },
-    {
-      "text": [
-        "From outside press two pins into each left rail.\nUse holes 1 and 3 from the rear.",
-        "Trykk to pinner utenfra i hver venstre skinne.\nBruk hull 1 og 3 bakfra.",
-        "Снаружи вставь по два штифта в левые рейки.\nИспользуй отверстия 1 и 3 сзади.",
-        "Drück von außen zwei Stifte in jede linke Schiene.\nNimm Loch 1 und 3 von hinten."
-      ],
-      "parts": "2780-0:4"
-    },
-    {
-      "text": [
         "Start the left side separately.\nStand the grey frame on its long edge.",
         "Bygg venstre side for seg.\nStill den grå rammen på langsiden.",
         "Собери левую сторону отдельно.\nПоставь серую раму на длинную сторону.",
@@ -344,21 +239,75 @@
     },
     {
       "text": [
-        "Hold the short rails level. Fit the whole side from outside onto all four pins.\nUse holes 1 and 3 from the front of both long rails.",
-        "Hold de korte skinnene vannrett. Trykk hele siden utenfra på alle fire pinnene.\nBruk hull 1 og 3 forfra på begge lange skinner.",
-        "Держи короткие рейки горизонтально. Надень всю боковину снаружи на четыре штифта.\nИспользуй отверстия 1 и 3 спереди на обеих длинных рейках.",
-        "Halte die kurzen Schienen waagerecht. Drück die ganze Seite von außen auf alle vier Stifte.\nNimm Loch 1 und 3 von vorn an beiden langen Schienen."
+        "Work on the inside of this side unit.\nPut pins in holes 1 and 3 from the front of both 13-hole rails.",
+        "Arbeid på innsiden av denne delen.\nSett pinner i hull 1 og 3 forfra på begge bjelkene med 13 hull.",
+        "Работай с внутренней стороны этой секции.\nВставь штифты в отверстия 1 и 3 спереди на обеих балках с 13 отверстиями.",
+        "Arbeite auf der Innenseite dieses Seitenteils.\nSetze Stifte in Loch 1 und 3 von vorn an beiden 13er-Balken."
+      ],
+      "parts": "2780-0:4"
+    },
+    {
+      "text": [
+        "Fit one 9-hole rail at a time from inside.\nUse holes 1 and 3 from the back. Point the long ends forward.",
+        "Sett på én bjelke med 9 hull om gangen fra innsiden.\nBruk hull 1 og 3 bakfra. La de lange endene peke frem.",
+        "Изнутри поставь по очереди две балки с 9 отверстиями.\nИспользуй отверстия 1 и 3 сзади. Длинные концы вперёд.",
+        "Setze die beiden 9er-Balken einzeln von innen auf.\nNimm Loch 1 und 3 von hinten. Lange Enden nach vorn."
+      ],
+      "parts": "40490-0:2"
+    },
+    {
+      "text": [
+        "From the left slide both axles into holes 5 and 7 from the top of the left leg.\nLeave 1½ widths inside. Hold them there for the bushes.",
+        "Skyv begge akslene fra venstre inn i hull 5 og 7 ovenfra i venstre bein.\nLa 1½ bredde stå inn. Hold akslene der til hylsene er på.",
+        "Слева вставь оси в отверстия 5 и 7 сверху на левой ножке.\nОставь внутри 1½ ширины балки. Придержи оси до установки втулок.",
+        "Schieb beide Achsen von links in Loch 5 und 7 von oben am linken Bein.\nLass innen 1½ Breiten frei. Halt die Achsen für die Hülsen fest."
+      ],
+      "parts": "44294-71:2"
+    },
+    {
+      "text": [
+        "From inside, push both bushes up to the leg.\nHalf a width still shows on each tip.",
+        "Skyv begge hylsene inn mot beinet fra innsiden.\nEn halv bredde er fortsatt synlig på hver spiss.",
+        "Изнутри надень обе втулки вплотную к ножке.\nНа каждом конце видно ещё полширины балки.",
+        "Schieb beide Hülsen von innen bis ans Bein.\nAn jedem Ende bleibt eine halbe Breite sichtbar."
+      ],
+      "parts": "3713-71:2"
+    },
+    {
+      "text": [
+        "Slide a black beam onto both axles from outside.\nUse its end holes. Hold the stack until step 26.\nPush up to the leg.",
+        "Tre en svart bjelke på begge akslene utenfra.\nBruk endehullene. Hold delene sammen til trinn 26.\nSkyv helt inn til beinet.",
+        "Снаружи надень чёрную балку на обе оси.\nИспользуй крайние отверстия. Держи детали вместе до шага 26.\nПрижми к ножке.",
+        "Schieb einen schwarzen Balken von außen auf beide Achsen.\nNimm die Endlöcher. Halte alles bis Schritt 26 zusammen.\nSchiebe bis ans Bein."
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Slide a black beam onto both axles from outside.\nUse its end holes. Hold the stack until step 26.\nPress against the first beam.",
+        "Tre en svart bjelke på begge akslene utenfra.\nBruk endehullene. Hold delene sammen til trinn 26.\nSkyv mot første bjelke.",
+        "Снаружи надень чёрную балку на обе оси.\nИспользуй крайние отверстия. Держи детали вместе до шага 26.\nПрижми к первой балке.",
+        "Schieb einen schwarzen Balken von außen auf beide Achsen.\nNimm die Endlöcher. Halte alles bis Schritt 26 zusammen.\nDrücke an den ersten Balken."
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "A helper holds the left motor. Slide the side on from the left.\nBoth axles go in hole 2 from the front of each short rail.\nPress up to the spacers. Hold for 26.",
+        "En hjelper støtter venstre motor. Skyv siden inn fra venstre.\nAkslene skal inn i hull 2 forfra på hver sin korte bjelke.\nTrykk inn mot avstandsstykkene. Hold til 26.",
+        "Помощник держит левый мотор. Надвинь секцию слева.\nОси входят во второе отверстие спереди каждой короткой балки.\nПрижми к проставкам. Держи до шага 26.",
+        "Ein Helfer hält den linken Motor. Schiebe das Seitenteil von links auf.\nJede Achse in Loch 2 von vorn am kurzen Balken.\nBis an die Abstandhalter drücken. Für 26 festhalten."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Press two pins from outside into each right rail.\nUse holes 1 and 3 from the back.",
-        "Trykk to pinner utenfra i hver høyre skinne.\nBruk hull 1 og 3 bakfra.",
-        "Снаружи вставь по два штифта в правые рейки.\nИспользуй отверстия 1 и 3 сзади.",
-        "Drück von außen zwei Stifte in jede rechte Schiene.\nNimm Loch 1 und 3 von hinten."
+        "Push both bushes up to the rails.\nLeave half a width on each end of each axle.",
+        "Skyv begge bøssingene inn til skinnene.\nLa en halv bredde stå igjen i hver ende av begge akslene.",
+        "Прижми обе втулки к рейкам.\nОставь по половине ширины балки на обоих концах каждой оси.",
+        "Schiebe beide Buchsen bis an die Schienen.\nLass an jedem Achsende eine halbe Breite frei."
       ],
-      "parts": "2780-0:4"
+      "parts": "3713-71:2"
     },
     {
       "text": [
@@ -443,37 +392,64 @@
     },
     {
       "text": [
-        "Hold the short rails level. Fit the whole side from outside onto all four pins.\nUse holes 1 and 3 from the front of both long rails.",
-        "Hold de korte skinnene vannrett. Trykk hele siden utenfra på alle fire pinnene.\nBruk hull 1 og 3 forfra på begge lange skinner.",
-        "Держи короткие рейки горизонтально. Надень всю боковину снаружи на четыре штифта.\nИспользуй отверстия 1 и 3 спереди на обеих длинных рейках.",
-        "Halte die kurzen Schienen waagerecht. Drück die ganze Seite von außen auf alle vier Stifte.\nNimm Loch 1 und 3 von vorn an beiden langen Schienen."
+        "Work on the inside of this side unit.\nPut pins in holes 1 and 3 from the front of both 13-hole rails.",
+        "Arbeid på innsiden av denne delen.\nSett pinner i hull 1 og 3 forfra på begge bjelkene med 13 hull.",
+        "Работай с внутренней стороны этой секции.\nВставь штифты в отверстия 1 и 3 спереди на обеих балках с 13 отверстиями.",
+        "Arbeite auf der Innenseite dieses Seitenteils.\nSetze Stifte in Loch 1 und 3 von vorn an beiden 13er-Balken."
+      ],
+      "parts": "2780-0:4"
+    },
+    {
+      "text": [
+        "Fit one 9-hole rail at a time from inside.\nUse holes 1 and 3 from the back. Point the long ends forward.",
+        "Sett på én bjelke med 9 hull om gangen fra innsiden.\nBruk hull 1 og 3 bakfra. La de lange endene peke frem.",
+        "Изнутри поставь по очереди две балки с 9 отверстиями.\nИспользуй отверстия 1 и 3 сзади. Длинные концы вперёд.",
+        "Setze die beiden 9er-Balken einzeln von innen auf.\nNimm Loch 1 und 3 von hinten. Lange Enden nach vorn."
+      ],
+      "parts": "40490-0:2"
+    },
+    {
+      "text": [
+        "Push the pins from outside into holes 5 and 7 from the top of the right leg.",
+        "Skyv pinnene utenfra inn i hull 5 og 7 ovenfra i høyre bein.",
+        "Снаружи вставь штифты в отверстия 5 и 7 сверху на правой ножке.",
+        "Drück die Stifte von außen in Loch 5 und 7 von oben am rechten Bein."
+      ],
+      "parts": "2780-0:2"
+    },
+    {
+      "text": [
+        "Have a helper support the right motor. Fit the side from the right.\nStart both pins in hole 2 from the front of each short rail.\nPress both rails home.",
+        "Få hjelp til å støtte høyre motor. Sett på siden fra høyre.\nStyr pinnene inn i hull 2 forfra på hver sin korte bjelke.\nTrykk begge helt inn.",
+        "Помощник держит правый мотор. Надвинь секцию справа.\nВведи штифты во второе отверстие спереди каждой короткой балки.\nПрижми обе балки до упора.",
+        "Ein Helfer hält den rechten Motor. Setze das Seitenteil von rechts an.\nBeide Stifte in Loch 2 von vorn am jeweiligen kurzen Balken ansetzen.\nBeide Balken ganz andrücken."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Count from the front. Use hole 8 in each 13L rail below A.\nFrom outside push the black axle through the upper rail and the grey through the lower.\nLeave just 8 mm inside above and 4 mm inside below.",
-        "Tell forfra. Bruk hull 8 i begge 13L-skinnene under A.\nSkyv den svarte akselen inn utenfra øverst og den grå nederst.\nLa 8 mm stikke inn øverst og 4 mm nederst.",
-        "Считай спереди. Под A используй отверстие 8 в обеих балках 13L.\nСнаружи вставь чёрную ось в верхнюю балку, серую в нижнюю.\nОставь внутри 8 мм сверху и 4 мм снизу.",
-        "Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter A.\nSchieb von außen oben die schwarze Achse ein, unten die graue.\nLass innen oben 8 mm und unten 4 mm frei."
+        "Make two axles on the table.\nYellow ring on the grey 5L axle. Grey ring on the black 6L axle.\nKeep each end flush with its ring.",
+        "Sett sammen to aksler på bordet.\nGul ring på den grå 5L-akselen. Grå ring på den svarte 6L-akselen.\nLa endene gå i flukt med ringene.",
+        "Соберите две оси на столе.\nЖёлтое кольцо на серую ось 5L. Серое кольцо на чёрную ось 6L.\nКонцы осей вровень с кольцами.",
+        "Bereite zwei Achsen auf dem Tisch vor.\nGelber Ring auf die graue 5L-Achse. Grauer Ring auf die schwarze 6L-Achse.\nDie Enden schließen bündig mit den Ringen ab."
       ],
-      "parts": "3706-0:1 32073-71:1"
+      "parts": "3706-0:1 32073-71:1 3713-71:1 32123-14:1"
     },
     {
       "text": [
-        "Fit the rings inside, grey above and yellow below.\nPress until the ends are flush.",
-        "Sett på ringene innenfra, grå øverst og gul nederst.\nTrykk til endene er i flukt.",
-        "Изнутри надень серую втулку сверху и жёлтую снизу.\nПрижми вровень с концами осей.",
-        "Steck innen oben den grauen Ring auf und unten den gelben.\nDrück sie bündig mit den Achsenden auf."
+        "Count 8 holes from the front on both 13L rails under A.\nFrom between the motors push out through hole 8. Grey axle below first, black above.\nPress both rings to the rails. Hold until 45.",
+        "Tell 8 hull fra fronten på begge 13L-bjelkene under A.\nSkyv ut gjennom hull 8 fra mellom motorene. Grå aksel nederst først, svart øverst.\nTrykk ringene mot bjelkene. Hold til steg 45.",
+        "Отсчитайте 8 отверстий спереди на обеих балках 13L под A.\nИзнутри между моторами вставьте оси в отверстия 8. Сначала серую в нижнее, затем чёрную в верхнее.\nПрижмите кольца к балкам. Держите до шага 45.",
+        "Zähle an beiden 13L-Balken unter A von vorn bis Loch 8.\nSchiebe die Achsen zwischen den Motoren durch Loch 8 nach außen. Erst die graue unten, dann die schwarze oben.\nDrücke die Ringe an die Balken. Halte sie bis Schritt 45."
       ],
-      "parts": "3713-71:1 32123-14:1"
+      "parts": ""
     },
     {
       "text": [
-        "Slide the short beam onto both ends outside.\nLeave the middle hole empty.",
-        "Skyv den korte bjelken inn på begge endene utenfra.\nLa det midterste hullet stå tomt.",
-        "Снаружи надень короткую балку на оба конца.\nСреднее отверстие оставь пустым.",
-        "Schieb den kurzen Balken von außen auf beide Enden.\nLass das mittlere Loch frei."
+        "Slide the short beam onto both outer ends up to the rails.\nLeave the middle hole empty.",
+        "Skyv den korte bjelken inn til skinnene på begge ytre ender.\nLa det midterste hullet stå tomt.",
+        "Надень короткую балку на оба внешних конца до реек.\nСреднее отверстие оставь пустым.",
+        "Schiebe den kurzen Balken außen auf beide Enden bis zu den Schienen.\nLass das mittlere Loch frei."
       ],
       "parts": "32523-0:1"
     },
@@ -488,19 +464,19 @@
     },
     {
       "text": [
-        "Slide both round holes over the axles.\nKeep the crosses upright under the motor lug, one hole behind the round ends.",
-        "Tre de runde hullene på akslene.\nHold kryssene loddrett under motorfestet, ett hull bak de runde endene.",
-        "Надень соединители круглыми отверстиями на оси.\nНаправь кресты вверх под ушком мотора, на одно отверстие позади круглых концов.",
-        "Schieb die runden Löcher auf die Achsen.\nDie Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden."
+        "Slide the round holes up to the black beam.\nKeep the crosses upright under the motor lug, one hole behind the round ends.",
+        "Skyv de runde hullene inn til den svarte bjelken.\nHold kryssene loddrett under motorfestet, ett hull bak de runde endene.",
+        "Надвинь круглые отверстия до чёрной балки.\nНаправь кресты вверх под ушком мотора, на одно отверстие позади круглых концов.",
+        "Schiebe die runden Löcher bis zum schwarzen Balken.\nDie Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden."
       ],
       "parts": "6536-71:2"
     },
     {
       "text": [
-        "Lock the outside ends with grey above and yellow below.\nTurn the crosses into line again.",
-        "Lås endene på utsiden med grå øverst og gul nederst.\nRett inn kryssene igjen.",
-        "Снаружи закрепи концы серой втулкой сверху и жёлтой снизу.\nСнова совмести кресты.",
-        "Sichere die Enden außen mit Grau oben und Gelb unten.\nRichte die Kreuze wieder aus."
+        "Push the stops up to the blocks. Grey above, yellow below.\nBoth axle tips flush. Line up the crosses again.",
+        "Skyv stoppene mot klossene. Grå oppe, gul nede.\nBegge ender i flukt. Rett inn kryssene igjen.",
+        "Прижми втулки к блокам. Серая сверху, жёлтая снизу.\nТорцы осей заподлицо. Снова совмести кресты.",
+        "Schiebe die Ringe bis an die Blöcke. Grau oben, gelb unten.\nBeide Achsenden bündig. Kreuze wieder ausrichten."
       ],
       "parts": "3713-71:1 32123-14:1"
     },
@@ -533,28 +509,28 @@
     },
     {
       "text": [
-        "Count from the front. Use hole 8 in each 13L rail below D.\nFrom outside push the black axle through the upper rail and the grey through the lower.\nLeave just 8 mm inside above and 4 mm inside below.",
-        "Tell forfra. Bruk hull 8 i begge 13L-skinnene under D.\nSkyv den svarte akselen inn utenfra øverst og den grå nederst.\nLa 8 mm stikke inn øverst og 4 mm nederst.",
-        "Считай спереди. Под D используй отверстие 8 в обеих балках 13L.\nСнаружи вставь чёрную ось в верхнюю балку, серую в нижнюю.\nОставь внутри 8 мм сверху и 4 мм снизу.",
-        "Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter D.\nSchieb von außen oben die schwarze Achse ein, unten die graue.\nLass innen oben 8 mm und unten 4 mm frei."
+        "Make two axles on the table.\nYellow ring on the grey 5L axle. Grey ring on the black 6L axle.\nKeep each end flush with its ring.",
+        "Sett sammen to aksler på bordet.\nGul ring på den grå 5L-akselen. Grå ring på den svarte 6L-akselen.\nLa endene gå i flukt med ringene.",
+        "Соберите две оси на столе.\nЖёлтое кольцо на серую ось 5L. Серое кольцо на чёрную ось 6L.\nКонцы осей вровень с кольцами.",
+        "Bereite zwei Achsen auf dem Tisch vor.\nGelber Ring auf die graue 5L-Achse. Grauer Ring auf die schwarze 6L-Achse.\nDie Enden schließen bündig mit den Ringen ab."
       ],
-      "parts": "3706-0:1 32073-71:1"
+      "parts": "3706-0:1 32073-71:1 3713-71:1 32123-14:1"
     },
     {
       "text": [
-        "Fit the rings inside, grey above and yellow below.\nPress until the ends are flush.",
-        "Sett på ringene innenfra, grå øverst og gul nederst.\nTrykk til endene er i flukt.",
-        "Изнутри надень серую втулку сверху и жёлтую снизу.\nПрижми вровень с концами осей.",
-        "Steck innen oben den grauen Ring auf und unten den gelben.\nDrück sie bündig mit den Achsenden auf."
+        "Count 8 holes from the front on both 13L rails under D.\nFrom between the motors push out through hole 8. Grey axle below first, black above.\nPress both rings to the rails. Hold until 54.",
+        "Tell 8 hull fra fronten på begge 13L-bjelkene under D.\nSkyv ut gjennom hull 8 fra mellom motorene. Grå aksel nederst først, svart øverst.\nTrykk ringene mot bjelkene. Hold til steg 54.",
+        "Отсчитайте 8 отверстий спереди на обеих балках 13L под D.\nИзнутри между моторами вставьте оси в отверстия 8. Сначала серую в нижнее, затем чёрную в верхнее.\nПрижмите кольца к балкам. Держите до шага 54.",
+        "Zähle an beiden 13L-Balken unter D von vorn bis Loch 8.\nSchiebe die Achsen zwischen den Motoren durch Loch 8 nach außen. Erst die graue unten, dann die schwarze oben.\nDrücke die Ringe an die Balken. Halte sie bis Schritt 54."
       ],
-      "parts": "3713-71:1 32123-14:1"
+      "parts": ""
     },
     {
       "text": [
-        "Slide the short beam onto both ends outside.\nLeave the middle hole empty.",
-        "Skyv den korte bjelken inn på begge endene utenfra.\nLa det midterste hullet stå tomt.",
-        "Снаружи надень короткую балку на оба конца.\nСреднее отверстие оставь пустым.",
-        "Schieb den kurzen Balken von außen auf beide Enden.\nLass das mittlere Loch frei."
+        "Slide the short beam onto both outer ends up to the rails.\nLeave the middle hole empty.",
+        "Skyv den korte bjelken inn til skinnene på begge ytre ender.\nLa det midterste hullet stå tomt.",
+        "Надень короткую балку на оба внешних конца до реек.\nСреднее отверстие оставь пустым.",
+        "Schiebe den kurzen Balken außen auf beide Enden bis zu den Schienen.\nLass das mittlere Loch frei."
       ],
       "parts": "32523-0:1"
     },
@@ -569,19 +545,19 @@
     },
     {
       "text": [
-        "Slide both round holes over the axles.\nKeep the crosses upright under the motor lug, one hole behind the round ends.",
-        "Tre de runde hullene på akslene.\nHold kryssene loddrett under motorfestet, ett hull bak de runde endene.",
-        "Надень соединители круглыми отверстиями на оси.\nНаправь кресты вверх под ушком мотора, на одно отверстие позади круглых концов.",
-        "Schieb die runden Löcher auf die Achsen.\nDie Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden."
+        "Slide the round holes up to the black beam.\nKeep the crosses upright under the motor lug, one hole behind the round ends.",
+        "Skyv de runde hullene inn til den svarte bjelken.\nHold kryssene loddrett under motorfestet, ett hull bak de runde endene.",
+        "Надвинь круглые отверстия до чёрной балки.\nНаправь кресты вверх под ушком мотора, на одно отверстие позади круглых концов.",
+        "Schiebe die runden Löcher bis zum schwarzen Balken.\nDie Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden."
       ],
       "parts": "6536-71:2"
     },
     {
       "text": [
-        "Lock the outside ends with grey above and yellow below.\nTurn the crosses into line again.",
-        "Lås endene på utsiden med grå øverst og gul nederst.\nRett inn kryssene igjen.",
-        "Снаружи закрепи концы серой втулкой сверху и жёлтой снизу.\nСнова совмести кресты.",
-        "Sichere die Enden außen mit Grau oben und Gelb unten.\nRichte die Kreuze wieder aus."
+        "Push the stops up to the blocks. Grey above, yellow below.\nBoth axle tips flush. Line up the crosses again.",
+        "Skyv stoppene mot klossene. Grå oppe, gul nede.\nBegge ender i flukt. Rett inn kryssene igjen.",
+        "Прижми втулки к блокам. Серая сверху, жёлтая снизу.\nТорцы осей заподлицо. Снова совмести кресты.",
+        "Schiebe die Ringe bis an die Blöcke. Grau oben, gelb unten.\nBeide Achsenden bündig. Kreuze wieder ausrichten."
       ],
       "parts": "3713-71:1 32123-14:1"
     },
@@ -641,10 +617,10 @@
     },
     {
       "text": [
-        "Place four equal foam pads over the crosses around the axle.\nCentre the 54 mm card on them and press evenly.\nTurn by hand. The rim must stay level.",
-        "Legg fire like skumbiter over kryssene rundt akselen.\nSentrer kartongen på 54 mm og trykk jevnt.\nDrei for hånd. Kanten skal gå jevnt.",
-        "Наклей четыре одинаковых вспененных квадрата на кресты вокруг оси.\nПоложи картон 54 мм по центру и ровно прижми.\nПокрути рукой. Край не должен качаться.",
-        "Klebe vier gleiche Schaumstücke über die Kreuze um die Achse.\nDrück die Pappe mit 54 mm mittig und gleichmäßig an.\nDreh von Hand. Der Rand darf nicht wackeln."
+        "Under the 54 mm card put four 8 × 10 mm pads. For a pattern print foam.svg at 100%. Check 50 mm.\nMeasure 8 mm outwards. Leave 6 mm from centre to each pad.\nCentre over the 42 mm gear. Press and spin. Rim level?",
+        "Under 54 mm papp, fest fire puter på 8 × 10 mm. Mal i foam.svg. Skriv ut i 100 %. Sjekk 50 mm.\nMål 8 mm utover. La det stå 6 mm fra midten til hver pute.\nSentrer på 42 mm hjulet. Trykk og drei. Går kanten jevnt?",
+        "Под картоном 54 мм закрепи четыре подкладки 8 × 10 мм. Шаблон foam.svg печатай в масштабе 100 %. Проверь 50 мм.\nВдоль радиуса 8 мм. От центра до каждой подушечки 6 мм.\nСовмести центр с шестернёй 42 мм. Прижми и крути. Край ровный?",
+        "Vier Polster 8 × 10 mm unter die 54-mm-Scheibe kleben. Vorlage foam.svg mit 100 % drucken. 50 mm prüfen.\n8 mm nach außen. Lass 6 mm von der Mitte bis zum Polster frei.\nMittig auf das 42-mm-Rad drücken und drehen. Läuft der Rand eben?"
       ],
       "parts": ""
     },
@@ -659,19 +635,19 @@
     },
     {
       "text": [
-        "Centre the 52 mm paper.\nFold four blue strips over the rim between the red ones. Leave 4 mm on top.\nDraw across paper and card. After each run reject a broken line or a shifted tooth dot.",
-        "Sentrer papiret på 52 mm.\nBrett fire blå strimler over kanten mellom de røde. La 4 mm ligge oppå.\nTegn over papir og papp. Forkast forsøk med brutt strek eller flyttet prikk.",
-        "Положи бумагу 52 мм по центру.\nЗагни через край четыре синие полоски между красными. Сверху оставь 4 мм.\nПроведи линию через бумагу и картон. Разрыв линии или сдвиг точки на зубце означает скольжение.",
-        "Leg das Papier mit 52 mm mittig auf.\nFalte vier blaue Streifen zwischen den roten um den Rand. Lass oben 4 mm.\nZieh eine Linie über Papier und Pappe. Knick oder versetzter Punkt am Zahn? Versuch verwerfen."
+        "Centre a 52 mm disc. Allow a 1 mm rim. Match any foam.svg ticks to red strips.\nFold four blue strips over the rim between the red ones. Leave 4 mm on top.\nAbove the red strips extend four lines onto the card. Double one.",
+        "Sentrer skiven på 52 mm. La 1 mm kant stå igjen. Legg strekene fra foam.svg over rødt.\nBrett fire blå strimler over kanten mellom de røde. La 4 mm ligge oppå.\nOver de røde strimlene tegner du fire streker ut på pappen. Lag én dobbel.",
+        "Круг 52 мм по центру. Край 1 мм. Метки из foam.svg над красными полосками.\nЗагни через край четыре синие полоски между красными. Сверху оставь 4 мм.\nНад красными полосками проведи четыре линии с бумаги на картон. Одну сделай двойной.",
+        "Zentriere die 52-mm-Scheibe mit 1 mm Rand. Marken aus foam.svg über Rot.\nFalte vier blaue Streifen zwischen den roten um den Rand. Lass oben 4 mm.\nZieh über den roten Streifen vier Linien vom Papier auf die Pappe. Eine doppelt."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Turn the lower red hub on the right by hand.\nPush the grey pin down one hole straight ahead of the cross, parallel to the rails.",
-        "Drei det nedre røde navet til høyre for hånd.\nTrykk den grå pinnen ned ett hull rett foran krysset, parallelt med skinnene.",
-        "Поверни рукой нижнюю красную ступицу справа.\nВставь серый штифт сверху на одно отверстие прямо перед крестом, параллельно балкам.",
-        "Dreh die tiefere rote Nabe rechts von Hand.\nDrück den grauen Stift ein Loch gerade vor dem Kreuz nach unten, parallel zu den Schienen."
+        "Turn the lower red hub on the right by hand.\nPush the grey pin down one hole straight ahead of the cross, parallel to the rails.\nMark the fixed case on paper tape in line with the rear hole. Leave the hub free.",
+        "Drei det nedre røde navet til høyre for hånd.\nTrykk den grå pinnen ned ett hull rett foran krysset, parallelt med skinnene.\nMerk det faste huset med papirteip og en strek rett bak det bakre hullet. La navet gå fritt.",
+        "Поверни рукой нижнюю красную ступицу справа.\nВставь серый штифт сверху на одно отверстие прямо перед крестом, параллельно балкам.\nНа корпусе за задним отверстием поставь метку на бумажной ленте. Не задень диск.",
+        "Dreh die tiefere rote Nabe rechts von Hand.\nDrück den grauen Stift ein Loch gerade vor dem Kreuz nach unten, parallel zu den Schienen.\nZiehe auf Papierband am festen Gehäuse einen Strich hinter dem hinteren Loch. Lass die Nabe frei."
       ],
       "parts": "3673-71:1"
     },
@@ -695,10 +671,10 @@
     },
     {
       "text": [
-        "Turn the higher hub on the left to match the right one.\nPush the grey pin down one hole straight ahead of the cross, parallel to the rails.",
-        "Drei det høyere navet til venstre slik som det høyre.\nTrykk den grå pinnen ned ett hull rett foran krysset, parallelt med skinnene.",
-        "Поверни верхнюю левую ступицу так же, как правую.\nВставь серый штифт сверху на одно отверстие прямо перед крестом, параллельно балкам.",
-        "Dreh die höhere linke Nabe wie die rechte.\nDrück den grauen Stift ein Loch gerade vor dem Kreuz nach unten, parallel zu den Schienen."
+        "Turn the higher hub on the left to match the right one.\nPush the grey pin down one hole straight ahead of the cross, parallel to the rails.\nMark the fixed case on paper tape in line with the rear hole. Leave the hub free.",
+        "Drei det høyere navet til venstre slik som det høyre.\nTrykk den grå pinnen ned ett hull rett foran krysset, parallelt med skinnene.\nMerk det faste huset med papirteip og en strek rett bak det bakre hullet. La navet gå fritt.",
+        "Поверни верхнюю левую ступицу так же, как правую.\nВставь серый штифт сверху на одно отверстие прямо перед крестом, параллельно балкам.\nНа корпусе за задним отверстием поставь метку на бумажной ленте. Не задень диск.",
+        "Dreh die höhere linke Nabe wie die rechte.\nDrück den grauen Stift ein Loch gerade vor dem Kreuz nach unten, parallel zu den Schienen.\nZiehe auf Papierband am festen Gehäuse einen Strich hinter dem hinteren Loch. Lass die Nabe frei."
       ],
       "parts": "3673-71:1"
     },
@@ -731,64 +707,64 @@
     },
     {
       "text": [
-        "Lay the next angle the opposite way to close a square.\nIts short end meets the middle of those five holes. Two holes reach past the arm.\nHold the stack for the axles.",
-        "Legg neste vinkel motsatt vei så du får en firkant.\nDen korte enden treffer det midterste av de fem hullene. To hull stikker ut forbi armen.\nHold delene til akslene er på.",
-        "Положи второй уголок наоборот, замкнув квадрат.\nКороткий конец совпадает со средним из пяти отверстий. Два отверстия выступают за рычаг.\nПридержи стопку до установки осей.",
-        "Leg den nächsten Winkel umgekehrt auf und schließ das Quadrat.\nSein kurzes Ende trifft das mittlere der fünf Löcher. Zwei Löcher ragen über den Arm hinaus.\nHalte den Stapel für die Achsen fest."
+        "Leave the arm aside. On the black 6L axle fit one yellow ring.\nKeep the end flush with the ring.",
+        "Legg armen til side. Sett en gul ring på den svarte 6L-akselen.\nLa enden flukte med ringen.",
+        "Отложи рычаг. Надень жёлтое кольцо на чёрную ось 6L.\nКонец оси вровень с кольцом.",
+        "Leg den Arm zur Seite. Gelben Ring auf die schwarze 6L-Achse stecken.\nAchsenende bündig mit dem Ring."
+      ],
+      "parts": "3706-0:1 32123-14:1"
+    },
+    {
+      "text": [
+        "Fit a ring flush on the grey 5L axle too.",
+        "Sett en ring i flukt også på den grå 5L-akselen.",
+        "На серую ось 5L тоже надень кольцо заподлицо.",
+        "Auch auf die graue 5L-Achse einen Ring bündig aufstecken."
+      ],
+      "parts": "32073-71:1 32123-14:1"
+    },
+    {
+      "text": [
+        "From below, black through hole 13 and the angle.\nGrey through the far end of the short side.\nHold both rings up against the beams until 77.",
+        "Nedenfra, svart gjennom hull 13 og vinkelen.\nGrå gjennom enden av den korte armen.\nHold begge ringene mot bjelkene til 77.",
+        "Снизу вставь чёрную ось в отверстие 13 и уголок.\nСерую в крайнее отверстие короткой стороны.\nПрижимай кольца к балкам до шага 77.",
+        "Von unten, schwarz durch Loch 13 und den Winkel.\nGrau durch das Ende der kurzen Seite.\nBeide Ringe bis 77 an die Balken drücken."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Slip a second angle over both axles.\nTurn it opposite to the first to close a square.",
+        "Senk neste vinkel over begge akslene.\nSnu den motsatt av den første så du får en firkant.",
+        "Надень второй уголок на обе оси.\nРазверни его относительно первого так, чтобы получился квадрат.",
+        "Zweiten Winkel auf beide Achsen setzen.\nGegenüber dem ersten umdrehen, sodass ein Quadrat entsteht."
       ],
       "parts": "32526-0:1"
     },
     {
       "text": [
-        "Lay the third angle exactly like the first.\nKeep the square open in the middle.",
-        "Legg den tredje vinkelen akkurat som den første.\nLa midten av firkanten være åpen.",
-        "Положи третий уголок точно как первый.\nОставь середину квадрата открытой.",
-        "Leg den dritten Winkel genau wie den ersten hin.\nLass die Mitte des Quadrats frei."
+        "Fit the third angle the same way as the second.",
+        "Sett tredje vinkel samme vei som den andre.",
+        "Третий уголок поставь как второй.",
+        "Den dritten Winkel wie den zweiten aufsetzen."
       ],
       "parts": "32526-0:1"
     },
     {
       "text": [
-        "Lay the last angle exactly like the second.\nLine up the two opposite corners through all four layers.",
-        "Legg den siste vinkelen akkurat som den andre.\nRett inn to motsatte hjørner gjennom alle fire lag.",
-        "Положи последний уголок точно как второй.\nСовмести два противоположных угла во всех четырёх слоях.",
-        "Leg den letzten Winkel genau wie den zweiten hin.\nRichte zwei gegenüberliegende Ecken durch alle vier Lagen aus."
+        "Fit the top angle like the bottom one in 70.\nLook through the square.",
+        "Sett øverste vinkel som den nederste i 70.\nSe gjennom firkanten.",
+        "Верхний уголок поставь как нижний в шаге 70.\nПосмотри сквозь квадрат.",
+        "Den obersten Winkel wie den untersten in 70 aufsetzen.\nSchau durch das Quadrat."
       ],
       "parts": "32526-0:1"
     },
     {
       "text": [
-        "From above slide the black axle through all four layers and hole 13 of the arm.\nLeave half a width at each end. Hold it until step 77.",
-        "Skyv den svarte akselen ovenfra gjennom alle fire lag og hull 13 i armen.\nLa en halv bredde stå igjen i hver ende. Hold til trinn 77.",
-        "Сверху вставь чёрную ось через четыре слоя и отверстие 13 рычага.\nОставь по полширины с каждого конца. Придержи до шага 77.",
-        "Schieb die schwarze Achse von oben durch alle vier Lagen und Loch 13 des Arms.\nLass an beiden Enden eine halbe Breite frei. Halte sie bis Schritt 77."
-      ],
-      "parts": "3706-0:1"
-    },
-    {
-      "text": [
-        "Press the grey axle down through the opposite corner of the four angles only.\nLeave half a width above and below. Hold both axles.",
-        "Trykk den grå akselen ned gjennom motsatt hjørne i bare de fire vinklene.\nLa en halv bredde stå over og under. Hold begge akslene.",
-        "Сверху вставь серую ось в противоположный угол только через четыре уголка.\nОставь по полширины сверху и снизу. Придержи обе оси.",
-        "Schieb die graue Achse an der gegenüberliegenden Ecke von oben nur durch die vier Winkel.\nLass oben und unten je eine halbe Breite frei. Halte beide Achsen fest."
-      ],
-      "parts": "32073-71:1"
-    },
-    {
-      "text": [
-        "Press a yellow ring onto each axle from below.\nSupport the top ends with your fingers.",
-        "Trykk en gul ring på hver aksel nedenfra.\nStøtt endene øverst med fingrene.",
-        "Снизу надень жёлтое кольцо на каждую ось.\nСверху придержи оси пальцами.",
-        "Drück von unten einen gelben Ring auf jede Achse.\nStütz die oberen Enden mit den Fingern."
-      ],
-      "parts": "32123-14:2"
-    },
-    {
-      "text": [
-        "Fit the other two rings from above.\nCheck that both axle ends are flush with each ring.",
-        "Sett på de to andre ringene ovenfra.\nSe at akselendene ligger jevnt med ringene.",
-        "Сверху надень два других кольца.\nПроверь, что концы осей вровень с кольцами.",
-        "Setz die beiden anderen Ringe von oben auf.\nPrüfe, ob die Achsenden bündig mit den Ringen sind."
+        "Fit both top rings flush with the axle tips.\nAsk an adult to measure the opening both ways with callipers.\nOver 0.04 mm apart? Reseat all four angles and measure again.",
+        "Sett på begge toppringene i flukt med akselendene.\nBe en voksen måle åpningen begge veier med skyvelære.\nMer enn 0,04 mm forskjell? Rett opp de fire vinklene og mål igjen.",
+        "Надень оба верхних кольца вровень с концами осей.\nПопроси взрослого измерить проём штангенциркулем в обоих направлениях.\nРазница больше 0,04 мм? Поправь все четыре уголка и измерь снова.",
+        "Drücke beide oberen Ringe bündig auf die Achsenden.\nLass einen Erwachsenen die Öffnung in beiden Richtungen mit dem Messschieber messen.\nÜber 0,04 mm Unterschied? Richte alle vier Winkel aus und miss erneut."
       ],
       "parts": "32123-14:2"
     },
@@ -812,19 +788,19 @@
     },
     {
       "text": [
-        "With cables off, turn each red hub a full turn, then turn both together.\nTurn the paper too. Nothing should catch or lift.\nReset both pins straight ahead of their crosses, parallel to the rails.",
-        "Uten kabler dreier du hvert røde nav én runde og så begge sammen.\nDrei papiret også. Ingenting skal hekte eller løfte seg.\nSett begge pinnene rett foran hvert sitt kryss, parallelt med skinnene.",
-        "Без кабелей поверни каждую ступицу на полный оборот, затем обе вместе.\nПоверни и бумагу. Ничто не должно заедать или приподниматься.\nВерни оба штифта прямо вперёд от крестов, параллельно балкам.",
-        "Dreh ohne Kabel jede rote Nabe einmal herum, dann beide zusammen.\nDreh auch das Papier. Nichts darf haken oder abheben.\nStell beide Stifte gerade vor ihre Kreuze, parallel zu den Schienen."
+        "With cables off, turn each red hub a full turn, then turn both together.\nTurn the paper too. Nothing should catch or lift.\nPins straight ahead along the rails. Line up both rear holes with their marks.",
+        "Uten kabler dreier du hvert røde nav én runde og så begge sammen.\nDrei papiret også. Ingenting skal hekte eller løfte seg.\nPinnene rett fram langs skinnene. Rett inn begge bakre hull etter merkene.",
+        "Без кабелей поверни каждую ступицу на полный оборот, затем обе вместе.\nПоверни и бумагу. Ничто не должно заедать или приподниматься.\nШтифты вперёд вдоль балок. Совмести оба задних отверстия с метками.",
+        "Dreh ohne Kabel jede rote Nabe einmal herum, dann beide zusammen.\nDreh auch das Papier. Nichts darf haken oder abheben.\nStifte nach vorn parallel zu den Schienen. Beide hinteren Löcher an den Strichen ausrichten."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Lower the pen into the square. Lift it 2 mm and let go.\nIt should drop gently under its own weight. Try a thinner pen if it sticks.\nRemove it before connecting the cables.",
-        "Senk pennen i firkanten. Løft den 2 mm og slipp.\nDen skal synke lett av seg selv. Prøv en tynnere penn hvis den sitter fast.\nTa den ut før du kobler til kablene.",
-        "Опусти фломастер в квадрат. Подними на 2 мм и отпусти.\nОн должен плавно опуститься под своим весом. Если заедает, возьми тоньше.\nВынь его перед подключением кабелей.",
-        "Setz den Stift ins Quadrat. Heb ihn 2 mm und lass los.\nEr soll von allein sanft sinken. Klemmt er, probier einen dünneren Stift.\nNimm ihn vor dem Verkabeln heraus."
+        "On spare paper try the fitted pen. Lift 2 mm. It must fall freely.\nTurn only the gear once by hand. Look for a thin, unbroken 16 mm ring.\nLift the pen. Check the marks. Repeat 63.",
+        "Prøv den tilpassede tusjen på prøvepapir. Løft 2 mm. Den må falle fritt.\nDrei bare tannhjulet én gang for hånd. Se etter en tynn, hel ring på 16 mm.\nTa ut tusjen. Sjekk merkene. Gjenta 63.",
+        "Проверь подогнанный фломастер на черновике. Приподними на 2 мм. Он должен упасть свободно.\nРукой поверни только шестерню на один оборот. Нужна тонкая сплошная окружность 16 мм.\nВынь фломастер. Проверь метки. Повтори 63.",
+        "Probiere den angepassten Stift auf Probepapier. Hebe ihn 2 mm an. Er muss frei fallen.\nDrehe nur das Zahnrad einmal von Hand. Prüfe den dünnen, lückenlosen Ring von 16 mm.\nStift herausnehmen. Marken prüfen. 63 wiederholen."
       ],
       "parts": ""
     },
@@ -848,38 +824,38 @@
     },
     {
       "text": [
-        "Green · Use 35 cm from the lower right motor to D.\nTape the loop outside, below the moving parts.",
-        "Grønn · Bruk 35 cm fra den lave høyre motoren til D.\nTeip løkken utenpå under de bevegelige delene.",
-        "Зелёный · Соедини нижний правый мотор с D кабелем 35 см.\nЗакрепи петлю снаружи под подвижными частями.",
-        "Grün · Nimm 35 cm vom tieferen rechten Motor zu D.\nKleb die Schlaufe außen unter den beweglichen Teilen fest."
+        "Green · Use 35 cm from the lower right motor to D.\nTape the loop outside, below the moving parts.\nLeave the pen out. Follow Projects → Set up.",
+        "Grønn · Bruk 35 cm fra den lave høyre motoren til D.\nTeip løkken utenpå under de bevegelige delene.\nLa tusjen være ute. Følg Prosjekter → Gjør klart.",
+        "Зелёный · Соедини нижний правый мотор с D кабелем 35 см.\nЗакрепи петлю снаружи под подвижными частями.\nПока без пера. См. «Проекты» → «Подготовка».",
+        "Grün · Nimm 35 cm vom tieferen rechten Motor zu D.\nKleb die Schlaufe außen unter den beweglichen Teilen fest.\nStift draußen lassen. Folge Projekte → Vorbereitung."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Get clover.py under Model files. Open code in Brick Studio. Start without the pen.\nAt Ready? RIGHT, insert the pen. Keep clear. Tap Right.\nHold centre to stop. Before another run follow 87.3.",
-        "Hent clover.py under Modellfiler. Åpne kode i Brick Studio. Start uten penn.\nVed Ready? RIGHT setter du inn pennen. Hold avstand. Trykk høyre.\nHold midtknappen for å stoppe. Gjenta 87.3 før neste tur.",
-        "Скачай clover.py в разделе файлов модели. Открой код в Brick Studio. Запусти без пера.\nПри Ready? RIGHT вставь перо. Отойди. Нажми вправо.\nДля остановки держи центр. Перед новым запуском выполни 87.3.",
-        "Hol clover.py unter Modelldateien. Öffne den Code in Brick Studio. Starte ohne Stift.\nBei Ready? RIGHT Stift einsetzen. Zurücktreten. Rechts drücken.\nZum Stoppen Mitte halten. Vor dem nächsten Lauf folge 87.3."
+        "Model files → clover.py. Brick Studio → Open code. Start without pen.\nAt Ready? RIGHT insert the pen. Stand clear. Tap Right.\nHold centre to stop. Once still, lift the pen. Check the drawing and marks.",
+        "Modellfiler → clover.py. Brick Studio → Åpne kode. Start uten tusj.\nVed Ready? RIGHT sett i pennen. Hold avstand. Trykk høyre.\nHold midtknappen for å stoppe. Når alt står stille, ta ut tusjen. Sjekk tegning og merker.",
+        "Файлы модели → clover.py. Brick Studio → Открыть код. Запусти без пера.\nПри Ready? RIGHT вставь перо. Отойди. Нажми вправо.\nДля остановки держи центр. После остановки вынь перо. Проверь рисунок и метки.",
+        "Modelldateien → clover.py. Brick Studio → Code öffnen. Ohne Stift starten.\nBei Ready? RIGHT Stift einsetzen. Abstand halten. Rechts drücken.\nZum Stoppen Mitte halten. Bei Stillstand Stift herausnehmen. Bild und Marken prüfen."
       ],
       "parts": ""
     },
     {
       "text": [
-        "For a battery change, switch off, lift out the pen and remove loose paper.\nRelease the tape on the leads. Press the clips and unplug all three leads at both ends.",
-        "Ved batteribytte slår du av, tar ut pennen og fjerner løst papir.\nLøsne teipen på kablene. Trykk på låsene og trekk ut alle tre kablene i begge ender.",
-        "Для замены батареи выключи питание, вынь фломастер и убери свободную бумагу.\nОтклей ленту с кабелей. Нажми защёлки и отсоедини все три кабеля с обоих концов.",
-        "Schalte zum Batteriewechsel aus, nimm den Stift heraus und entferne loses Papier.\nLöse das Kabelband. Drück die Laschen und zieh alle drei Kabel an beiden Enden ab."
+        "Off. Remove pen and loose paper. Leave the card taped down.\nKeep the leads taped and plugged in. Leave both clips clear.",
+        "Slå av. Fjern penn og løst papir. La pappen sitte fast.\nLa kablene sitte i med teipen på. Hold begge klipsene fri.",
+        "Выключи питание. Сними перо и свободную бумагу. Картон оставь приклеенным.\nОставь провода подключёнными и приклеенными. Освободи обе защёлки.",
+        "Aus. Stift und loses Papier entfernen. Karton angeklebt lassen.\nKabel eingesteckt und angeklebt lassen. Halte beide Riegel frei."
       ],
       "parts": "",
       "optional": 1
     },
     {
       "text": [
-        "Support the frame. Reach the battery from below.\nChange the pack or six AA cells. Lock the catches. Stand upright.\nFor each new run follow Projects → Set up. Repeat 63 and 80–84.",
-        "Støtt rammen. Nå batteriet nedenfra.\nBytt batteripakken eller seks AA-celler. Lås hakene. Reis opp modellen.\nFølg oppsettet under Prosjekter før hver ny tur. Gjenta 63 og 80–84.",
-        "Поддержи раму. Батарея снизу.\nСмени аккумулятор или шесть элементов AA. Закрой защёлки. Поставь модель прямо.\nПеред каждым запуском смотри подготовку в проектах. Повтори 63 и 80–84.",
-        "Stütze den Rahmen. Greif von unten an den Akku.\nWechsle den Akku oder sechs AA-Zellen. Raste die Riegel ein. Stell das Modell auf.\nVor jedem neuen Lauf die Vorbereitung unter Projekte lesen. Wiederhole 63 und 80–84."
+        "Support the frame. Stop if a lead pulls tight.\nChange the pack or six AA cells from below. Lock both clips.\nStand upright. Unplug at the motors before 80. Repeat 82–84.",
+        "Støtt rammen. Stopp hvis en ledning strammes.\nBytt batteripakke eller seks AA nedenfra. Lås begge klipsene.\nSett opp igjen. Trekk ut ved motorene før 80. Gjenta 82–84.",
+        "Поддерживай раму. Натянулся провод? Остановись.\nСнизу замени аккумулятор или шесть AA. Закрой обе защёлки.\nПоставь на ножки. Отсоедини провода от моторов перед шагом 80. Повтори 82–84.",
+        "Rahmen stützen. Bei Zug am Kabel anhalten.\nAkku oder sechs AA von unten wechseln. Beide Riegel schließen.\nAufstellen. Vor 80 die Stecker an den Motoren ziehen. 82–84 wiederholen."
       ],
       "parts": "",
       "optional": 1

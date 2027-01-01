@@ -18,6 +18,8 @@ C поворачивает лоток. D подаёт карты. Подключ
 
 C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Berührung.
 
+[FEED.md](FEED.md)
+
 ### 1 / 237
 
 ![1](guide/1.webp)
@@ -554,6 +556,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![27](guide/27.webp)
 
+![27 · 1](guide/27-d.webp)
+
 **EN**
 
 1. Click the 25 cm lead into the lower motor.
@@ -577,6 +581,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 28 / 237
 
 ![28](guide/28.webp)
+
+![28 · 1](guide/28-d.webp)
 
 **EN**
 
@@ -621,6 +627,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 30 / 237
 
 ![30](guide/30.webp)
+
+![30 · 1](guide/30-d.webp)
 
 **EN**
 
@@ -681,6 +689,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 33 / 237
 
 ![33](guide/33.webp)
+
+![33 · 1](guide/33-d.webp)
 
 **EN**
 
@@ -1014,6 +1024,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![49](guide/49.webp)
 
+![49 · 1](guide/49-d.webp)
+
 **EN**
 
 1. Tilt the base.
@@ -1102,6 +1114,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![53](guide/53.webp)
 
+![53 · 1](guide/53-d.webp)
+
 **EN**
 
 1. Click the 50 cm lead into the upper motor.
@@ -1189,6 +1203,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 57 / 237
 
 ![57](guide/57.webp)
+
+![57 · 1](guide/57-d.webp)
 
 **EN**
 
@@ -1638,6 +1654,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![79](guide/79.webp)
 
+![79 · 1](guide/79-d.webp)
+
 **EN**
 
 1. Slide each axle through the frame.
@@ -1882,6 +1900,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![91](guide/91.webp)
 
+![91 · 1](guide/91-d.webp)
+
 **EN**
 
 1. Push both red axles into the cross holes.
@@ -1905,6 +1925,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 92 / 237
 
 ![92](guide/92.webp)
+
+![92 · 1](guide/92-d.webp)
 
 **EN**
 
@@ -2009,6 +2031,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 97 / 237
 
 ![97](guide/97.webp)
+
+![97 · 1](guide/97-d.webp)
 
 **EN**
 
@@ -2134,6 +2158,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![103](guide/103.webp)
 
+![103 · 1](guide/103-d.webp)
+
 **EN**
 
 1. Push both red axles into the cross holes.
@@ -2157,6 +2183,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 104 / 237
 
 ![104](guide/104.webp)
+
+![104 · 1](guide/104-d.webp)
 
 **EN**
 
@@ -2261,6 +2289,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 109 / 237
 
 ![109](guide/109.webp)
+
+![109 · 1](guide/109-d.webp)
 
 **EN**
 
@@ -2730,6 +2760,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![132](guide/132.webp)
 
+![132 · 1](guide/132-d.webp)
+
 **EN**
 
 1. Push both long ends up from below until the collars touch the red pieces.
@@ -2778,6 +2810,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![134](guide/134.webp)
 
+![134 · 1](guide/134-d.webp)
+
 **EN**
 
 1. Slide both short axles in until flush.
@@ -2821,6 +2855,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 136 / 237
 
 ![136](guide/136.webp)
+
+![136 · 1](guide/136-d.webp)
 
 **EN**
 
@@ -3018,6 +3054,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![145](guide/145.webp)
 
+![145 · 1](guide/145-d.webp)
+
 **EN**
 
 1. Slide the grey axles through all three connectors until flush.
@@ -3037,6 +3075,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 146 / 237
 
 ![146](guide/146.webp)
+
+![146 · 1](guide/146-d.webp)
 
 **EN**
 
@@ -3141,6 +3181,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 151 / 237
 
 ![151](guide/151.webp)
+
+![151 · 1](guide/151-d.webp)
 
 **EN**
 
@@ -3357,6 +3399,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 161 / 237
 
 ![161](guide/161.webp)
+
+![161 · 1](guide/161-d.webp)
 
 **EN**
 
@@ -3662,6 +3706,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![176](guide/176.webp)
 
+![176 · 1](guide/176-d.webp)
+
 **EN**
 
 1. Slide the red axles into the cross holes.
@@ -3686,6 +3732,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![177](guide/177.webp)
 
+![177 · 1](guide/177-d.webp)
+
 **EN**
 
 1. Point the narrow ends up.
@@ -3709,6 +3757,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 178 / 237
 
 ![178](guide/178.webp)
+
+![178 · 1](guide/178-d.webp)
 
 **EN**
 
@@ -3914,6 +3964,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![188](guide/188.webp)
 
+![188 · 1](guide/188-d.webp)
+
 **EN**
 
 1. Click the 35 cm lead into the colour sensor first.
@@ -4001,6 +4053,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 192 / 237
 
 ![192](guide/192.webp)
+
+![192 · 1](guide/192-d.webp)
 
 **EN**
 
@@ -4546,6 +4600,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![219](guide/219.webp)
 
+![219 · 1](guide/219-d.webp)
+
 **EN**
 
 1. Centre the axle.
@@ -4569,6 +4625,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 220 / 237
 
 ![220](guide/220.webp)
+
+![220 · 1](guide/220-d.webp)
 
 **EN**
 
@@ -4630,6 +4688,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![223](guide/223.webp)
 
+![223 · 1](guide/223-d.webp)
+
 **EN**
 
 1. Fit the yellow half bush to hold the roller.
@@ -4649,6 +4709,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 224 / 237
 
 ![224](guide/224.webp)
+
+![224 · 1](guide/224-d.webp)
 
 **EN**
 
@@ -4710,6 +4772,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![227](guide/227.webp)
 
+![227 · 1](guide/227-d.webp)
+
 **EN**
 
 1. Fit the yellow half bush to hold the roller.
@@ -4729,6 +4793,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 228 / 237
 
 ![228](guide/228.webp)
+
+![228 · 1](guide/228-d.webp)
 
 **EN**
 
@@ -4774,6 +4840,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![230](guide/230.webp)
 
+![230 · 1](guide/230-d.webp)
+
 **EN**
 
 1. Connect the lower turning motor to C.
@@ -4798,6 +4866,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 ![231](guide/231.webp)
 
+![231 · 1](guide/231-d.webp)
+
 **EN**
 
 1. Connect the touch sensor to 2 around the outside of the EV3.
@@ -4821,6 +4891,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 232 / 237
 
 ![232](guide/232.webp)
+
+![232 · 1](guide/232-d.webp)
 
 **EN**
 
@@ -4849,6 +4921,8 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 ### 233 / 237
 
 ![233](guide/233.webp)
+
+![233 · 1](guide/233-d.webp)
 
 **EN**
 
@@ -4880,27 +4954,27 @@ C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Ber�
 
 **EN**
 
-1. Model files below → FEED.md.
-2. Fit the gate and ramp first.
-3. Open deal.py in Brick Studio. See Projects.
+1. Open FEED.md in Model files below.
+2. Fit the gate and ramp with an adult. Check Projects before loading.
+3. In Brick Studio choose Open code → deal.py.
 
 **NB**
 
-1. Modellfiler nederst → FEED.md.
-2. Monter sperra og rampa først.
-3. Åpne deal.py i Brick Studio. Se Prosjekter.
+1. Åpne FEED.md i Modellfiler nedenfor.
+2. Monter sperren og rampen med en voksen. Se Prosjekter før du legger i kort.
+3. Velg Åpne kode → deal.py i Brick Studio.
 
 **RU**
 
-1. Файлы модели внизу → FEED.md.
-2. Поставьте заслонку и горку.
-3. Откройте deal.py в Brick Studio. См. проекты.
+1. Откройте FEED.md в файлах модели ниже.
+2. Со взрослым установите заслонку и скат. Перед загрузкой откройте «Проекты».
+3. В Brick Studio выберите «Открыть код» → deal.py.
 
 **DE**
 
-1. Modelldateien unten → FEED.md.
-2. Montiere zuerst Sperre und Rampe.
-3. Öffne deal.py in Brick Studio. Siehe Projekte.
+1. Öffne FEED.md unten in den Modelldateien.
+2. Montiere Sperre und Rampe mit einem Erwachsenen. Lies vor dem Beladen die Projekte.
+3. Wähle in Brick Studio Code öffnen → deal.py.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 

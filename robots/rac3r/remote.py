@@ -4,6 +4,7 @@ from studio import classroom, ClassroomRobot
 @classroom
 def lesson(robot: ClassroomRobot):
     STEERING = "A"
+    # Keep B and C for the rear pair. Parallel stop monitors require both.
     LEFT = "B"
     RIGHT = "C"
     EYES = 4
@@ -44,6 +45,9 @@ def lesson(robot: ClassroomRobot):
         robot.motor_stop(STEERING)
         if STEERING == LEFT or STEERING == RIGHT or LEFT == RIGHT:
             finish()
+        # A zero-speed pair checks the rear motors match before steering moves.
+        robot.wheels(LEFT, RIGHT)
+        robot.start_tank(0, 0)
         robot.reset_degrees(LEFT)
         robot.reset_degrees(RIGHT)
         robot.reset_degrees(STEERING)
@@ -71,7 +75,11 @@ def lesson(robot: ClassroomRobot):
                 previous = key
                 stable = 0
             stable = stable + 1
-            if stable == 4:
+            # Brake on the first change. Give the other thumb 140 ms to join.
+            settle = 4
+            if key >= 1 and key <= 4:
+                settle = 8
+            if stable == settle:
                 if key == 0:
                     # Always take up the free play in the same direction.
                     if target > trim:

@@ -7,6 +7,8 @@ def lesson(robot: ClassroomRobot):
     RIGHT = "C"
     FLOOR = 1
     robot.wheels(LEFT, RIGHT)
+    # Light the spot before asking the builder to position it.
+    sample = robot.reflection(FLOOR)
     robot.write("Black: left", 1)
     robot.wait_button("left", "pressed")
     dark = robot.reflection(FLOOR)

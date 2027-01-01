@@ -20,12 +20,12 @@
 <rect x="562" y="302" width="34" height="29" rx="3" fill="#344654"/>
 <rect x="769" y="83" width="107" height="51" rx="10" class="hole"/><rect x="769" y="453" width="107" height="51" rx="10" class="hole"/>
 <path d="M492 214H405C313 214 423 454 348 454H243C131 454 208 363 163 363" class="wire" stroke="#1565b8"/>
-<path d="M492 368H423C356 368 371 472 442 472H529Q560 470 555 449" class="wire" stroke="#00736b"/>
-<path d="M555 449Q546 402 527 367Q504 316 552 316H576" stroke-dasharray="14 9" class="wire" stroke="#00736b"/>
+<path d="M492 368H423C369 368 387 399 441 399H529Q557 399 548 386" class="wire" stroke="#00736b"/>
+<path d="M548 386Q543 372 527 367Q504 316 552 316H576" stroke-dasharray="14 9" class="wire" stroke="#00736b"/>
 <path d="M800 214C912 214 936 76 893 76H388C307 76 356 37 267 37Q118 37 116 151" class="wire" stroke="#aa4f0a"/>
-<path class="tie" d="M282 413V467M330 413V467M470 414V487M502 414V487M597 65V167M650 65V167"/>
+<path class="tie" d="M282 413V467M330 413V467M470 389V416M502 389V416M597 65V167M650 65V167"/>
 <g stroke-width="1" stroke="#fff" fill="#ffc942"><rect x="479" y="207" width="13" height="10"/><rect x="479" y="361" width="13" height="10"/><rect x="801" y="207" width="13" height="10"/></g>
-<text x="378" y="44">4 · 50 cm</text><text x="426" y="509">A · 25 cm</text><text x="230" y="328">D · 35 cm</text>
+<text x="378" y="44">4 · 50 cm</text><text x="425" y="504">A · 25 cm</text><text x="230" y="328">D · 35 cm</text>
 <text x="404" y="245">D</text><text x="396" y="351">A</text><text x="843" y="248">4</text>
 <path d="M858 159H1014L990 145M1014 159L990 174" stroke="#006b68" fill="none" stroke-width="6"/>
 <path d="M20 520H1052" stroke="#a5b5c1" stroke-width="2"/>

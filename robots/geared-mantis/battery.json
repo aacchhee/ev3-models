@@ -9,20 +9,20 @@
     {
       "id": "unbrace",
       "text": [
-        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.\nThe next two pictures omit the four loose leads. Leave them on the motors and sensor.",
-        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.\nDe to batteribildene skjuler de fire løse ledningene. La dem sitte på motorene og sensoren.",
-        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.\nНа двух рисунках замены нет четырёх проводов. Оставьте их на моторах и датчике.",
-        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab.\nBeide Batteriebilder lassen die vier losen Kabel weg. Lass sie an Motoren und Sensor."
+        "Switch off and unplug all four leads at the EV3.\nSupport the neck and pull the 9L brace off to the right.\nBoth battery pictures hide the four leads. Leave the far ends connected.",
+        "Slå av og trekk ut alle fire kablene fra EV3.\nStøtt halsen og trekk 9L-staget av mot høyre.\nBegge batteribildene skjuler de fire kablene. La de andre endene stå i.",
+        "Выключите EV3 и отсоедините от него все четыре кабеля.\nПридержите шею и снимите распорку 9L вправо.\nНа обоих рисунках замены батареи не показаны четыре кабеля. Оставьте дальние концы подключёнными.",
+        "Schalte aus und ziehe alle vier Kabel am EV3 ab.\nStütze den Hals und ziehe die 9L-Strebe nach rechts ab.\nBeide Akkubilder blenden die vier Kabel aus. Lass die anderen Enden eingesteckt."
       ],
       "image": "guide/92.webp"
     },
     {
       "id": "lift-brick",
       "text": [
-        "Lift the EV3 straight off the pins. Change the battery.\nRefit the EV3 with its two side pins, then the brace. Reconnect the leads as in steps 87–90.",
-        "Løft EV3 rett opp fra pinnene. Bytt batteri.\nSett EV3 tilbake med de to sidepinnene, så staget. Koble til som i trinn 87–90.",
-        "Поднимите EV3 со штифтов. Замените батарею.\nВерните EV3 с двумя боковыми штифтами, затем распорку. Подключите кабели как на шагах 87–90.",
-        "Hebe den EV3 gerade von den Stiften. Wechsle den Akku oder die Batterien.\nSetze den EV3 mit seinen zwei Seitenstiften wieder ein, dann die Strebe. Verbinde die Kabel wie in Schritt 87–90."
+        "Lift the EV3 with both side pins.\nChange the pack or the AA cells.\nRefit the brick and brace before wiring as in 87–90.",
+        "Løft EV3 med begge sidepinnene.\nBytt batteripakken eller AA-batteriene.\nSett EV3 og støtten på plass før du kobler som i 87–90.",
+        "Поднимите EV3 с обоими боковыми штифтами.\nЗамените аккумулятор или батарейки AA.\nВерните EV3 и распорку на место и подключите кабели как на шагах 87–90.",
+        "Hebe den EV3 mit beiden seitlichen Stiften ab.\nTausche den Akku oder die AA-Zellen.\nSetze EV3 und Strebe ein und verbinde die Kabel wie in 87–90."
       ],
       "image": "guide/93.webp"
     }

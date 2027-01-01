@@ -494,7 +494,7 @@
   ]
  },
  "drawing": {
-  "41": {
+  "leads": {
    "routes": [
     "B",
     "C"
@@ -591,7 +591,7 @@
     }
    ]
   },
-  "42": {
+  "free-swing": {
    "routes": [
     "B",
     "C"
@@ -609,7 +609,7 @@
     ]
    }
   },
-  "44": {
+  "release": {
    "routes": [
     "B-lifted",
     "C-lifted"
@@ -628,7 +628,7 @@
     ]
    }
   },
-  "45": {
+  "cells": {
    "routes": [
     "B-turned",
     "C-turned"
@@ -692,7 +692,7 @@
    },
    "size": 552
   },
-  "46": {
+  "restore": {
    "routes": [
     "B-lifted",
     "C-lifted"
@@ -769,7 +769,8 @@
      "Stecke vier lange blaue Stifte, das kurze Ende voran, in den langen Arm eines grauen geknickten Balkens: Löcher 2, 4, 6 und 7 vom Ende.",
      "Stecke zwei weitere in den kurzen Arm, in die zwei Löcher an der Biegung."
     ]
-   ]
+   ],
+   "id": "back-pins"
   },
   {
    "refs": [
@@ -807,7 +808,8 @@
      "Schiebe die zwei oberen Stifte durch die zwei Löcher an der Vorderkante des Motorhalses.",
      "Der kurze Arm des Balkens zeigt nach vorn."
     ]
-   ]
+   ],
+   "id": "motor"
   },
   {
    "refs": [
@@ -832,7 +834,8 @@
      "Schiebe den weißen geknickten Balken mit dem kurzen Arm nach oben auf die zwei unteren Stifte am Motor. Der lange Arm zeigt nach hinten.",
      "Schiebe den weißen 15-Loch-Balken mit den Löchern 3 und 4 auf die anderen zwei Stifte. Das lange Ende zeigt nach vorn."
     ]
-   ]
+   ],
+   "id": "white-arm"
   },
   {
    "refs": [
@@ -856,7 +859,8 @@
      "Schiebe den zweiten grauen geknickten Balken auf alle sechs Stifte.",
      "Drücke alles zusammen, bis keine Lücken mehr da sind."
     ]
-   ]
+   ],
+   "id": "grey-arm"
   },
   {
    "refs": [
@@ -883,7 +887,8 @@
      "Auf jeder Seite des Motors, nahe der Kabelbuchse, sind drei Löcher in einer Reihe.",
      "Stecke in das obere und das untere je einen schwarzen Stift."
     ]
-   ]
+   ],
+   "id": "side-pins"
   },
   {
    "refs": [
@@ -897,26 +902,27 @@
    "page": 3,
    "text": [
     [
-     "Press a grey 9-hole beam onto the two black pins on each side, with its first and third holes from the top. Push a grey pin into the fifth and the seventh hole of each beam, from the outside.",
-     "The author's page shows hole 4. By our calculation the arm would then be about 2 mm too short.",
-     "Short of six grey pins? Point the white beam away from you. On each rider use black pins in both fifth holes and the left seventh hole. Keep the right seventh pin grey."
+     "Fit both grey 9-hole beams on the side pins using holes 1 and 3 from the top.",
+     "From outside put grey pins in holes 5 and 7 on both sides. Count from the top.",
+     "Short of six grey pins for the pair? With the white beam pointing away, keep only the right pin in hole 7 grey on each rider. Use black for the other three."
     ],
     [
-     "Trykk en grå bjelke med 9 hull på de to svarte pinnene på hver side, med hull 1 og 3 ovenfra. Skyv en grå pinne inn i hull 5 og hull 7 på hver bjelke, utenfra.",
-     "Siden til forfatteren viser hull 4. Etter våre beregninger ville armen da bli omtrent 2 mm for kort.",
-     "Mangler du seks grå pinner? La den hvite bjelken peke fra deg. På hver figur bruker du svarte pinner i begge hull 5 og venstre hull 7. Bruk grå i høyre hull 7."
+     "Fest begge grå 9-hullsbjelkene på sidepinnene i hull 1 og 3 ovenfra.",
+     "Sett grå pinner utenfra i hull 5 og 7 på begge sider. Tell ovenfra.",
+     "Mangler du seks grå pinner til paret? La den hvite bjelken peke fra deg. På hver figur skal bare pinnen i høyre hull 7 være grå. Bruk svarte i de tre andre."
     ],
     [
-     "С каждой стороны наденьте на два чёрных штифта серую балку на 9 отверстий: отверстиями 1 и 3 сверху. В отверстия 5 и 7 каждой балки вставьте снаружи по серому штифту.",
-     "На странице автора показано отверстие 4. По нашим расчётам, тогда рука была бы примерно на 2 мм короче, чем нужно.",
-     "Не хватает шести серых штифтов? Направьте белую балку от себя. На каждой фигурке поставьте чёрные в оба отверстия 5 и в левое отверстие 7. В правое отверстие 7 поставьте серый."
+     "Наденьте обе серые балки с 9 отверстиями на боковые штифты через отверстия 1 и 3 сверху.",
+     "Снаружи вставьте серые штифты в отверстия 5 и 7 с обеих сторон. Считайте сверху.",
+     "Не хватает шести серых штифтов на двоих? Направьте белую балку от себя. У каждого оставьте серый штифт только справа в отверстии 7. Остальные три замените чёрными."
     ],
     [
-     "Drücke auf jeder Seite einen grauen 9-Loch-Balken auf die zwei schwarzen Stifte, mit den Löchern 1 und 3 von oben. Stecke in Loch 5 und Loch 7 jedes Balkens von außen je einen grauen Stift.",
-     "Die Seite des Autors zeigt Loch 4. Nach unserer Berechnung wäre der Arm dann etwa 2 mm zu kurz.",
-     "Fehlen sechs graue Stifte? Richte den weißen Balken von dir weg. Nimm bei jeder Figur schwarze Stifte in beiden Löchern 5 und links in Loch 7. Rechts in Loch 7 bleibt der graue Stift."
+     "Stecke beide grauen 9-Loch-Balken mit Loch 1 und 3 von oben auf die seitlichen Stifte.",
+     "Stecke außen auf beiden Seiten graue Stifte in Loch 5 und 7. Zähle von oben.",
+     "Fehlen sechs graue Stifte für beide Figuren? Der weiße Balken zeigt von dir weg. Lass bei jeder Figur nur den rechten Stift in Loch 7 grau. Nimm für die anderen drei schwarze."
     ]
-   ]
+   ],
+   "id": "arm-pins"
   },
   {
    "chapter": [
@@ -1000,7 +1006,8 @@
     1,
     -0.35,
     0.8
-   ]
+   ],
+   "id": "hub"
   },
   {
    "refs": [
@@ -1039,7 +1046,8 @@
      "Stecke von derselben Seite einen grauen Stift in Loch 7.",
      "Baue das zweimal."
     ]
-   ]
+   ],
+   "id": "leg-pin"
   },
   {
    "refs": [],
@@ -1095,7 +1103,8 @@
      "Schiebe auf jeder Seite einen Balken mit den ersten zwei Löchern auf die zwei blauen Stifte der Nabe.",
      "Der schwarze und der graue Stift zeigen nach außen."
     ]
-   ]
+   ],
+   "id": "legs"
   },
   {
    "refs": [
@@ -1173,7 +1182,8 @@
     0.392,
     -0.375,
     -0.84
-   ]
+   ],
+   "id": "link"
   },
   {
    "refs": [
@@ -1218,7 +1228,8 @@
      "Baue das zweimal.",
      "Die Teileliste gilt für beide zusammen."
     ]
-   ]
+   ],
+   "id": "knee-pins"
   },
   {
    "refs": [],
@@ -1291,7 +1302,8 @@
     -0.5,
     -0.35,
     0.87
-   ]
+   ],
+   "id": "knees"
   },
   {
    "refs": [
@@ -1317,7 +1329,8 @@
      "Drücke auf jeder Seite einen 5-Loch-Balken auf den unteren Balken, auf den langen blauen und den schwarzen Stift.",
      "Auf die Stifte kommen die Löcher 2 und 5. Die hinteren Enden beider Balken liegen auf gleicher Höhe."
     ]
-   ]
+   ],
+   "id": "shins"
   },
   {
    "refs": [
@@ -1346,7 +1359,8 @@
      "Das obere Loch kommt auf den grauen Stift des oberen Balkens, die anderen zwei auf die zwei oberen schwarzen Stifte.",
      "Bewege beide Beine vorsichtig zusammen. Klemmt eines, ersetze den schwarzen Stift in Loch 7 durch einen glatten grauen (3673)."
     ]
-   ]
+   ],
+   "id": "knee-bends"
   },
   {
    "refs": [
@@ -1437,7 +1451,8 @@
       0
      ]
     ]
-   ]
+   ],
+   "id": "ankle-pins"
   },
   {
    "refs": [],
@@ -1469,7 +1484,8 @@
      "Drücke auf die zwei freien schwarzen Stifte jedes Beins einen Fuß.",
      "Die Zehen zeigen nach vorn. Die 3-Loch-Balken sind innen."
     ]
-   ]
+   ],
+   "id": "feet"
   },
   {
    "chapter": [
@@ -1517,7 +1533,8 @@
     ],
     "overhang": 14,
     "width": 50
-   }
+   },
+   "id": "spine-pins"
   },
   {
    "refs": [
@@ -1542,7 +1559,8 @@
      "Drücke auf jeder Seite einen L-Balken auf die zwei Stifte.",
      "Der lange Arm steht nach oben, auf der Seite des Motors."
     ]
-   ]
+   ],
+   "id": "shoulders"
   },
   {
    "refs": [
@@ -1603,7 +1621,8 @@
     ],
     "overhang": 14,
     "width": 50
-   }
+   },
+   "id": "neck"
   },
   {
    "refs": [
@@ -1630,7 +1649,8 @@
      "Stecke auf jedes Ende der Achse einen roten Verbinder, bis an den L-Balken.",
      "Stecke in jeden Verbinder einen blauen Achsstift, mit dem Kreuzende voran."
     ]
-   ]
+   ],
+   "id": "head"
   },
   {
    "refs": [
@@ -1743,7 +1763,8 @@
       -385.6
      ]
     ]
-   ]
+   ],
+   "id": "foot-axle"
   },
   {
    "refs": [],
@@ -1808,7 +1829,8 @@
       0
      ]
     ]
-   ]
+   ],
+   "id": "lower-feet"
   },
   {
    "chapter": [
@@ -1982,20 +2004,24 @@
    "page": 8,
    "text": [
     [
-     "Build a second rider in exactly the same way, steps 1 to 22.",
-     "Repeat the same choice at step 6 before turning the rider around. Compare both riders with power off. They must move equally freely."
+     "Repeat steps 1–22 for the second rider.",
+     "Before turning it around, match the pin colours at step 6 on both riders. Both white beams point away.",
+     "With power off check that both riders move equally freely."
     ],
     [
-     "Bygg en figur til på nøyaktig samme måte, trinn 1 til 22.",
-     "Velg samme pinner i trinn 6 før du snur figuren. Sammenlign begge figurene med strømmen av. De må bevege seg like lett."
+     "Gjenta trinn 1–22 for figur nummer to.",
+     "Før du snur den, sammenligner du pinnefargene i trinn 6 på begge figurene. Begge hvite bjelker peker fra deg.",
+     "Slå av og sjekk at begge figurene beveger seg like lett."
     ],
     [
-     "Соберите вторую фигурку точно так же, шаги 1–22.",
-     "До разворота фигурки повторите выбор штифтов на шаге 6. При выключенном питании сравните обе фигурки. Они должны двигаться одинаково легко."
+     "Повторите шаги 1–22 для второй фигурки.",
+     "До разворота сравните цвета штифтов из шага 6 на обеих фигурках. Обе белые балки направлены от вас.",
+     "При выключенном питании проверьте, что обе фигурки движутся одинаково свободно."
     ],
     [
-     "Baue eine zweite Figur genau gleich, Schritte 1 bis 22.",
-     "Wähle in Schritt 6 dieselben Stifte, bevor du die Figur umdrehst. Vergleiche beide Figuren bei ausgeschaltetem Motor. Sie müssen sich gleich leicht bewegen."
+     "Wiederhole die Schritte 1–22 für die zweite Figur.",
+     "Vergleiche vor dem Umdrehen die Stiftfarben aus Schritt 6 an beiden Figuren. Beide weißen Balken zeigen von dir weg.",
+     "Prüfe ohne Strom, ob sich beide Figuren gleich leicht bewegen."
     ]
    ],
    "eye": [
@@ -2003,7 +2029,8 @@
     -0.5,
     -0.75
    ],
-   "alone": true
+   "alone": true,
+   "id": "repeat-rider"
   },
   {
    "chapter": [
@@ -2054,7 +2081,8 @@
      "Baue das zweimal.",
      "Die Teileliste gilt für beide zusammen."
     ]
-   ]
+   ],
+   "id": "frame-pins"
   },
   {
    "refs": [
@@ -2090,7 +2118,8 @@
      "Schiebe einen weißen 15-Loch-Balken auf zwei Stifte jedes grauen Balkens: Loch 1 auf den dritten Stift, Loch 3 auf den letzten.",
      "An jedem Ende bleiben zwei Stifte frei."
     ]
-   ]
+   ],
+   "id": "crossbars"
   },
   {
    "refs": [],
@@ -2304,7 +2333,8 @@
      "Drehe die zwei Figuren zueinander, die weißen Balken in einer Linie.",
      "Stecke die freien Stifte in die letzten zwei Löcher am Balken jeder Figur."
     ]
-   ]
+   ],
+   "id": "face-riders"
   },
   {
    "refs": [
@@ -2325,7 +2355,8 @@
     [
      "Nun von der anderen Seite: Drücke an jeder Verbindungsstelle einen grauen 5-Loch-Balken auf die Stiftenden."
     ]
-   ]
+   ],
+   "id": "outer-links"
   },
   {
    "refs": [
@@ -2369,7 +2400,8 @@
     ],
     "overhang": 14,
     "width": 50
-   }
+   },
+   "id": "pivots"
   },
   {
    "chapter": [
@@ -2411,7 +2443,8 @@
      "Stecke einen langen blauen Stift in das runde Loch eines schwarzen Eckverbinders. Zwei Drittel stehen heraus.",
      "Baue das viermal."
     ]
-   ]
+   ],
+   "id": "corner-pins"
   },
   {
    "refs": [],
@@ -2443,7 +2476,8 @@
      "Stecke auf jedes Achsende einen Verbinder.",
      "Alle vier Stifte zeigen gerade nach oben."
     ]
-   ]
+   ],
+   "id": "pivot-ends"
   },
   {
    "refs": [
@@ -2464,7 +2498,8 @@
     [
      "Drücke quer auf jedes Stiftpaar einen 7-Loch-Balken, mit den Endlöchern."
     ]
-   ]
+   ],
+   "id": "brace"
   },
   {
    "refs": [
@@ -2488,7 +2523,8 @@
      "Setze zuerst den Akku oder sechs AA-Batterien in den EV3 ein. An den Deckel kommst du später nicht mehr.",
      "Drücke den EV3 von oben auf die vier blauen Stifte, Bildschirm nach oben."
     ]
-   ]
+   ],
+   "id": "power"
   },
   {
    "chapter": [
@@ -2546,7 +2582,8 @@
     ],
     "overhang": 14,
     "width": 50
-   }
+   },
+   "id": "end-pin"
   },
   {
    "refs": [
@@ -2615,7 +2652,8 @@
      "Drücke die zwei geknickten Balken von beiden Seiten an einen weißen 15-Loch-Balken.",
      "Beide Pfosten stehen am mittleren Loch, die kurzen Arme zeigen in entgegengesetzte Richtungen."
     ]
-   ]
+   ],
+   "id": "bends"
   },
   {
    "refs": [
@@ -2700,7 +2738,8 @@
     1,
     -0.9,
     0.35
-   ]
+   ],
+   "id": "four-pin"
   },
   {
    "refs": [
@@ -2741,7 +2780,8 @@
     1,
     -0.9,
     0.35
-   ]
+   ],
+   "id": "sides"
   },
   {
    "refs": [
@@ -2781,7 +2821,8 @@
      "Stecke in jeden äußeren Balken zwei schwarze Stifte: in die Löcher 3 und 12.",
      "Zähle von dem Ende, das näher am blauen Stift liegt."
     ]
-   ]
+   ],
+   "id": "frame-studs"
   },
   {
    "refs": [
@@ -2827,7 +2868,8 @@
      "Die Mitte des Rahmens liegt neben den Pfosten.",
      "Die Rahmen verhindern, dass der Ständer umkippt."
     ]
-   ]
+   ],
+   "id": "frames"
   },
   {
    "refs": [],
@@ -2900,7 +2942,8 @@
      "Schiebe den Ständer von unten unter die Wippe, bis der lange Balken zwischen den zwei Pfosten ist.",
      "Das mittlere Loch des langen Balkens liegt auf Höhe der obersten Löcher der Pfosten."
     ]
-   ]
+   ],
+   "id": "axle"
   },
   {
    "refs": [
@@ -3134,7 +3177,8 @@
     ],
     "overhang": 14,
     "width": 56
-   }
+   },
+   "id": "axle-stop"
   },
   {
    "chapter": [
@@ -3181,7 +3225,8 @@
     -0.62,
     -0.55,
     -0.8
-   ]
+   ],
+   "id": "leads"
   },
   {
    "refs": [],
@@ -3190,30 +3235,27 @@
    "text": [
     [
      "Switch off. Keep fingers clear of the pivot. Both legs must swing freely. Never force them against a stop.",
-     "For the 16° start and the blocks, see Projects.",
-     "Page 16 is for reference only."
+     "For the 16° start and the blocks, see Projects."
     ],
     [
      "Slå av. Hold fingrene unna akslingen. Begge beina må svinge fritt. Ikke press mot endestoppene.",
-     "Se Prosjekter for start ved 16° og klossene.",
-     "Side 16 er bare til sammenligning."
+     "Se Prosjekter for start ved 16° og klossene."
     ],
     [
      "Выключите питание. Держите пальцы подальше от оси. Ноги должны двигаться свободно. Не давите на упоры.",
-     "Начальный угол 16° и подставки описаны в разделе «Проекты».",
-     "Страница 16 дана только для сравнения."
+     "Начальный угол 16° и подставки описаны в разделе «Проекты»."
     ],
     [
      "Schalte aus. Halte die Finger vom Drehpunkt fern. Beide Beine müssen frei schwingen. Drücke sie nie gegen einen Anschlag.",
-     "Siehe Projekte für den Start bei 16° und die Klötze.",
-     "Seite 16 dient nur zum Vergleich."
+     "Siehe Projekte für den Start bei 16° und die Klötze."
     ]
    ],
    "eye": [
     -0.8,
     -0.5,
     -0.7
-   ]
+   ],
+   "id": "free-swing"
   },
   {
    "refs": [],
@@ -3240,7 +3282,8 @@
      "Lade rock.py unter Modelldateien unten auf der Seite herunter. Wähle in Brick Studio Code öffnen.",
      "Lies zuerst Projekte. Drücke Zurück, wenn ein Motor brummt."
     ]
-   ]
+   ],
+   "id": "run"
   },
   {
    "chapter": [
@@ -3310,7 +3353,8 @@
      "Schalte den EV3 aus. Jemand hält die Wippe waagerecht.",
      "Hebe den EV3 gerade von den vier blauen Stiften ab, etwa 6 cm. Beide Kabel bleiben eingesteckt."
     ]
-   ]
+   ],
+   "id": "release"
   },
   {
    "refs": [],
@@ -3340,7 +3384,8 @@
      "Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.",
      "Setze sechs neue AA-Batterien wie gezeichnet ein und schließe den Deckel. Der Akku passt auch und braucht keinen Deckel."
     ]
-   ]
+   ],
+   "id": "cells"
   },
   {
    "refs": [],
@@ -3404,7 +3449,8 @@
      "Drücke ihn gerade auf die vier blauen Stifte. Kein Kabel liegt darunter.",
      "Vergleiche beide Kabel mit Schritt 42."
     ]
-   ]
+   ],
+   "id": "restore"
   }
  ]
 }

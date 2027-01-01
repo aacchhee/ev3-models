@@ -51,6 +51,14 @@ def chart(kind):
         p.line((x,y,u,w),green,5)
         for i,j in [(x,y),(u,w)]:
             p.ellipse((i-7,j-7,i+7,j+7),fill=green)
+    def scale_card(x,y,w,h,m):
+        rect(x-w*m,y-h*m,w*m,h*m,'#f8e7ae')
+        for j in range(1,h):
+            p.line((x,y-j*m,x-(5 if j%5==0 else 2)*m,y-j*m),ink,2)
+        for j in range(1,w):
+            p.line((x-j*m,y,x-j*m,y-(5 if j%5==0 else 2)*m),ink,2)
+        p.ellipse((x-6,y-6,x+6,y+6),fill=green)
+        text(x,y+36,'0',green,34)
     def side(x,h,tag,c,scale=4.5,y=604):
         p.line((x-255,y,x+255,y),ink,6)
         for sign in (-1,1):
@@ -68,9 +76,16 @@ def chart(kind):
         for a in (470,510,430,550):
             rect(a-12,40,24,103,paper)
         for sign in (-1,1):
-            for y in (55,115):
-                rect(490+sign*83-30,y,63,19,'#72c8bd')
-        arrow(490,145,490,429)
+            for y,shift in ((55,60),(115,60)):
+                rect(490+sign*shift-41,y,82,19,'#72c8bd')
+        p.line((380,109,600,109),ink,9)
+        arrow(490,109,490,429)
+        if kind=='centre':
+            p.line((490,109,861,109),green,4)
+            p.line((490,429,861,429),green,4)
+            arrow(861,109,861,429)
+            text(993,271,'64 mm',green)
+            text(955,55,'90°',green)
         p.line((462,429,518,429),ink,6)
         p.line((490,401,490,457),ink,6)
         if kind=='stops':
@@ -83,7 +98,7 @@ def chart(kind):
             text(490,518,'60 mm')
             text(490,627,'96 mm')
             arrow(733,209,914,209)
-            text(958,155,'10 × 10 mm')
+            text(986,155,'10 × 10 mm',size=36)
             rect(913,514,100,60,red)
             text(963,451,'6 mm')
         else:
@@ -103,19 +118,29 @@ def chart(kind):
         rect(307,404,526,140,'#f2fff1')
         text(570,474,'100 ± 1 g',green,62)
     elif kind=='gauges':
-        text(565,82,'60 × 60 mm')
-        for x,y,h,name,c in [(298,364,12,'12 mm',pad),(836,364,36,'36 mm',pad),
-                             (298,673,16,'A   16 mm',sample),(836,673,40,'B   40 mm',sample)]:
-            rect(x-146,y-h*5,292,h*5,c)
+        text(565,45,'60 × 60 mm')
+        scale_card(460,240,42,22,6)
+        scale_card(935,273,22,42,5)
+        text(112,187,'22 mm',green,36)
+        text(1035,170,'42 mm',green,36)
+        for x,y,h,name,c in [(298,476,12,'12 mm',pad),(836,442,36,'36 mm',pad),
+                             (298,673,16,'A   16 mm',sample),(836,691,40,'B   40 mm',sample)]:
+            rect(x-146,y-h*3,292,h*3,c)
             text(x,y+42,name)
     elif kind=='calibrate':
         side(284,12,'12 mm',pad)
         side(855,36,'36 mm',pad)
     elif kind=='first':
-        side(284,14,'A',sample)
-        text(835,227,'RIGHT',green,60)
-        text(844,387,'5 s + 0.9 s',ink,53)
-        text(844,580,'> 6 mm',green)
+        side(438,14,'A',sample)
+        scale_card(205,604,42,22,4.5)
+        text(885,178,'22 / 42 mm',green,43)
+        text(846,268,'¼ s',green,48)
+        text(844,348,'Keep clear',ink,48)
+        text(844,411,'Read ruler',green,48)
+        text(844,480,'Lift last box',green,46)
+        p.line((205,541,273,541),green,4)
+        text(844,556,'≥ 10 mm',green)
+        text(844,650,'6 mm',red)
     elif kind=='repeat':
         for i,h in enumerate([14,38,14,38]):
             x=39+277*i
@@ -127,7 +152,8 @@ def chart(kind):
     elif kind=='verify':
         side(284,12,'12 mm',pad)
         text(843,221,'A     B',ink,66)
-        text(843,387,'≤ 3 mm',green,56)
+        text(843,335,'A₁ ↔ A₂    ≤ 3 mm',green,40)
+        text(843,408,'B₁ ↔ B₂    ≤ 3 mm',green,40)
         text(843,530,'| A − B | ≥ 16 mm')
     elif kind=='reject':
         side(284,6,'6 mm',red)
@@ -139,6 +165,43 @@ def chart(kind):
         text(540,259,'height.py',ink,82)
         text(540,469,'4     /     60 s',green,60)
     return v.trim(im)
+
+
+def overhang():
+    im=Image.new('RGB',(1260,620),'white')
+    pen=ImageDraw.Draw(im)
+    def box(x,y,w,h,c):
+        pen.rectangle((x,y,x+w,y+h),fill=c,outline=ink,width=5)
+    # Viewed edge-on with the left side resting on the book.
+    box(420,372,770,180,'#b0d4dd')
+    for j in range(5):
+        pen.line((426,413+j*25,1186,413+j*25),fill='white',width=8)
+    box(93,126,263,367,'#dddfe3')
+    for y in (161,340):
+        pen.ellipse((110,y,244,y+134),outline=ink,width=6,fill='#e85945')
+        pen.ellipse((122,y+12,232,y+122),outline=ink,width=5,fill='#666c78')
+    box(295,305,866,67,'#bdc6cc')
+    box(472,251,548,54,'white')
+    box(295,251,61,54,"#dddfe3")
+    for x in (309,505,589,846,930):
+        box(x,182,30,69,'#3673bc')
+    pen.line((40,557,1220,557),fill=ink,width=8)
+    pen.text((826,463),'≥ 10 mm',font=v.draw.F(49),anchor='mm',fill=ink,stroke_width=6,stroke_fill='white')
+    pen.text((788,82),'5 ×     39 → 40',font=v.draw.F(52),anchor='mm',fill=green)
+    return v.trim(im)
+
+
+def end_detail(frame,n):
+    # Keep the insertion direction. Clip only the long posts well below the new piece.
+    keys=frame.step['refs']
+    located=[parts[k][2][:3,3] for k in keys]
+    earlier=[k for k in frame.before if parts[k][2][1,3]<-235 and
+             np.sign(parts[k][2][0,3])==np.sign(located[0][0])]
+    bg=[parts[k] for k in earlier]
+    new=[(*parts[k],np.zeros(3)) for k in keys]
+    eye=frame.step['eye']
+    view=v.draw.step(draft/name,None,bg,new,eye,boxparts=[],W=980,H=670,focus="new")
+    return v.framed(v.trim(view))
 
 trays=[]
 missing=[]
@@ -166,9 +229,31 @@ for n,f in enumerate(frames,1):
     else:
         image=chart(kind)
         if kind in ('centre','program'):
-            items=list(parts.values())+v.cables(plan,plan['cover'],parts)
+            items=list(parts.values())+v.cables(plan,{'routes':['4']},parts)
             overview=v.trim(v.draw.straight([(*a,True) for a in items],[.5,-.29,-1],1050,925))
             image=v.beside(overview,image)
+    if 9<=n<=16 or 30<=n<=37:
+        image=v.stack(image,end_detail(f,n))
+    if n in (38,39):
+        image=v.stack(image,v.framed(overhang()))
+    if n in (42,45):
+        ids=(60,65) if n==42 else (6,31,60,62,64,65)
+        feet=[(*parts[k],k in (60,62,64,65)) for k in ids]
+        image=v.stack(image,v.framed(v.trim(v.draw.straight(feet,[.05,-.1,-1],900,510))))
+    if n==65:
+        placed=[parts[72]]
+        moving=[]
+        arrows=[]
+        for k in range(73,79):
+            a,c,m=parts[k]
+            moving.append((a,c,m,np.array([0.,95.,0.])))
+            if k not in (75,78):
+                x,y,z=m[:3,3]
+                arrows.append(([x,y+8,z],[x,y+72,z]))
+        detail=v.draw.step(draft/name,None,placed,moving,[.17,.45,-1],W=1030,H=810,boxparts=[],arrows=arrows)
+        image=v.beside(v.trim(detail),image)
+        loose={**plan,'routes':{'4':{**plan['routes']['4'],'ends':[1]}}}
+        image=append_wiring(image,loose,parts,['4'],[],unplug=True)
     image.save(draft/name)
     save(image,str(n))
 write(draft/'reader.json',dict(kit='45544',steps=trays))

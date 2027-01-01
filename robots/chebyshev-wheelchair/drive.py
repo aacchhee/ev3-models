@@ -15,6 +15,7 @@ def lesson(robot: ClassroomRobot):
     ports_ok = LEFT != RIGHT and GYRO != EYES
     safe = ports_ok and rate >= 35 and rate <= 50
     stopped = False
+    drift = False
     echo_fault = False
     at_wall = False
     trial = False
@@ -45,15 +46,21 @@ def lesson(robot: ClassroomRobot):
                 robot.wait(0.02)
         robot.clear()
         robot.write("STOP centre")
+        robot.write("Keep still", 2)
         robot.reset_angle(GYRO)
-        for tick in range(50):
-            if robot.button_is("center", "pressed"):
-                stopped = True
-                safe = False
-            if abs(robot.angle(GYRO)) > 1:
-                safe = False
-            if safe:
-                robot.wait(0.02)
+        for tick in range(250):
+            if safe and (not trial or tick < 50):
+                if robot.button_is("center", "pressed"):
+                    stopped = True
+                    safe = False
+                elif abs(robot.angle(GYRO)) > 1:
+                    drift = True
+                    safe = False
+                else:
+                    robot.wait(0.02)
+        if safe:
+            robot.clear()
+            robot.write("STOP centre")
     robot.reset_degrees(LEFT)
     robot.reset_degrees(RIGHT)
     robot.reset_timer()
@@ -78,7 +85,7 @@ def lesson(robot: ClassroomRobot):
     heading = 0
     yaw = 0
     reference = 0
-    while safe and (left < end_left - 1 or right < end_right - 1):
+    while safe and ((not turning and left < end_left - 1) or right < end_right - 1):
         # Read the chair with both drives braked.
         robot.motor_stop(LEFT)
         robot.motor_stop(RIGHT)
@@ -98,7 +105,7 @@ def lesson(robot: ClassroomRobot):
         if turning:
             pause = 1
         if now - stamp >= pause:
-            if left < end_left - 1 and left - old_left < 2:
+            if not turning and left < end_left - 1 and left - old_left < 2:
                 safe = False
             if (turning or right < 359) and right < end_right - 1 and right - old_right < 2:
                 safe = False
@@ -243,10 +250,14 @@ def lesson(robot: ClassroomRobot):
         if yaw < 104 or yaw > 123:
             safe = False
     robot.clear()
-    if not ports_ok:
+    if LEFT == RIGHT:
         robot.write("Two motor ports")
+    elif GYRO == EYES:
+        robot.write("Two input ports")
     elif stopped:
         robot.write("Operator stop")
+    elif drift:
+        robot.write("Check gyro")
     elif echo_fault:
         robot.write("Check echo/range")
     elif at_wall:
@@ -254,6 +265,8 @@ def lesson(robot: ClassroomRobot):
         robot.write(gap, 2)
     elif not safe:
         robot.write("Drive fault")
+        if yaw < -3:
+            robot.write("Check B/C sides", 2)
     elif trial:
         robot.write("Forward?")
         robot.write("Reset 123-130", 2)

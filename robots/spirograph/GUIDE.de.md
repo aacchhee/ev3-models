@@ -12,15 +12,19 @@ Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Angeregt von Christop
 
 Ein Grundset 45544, zwei Kabel mit 35 cm und eins mit 25 cm. Nimm 10 mm Papierklebeband für die Kabel.
 
-Schneide einen Kreis mit 54 mm aus fester Pappe von 1–1,5 mm Dicke und Kreise mit 52 mm aus dünnem Papier. Nimm vier Stücke doppelseitiges Schaumklebeband von 6 × 6 mm mit 1 mm Dicke unter der Pappe. Schneide dünnes Papierklebeband zu. Nimm vier rote Streifen mit 6 × 10 mm und vier blaue mit 4 × 10 mm. Nimm einen ablösbaren Punkt und einen spitzen Bleistift.
+Schneide einen Kreis mit 54 mm aus fester Pappe von 1–1,5 mm Dicke und Kreise mit 52 mm aus dünnem Papier. Nimm vier Stücke doppelseitiges Schaumklebeband von 8 × 10 mm mit 1 mm Dicke unter der Pappe. Schneide dünnes Papierklebeband zu. Nimm vier rote Streifen mit 6 × 10 mm und vier blaue mit 4 × 10 mm. Nimm einen ablösbaren Punkt und einen spitzen Bleistift.
 
-Nimm einen runden Filzstift mit 8,0–8,1 mm Durchmesser, 100–140 mm Länge und 6–10 g ohne Kappe oder Clip. Die unteren 80 mm über der Spitze müssen glatt und gerade sein. Er soll mit seinem eigenen Gewicht schreiben.
+Nimm einen runden Filzstift von 100–140 mm Länge. Die ersten 80 mm über der Spitze müssen glatt und gerade sein. Mit Hülse und ohne Kappe oder Clip soll er 7–10 g wiegen. Unter seinem eigenen Gewicht soll er eine durchgehende 1 mm breite Linie ziehen.
+
+Bei 77 misst ein Erwachsener das Quadrat mit einem Messschieber in beiden Richtungen. Der Stift soll jeweils 0,08–0,12 mm dünner sein. Bei 8,80 mm sind das 8,68–8,72 mm. Ein passender glatter Stift braucht keine Hülse.
+
+Bei einem Stift von 8,1 mm probiere glattes Papier von 60 × 79 mm und etwa 0,1 mm Dicke. Beginne 12 mm über der Spitze. Wickle es etwa dreimal straff herum. Miss die Wicklung vor dem Kleben. Klebe die letzte Lage innen glatt fest. Lass sie trocknen. Male an beiden Enden je 3 mm blau an. Miss rundum und längs der Hülse. Rutscht sie, steht eine Kante ab oder passt die Größe nicht, probiere anderes Papier.
 
 **Halte Haare, Hände und Ärmel von den beweglichen Armen fern. Halte die Mitte zum Stoppen gedrückt. Zieh vor Änderungen die Kabel ab.**
 
-Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller.
+Schau von den Kabeln zum Papier. Die Farben zeigen die Wege der schwarzen Kabel. Blau A führt zum Motor links oben, Grün D nach rechts unten und Orange C zum Teller. Lege ein Probeblatt und weitere blaue Streifen bereit. Die Linie darf bis zu 1 mm breit sein. Bei Lücken prüfe, ob die Pappe wackelt oder der Stift klemmt. Probiere einen anderen Stift.
 
-Stopp, Kabel abziehen und Stift herausnehmen. Prüfe beide Marken. Bei verschobenem Punkt Karton neu befestigen und 62 wiederholen. Lose Streifen ersetzen. Nimm neues Papier. Wiederhole 63 und 80–84. Starte ohne Stift.
+Bei Stillstand Stift herausnehmen. Bei surprise.py vor dem Druck auf die Mitteltaste die Zahlen abschreiben. Ausschalten und an den Motoren abstecken. Prüfe vor dem Ablösen des Papiers den Zahnpunkt und alle vier Striche. Verwirf verschobene Bilder. Wenn der Punkt wandert, befestige die Pappe neu und wiederhole 62. Ersetze loses Band. Nimm für jede Zeichnung neues Papier. Wiederhole 63 und 80–84. Mit demselben geprüften Stift überspringe 81. Starte ohne Stift.
 
 Lade unter Anschluss 1–4. Wechsle den Akku oder sechs AA-Zellen von unten in Schritt 86–87.
 
@@ -30,7 +34,7 @@ Lade unter Anschluss 1–4. Wechsle den Akku oder sechs AA-Zellen von unten in S
 
 - Ändere nur die Umdrehungen des Tisches. Errätst du die neuen Schleifen vor der Vorschau?
 
-- Halte Haare, Hände und Ärmel von den beweglichen Armen fern. Halte die Mitte zum Stoppen gedrückt. Zieh vor Änderungen die Kabel ab. Stopp, Kabel abziehen und Stift herausnehmen. Prüfe beide Marken. Bei verschobenem Punkt Karton neu befestigen und 62 wiederholen. Lose Streifen ersetzen. Nimm neues Papier. Wiederhole 63 und 80–84. Starte ohne Stift.
+- Vier Bleistiftstriche zeigen, ob das Papier verrutscht.
 
 Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christoph Bartneck · PG52 · RoboCamp · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [SOURCES](SOURCES.md) · [LDraw](../../ldraw/AUTHORS.md)
 
@@ -119,265 +123,268 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ## 10 / 87
 
-<img src="../../studio/guides/own/parts/44294-71.webp" width="73" alt="44294"> **2×** 44294 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
-
-![10](guide/10.webp)
-
-1. Schieb beide Achsen von links in Loch 5 und 7 von oben am linken Bein.
-2. Lass innen 1½ Breiten frei. Halt die Achsen für die Hülsen fest.
-
-## 11 / 87
-
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
-
-![11](guide/11.webp)
-
-1. Schieb beide Hülsen von innen bis ans Bein.
-2. An jedem Ende bleibt eine halbe Breite sichtbar.
-
-## 12 / 87
-
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
-
-![12](guide/12.webp)
-
-1. Schieb einen schwarzen Balken von außen auf beide Achsen.
-2. Nimm die Endlöcher. Halte alles bis Schritt 15 zusammen.
-
-## 13 / 87
-
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
-
-![13](guide/13.webp)
-
-1. Schieb einen schwarzen Balken von außen auf beide Achsen.
-2. Nimm die Endlöcher. Halte alles bis Schritt 15 zusammen.
-
-## 14 / 87
-
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
-
-![14](guide/14.webp)
-
-1. Schieb beide Schienen von außen auf die Achsen.
-2. Nimm jeweils Loch 2 von vorn. Die langen Enden zeigen nach hinten.
-
-## 15 / 87
-
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
-
-![15](guide/15.webp)
-
-1. Setz beide Hülsen von außen auf.
-2. Lass an jedem Achsende eine halbe Breite frei.
-3. Halte die Schienen bis Schritt 28 fest. Sie können noch schwenken.
-
-## 16 / 87
-
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
-
-![16](guide/16.webp)
-
-1. Drück die Stifte von außen in Loch 5 und 7 von oben am rechten Bein.
-
-## 17 / 87
-
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
-
-![17](guide/17.webp)
-
-1. Drück die Schienen von außen mit Loch 2 von vorn auf die Stifte.
-2. Sie zeigen nach hinten. Halte sie bis Schritt 39 waagerecht.
-
-## 18 / 87
-
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
-
-![18](guide/18.webp)
-
-1. Drück von außen zwei Stifte in jede linke Schiene.
-2. Nimm Loch 1 und 3 von hinten.
-
-## 19 / 87
-
 <img src="../../studio/guides/own/parts/64179-71.webp" width="73" alt="64179"> **1×** 64179
 
-![19](guide/19.webp)
+![10](guide/10.webp)
 
 1. Bau die linke Seite getrennt.
 2. Stell den grauen Rahmen auf die lange Kante.
 
-## 20 / 87
+## 11 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![20](guide/20.webp)
+![11](guide/11.webp)
 
 1. Drück die Stifte von oben in die ersten beiden oberen Löcher von hinten.
 2. Das freie obere Loch liegt zur Drehscheibe hin.
 
-## 21 / 87
+## 12 / 87
 
 <img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
-![21](guide/21.webp)
+![12](guide/12.webp)
 
 1. Die rote Nabe zeigt am vorderen Ende nach oben.
 2. Setz den Motor mit der gezeigten Seite auf beide Stifte.
 
-## 22 / 87
+## 13 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![22](guide/22.webp)
+![13](guide/13.webp)
 
 1. Drück die Stifte von innen in die obere und untere Reihe.
 2. Nimm in beiden Reihen Loch 3 und 5 von hinten.
 
-## 23 / 87
+## 14 / 87
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-![23](guide/23.webp)
+![14](guide/14.webp)
 
 1. Drück beide schwarzen Beine von innen an.
 2. Setz Loch 1 und 5 von oben auf die Stifte.
 
-## 24 / 87
+## 15 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![24](guide/24.webp)
+![15](guide/15.webp)
 
 1. Setz von außen Stifte in Loch 7 und 9 von oben an beiden Beinen.
 
-## 25 / 87
+## 16 / 87
 
 <img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **2×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
 
-![25](guide/25.webp)
+![16](guide/16.webp)
 
 1. Drück zwei lange Schienen von außen an.
 2. Nimm Loch 1 und 3 von hinten. Die langen Enden zeigen nach vorn.
 
-## 26 / 87
+## 17 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![26](guide/26.webp)
+![17](guide/17.webp)
 
 1. Drück von innen einen Stift in Loch 5 von vorn an jeder langen Schiene.
 
-## 27 / 87
+## 18 / 87
 
 <img src="../../studio/guides/own/parts/32316-71.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-![27](guide/27.webp)
+![18](guide/18.webp)
 
 1. Drück den kurzen grauen Balken von innen an.
 2. Nimm Loch 1 und 3 von oben. Unten bleiben zwei Löcher frei.
 
-## 28 / 87
-
-![28](guide/28.webp)
-
-1. Halte die kurzen Schienen waagerecht. Drück die ganze Seite von außen auf alle vier Stifte.
-2. Nimm Loch 1 und 3 von vorn an beiden langen Schienen.
-
-## 29 / 87
+## 19 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![29](guide/29.webp)
+![19](guide/19.webp)
 
-1. Drück von außen zwei Stifte in jede rechte Schiene.
-2. Nimm Loch 1 und 3 von hinten.
+1. Arbeite auf der Innenseite dieses Seitenteils.
+2. Setze Stifte in Loch 1 und 3 von vorn an beiden 13er-Balken.
 
-## 30 / 87
+## 20 / 87
+
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![20](guide/20.webp)
+
+1. Setze die beiden 9er-Balken einzeln von innen auf.
+2. Nimm Loch 1 und 3 von hinten. Lange Enden nach vorn.
+
+## 21 / 87
+
+<img src="../../studio/guides/own/parts/44294-71.webp" width="73" alt="44294"> **2×** 44294 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+
+![21](guide/21.webp)
+
+1. Schieb beide Achsen von links in Loch 5 und 7 von oben am linken Bein.
+2. Lass innen 1½ Breiten frei. Halt die Achsen für die Hülsen fest.
+
+## 22 / 87
+
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+
+![22](guide/22.webp)
+
+1. Schieb beide Hülsen von innen bis ans Bein.
+2. An jedem Ende bleibt eine halbe Breite sichtbar.
+
+## 23 / 87
+
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
+
+![23](guide/23.webp)
+
+1. Schieb einen schwarzen Balken von außen auf beide Achsen.
+2. Nimm die Endlöcher. Halte alles bis Schritt 26 zusammen.
+3. Schiebe bis ans Bein.
+
+## 24 / 87
+
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
+
+![24](guide/24.webp)
+
+1. Schieb einen schwarzen Balken von außen auf beide Achsen.
+2. Nimm die Endlöcher. Halte alles bis Schritt 26 zusammen.
+3. Drücke an den ersten Balken.
+
+## 25 / 87
+
+![25](guide/25.webp)
+
+1. Ein Helfer hält den linken Motor. Schiebe das Seitenteil von links auf.
+2. Jede Achse in Loch 2 von vorn am kurzen Balken.
+3. Bis an die Abstandhalter drücken. Für 26 festhalten.
+
+## 26 / 87
+
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **2×** 3713
+
+![26](guide/26.webp)
+
+1. Schiebe beide Buchsen bis an die Schienen.
+2. Lass an jedem Achsende eine halbe Breite frei.
+
+## 27 / 87
 
 <img src="../../studio/guides/own/parts/64179-71.webp" width="73" alt="64179"> **1×** 64179
 
-![30](guide/30.webp)
+![27](guide/27.webp)
 
 1. Bau die rechte Seite getrennt.
 2. Dreh den zweiten Rahmen wie gezeigt.
 
-## 31 / 87
+## 28 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![31](guide/31.webp)
+![28](guide/28.webp)
 
 1. Drück die Stifte von oben in die ersten beiden oberen Löcher von hinten.
 2. Das freie obere Loch liegt zur Drehscheibe hin.
 
-## 32 / 87
+## 29 / 87
 
 <img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
-![32](guide/32.webp)
+![29](guide/29.webp)
 
 1. Die rote Nabe zeigt am vorderen Ende nach oben.
 2. Setz den Motor mit der gezeigten Seite auf beide Stifte.
 
-## 33 / 87
+## 30 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![33](guide/33.webp)
+![30](guide/30.webp)
 
 1. Drück die Stifte von innen in die obere und untere Reihe.
 2. Nimm in beiden Reihen Loch 3 und 5 von hinten.
 
-## 34 / 87
+## 31 / 87
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **2×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-![34](guide/34.webp)
+![31](guide/31.webp)
 
 1. Drück beide Beine von innen an. Nimm Loch 2 und 6 von oben.
 2. Ein Loch steht über. Dieser Motor sitzt tiefer.
 
-## 35 / 87
+## 32 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
 
-![35](guide/35.webp)
+![32](guide/32.webp)
 
 1. Setz von außen Stifte in Loch 7 und 9 von oben an beiden Beinen.
 
-## 36 / 87
+## 33 / 87
 
 <img src="../../studio/guides/own/parts/41239-72.webp" width="73" alt="41239"> **2×** 41239 <img src="../../studio/guides/length-13.svg" width="25" alt="13">
 
-![36](guide/36.webp)
+![33](guide/33.webp)
 
 1. Drück zwei lange Schienen von außen an.
 2. Nimm Loch 1 und 3 von hinten. Die langen Enden zeigen nach vorn.
 
-## 37 / 87
+## 34 / 87
 
 <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-![37](guide/37.webp)
+![34](guide/34.webp)
 
 1. Drück von innen einen Stift in Loch 5 von vorn an jeder langen Schiene.
 
-## 38 / 87
+## 35 / 87
 
 <img src="../../studio/guides/own/parts/32316-71.webp" width="73" alt="32316"> **1×** 32316 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-![38](guide/38.webp)
+![35](guide/35.webp)
 
 1. Drück den kurzen grauen Balken von innen an.
 2. Nimm Loch 1 und 3 von oben. Unten bleiben zwei Löcher frei.
+
+## 36 / 87
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **4×** 2780
+
+![36](guide/36.webp)
+
+1. Arbeite auf der Innenseite dieses Seitenteils.
+2. Setze Stifte in Loch 1 und 3 von vorn an beiden 13er-Balken.
+
+## 37 / 87
+
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **2×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+
+![37](guide/37.webp)
+
+1. Setze die beiden 9er-Balken einzeln von innen auf.
+2. Nimm Loch 1 und 3 von hinten. Lange Enden nach vorn.
+
+## 38 / 87
+
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+
+![38](guide/38.webp)
+
+1. Drück die Stifte von außen in Loch 5 und 7 von oben am rechten Bein.
 
 ## 39 / 87
 
 ![39](guide/39.webp)
 
-1. Halte die kurzen Schienen waagerecht. Drück die ganze Seite von außen auf alle vier Stifte.
-2. Nimm Loch 1 und 3 von vorn an beiden langen Schienen.
+1. Ein Helfer hält den rechten Motor. Setze das Seitenteil von rechts an.
+2. Beide Stifte in Loch 2 von vorn am jeweiligen kurzen Balken ansetzen.
+3. Beide Balken ganz andrücken.
 
 ## 40 / 87
 
@@ -385,22 +392,23 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 <img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-![40](guide/40.webp)
-
-1. Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter A.
-2. Schieb von außen oben die schwarze Achse ein, unten die graue.
-3. Lass innen oben 8 mm und unten 4 mm frei.
-
-## 41 / 87
-
 <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
+![40](guide/40.webp)
+
+1. Bereite zwei Achsen auf dem Tisch vor.
+2. Gelber Ring auf die graue 5L-Achse. Grauer Ring auf die schwarze 6L-Achse.
+3. Die Enden schließen bündig mit den Ringen ab.
+
+## 41 / 87
+
 ![41](guide/41.webp)
 
-1. Steck innen oben den grauen Ring auf und unten den gelben.
-2. Drück sie bündig mit den Achsenden auf.
+1. Zähle an beiden 13L-Balken unter A von vorn bis Loch 8.
+2. Schiebe die Achsen zwischen den Motoren durch Loch 8 nach außen. Erst die graue unten, dann die schwarze oben.
+3. Drücke die Ringe an die Balken. Halte sie bis Schritt 45.
 
 ## 42 / 87
 
@@ -408,7 +416,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![42](guide/42.webp)
 
-1. Schieb den kurzen Balken von außen auf beide Enden.
+1. Schiebe den kurzen Balken außen auf beide Enden bis zu den Schienen.
 2. Lass das mittlere Loch frei.
 
 ## 43 / 87
@@ -425,7 +433,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![44](guide/44.webp)
 
-1. Schieb die runden Löcher auf die Achsen.
+1. Schiebe die runden Löcher bis zum schwarzen Balken.
 2. Die Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden.
 
 ## 45 / 87
@@ -436,8 +444,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![45](guide/45.webp)
 
-1. Sichere die Enden außen mit Grau oben und Gelb unten.
-2. Richte die Kreuze wieder aus.
+1. Schiebe die Ringe bis an die Blöcke. Grau oben, gelb unten.
+2. Beide Achsenden bündig. Kreuze wieder ausrichten.
 
 ## 46 / 87
 
@@ -474,22 +482,23 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 <img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
 
-![49](guide/49.webp)
-
-1. Zähl von vorn. Nimm Loch 8 beider 13L-Schienen unter D.
-2. Schieb von außen oben die schwarze Achse ein, unten die graue.
-3. Lass innen oben 8 mm und unten 4 mm frei.
-
-## 50 / 87
-
 <img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
+![49](guide/49.webp)
+
+1. Bereite zwei Achsen auf dem Tisch vor.
+2. Gelber Ring auf die graue 5L-Achse. Grauer Ring auf die schwarze 6L-Achse.
+3. Die Enden schließen bündig mit den Ringen ab.
+
+## 50 / 87
+
 ![50](guide/50.webp)
 
-1. Steck innen oben den grauen Ring auf und unten den gelben.
-2. Drück sie bündig mit den Achsenden auf.
+1. Zähle an beiden 13L-Balken unter D von vorn bis Loch 8.
+2. Schiebe die Achsen zwischen den Motoren durch Loch 8 nach außen. Erst die graue unten, dann die schwarze oben.
+3. Drücke die Ringe an die Balken. Halte sie bis Schritt 54.
 
 ## 51 / 87
 
@@ -497,7 +506,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![51](guide/51.webp)
 
-1. Schieb den kurzen Balken von außen auf beide Enden.
+1. Schiebe den kurzen Balken außen auf beide Enden bis zu den Schienen.
 2. Lass das mittlere Loch frei.
 
 ## 52 / 87
@@ -514,7 +523,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![53](guide/53.webp)
 
-1. Schieb die runden Löcher auf die Achsen.
+1. Schiebe die runden Löcher bis zum schwarzen Balken.
 2. Die Kreuze zeigen unter der Motorlasche nach oben, ein Loch hinter den runden Enden.
 
 ## 54 / 87
@@ -525,8 +534,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![54](guide/54.webp)
 
-1. Sichere die Enden außen mit Grau oben und Gelb unten.
-2. Richte die Kreuze wieder aus.
+1. Schiebe die Ringe bis an die Blöcke. Grau oben, gelb unten.
+2. Beide Achsenden bündig. Kreuze wieder ausrichten.
 
 ## 55 / 87
 
@@ -589,9 +598,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![61](guide/61.webp)
 
-1. Klebe vier gleiche Schaumstücke über die Kreuze um die Achse.
-2. Drück die Pappe mit 54 mm mittig und gleichmäßig an.
-3. Dreh von Hand. Der Rand darf nicht wackeln.
+1. Vier Polster 8 × 10 mm unter die 54-mm-Scheibe kleben. Vorlage foam.svg mit 100 % drucken. 50 mm prüfen.
+2. 8 mm nach außen. Lass 6 mm von der Mitte bis zum Polster frei.
+3. Mittig auf das 42-mm-Rad drücken und drehen. Läuft der Rand eben?
 
 ## 62 / 87
 
@@ -605,9 +614,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![63](guide/63.webp)
 
-1. Leg das Papier mit 52 mm mittig auf.
+1. Zentriere die 52-mm-Scheibe mit 1 mm Rand. Marken aus foam.svg über Rot.
 2. Falte vier blaue Streifen zwischen den roten um den Rand. Lass oben 4 mm.
-3. Zieh eine Linie über Papier und Pappe. Knick oder versetzter Punkt am Zahn? Versuch verwerfen.
+3. Zieh über den roten Streifen vier Linien vom Papier auf die Pappe. Eine doppelt.
 
 ## 64 / 87
 
@@ -617,6 +626,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 1. Dreh die tiefere rote Nabe rechts von Hand.
 2. Drück den grauen Stift ein Loch gerade vor dem Kreuz nach unten, parallel zu den Schienen.
+3. Ziehe auf Papierband am festen Gehäuse einen Strich hinter dem hinteren Loch. Lass die Nabe frei.
 
 ## 65 / 87
 
@@ -644,6 +654,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 1. Dreh die höhere linke Nabe wie die rechte.
 2. Drück den grauen Stift ein Loch gerade vor dem Kreuz nach unten, parallel zu den Schienen.
+3. Ziehe auf Papierband am festen Gehäuse einen Strich hinter dem hinteren Loch. Lass die Nabe frei.
 
 ## 68 / 87
 
@@ -674,58 +685,54 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ## 71 / 87
 
-<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
+<img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6"> <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
 ![71](guide/71.webp)
 
-1. Leg den nächsten Winkel umgekehrt auf und schließ das Quadrat.
-2. Sein kurzes Ende trifft das mittlere der fünf Löcher. Zwei Löcher ragen über den Arm hinaus.
-3. Halte den Stapel für die Achsen fest.
+1. Leg den Arm zur Seite. Gelben Ring auf die schwarze 6L-Achse stecken.
+2. Achsenende bündig mit dem Ring.
 
 ## 72 / 87
 
-<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
+<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5"> <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
 ![72](guide/72.webp)
 
-1. Leg den dritten Winkel genau wie den ersten hin.
-2. Lass die Mitte des Quadrats frei.
+1. Auch auf die graue 5L-Achse einen Ring bündig aufstecken.
 
 ## 73 / 87
 
-<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
-
 ![73](guide/73.webp)
 
-1. Leg den letzten Winkel genau wie den zweiten hin.
-2. Richte zwei gegenüberliegende Ecken durch alle vier Lagen aus.
+1. Von unten, schwarz durch Loch 13 und den Winkel.
+2. Grau durch das Ende der kurzen Seite.
+3. Beide Ringe bis 77 an die Balken drücken.
 
 ## 74 / 87
 
-<img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
+<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
 
 ![74](guide/74.webp)
 
-1. Schieb die schwarze Achse von oben durch alle vier Lagen und Loch 13 des Arms.
-2. Lass an beiden Enden eine halbe Breite frei. Halte sie bis Schritt 77.
+1. Zweiten Winkel auf beide Achsen setzen.
+2. Gegenüber dem ersten umdrehen, sodass ein Quadrat entsteht.
 
 ## 75 / 87
 
-<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
 
 ![75](guide/75.webp)
 
-1. Schieb die graue Achse an der gegenüberliegenden Ecke von oben nur durch die vier Winkel.
-2. Lass oben und unten je eine halbe Breite frei. Halte beide Achsen fest.
+1. Den dritten Winkel wie den zweiten aufsetzen.
 
 ## 76 / 87
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **2×** 32123
+<img src="../../studio/guides/own/parts/32526-0.webp" width="73" alt="32526"> **1×** 32526
 
 ![76](guide/76.webp)
 
-1. Drück von unten einen gelben Ring auf jede Achse.
-2. Stütz die oberen Enden mit den Fingern.
+1. Den obersten Winkel wie den untersten in 70 aufsetzen.
+2. Schau durch das Quadrat.
 
 ## 77 / 87
 
@@ -733,8 +740,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![77](guide/77.webp)
 
-1. Setz die beiden anderen Ringe von oben auf.
-2. Prüfe, ob die Achsenden bündig mit den Ringen sind.
+1. Drücke beide oberen Ringe bündig auf die Achsenden.
+2. Lass einen Erwachsenen die Öffnung in beiden Richtungen mit dem Messschieber messen.
+3. Über 0,04 mm Unterschied? Richte alle vier Winkel aus und miss erneut.
 
 ## 78 / 87
 
@@ -756,15 +764,15 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 1. Dreh ohne Kabel jede rote Nabe einmal herum, dann beide zusammen.
 2. Dreh auch das Papier. Nichts darf haken oder abheben.
-3. Stell beide Stifte gerade vor ihre Kreuze, parallel zu den Schienen.
+3. Stifte nach vorn parallel zu den Schienen. Beide hinteren Löcher an den Strichen ausrichten.
 
 ## 81 / 87
 
 ![81](guide/81.webp)
 
-1. Setz den Stift ins Quadrat. Heb ihn 2 mm und lass los.
-2. Er soll von allein sanft sinken. Klemmt er, probier einen dünneren Stift.
-3. Nimm ihn vor dem Verkabeln heraus.
+1. Probiere den angepassten Stift auf Probepapier. Hebe ihn 2 mm an. Er muss frei fallen.
+2. Drehe nur das Zahnrad einmal von Hand. Prüfe den dünnen, lückenlosen Ring von 16 mm.
+3. Stift herausnehmen. Marken prüfen. 63 wiederholen.
 
 ## 82 / 87
 
@@ -786,14 +794,15 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 1. Grün · Nimm 35 cm vom tieferen rechten Motor zu D.
 2. Kleb die Schlaufe außen unter den beweglichen Teilen fest.
+3. Stift draußen lassen. Folge Projekte → Vorbereitung.
 
 ## 85 / 87
 
 ![85](guide/85.webp)
 
-1. Hol clover.py unter Modelldateien. Öffne den Code in Brick Studio. Starte ohne Stift.
-2. Bei Ready? RIGHT Stift einsetzen. Zurücktreten. Rechts drücken.
-3. Zum Stoppen Mitte halten. Vor dem nächsten Lauf folge 87.3.
+1. Modelldateien → clover.py. Brick Studio → Code öffnen. Ohne Stift starten.
+2. Bei Ready? RIGHT Stift einsetzen. Abstand halten. Rechts drücken.
+3. Zum Stoppen Mitte halten. Bei Stillstand Stift herausnehmen. Bild und Marken prüfen.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Spirograph)
 
@@ -803,18 +812,24 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Christo
 
 ![86](guide/86.webp)
 
-1. Schalte zum Batteriewechsel aus, nimm den Stift heraus und entferne loses Papier.
-2. Löse das Kabelband. Drück die Laschen und zieh alle drei Kabel an beiden Enden ab.
+1. Aus. Stift und loses Papier entfernen. Karton angeklebt lassen.
+2. Kabel eingesteckt und angeklebt lassen. Halte beide Riegel frei.
 
 ## 87 / 87
 
 ![87](guide/87.webp)
 
-1. Stütze den Rahmen. Greif von unten an den Akku.
-2. Wechsle den Akku oder sechs AA-Zellen. Raste die Riegel ein. Stell das Modell auf.
-3. Vor jedem neuen Lauf die Vorbereitung unter Projekte lesen. Wiederhole 63 und 80–84.
+1. Rahmen stützen. Bei Zug am Kabel anhalten.
+2. Akku oder sechs AA von unten wechseln. Beide Riegel schließen.
+3. Aufstellen. Vor 80 die Stecker an den Motoren ziehen. 82–84 wiederholen.
 
 ## Projekte
+
+### Vorbereitung
+
+Vor der ersten Zeichnung und nach jedem Portwechsel bleibt der Stift draußen. Lade numbers.py unten aus Modelldateien. Wähle in Brick Studio „Code öffnen“. Verwende in jeder Datei deine Anschlüsse für LEFT, RIGHT und TABLE. Nimm in numbers.py die Startzahlen 1, 2 und 3. Starte die Datei. Prüfe, ob 1, 2 und 3 angezeigt werden. Bei Ready? RIGHT rechts drücken. Schau von oben mit dem Papier vorn. Der hohe linke Stift dreht sich einmal rechtsherum, der niedrige rechte zweimal linksherum und das Papier dreimal rechtsherum. Hebt sich eine Stütze oder stimmt die Zahl nicht, halte Mitte. Vor Korrekturen ausschalten und Kabel abziehen. Prüfe die Marken, wiederhole 80 und stecke die Kabel ein. Öffne clover.py genauso. Probiere 85 mit jedem neuen Stift auf Probepapier. Vergleiche die Enden mit 1 mm am Lineal. Sie müssen sich innerhalb einer Strichbreite treffen. Keine Lücken oder verschobenen Marken. Ausschalten und abstecken. Rutscht oder klemmt die Hülse, passe sie an und teste erneut. Wiederhole nach 63 und 80–84 mit frischem Papier. Probiere dann orbit.py.
+
+Bei Stillstand Stift herausnehmen. Bei surprise.py vor dem Druck auf die Mitteltaste die Zahlen abschreiben. Ausschalten und an den Motoren abstecken. Prüfe vor dem Ablösen des Papiers den Zahnpunkt und alle vier Striche. Verwirf verschobene Bilder. Wenn der Punkt wandert, befestige die Pappe neu und wiederhole 62. Ersetze loses Band. Nimm für jede Zeichnung neues Papier. Wiederhole 63 und 80–84. Mit demselben geprüften Stift überspringe 81. Starte ohne Stift.
 
 ### Klee
 
@@ -854,7 +869,7 @@ Lade surprise.py unten unter Modelldateien herunter. Wähle in Brick Studio „C
 
 Starte surprise.py. Lies die drei Zahlen ab. Führe nur Punkt 2 und 3 von Schritt 85 aus.
 
-Übertrage die drei Zahlen in numbers.py. Erscheint dieselbe Vorschau?
+Bei Lift pen Stift herausnehmen. Vor Druck auf die Mitte die drei Zahlen notieren. Probiere sie in numbers.py. Ist die Vorschau gleich?
 
 ## Modelldateien
 

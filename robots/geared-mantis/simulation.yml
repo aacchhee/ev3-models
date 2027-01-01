@@ -1,0 +1,13 @@
+# Reviewed model inputs: dba0d71b5cf8d2903e901ef3eacd4acdd74701eb741c69fe519ad7928d500e57
+# Direct wheel shafts. Looking towards the head, C on the left and B on the right.
+# 41897 at X = ±150 LDU. 95652 at Z = -80 and 99957 at local Z = -71.
+# Transducer face at -151 LDU = 60.4 mm forward. Shell lip about 67.8 mm.
+# The beam passes above the ball.
+geared-mantis:
+  ports: CB
+  sign: 1
+  diameter: 56
+  spacing: 120
+  sensors: ['', '', '', ultrasonic]
+  driveRatio: 1
+  rangeOffset: 60.4

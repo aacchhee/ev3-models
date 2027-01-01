@@ -13,6 +13,9 @@ def lesson(robot: ClassroomRobot):
     second = 0
     a = 0
     b = 0
+    free_a = 16
+    free_b = 40
+    previous = 0
     for trial in range(7):
         if ok:
             robot.clear()
@@ -25,29 +28,57 @@ def lesson(robot: ClassroomRobot):
             else:
                 robot.write("Sample B")
             robot.write("Load 100 g", 2)
-            robot.write("Ready? RIGHT", 3)
+            if trial == 0:
+                robot.write("A 16? RIGHT", 3)
+                robot.write("A 40? LEFT", 5)
+            else:
+                robot.write("Ready? RIGHT", 3)
+                robot.write("Lift last box", 5)
+                if trial >= 3:
+                    if trial == 3 or trial == 5:
+                        robot.write("Last A mm", 6)
+                    else:
+                        robot.write("Last B mm", 6)
+                    robot.write(previous, 7)
             robot.write("STOP centre", 4)
             robot.reset_timer()
             key = 0
             while ok and key < 3:
+                right = robot.button_is("right", "pressed")
+                left = robot.button_is("left", "pressed")
                 if robot.button_is("center", "pressed") or robot.timer() >= 60:
                     ok = False
-                elif robot.button_is("right", "pressed"):
+                elif key == 2 and robot.timer() > 0.5:
+                    why = "Tap briefly"
+                    ok = False
+                elif right or left:
                     if key == 1:
-                        key = 2
+                        if left and (trial != 0 or right):
+                            why = "Check button"
+                            ok = False
+                        else:
+                            if left:
+                                free_a = 40
+                                free_b = 16
+                            key = 2
+                            robot.reset_timer()
+                            robot.clear()
+                            robot.write("Keep clear")
+                            robot.write("Wait for lift", 2)
+                            if trial >= 2 and trial <= 5:
+                                robot.write("Ruler ready", 3)
                 else:
                     if key == 0:
                         key = 1
                     elif key == 2:
                         key = 3
-                robot.wait(0.04)
-            if ok:
-                robot.write("Hands clear", 5)
-                robot.reset_timer()
-                while ok and robot.timer() < 5:
-                    if robot.button_is("center", "pressed"):
-                        ok = False
-                    robot.wait(0.04)
+                robot.wait(0.02)
+            while ok and robot.timer() < 5:
+                if robot.button_is("center", "pressed"):
+                    ok = False
+                robot.wait(0.02)
+            if ok and trial >= 2 and trial <= 5:
+                robot.write("Read ruler", 3)
             total = 0
             near = 2550
             far = 0
@@ -63,7 +94,10 @@ def lesson(robot: ClassroomRobot):
                         near = min(near, mm)
                         far = max(far, mm)
                         total = total + mm
-                        robot.wait(0.06)
+                        for pause in range(3):
+                            robot.wait(0.02)
+                            if robot.button_is("center", "pressed") or robot.timer() > 7:
+                                ok = False
             if ok:
                 gap = robot.round(total / 15)
                 if far - near > 3:
@@ -85,9 +119,11 @@ def lesson(robot: ClassroomRobot):
                         ok = False
                 else:
                     height = 12 + robot.round(24 * (low - gap) / span)
-                    robot.write("Loaded mm", 6)
-                    robot.write(height, 7)
-                    if height < 10 or height > 43:
+                    previous = height
+                    free = free_b
+                    if trial == 2 or trial == 4:
+                        free = free_a
+                    if height < 10 or height > free + 3:
                         why = "Check height"
                         ok = False
                     elif trial == 2:
@@ -104,12 +140,6 @@ def lesson(robot: ClassroomRobot):
                             why = "Repeat B"
                             ok = False
                         b = (second + height) / 2
-                    if ok:
-                        robot.reset_timer()
-                        while ok and robot.timer() < 3:
-                            if robot.button_is("center", "pressed"):
-                                ok = False
-                            robot.wait(0.02)
     robot.clear()
     if not ok:
         robot.write(why)
@@ -125,6 +155,7 @@ def lesson(robot: ClassroomRobot):
             robot.write("A thicker", 6)
         else:
             robot.write("B thicker", 6)
+    robot.write("Lift box", 8)
     robot.wait(20)
 
 
