@@ -56,3 +56,9 @@ flipper-sumo:
 flipper-sumo-core:
   name: ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   about: ["Two larger wheels and an ultrasonic sensor let the robot find an opponent on its own.", "To større hjul og en ultralydsensor gjør at roboten finner en motstander selv.", "На двух больших колёсах робот сам ищет соперника с помощью ультразвукового датчика.", "Mit zwei größeren Rädern und einem Ultraschallsensor sucht der Roboter selbst nach einem Gegner."]
+paper-scanner:
+  name: ["Paper scanner", "Papirskanner", "Сканер бумаги", "Papierscanner"]
+  about: ["Map 121 points on paper.", "Kartlegg 121 punkter på papir.", "Измерьте 121 точку на бумаге.", "Vermesst 121 Punkte auf Papier."]
+paper-conveyor:
+  name: ["Paper conveyor", "Transportbånd", "Бумажный конвейер", "Papierförderband"]
+  about: ["Time a mark between two sensors.", "Mål tiden mellom to sensorer.", "Измерьте время между датчиками.", "Messt die Zeit zwischen zwei Sensoren."]

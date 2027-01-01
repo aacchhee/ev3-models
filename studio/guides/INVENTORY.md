@@ -34,15 +34,18 @@
 | [EV3MEG](../../robots/ev3meg) | [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · [YouTube](https://www.youtube.com/watch?v=2YFsItxF64U) | `ev3meg` |
 | [EV3RSTORM](../../robots/ev3rstorm) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf) · [YouTube](https://www.youtube.com/watch?v=1daurLuLv8Y) | `ev3rstorm` |
 | [EXPLOR3R](../../robots/explor3r) | [Laurens Valk](https://robotsquare.com/2015/10/06/explor3r-building-instructions/) · [YouTube](https://www.youtube.com/watch?v=_cFDC3chuXM) | `explor3r`, `explor3r-remote` |
+| [Farmer’s ferry](../../robots/farmers-ferry) | [Brick Studio](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us) | `farmers-ferry` |
 | [Flipper Sumo](../../robots/flipper-sumo) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | `flipper-sumo` |
 | [Flipper Sumo Core](../../robots/flipper-sumo-core) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | `flipper-sumo-core` |
 | [Four-wheel Sumo](../../robots/four-wheel-sumo) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/4WheelDriveSumoBot.lxf) | `four-wheel-sumo` |
 | [Geared Mantis](../../robots/geared-mantis) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/680-mantissa-a-lego-mindstorms-ev3-mantis-robot) | `geared-mantis` |
 | [GRIPP3R](../../robots/gripp3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf) · [YouTube](https://www.youtube.com/watch?v=Sw4kAmHrsZ0) | `gripp3r` |
 | [Gyro Boy](../../robots/gyro-boy) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=P6b60zf1g18) | `gyro-boy` |
+| [Hand wave driver](../../robots/wave-driver) | [Brick Studio](https://liga.robotika.sk/?id-assignment=74&id-team=213&page=solution) | `wave-driver` |
 | [HOMI3](../../robots/homi3) | [Markus Böge](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) | `homi3` |
 | [I'm Possible Too](../../robots/im-possible-too) | [Stu Nicholls](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) | `im-possible-too` |
 | [KRAZ3](../../robots/kraz3) | [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) | `kraz3` |
+| [Light follower](../../robots/light-follower) | [Brick Studio](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) | `light-follower` |
 | [Low Tower Crane](../../robots/low-tower-crane) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane) | `low-tower-crane` |
 | [MR. B3AM](../../robots/mr-b3am) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk) | `mr-b3am` |
 | [Never Ending Game](../../robots/ev3ram-never-ending-game) | [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/) | `ev3ram-never-ending-game` |
@@ -54,6 +57,8 @@
 | [One-motor Rover](../../robots/one-motor-rover) | [Brick Studio](https://rebrickable.com/mocs/MOC-35999/Will_Heredia/single-motor-line-follower-with-ev3/) | `one-motor-rover` |
 | [Open Rocker](../../robots/open-rocker) | [Brick Studio](https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3) | `open-rocker` |
 | [Paddle Skiff](../../robots/paddle-skiff) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot) | `paddle-skiff` |
+| [Paper conveyor](../../robots/paper-conveyor) | [Brick Studio](https://javiercordero.info/software/ev3-image-scanner/) | `paper-conveyor` |
+| [Paper scanner](../../robots/paper-scanner) | [Brick Studio](https://javiercordero.info/software/ev3-image-scanner/) | `paper-scanner` |
 | [Passive Scoop](../../robots/passive-scoop) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/363-simple-catch-bot-lego-mindstorms-robot-for-catching-objects) | `passive-scoop` |
 | [PLOTT3R](../../robots/plott3r) | [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) · [YouTube](https://www.youtube.com/watch?v=ixobQ1VvOUk) | `plott3r` |
 | [Porter Robot](../../robots/porter) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) | `porter` |
@@ -77,6 +82,7 @@
 | [Simple SuGo Bot](../../robots/simple-sugo) | [Phil Malone](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) · [YouTube](https://www.youtube.com/watch?v=WTfB839J_Ew) | `simple-sugo` |
 | [Simple SuGO with standard parts](../../robots/simple-sugo-standard) | [Phil Malone, GEARS](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) | `simple-sugo-standard` |
 | [Six-foot Crawler](../../robots/six-foot-crawler) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/372-anty-lego-mindstorms-robot-that-behaves-like-an-ant) | `six-foot-crawler` |
+| [Sorting carousel](../../robots/sorting-carousel) | [Brick Studio](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) | `sorting-carousel` |
 | [SPIK3R](../../robots/spik3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=U1-bemOiQwo) | `spik3r` |
 | [Spirograph](../../robots/spirograph) | [Brick Studio](https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/) | `spirograph` |
 | [Three-axis Grabber](../../robots/three-axis-grabber) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/715-antares-a-simple-lego-mindstorms-ev3-scorpion-robot) | `three-axis-grabber` |

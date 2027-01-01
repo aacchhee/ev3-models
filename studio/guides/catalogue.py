@@ -79,6 +79,12 @@ def sources():
         "https://en.tcheb.ru/wheelchair/", "ownModel")
     add("spirograph", "Brick Studio", "Brick Studio",
         "https://www.bartneck.de/2017/07/18/easy-lego-mindstorms-spirograph/", "ownModel")
+    add("paper-scanner", "Brick Studio", "Brick Studio", "https://javiercordero.info/software/ev3-image-scanner/", "ownModel")
+    add("light-follower", "Brick Studio", "Brick Studio", lego["robot-arm"], "ownModel")
+    add("paper-conveyor", "Brick Studio", "Brick Studio", "https://javiercordero.info/software/ev3-image-scanner/", "ownModel")
+    add("wave-driver", "Brick Studio", "Brick Studio", "https://liga.robotika.sk/?id-assignment=74&id-team=213&page=solution", "ownModel")
+    add("sorting-carousel", "Brick Studio", "Brick Studio", lego["robot-arm"], "ownModel")
+    add("farmers-ferry", "Brick Studio", "Brick Studio", lego["driving-base"], "ownModel")
     add("sample-lab", "Brick Studio", "Brick Studio", entries["fll-748"]["url"], "ownModel")
     add("open-rocker", "Brick Studio", "Brick Studio", entries["fll-662"]["url"], "ownModel")
     # Independent designs have their own API and drawings. Link the inspiration
