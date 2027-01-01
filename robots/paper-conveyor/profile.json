@@ -1,0 +1,23 @@
+{
+  "id": "paper-conveyor",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://javiercordero.info/software/ev3-image-scanner/",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "paper-conveyor",
+      "name": "Paper conveyor",
+      "kit": 45544,
+      "lesson": "paper-conveyor",
+      "ports": {
+        "1": "touch",
+        "2": "ultrasonic",
+        "3": "color",
+        "C": "large",
+        "4": "color"
+      },
+      "optional": ""
+    }
+  ]
+}

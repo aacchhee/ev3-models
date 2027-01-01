@@ -1,0 +1,8 @@
+{
+  "name": "Paper conveyor",
+  "guide": "illustrated",
+  "model": "cad/variants/paper-conveyor/models/paper-conveyor/model.ldr",
+  "api": [
+    "paper-conveyor"
+  ]
+}
