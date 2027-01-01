@@ -2,13 +2,13 @@
 
 Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) · [LDraw](model.ldr) · [Source notes](CREDITS.md)
 
-**EN** · Start with loose parts. Earlier parts appear pale. Check the original for hidden joints and wiring. This model has not been physically tested.
+**EN** · Reference pictures only. Follow the [46 steps](STEPS.md) for the pin choice, cables and battery.
 
-**NB** · Start med løse deler. Tidligere deler vises i lyse farger. Se originalen for skjulte fester og kabler. Modellen er ikke fysisk testet.
+**NB** · Bare oversiktsbilder. Følg de [46 trinnene](STEPS.md) for valg av pinne, kabler og batteri.
 
-**RU** · Начните с отдельных деталей. Ранее установленные детали показаны бледным цветом. Сверяйте скрытые крепления и проводку с оригиналом. Сборка не проверена на практике.
+**RU** · Здесь только общие рисунки. Выбор штифта, провода и батарея показаны в [46 шагах](STEPS.md).
 
-**DE** · Beginne mit losen Teilen. Bereits montierte Teile erscheinen blass. Prüfe verdeckte Verbindungen und Kabel im Original. Der Aufbau wurde nicht praktisch getestet.
+**DE** · Nur Übersichtsbilder. Die [46 Schritte](STEPS.md) zeigen die Wahl des Pins, die Kabel und den Akku.
 
 ![Seesaw](seesaw-reference.png)
 

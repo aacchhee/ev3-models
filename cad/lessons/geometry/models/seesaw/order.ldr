@@ -32,7 +32,7 @@
 1 0 30 -180 -500 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 -140 -500 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Step 6. Press a grey 9-hole beam onto the two black pins on each side, with its first and third holes from the top. Push a grey pin into the fifth and the seventh hole of each beam, from the outside. The author's page shows hole 4. By our calculation the arm would then be about 2 mm too short. Short of six grey pins? Point the white beam away from you. On each rider use black pins in both fifth holes and the left seventh hole. Keep the right seventh pin grey.
+0 // Step 6. Fit both grey 9-hole beams on the side pins using holes 1 and 3 from the top. From outside put grey pins in holes 5 and 7 on both sides. Count from the top. Short of six grey pins for the pair? With the white beam pointing away, keep only the right pin in hole 7 grey on each rider. Use black for the other three.
 1 71 -40 -100 -500 0 1 0 0 0 1 1 0 0 40490.dat
 1 71 -50 -100 -500 1 0 0 0 1 0 0 0 1 3673.dat
 1 71 -50 -60 -500 1 0 0 0 1 0 0 0 1 3673.dat
@@ -116,7 +116,7 @@
 1 19 70 -63.8523 -385.57385 1 0 0 0 0.902869 0.429916 0 -0.429916 0.902869 3749.dat
 1 71 80 -63.8523 -385.57385 0 -1 0 0.902869 0 0.429916 -0.429916 0 0.902869 32140.dat
 0 STEP
-0 // Step 23. Build a second rider in exactly the same way, steps 1 to 22. Repeat the same choice at step 6 before turning the rider around. Compare both riders with power off. They must move equally freely.
+0 // Step 23. Repeat steps 1–22 for the second rider. Before turning it around, match the pin colours at step 6 on both riders. Both white beams point away. With power off check that both riders move equally freely.
 1 15 0 0 500 -1 0 0 0 0 1 0 1 0 99550c01.dat
 1 4 0 0 500 -1 0 0 0 -0.207912 0.978148 0 0.978148 0.207912 99617c01.dat
 1 71 20 60 440 0 -1 0 0 0 1 -1 0 0 32009.dat
