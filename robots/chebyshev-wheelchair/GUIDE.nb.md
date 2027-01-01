@@ -298,7 +298,7 @@ Omlegging av veiledningen og tegninger ved Andrey Chesnokov
 
 1. Senk de svarte bjelkene én om gangen ovenfra. Skyv begge akslene videre etter hver bjelke.
 2. Skyv gjennom venstre skinne. La én hullbredde stå ut på hver side.
-3. Hold skinnene i vater til 87.
+3. Hold skinnene i vater til 93.
 
 ## 30 / 133
 

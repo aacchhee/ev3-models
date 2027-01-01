@@ -7406,13 +7406,13 @@ Home 31313. Nie auf ein Gesicht zielen. Motoren beim Bau abstecken. Nimm einen B
 
 **RU**
 
-1. Сначала сделайте опоры, полку и коробку, см. «Проекты». Вместе опустите ось головки в B. Закрепите основание. Не подключайте моторы.
+1. Сначала сделайте опоры, полку и ящик, см. «Проекты». Вместе опустите ось головки в B. Закрепите основание. Не подключайте моторы.
 2. Поддержите головку. Выровняйте B. Поставьте D как в шаге 120. Поверните A рукой. Отметьте переднюю грань толкателя в крайнем заднем положении.
 3. Отмеряйте назад от метки. Опоры на 57 мм. На 56 мм обведите каждую стопку лентой 3 мм под панелью. Проверьте метку. Никогда не цельтесь в лицо.
 
 **DE**
 
-1. Baut zuerst die Stützen, das Brett und den Kasten, siehe Projekte. Senkt die Kopfachse gemeinsam in B. Befestigt die Grundplatte. Lasst die Motorkabel ab.
+1. Baut zuerst die Stützen, die Ablage und den Kasten, siehe Projekte. Senkt die Kopfachse gemeinsam in B. Befestigt die Grundplatte. Lasst die Motorkabel ab.
 2. Stützt den Kopf. Stellt B mittig und D wie in Schritt 120. Dreht A von Hand. Markiert die Vorderkante der Platte ganz hinten.
 3. Messt von der Marke nach hinten. Stützen bei 57 mm. Bei 56 mm je ein 3 mm breiter Gurt pro Stapel unter der Blende. Prüft die Marke. Zielt nie auf ein Gesicht.
 

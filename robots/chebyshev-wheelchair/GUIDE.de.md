@@ -298,7 +298,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 1. Schwarze Balken einzeln von oben absenken. Nach jedem Balken beide Achsen weiterschieben.
 2. Schiebe sie durch die linke Schiene. Lass je eine Lochbreite überstehen.
-3. Halte die Schienen bis 87 waagerecht.
+3. Halte die Schienen bis 93 waagerecht.
 
 ## 30 / 133
 

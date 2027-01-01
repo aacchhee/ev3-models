@@ -92,9 +92,10 @@ def lesson(robot: ClassroomRobot):
                     safe = False
                 here = robot.degrees(CAM)
                 now = robot.timer()
-                # At 125% speed the motor turns under 240 or 76 degrees in a second.
+                # The medium motor turns up to 296 degrees in a second at 19% and 94 at 6%.
+                # Leave a third more for a full battery and rolling on.
                 # Allow 2 more for drift and 2 for encoder rounding.
-                if here - start > burst * 240 + 4 or (start >= 570 and here - start > burst * 76 + 4.4):
+                if here - start > burst * 384 + 4 or (start >= 570 and here - start > burst * 122 + 4.4):
                     safe = False
                 if (here - start < 8 and start < 570) or here - start < 2:
                     burst = min(0.20, burst + 0.05)
