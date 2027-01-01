@@ -622,15 +622,17 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 39 / 52
 
-**EN** · Mount the motor behind the wheel beam. Pass the black axle through the lower links.
+**EN** · Pin the two red side blocks to the motor. Pin the centre link to the beam. Slide the black 6L axle through all three.
 
-**NB** · Monter motoren bak hjulbjelken. Før den svarte akselen gjennom de nedre leddene.
+**NB** · Fest de to røde sideklossene til motoren med pinner. Fest midtleddet til bjelken. Skyv den svarte 6L-akselen gjennom alle tre.
 
-**RU** · Установите мотор за колёсной балкой. Проденьте чёрную ось через нижние звенья.
+**RU** · Закрепите два красных боковых блока на моторе штифтами. Прикрепите среднее звено к балке. Проденьте чёрную ось 6L через все три детали.
 
-**DE** · Montiere den Motor hinter dem Radträger. Schiebe die schwarze Achse durch die unteren Laschen.
+**DE** · Stecke die roten Seitenblöcke an den Motor und das Mittelstück an den Balken. Schiebe die schwarze 6L-Achse durch alle drei.
 
 3 × `43093` · 2 × `32184` · 1 × `42003` · 1 × `3706`
+
+![39 · 51–52](../../../../../robots/porter/fit.svg)
 
 ![Porter Robot · 39](steps/porter-reference-39.png)
 
@@ -816,15 +818,17 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 51 / 52
 
-**EN** · Fit a tyre to the first rim and slide it onto its axle.
+**EN** · Fit the tyre. Push the wheel inward with the deep side facing out. Check free spin.
 
-**NB** · Tre et dekk på den første felgen og skyv hjulet inn på akselen.
+**NB** · Sett på dekket. Skyv hjulet inn med den dype siden ut. Sjekk at det snurrer fritt.
 
-**RU** · Наденьте шину на первый обод и установите колесо на ось.
+**RU** · Наденьте шину. Сдвиньте колесо внутрь выемкой наружу. Проверьте свободное вращение.
 
-**DE** · Ziehe einen Reifen auf die erste Felge und schiebe das Rad auf die Achse.
+**DE** · Reifen aufziehen. Schiebe das Rad mit der tiefen Seite nach außen auf die Achse. Prüfe den freien Lauf.
 
 1 × `56145` · 1 × `44309`
+
+![39 · 51–52](../../../../../robots/porter/fit.svg)
 
 ![Porter Robot · 51](steps/porter-reference-51.png)
 

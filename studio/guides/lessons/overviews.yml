@@ -28,7 +28,7 @@ porter:
   - ["A crank moves both legs in turn.", "En sveiv beveger beina etter tur.", "Кривошип по очереди двигает ноги.", "Eine Kurbel bewegt beide Beine abwechselnd."]
   - ["The EV3 rides in the cart that the porter pushes.","EV3-en sitter i vogna som bæreren skyver.","Блок EV3 едет в тележке, которую толкает носильщик.","Der EV3 fährt in dem Wagen mit, den der Träger schiebt."]
   - ["Motor A lowers a small tyre on one side to steer.", "Motor A senker et lite dekk på én side for å styre.", "Мотор A опускает маленькую шину с одной стороны для поворота.", "Zum Lenken senkt Motor A auf einer Seite einen kleinen Reifen."]
-  - ["The infrared head reads the direction of the beacon.", "IR-sensoren i hodet leser retningen til senderen.", "ИК-датчик в голове определяет направление на маяк.", "Der Infrarotkopf erkennt die Richtung der Bake."]
+  - ["To follow the beacon, use a computer with Python. Ask an adult to cut two plastic plates.", "Bruk en datamaskin med Python for å følge senderen. Be en voksen skjære to plastplater.", "Для поездки за маяком нужен компьютер с Python. Попросите взрослого вырезать две пластиковые пластины.", "Zum Folgen der Bake brauchst du einen Computer mit Python. Lass zwei Kunststoffplatten von einem Erwachsenen zuschneiden."]
 r3ptar:
   - ["The motor at the back drives the snake forwards and backwards.", "Motoren bak driver slangen fram og tilbake.", "Задний мотор ведёт змею вперёд и назад.", "Der hintere Motor treibt die Schlange vorwärts und rückwärts an."]
   - ["A smaller motor steers it through two gears.", "En mindre motor styrer den med to tannhjul.", "Мотор поменьше поворачивает её с помощью двух шестерёнок.", "Ein kleinerer Motor lenkt sie über zwei Zahnräder."]
