@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="540" viewBox="0 0 940 540">
+<title>Triple Torque · 7 mm / 100 mm ≈ 4°</title>
+<defs>
+ <style>text{font:600 22px sans-serif;fill:#183247;text-anchor:middle}.dim{fill:none;stroke:#274563;stroke-width:2}.card{fill:none;stroke:#b46a25;stroke-width:9;stroke-linejoin:round}.table{stroke:#8ca0ad;stroke-width:3}.board{fill:#006b68}</style>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#274563"/></marker>
+ <g id="stand"><path d="M0 -75H108V-5H210V-75H186V-360H180V-75H108" class="card"/><path d="M87 -82H130V-68H115V-53H101V-68H87Z" fill="#008371" stroke="#00554a" stroke-width="2"/><path d="M180 -378H258V-360H180Z" fill="#d79447" stroke="#854417" stroke-width="2"/><path d="M180 -372H258M180 -366H258" stroke="#854417" stroke-width="1"/></g>
+</defs>
+<rect width="940" height="540" rx="18" fill="#f4f7f8"/>
+<path d="M466 26V512" stroke="#c9d5d9" stroke-width="2"/>
+<text x="45" y="46">1</text><text x="505" y="46">2</text>
+<path class="table" d="M43 414H420M507 414H917"/>
+<path class="board" d="M66 398H396V413H66Z"/>
+<use href="#stand" x="115" y="398"/>
+<path class="dim" d="M325 66V176M373 31V176M325 158H373M315 157H325M373 157H383"/>
+<text x="370" y="207">16 mm</text>
+<path class="dim" d="M196 110L263 110L302 40" marker-end="url(#arrow)"/>
+<text x="121" y="104">20 ×</text>
+<text x="138" y="140">120 × 26 mm</text>
+<path class="dim" d="M105 323H66M80 323V398M68 323H92M68 397H92M115 313V261M300 313V261M115 279H300M115 271V287M300 271V287"/>
+<text x="204" y="264">≈ 62 mm</text>
+<text x="153" y="369">25 mm</text>
+<path class="dim" d="M115 423V476M325 423V476M115 461H325M115 452V470M325 452V470"/>
+<text x="220" y="495">70 mm</text>
+<g transform="translate(558 377) rotate(4)">
+ <path class="board" d="M0 0H300V15H0Z"/>
+ <use href="#stand" x="40"/>
+</g>
+<path d="M788 90Q842 112 866 216" stroke-width="5" class="dim" marker-end="url(#arrow)"/>
+<text x="856" y="103">4°</text>
+<path d="M557 392H600V413H557Z" fill="#e5ad36"/>
+<path class="dim" d="M557 391H526M526 413H557M538 391V413M538 356V389M557 423V476M857 423V476M557 461H857M557 452V470M857 452V470"/>
+<text x="542" y="344">7 mm</text><text x="707" y="495">100 mm</text>
+</svg>

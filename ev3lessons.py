@@ -337,6 +337,11 @@ class TripleTorque(Robot):
                             running = 3
                         else:
                             running = 0
+        # The last permitted move can still reach the white strip.
+        if running == 1:
+            self.wait(0.1)
+            if self.left_border_light() >= 60 or self.right_border_light() >= 60:
+                running = 2
         if running == 3:
             self.motor("A", degrees=5, speed=15)
             if self.left_border_light() >= 60 or self.right_border_light() >= 60:

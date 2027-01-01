@@ -3501,7 +3501,7 @@ triple-torque:
           hint: moduleView
           text: ["Plug a 25 cm cable into the sensor now.\nKeep the free plug above the sensor.\nThe cable is hidden until step 86.", "Koble en kabel på 25 cm til sensoren nå.\nHold den løse pluggen over sensoren.\nKabelen vises først i trinn 86.", "Сейчас подключите кабель длиной 25 см к датчику.\nДержите свободный штекер над датчиком.\nСам кабель показан только с шага 86.", "Stecke jetzt ein 25 cm langes Kabel in den Sensor.\nHalte den freien Stecker über dem Sensor.\nDas Kabel siehst du erst in Schritt 86."]
         - plate: triple-torque-step-75
-          hint: fromFront
+          hint: fromFront secondFront
           text: ["Slide the small L-beam between the two raised ends.\nLine up the three cross holes.\nHold the loose mount until the axle secures it in step 76.", "Skyv den lille L-bjelken mellom de to endene som peker opp.\nRett inn de tre krysshullene.\nHold det løse festet til akslingen låser det i trinn 76.", "Вставьте малый уголок между двумя поднятыми концами.\nСовместите три крестовых отверстия.\nПридерживайте крепление, пока ось не зафиксирует его на шаге 76.", "Schiebe den kleinen Winkelbalken zwischen die beiden aufstehenden Enden.\nRichte die drei Kreuzlöcher aufeinander aus.\nHalte die lose Halterung fest, bis die Achse sie in Schritt 76 sichert."]
         - plate: triple-torque-step-76
           tray: 32073-71:1
