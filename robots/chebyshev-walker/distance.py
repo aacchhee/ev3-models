@@ -67,6 +67,7 @@ def lesson(robot: ClassroomRobot):
         if now > 62 or position < -4 or position > 1805:
             safe = False
         if robot.pressed(HALT) or robot.button_is("center", "pressed"):
+            robot.motor_stop(DRIVE)
             safe = False
         if now - stamp > 0.5:
             if position - previous < 4:

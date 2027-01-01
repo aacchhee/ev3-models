@@ -59,24 +59,28 @@ def lesson(robot: ClassroomRobot):
         if now > 62 or position < -4 or position > 1805:
             safe = False
         if robot.pressed(HALT) or robot.button_is("center", "pressed"):
+            robot.motor_stop(DRIVE)
             safe = False
-        gap = robot.distance(RANGE, "mm")
-        if gap < 30 or gap > 2400:
-            safe = False
-        if safe and gap < 180:
-            wall = True
-            safe = False
-        # A slow false echo can still pass the half-turn change check.
-        # Budget 0.36 mm per degree and retain room in front of the eyes.
-        if safe and start_gap == 0:
-            start_gap = gap
-        if safe and position * 0.36 + 110 >= start_gap:
-            safe = False
-        if safe and position >= next_mark:
-            if next_mark > 0 and sample - gap < 12:
+        # A stop request goes straight to the brake, without another sensor read.
+        if safe:
+            gap = robot.distance(RANGE, "mm")
+            if gap < 30 or gap > 2400:
                 safe = False
-            sample = gap
-            next_mark = position + 180
+            if safe and gap < 180:
+                wall = True
+                safe = False
+            # A slow false echo can still pass the half-turn change check.
+            # Budget 0.36 mm per degree and retain room in front of the eyes.
+            if safe and start_gap == 0:
+                # Keep the measured setup as a second, independent ceiling.
+                start_gap = min(gap, 400)
+            if safe and position * 0.36 + 110 >= start_gap:
+                safe = False
+            if safe and position >= next_mark:
+                if next_mark > 0 and sample - gap < 12:
+                    safe = False
+                sample = gap
+                next_mark = position + 180
         if now - stamp > 0.5:
             if position - previous < 4:
                 safe = False

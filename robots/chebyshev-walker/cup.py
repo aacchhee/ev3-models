@@ -62,14 +62,17 @@ def lesson(robot: ClassroomRobot):
         if now > 62 or position < -4 or position > 1805:
             safe = False
         if robot.pressed(HALT) or robot.button_is("center", "pressed"):
+            robot.motor_stop(DRIVE)
             safe = False
-        slope = robot.angle(GYRO)
-        if slope < 0:
-            slope = 0 - slope
-        if slope > peak:
-            peak = slope
-        if peak > 6:
-            safe = False
+        # A stop request goes straight to the brake, without another sensor read.
+        if safe:
+            slope = robot.angle(GYRO)
+            if slope < 0:
+                slope = 0 - slope
+            if slope > peak:
+                peak = slope
+            if peak > 6:
+                safe = False
         if now - stamp > 0.5:
             if position - previous < 4:
                 safe = False

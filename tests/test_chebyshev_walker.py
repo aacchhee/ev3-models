@@ -46,9 +46,9 @@ class WalkerTests(TestCase):
             angle = self.walk(name)
             self.assertGreaterEqual(angle, count * 360)
             self.assertLess(angle, count * 360 + 2)
-        # A distant wall with slow progress exercises the five-turn cap.
+        # A falsely distant wall must still respect the 400 mm setup.
         approach = [[second, 980 - 5 * second] for second in range(50)]
-        self.assertAlmostEqual(self.walk("obstacle", distance2=approach), 1800, delta=2)
+        self.assertAlmostEqual(self.walk("obstacle", distance2=approach), 806, delta=3)
         self.assertLess(self.walk("obstacle", distance2=400), 185)
 
     def test_quarter_turn_on_floor(self):
@@ -57,6 +57,31 @@ class WalkerTests(TestCase):
         self.assertEqual(self.walk("distance", button0=keys, touch3=[[.5, 1]]), 0)
         self.assertLess(self.walk("distance", button0=keys + [[2, 2]]), 30)
         self.assertEqual(self.walk("distance", button0=[[0, 1],[1, 0],[2, 2]]), 0)
+
+    def test_stop_precedes_next_measurement(self):
+        class StopOnPower(FullTrace):
+            stopped_at = None
+
+            def read(self, kind, port=0):
+                if self.stopped_at is not None and self.running and kind in ("distance", "angle"):
+                    raise AssertionError("Measurement while waiting for brake")
+                if self.running and kind == self.trigger:
+                    self.stopped_at = self.now
+                    return 2 if kind == "button" else 1
+                return super().read(kind, port)
+
+        for name in ("obstacle", "cup", "distance"):
+            source = (FOLDER / (name + ".py")).read_text()
+            program = from_python(source, wrapper_module="studio")
+            for trigger in ("touch", "button"):
+                with self.subTest(name=name, trigger=trigger):
+                    sim = StopOnPower({"button0": [[.1, 3], [.3, 0]], "distance2": 400})
+                    sim.trigger = trigger
+                    result = Machine(program, sim).run(95)
+                    self.assertTrue(result["complete"])
+                    self.assertIsNotNone(sim.stopped_at)
+                    self.assertFalse(sim.running)
+                    self.assertIn([sim.stopped_at, "stop", "B", "brake"], sim.trace)
 
     def test_stops(self):
         self.assertLess(self.walk("distance", button0=[[.1, 3], [.3, 0], [1, 2]]), 40)
@@ -216,17 +241,18 @@ class WalkingOutputTests(TestCase):
         class SlowEcho(LoadedFloor):
             def read(self, kind, port=0):
                 if kind == "distance":
-                    return round(400 - .12*self.position["B"])
+                    return round(initial - .12*self.position["B"])
                 return super().read(kind,port)
-        floor = SlowEcho()
-        code = (FOLDER/"obstacle.py").read_text()
-        result = Machine(from_python(code,wrapper_module="studio"),floor).run(95)
-        self.assertTrue(result["complete"])
-        self.assertFalse(result["variables"]["wall"] or result["variables"]["safe"])
-        self.assertFalse(floor.running)
-        self.assertLess(floor.mm,300)
-        self.assertGreater(floor.mm,200)
-        self.assertLess(floor.position["B"],815)
+        for initial in (400, 800):
+            floor = SlowEcho()
+            code = (FOLDER/"obstacle.py").read_text()
+            result = Machine(from_python(code,wrapper_module="studio"),floor).run(95)
+            self.assertTrue(result["complete"])
+            self.assertFalse(result["variables"]["wall"] or result["variables"]["safe"])
+            self.assertFalse(floor.running)
+            self.assertLess(floor.mm,300)
+            self.assertGreater(floor.mm,200)
+            self.assertLess(floor.position["B"],815)
 
     def test_false_motion_and_stall(self):
         for name in ("distance", "cup", "obstacle"):

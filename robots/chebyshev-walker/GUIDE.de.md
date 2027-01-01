@@ -20,6 +20,10 @@ Für distance.py brauchst du ein 500-mm-Lineal und eine Kamera.
 
 Die Augen an 2 zeigen nach vorn. Der große Motor an B treibt die hintere Achse an. Gyro 1 misst die seitliche Neigung.
 
+Ausschalten. B abziehen. Hebe den Roboter an. Stelle beide Stifte an der Bildschirmseite nach hinten wie in 97 und beide gegenüber nach vorn wie in 142. Absetzen und loslassen.
+
+Prüfe beide Lücken zwischen den Fußspitzen. Halte eine lose gelbe Halbbuchse daneben. Sie ist 4 mm breit. Finger weg vom Spalt. Anheben und die Kurbel eine halbe Runde drehen. Wiederholen. Unter 4 mm? Stopp. Prüfe Stifte und Achsen der Knöchel. Entferne Haftband von den Sohlen.
+
 Versuche es ohne Becher. Halte in Schritt 144 den Knöchel und wackle an der Spitze. Bei einem Klicken drücke die beiden blauen Stifte und die graue Kreuzachse nach. Prüfe bei Schleifen, ob die kurzen Arme nach oben zeigen. Teste von Hand, bevor du B anschließt.
 
 Vor dem Laden ausschalten. Die Buchse liegt unter 1–4. Halte Kabel fern. Zum Wechseln von Akku oder sechs AA-Zellen siehe 152–154.
@@ -60,7 +64,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 ![3](guide/3.webp)
 
 1. Halte die 3L Achsen in Loch 2 und 9.
-2. Hinten schließen sie bündig ab.
+2. Halte die Enden hinten bündig, bis beide Sensoren sitzen.
 
 ## 4 / 151
 
@@ -420,29 +424,31 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ## 47 / 151
 
-<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652
+<img src="../../studio/guides/own/parts/3707-0.webp" width="73" alt="3707"> **1×** 3707 <img src="../../studio/guides/length-8.svg" width="25" alt="8">  <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
 ![47](guide/47.webp)
 
-1. Halte den Abstandssensor zwischen die Balken.
-2. Die Augen schauen nach vorn und die Buchse zum Motor.
+1. Stecke die 8L-Achse ins letzte Loch des nahen 9L-Balkens und durch den 5L-Balken.
+2. Hebe einen 3L-Balken von unten an. Schiebe die Achse durchs hintere Loch.
+3. Stoppe bündig mit der Innenseite.
 
 ## 48 / 151
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+<img src="../../studio/guides/own/parts/95652-15.webp" width="73" alt="95652"> **1×** 95652  <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
 ![48](guide/48.webp)
 
-1. Schiebe je einen 3L Balken von unten neben den Sensorfuß.
-2. Halte beide 5L-Balken gerade und richte die Löcher aus.
+1. Senke den Sensor ab. Augen nach vorn, Buchse zum Motor.
+2. Schiebe die Achse durch den Fuß. Hebe den zweiten 3L-Balken von unten an.
+3. Schiebe sie durchs hintere Loch und die beiden fernen Balken. Zentriere die Achse.
 
 ## 49 / 151
 
-<img src="../../studio/guides/own/parts/3707-0.webp" width="73" alt="3707"> **1×** 3707 <img src="../../studio/guides/length-8.svg" width="25" alt="8">  <img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
+<img src="../../studio/guides/own/parts/3706-0.webp" width="73" alt="3706"> **1×** 3706 <img src="../../studio/guides/length-6.svg" width="25" alt="6">
 
 ![49](guide/49.webp)
 
-1. Zentriere die hintere 8L Achse durch sieben Lagen.
+1. Richte die fünf vorderen Löcher aus.
 2. Zentriere die vordere 6L Achse durch fünf Lagen.
 
 ## 50 / 151
@@ -467,9 +473,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![52](guide/52.webp)
 
-1. Schiebe eine 9L-Achse durch den Motor und eine durch Loch 3 von hinten an jeder grauen Schiene.
-2. Zentriere beide mit je einem Lochabstand Überstand an jedem Ende.
-3. Zentriere die 10L-Achse in Loch 7 von hinten mit je 1½ Lochabständen Überstand.
+1. 9L in Motor und Loch 3 von hinten. Je 8 mm Überstand.
+2. 10L in Loch 7 von hinten. Je 12 mm Überstand.
+3. Leg den Rahmen mit waagerechten Achsen ab. Prüfe sie vor jeder Montage.
 
 ## 53 / 151
 
@@ -477,9 +483,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![53](guide/53.webp)
 
-1. Setze zuerst den Akku oder sechs AA-Zellen ein.
-2. Richte A–D zu den Augen und drücke die vier Löcher der Rückseite auf die Pins.
-3. Stecke das Kabel aus Schritt 5 jetzt in 3. Klebe die Schlaufe hinter dem Gyro fern der Beine fest.
+1. Akku oder sechs AA-Zellen einsetzen.
+2. A–D zu den Augen. Drücke die Rückseite auf alle vier Stifte.
+3. Stecke das Kabel aus 5 in 3. Halte es hinter dem Kreisel.
 
 ## 54 / 151
 
@@ -779,8 +785,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![87](guide/87.webp)
 
-1. Beginne mit dem hinteren Fuß.
-2. Stecke die langen Enden von außen durch die unteren Ecken.
+1. Hinterer Fuß. Schieb die langen Stiftenden von hinten hinein.
+2. Der gebogene Balken zeigt später zum anderen Fuß.
 
 ## 88 / 151
 
@@ -789,6 +795,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 ![88](guide/88.webp)
 
 1. Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.
+2. Der Ring zeigt die Fußspitze. Sie reicht unter den EV3.
 
 ## 89 / 151
 
@@ -825,8 +832,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![92](guide/92.webp)
 
-1. Beginne mit dem vorderen Fuß.
-2. Stecke die langen Enden von außen durch die unteren Ecken.
+1. Vorderer Fuß. Schieb die langen Enden von vorn bei den Augen hinein.
+2. Die gebogenen Balken zeigen später zueinander.
 
 ## 93 / 151
 
@@ -835,6 +842,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 ![93](guide/93.webp)
 
 1. Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.
+2. Der Ring zeigt die Fußspitze. Sie reicht unter den EV3.
 
 ## 94 / 151
 
@@ -862,17 +870,17 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![96](guide/96.webp)
 
-1. Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.
-2. Schiebe die 3L-Achse bündig durch Kreuz und Sohle.
-3. Bitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten.
+1. Winkel auf die Fersenstifte. Kurzes Ende hoch.
+2. 3L durch Kreuz und Sohle. Enden bündig.
+3. Helfer prüft 52 und stützt die Gegenseite.
 
 ## 97 / 151
 
 ![97](guide/97.webp)
 
 1. Hebe die Füße an. Beide Kurbelzapfen zeigen von den Augen weg.
-2. Richte vor dem Andrücken beide roten Kreuze und den hinteren Pin aus.
-3. Nimm das vorletzte Loch der vorderen Schwinge. Schiebe die Seite gerade auf.
+2. Innenansicht. Enden stützen. Beide Kreuze und hinteren Stift ausrichten.
+3. Drücke gerade ins vorletzte Loch der vorderen Schwinge.
 
 ## 98 / 151
 
@@ -1181,8 +1189,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![132](guide/132.webp)
 
-1. Beginne mit dem hinteren Fuß.
-2. Stecke die langen Enden von außen durch die unteren Ecken.
+1. Hinterer Fuß. Schieb die langen Stiftenden von hinten hinein.
+2. Der gebogene Balken zeigt später zum anderen Fuß.
 
 ## 133 / 151
 
@@ -1191,6 +1199,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 ![133](guide/133.webp)
 
 1. Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.
+2. Der Ring zeigt die Fußspitze. Sie reicht unter den EV3.
 
 ## 134 / 151
 
@@ -1227,8 +1236,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![137](guide/137.webp)
 
-1. Beginne mit dem vorderen Fuß.
-2. Stecke die langen Enden von außen durch die unteren Ecken.
+1. Vorderer Fuß. Schieb die langen Enden von vorn bei den Augen hinein.
+2. Die gebogenen Balken zeigen später zueinander.
 
 ## 138 / 151
 
@@ -1237,6 +1246,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 ![138](guide/138.webp)
 
 1. Zähle am 13L-Balken von der äußeren Ferse ab Loch 2 und 6. Drücke sie auf die Stifte.
+2. Der Ring zeigt die Fußspitze. Sie reicht unter den EV3.
 
 ## 139 / 151
 
@@ -1264,17 +1274,17 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![141](guide/141.webp)
 
-1. Setze den Winkelbalken auf die Fersenstifte, kurzes Ende nach oben.
-2. Schiebe die 3L-Achse bündig durch Kreuz und Sohle.
-3. Bitte jemanden, die drei Achsen beim Ansetzen am anderen Ende festzuhalten.
+1. Winkel auf die Fersenstifte. Kurzes Ende hoch.
+2. 3L durch Kreuz und Sohle. Enden bündig.
+3. Helfer prüft 52 und stützt die Gegenseite.
 
 ## 142 / 151
 
 ![142](guide/142.webp)
 
 1. Halte das erste Paar unten. Beide neuen Zapfen zeigen zu den Augen.
-2. Richte vor dem Andrücken beide roten Kreuze und den hinteren Pin aus.
-3. Nimm das vorletzte Loch der vorderen Schwinge. Schiebe die Seite gerade auf.
+2. Innenansicht. Enden stützen. Beide Kreuze und hinteren Stift ausrichten.
+3. Drücke gerade ins vorletzte Loch der vorderen Schwinge.
 
 ## 143 / 151
 
@@ -1289,16 +1299,16 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![144](guide/144.webp)
 
-1. Strom aus. Prüfe das Kabel. Dreh von Hand einmal angehoben und einmal am Boden.
-2. Prüfe beide Wechsel. Die Füße dürfen weder einander noch den EV3 berühren.
-3. Bei Klemmen oder Verdrehen Stifte und Querachse neu einsetzen.
+1. Aus. B abziehen. Die markierte Buchse weiter weg vom Pfosten anschieben.
+2. Finger außen lassen. Rechtzeitig anhalten und das Ende wechseln.
+3. Eine Runde angehoben, eine am Boden. Bei Reiben oder unter 4 mm Zehenabstand anhalten. Siehe Projekte.
 
 ## 145 / 151
 
 ![145](guide/145.webp)
 
-1. Folge dem Stangenende. Es läuft fast gerade und hebt dann ab.
-2. Unten läuft der Zapfen zu den Augen, die Füße streichen zurück.
+1. Beobachte das eingekreiste Ende. Es läuft fast waagerecht zurück und hebt sich auf dem Rückweg.
+2. Am tiefsten Punkt läuft der Kurbelstift zu den Augen. Der belastete Fuß bewegt sich zurück.
 
 ## 146 / 151
 
@@ -1313,7 +1323,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 ![147](guide/147.webp)
 
 1. Verbinde den unteren Gyrosensor mit 1 über 25 cm.
-2. Halte die Schlaufe hinter dem EV3 zwischen den Beinen.
+2. Biege die Schlaufe nach hinten zwischen die Beine. Bleib über der Unterkante des EV3.
 
 ## 148 / 151
 
@@ -1327,25 +1337,25 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![149](guide/149.webp)
 
-1. Verbinde die Augen mit 2. Lege das 35 cm lange Kabel flach an die Akkuseite des Motors.
-2. Klebe lose Bögen am festen Rahmen fern von Kurbeln und Ladebuchse fest.
-3. Drehe vor dem Einschalten von Hand.
+1. Augen an 2, 35 cm. Flach an die Batterieseite des Motors legen.
+2. Klebe die Schlaufen an den Gehäusen fest. Halte sie zwischen den Beinen über der EV3-Unterkante.
+3. Strom aus. Zieh B ab. Wiederhole 144. Prüfe die Schlaufen und steck B wieder ein.
 
 ## 150 / 151
 
 ![150](guide/150.webp)
 
-1. Nur für cup.py nach zwei Läufen ohne Last. Kein Wasser.
+1. Erster Lauf? Weiter bei 151. Nach zwei leeren Läufen ausschalten. 400 mm freihalten.
 2. Lege die Karte auf die flache Motorfläche vor der erhöhten Kante.
-3. Klebe den trockenen Becher beidseitig über die Karte am Motor fest.
+3. Trockenen Becher beidseitig festkleben. Kabelband sitzen lassen.
 
 ## 151 / 151
 
 ![151](guide/151.webp)
 
-1. Starte distance.py auf ebenem, freiem Boden ohne Becher.
-2. Hände weg. Drück links (oben) für eine Vierteldrehung.
-3. Rückwärts oder fest? Drück Rot. Kein Neustart. Nur bei Vorwärtsfahrt weiter zum Zurücksetzen in den Projekten.
+1. Ohne Becher. Modelldateien unten → distance.py. Brick Studio → Code öffnen.
+2. Freier Boden. Starten und links (oben) für ¼ Runde drücken. Abstand halten.
+3. Rückwärts oder fest? Roter Stopp. Nur mit etwa 32 mm vorwärts und Est. mm weiter. Siehe Projekte.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Chebyshev-Walker)
 
@@ -1355,34 +1365,41 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · P. L. C
 
 ![152](guide/152.webp)
 
-1. Schalte aus und nimm den Becher ab.
-2. Löse B, 1, 2 und 3 am EV3. Entferne das Klebeband am Gehäuse.
+1. Aus. Becher und Karte abnehmen.
+2. B, 1, 2 und 3 am EV3 lösen. Klebeband vom Gehäuse abziehen.
+3. Stecker beiseite. Helfer hält Rahmen mit den Füßen über dem Tisch.
 
 ## 153 · 2 / 3
 
 ![153](guide/153.webp)
 
-1. Stütze den Rahmen wie in Schritt 97 mit den Füßen auf der Displayseite unten ab.
-2. Entferne die dünne Buchse aus Schritt 98.
-3. Ziehe die ganze Seite gerade ab.
+1. Kurbeln auf der Displayseite wie in 97 nach hinten.
+2. Markierte Buchse von außen etwa 6 mm anheben.
+3. Gleiche Lücken an beiden EV3-Enden? So halten.
 
 ## 154 · 3 / 3
 
 ![154](guide/154.webp)
 
-1. Ziehe den EV3 seitlich von vier Stiften.
-2. Setze Akku oder sechs AA-Zellen ein und schließe den Deckel.
-3. Wiederhole 53, 97–98 und 144–149.
+1. Helfer drückt von hinten. EV3 gerade herausnehmen. Hakt er, neu ausrichten.
+2. Akku oder 6 AA mit Deckel wechseln. Wie in 53 auf vier Stifte setzen.
+3. Stellung wie in 97. Wiederhole 144–149. Nur am EV3 anschließen.
 
 ## Projekte
+
+Ausschalten. B abziehen. Hebe den Roboter an. Stelle beide Stifte an der Bildschirmseite nach hinten wie in 97 und beide gegenüber nach vorn wie in 142. Absetzen und loslassen.
+
+Prüfe beide Lücken zwischen den Fußspitzen. Halte eine lose gelbe Halbbuchse daneben. Sie ist 4 mm breit. Finger weg vom Spalt. Anheben und die Kurbel eine halbe Runde drehen. Wiederholen. Unter 4 mm? Stopp. Prüfe Stifte und Achsen der Knöchel. Entferne Haftband von den Sohlen.
+
+Versuche es ohne Becher. Halte in Schritt 144 den Knöchel und wackle an der Spitze. Bei einem Klicken drücke die beiden blauen Stifte und die graue Kreuzachse nach. Prüfe bei Schleifen, ob die kurzen Arme nach oben zeigen. Teste von Hand, bevor du B anschließt.
 
 ### Schrittlänge messen
 
 Lade distance.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
-Nur wenn die Augen vorwärts liefen, schalte aus und zieh B ab. Heb die Füße an. Stell die Kurbeln am Bildschirm nach hinten und die beiden anderen zu den Augen. Schließ B an. Am Boden distance.py neu starten und rechts drücken. Filme zwei freie Läufe neben einem 500-mm-Lineal.
+Prüfe nach Links die Vorwärtsbewegung und Est. mm. Schalte aus und zieh B ab. Stopped mm oder kein Vorwärtsgang? Prüfe, ob etwas schleift. Wiederhole ab 144 und versuche Links erneut. Heb nach erfolgreicher Probe die Füße an. Stell die Kurbeln am Bildschirm nach hinten und die anderen zu den Augen. Schließ B an. Am Boden distance.py neu starten und rechts drücken. Filme zwei freie Läufe neben einem 500-mm-Lineal.
 
-Prüfe jedes Mal sechs Wechsel und mindestens 300 mm am selben Rahmenpin. Ideal sind 384 mm. Wiederhole 144 mit Haftband und entferne es, wenn ein Fuß hakt. Teile den Weg für stride_mm durch drei.
+Nur mit Est. mm und mindestens 1080 unter Motor deg zählt der Lauf. Prüfe jedes Mal sechs Wechsel und mindestens 300 mm am selben Rahmenpin. Ideal sind 384 mm. Für stride_mm teile den Mittelwert beider Läufe durch drei. Rutschen die Füße? Probiere Haftband. Wiederhole 144. Hakt ein Fuß, nimm das Band ab.
 
 ### Vor der Wand anhalten
 
@@ -1396,9 +1413,9 @@ Prüfe, ob der Abstand unter 180 mm liegt. Auch Echoverlust, zu wenig Fortschrit
 
 Lade cup.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
-Befestige den trockenen Becher wie in Schritt 150. Drücke Rechts und lass los. Vier Sekunden ruhig halten.
+Schalte aus. Stelle den Roboter auf ebenen Boden, von der Wand weg. Lass vor den Augen 400 mm frei. Befestige den trockenen Becher wie in 150. Starte cup.py. Drücke rechts. Lass los und tritt während der vier Sekunden Wartezeit zurück.
 
-Hält der Becher zwei Umdrehungen? Über 6° stoppt der Läufer. Lies den Höchstwert innerhalb von 25 Sekunden ab.
+Bleibt der Becher zwei Runden stehen? Peak deg zeigt die größte Seitenneigung gegenüber dem Start. Über 6° hält der Roboter an. Lies den Wert innerhalb von 25 Sekunden ab.
 
 ## Modelldateien
 
