@@ -30,19 +30,47 @@ meta[0x8298] = ('Markus Boege, Team SAPfinity. EV3Lessons.com. Redrawn by Brick 
 def save(im, key):
     im.save(out / (str(key)+'.webp'), quality=92, exif=meta)
 
+def lead_views(image, wiring, key):
+    # Keep each new lead counted once, after the plug details.
+    full = append_wiring(image, wiring, parts, [key])
+    box = full.crop((0, 0, 356, 94))
+    box = box.resize((534, 141), Image.Resampling.LANCZOS)
+    return v.stack(full.crop((0, 94, full.width, full.height)), box)
+
 def removal(ids, moves, eye):
     old = [parts[k] for k in parts if k not in ids and all(k not in group for group, _ in moves)]
     free = [(*parts[k], np.array(delta)) for group, delta in moves for k in group]
     arrows = []
     for group, delta in moves:
         centre = parts[group[0]][2][:3,3]
-        arrows.append((centre + np.multiply(delta,.23), centre + np.multiply(delta,.75)))
+        # The loose pieces move towards the builder. Keep the removal
+        # arrows in front, on the projection of each actual travel line.
+        front = v.draw.camera(eye)[2] * 600
+        if delta[1]:
+            # The braces are already pulled sideways in the first view.
+            start = centre + front + [delta[0], 0, 0]
+            arrows.append((start + [0, -9, 0], start + [0, delta[1]*.64, 0]))
+        else:
+            arrows.append((centre + front, centre + front + delta))
     return v.trim(v.draw.step(tmp/'service.png', None, old, free, eye, arrows=arrows,
                               boxparts=[], W=1450, H=1200))
 
 def draw(n, frame):
     step = frame.step
     name = step['id']
+    if name in ("rail-ends", "rail-lock"):
+        # Join one loose rail, then lock it before turning to the opposite side.
+        side = -1 if name == "rail-ends" else 1
+        rail = step_plan.Frame(step, frame.before, frame.pull[:1], frame.assembled)
+        lock = step_plan.Frame(dict(step, join=[], eye=[side*.6, 1, .5]),
+                               frame.before + step["join"], frame.pull[1:], frame.assembled)
+        panels = []
+        for phase in (rail, lock):
+            view = v.view(phase, parts, {})
+            if view[-1]:
+                missing.append((n, view[-1]))
+            panels.append(v.draw_step(tmp/f'{n}.png', plan, parts, phase, {}, view, False))
+        return v.stack(*panels)
     if name == 'release':
         sideways = removal([], [([199],[-24,0,0]),([202],[24,0,0])], [.3,-.54,1])
         raised = removal([], [([199],[-24,-170,0]),([202],[24,-170,0])], [.3,-.54,1])
@@ -71,17 +99,68 @@ def draw(n, frame):
         scene = v.view(frame, parts, settings)
     if scene[-1]:
         missing.append((n, scene[-1]))
-    if name == "gear-stack":
+    if name in ("pinion", "gear-stack", "first-wheel", "second-wheel"):
         settings = dict(settings)
         pair = v.orientation(settings.pop("orientation"), parts)
-    im = v.draw_step(tmp/f'{n}.png', plan, parts, frame, settings, scene, False)
-    if name == 'gear-stack':
+    if name == "roller":
+        # Show the entry face before fitting the short axle below the long one.
+        rail = step_plan.Frame(step, frame.before, frame.pull[:3], frame.assembled)
+        upper = v.view(rail, parts, settings)
+        lower = step_plan.Frame(dict(step, eye=[.75, .35, -.52]),
+                                [20, 25, 27], frame.pull[3:], frame.assembled)
+        wheel = v.view(lower, parts, {})
+        if upper[-1] or wheel[-1]:
+            missing.append((n, upper[-1] + wheel[-1]))
+        # The split cross block has two outer mouths on the same axis.
+        from collections import namedtuple
+        Mouth = namedtuple("Mouth", "centre arm")
+        entry = np.array([-100.,0.,-280.])
+        if not any(np.allclose(p,entry) for p,_,_ in upper[2]):
+            upper[2].append((entry, np.array([-1.,0.,0.]),
+                             Mouth(tuple(entry), (0.,1.,0.))))
+        top = v.draw_step(tmp/'rail.png', plan, parts, rail, {}, upper, False)
+        bottom = v.draw_step(tmp/'roller.png', plan, parts, lower, {}, wheel, False)
+        detail = v.framed(v.section(settings["section"], parts))
+        seated = v.framed(v.section(dict(axle=26, parts=[20,28], eye=[0,0,1],
+                                           size=[560,377], scale=6), parts))
+        return v.stack(top, detail, v.beside(bottom,seated))
+    if name in ("red-rails", "roller-shaft", "tail-lock"):
+        # Keep the insertion views large enough to count holes on narrow screens.
+        panels = []
+        for eye in scene[4]:
+            single = (*scene[:4], [eye], scene[-1])
+            panels.append(v.draw_step(tmp/f'{n}.png', plan, parts, frame, {}, single, False))
+        detail = v.framed(v.section(settings["section"], parts))
+        return v.stack(panels[0], *(v.framed(a) for a in panels[1:]), detail)
+    wiring = plan
+    if name in ('middle-lead', 'brick', 'side-pins', 'braces'):
+        route = dict(plan['routes']['A'], loose=True,
+                     points=plan['drawing']['middle-lead']['loosePoints'])
+        wiring = dict(plan, routes={'A':route})
+    im = v.draw_step(tmp/f'{n}.png', wiring, parts, frame, settings, scene, False)
+    if name == 'bends':
+        checks = [v.section(dict(axle=pin, parts=[beam], eye=[0,0,1],
+                                 size=[320,400], scale=5), parts)
+                  for pin,beam in ((97,70), (95,47))]
+        return v.beside(im, v.framed(v.beside(*checks)))
+    if name in ('pinion', 'gear-stack', 'first-wheel', 'second-wheel'):
+        if name == 'pinion':
+            # Keep the axle and motor nose large enough to see the teeth.
+            panels = [pair.crop((x,0,x+510,744)) for x in (0,pair.width//2)]
+            pair = Image.new("RGB", (1040,744), "white")
+            for i, panel in enumerate(panels):
+                pair.paste(panel,(530*i,0))
         im = v.stack(im, pair)
     if name == 'brick':
         im = v.beside(v.stack(power_panel(tmp/'pack.png', np.eye(4)),
                               power_panel(tmp/'aa.png', np.eye(4), aa=True)), im)
-    if name.startswith('lead-'):
-        im = append_wiring(im, plan, parts, [step['routes'][-1]])
+    if name == 'middle-lead':
+        im = lead_views(im, wiring, 'A')
+    elif name == 'lead-a':
+        incoming = dict(plan, routes={'A':dict(plan['routes']['A'],ends=[1])})
+        im = append_wiring(im, incoming, parts, ['A'], [])
+    elif name.startswith('lead-'):
+        im = lead_views(im, plan, step['routes'][-1])
     if name == 'disconnect':
         local = {**plan, 'routes': {k:dict(r, ends=[1]) for k,r in plan['routes'].items()}}
         im = append_wiring(im, local, parts, step['routes'], [], unplug=True)

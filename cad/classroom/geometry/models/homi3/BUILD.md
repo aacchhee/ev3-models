@@ -29,6 +29,8 @@ The drive tyres reach 54 LDraw units below the axle. The rear roller reaches the
 
 The ground check assumes both battery masses stay within that compression allowance. Measure the actual black and white readings under the fitted battery. A different floor or tyre can change the contrast. Allow at least 25 points. The 20° pulses give at most 7.54 mm per outer wheel before slip. B is left and C right when facing the gear end. A bright spot steers right toward black, a dark spot left toward white. The Studio files use negative for left. The Python profile uses positive for left. Keep the wheel order unchanged.
 
+Seat the medium motor end before fitting the EV3. The plug latch is tucked under the rechargeable pack once mounted. In steps 62–65 let the free end pass between the left posts and behind the brace. The temporary path in the drawing uses about 24.4 cm including both plugs. In 66 bring it round the brace before the white panels go on.
+
 The nominal paths with both keyed ends are 23.90 cm (A), 31.90 cm (B), 30.53 cm (C) and 24.33 cm (1). Let slack bow out above the wheels. Keep the loop from B above the lead from 1. Check that neither is taut and that the charger and USB plug can be inserted without pushing a cable against the wheel.
 
 ## Bridge retention
