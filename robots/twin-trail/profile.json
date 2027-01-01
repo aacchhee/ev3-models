@@ -1,0 +1,24 @@
+{
+  "id": "twin-trail",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/642-skid00-the-lego-mindstorms-ev3-snowmobile-robot",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "twin-trail",
+      "name": "Twin Trail",
+      "kit": 45544,
+      "lesson": "twin-trail",
+      "ports": {
+        "A": "medium",
+        "B": "large"
+      },
+      "optional": "",
+      "roles": {
+        "A": "steering",
+        "B": "drive"
+      }
+    }
+  ]
+}

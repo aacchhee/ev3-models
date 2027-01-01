@@ -1,0 +1,25 @@
+{
+ "name": "Twin Trail",
+ "sets": [
+  "45544"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [],
+ "overview": [
+  "Two tracks drive a sled through two bends.\nThe small wheels carry the skis and grip the floor.\nThe medium motor holds each bend while the large motor drives.",
+  "To belter driver en slede gjennom to svinger.\nSmåhjulene bærer skiene og griper i gulvet.\nDen mellomstore motoren holder svingen mens den store driver.",
+  "Две гусеницы ведут сани по двум поворотам.\nМаленькие колёса поддерживают лыжи и цепляются за пол.\nСредний мотор удерживает поворот, пока большой ведёт сани.",
+  "Zwei Ketten treiben einen Schlitten durch zwei Kurven.\nKleine Räder tragen die Ski und greifen am Boden.\nDer mittlere Motor hält die Lenkung, während der große antreibt."
+ ],
+ "before_you_start": [
+  "Fit the charged pack first. The skis point forwards. Count holes from the rear unless the step says otherwise.\nClear 2 m by 1 m of dry, hard floor. Keep hands and hair clear. Never use snow.\nCentre the skis before every run. Follow PYTHON.md to build and load TwinTrail.rbf. Stand to the side.\nWatch for two opposite bends and a short reverse. If you see Check axles, switch off. Check the tracks, steering and plugs before trying again.",
+  "Sett inn det ladede batteriet først. Skiene peker fremover. Tell hull bakfra hvis ikke annet står i trinnet.\nRydd 2 × 1 m på et tørt, hardt gulv. Hold hender og hår unna. Ikke bruk snø.\nRett opp skiene før hver tur. Følg PYTHON.md for å lage og laste inn TwinTrail.rbf. Stå til siden.\nSe etter to motsatte svinger og en kort rygging. Slå av ved Check axles. Sjekk belter, styring og plugger før neste forsøk.",
+  "Сначала установите заряженный аккумулятор. Лыжи направлены вперёд. Считайте отверстия сзади, если не сказано иначе.\nОсвободите 2 × 1 м сухого твёрдого пола. Уберите руки и волосы. Не ставьте сани на снег.\nСтавьте лыжи прямо перед каждым запуском. Соберите и загрузите TwinTrail.rbf по инструкции PYTHON.md. Встаньте сбоку.\nСледите за поворотами в обе стороны и коротким задним ходом. При Check axles выключите питание. Проверьте гусеницы, руль и штекеры перед повтором.",
+  "Setze zuerst den geladenen Akku ein. Die Ski zeigen nach vorn. Zähle die Löcher von hinten, falls im Schritt nichts anderes steht.\nRäume 2 × 1 m trockenen festen Boden frei. Halte Hände und Haare fern. Fahre nie im Schnee.\nRichte die Ski vor jeder Fahrt gerade aus. Erstelle und übertrage TwinTrail.rbf nach PYTHON.md. Bleib an der Seite.\nAchte auf zwei Gegenkurven und eine kurze Rückfahrt. Schalte bei Check axles aus. Prüfe vor dem nächsten Versuch Ketten, Lenkung und Stecker."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}
