@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="523" viewBox="0 0 880 523">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="750" viewBox="0 0 880 750">
 <title>3a · mm</title>
-<rect width="880" height="523" fill="white"/>
+<rect width="880" height="750" fill="white"/>
 <g fill="#1b374d" font-family="sans-serif" font-size="19">
 <text x="16" y="29">3a · mm</text><text x="115" y="29">71 / 66</text><text x="360" y="29">35 / 29</text><text x="585" y="29">2 × 12</text>
 <path fill="#657786" d="M40 196H100V249H180V196H240V267H40Z M296 196H356V201H436V196H496V267H296Z"/>
@@ -25,4 +25,14 @@
 <path d="M575 388V445H617M790 388V445H748" stroke="#008152" stroke-width="12" fill="none"/>
 <path d="M560 404H590M775 404H805M600 427V463M765 427V463" stroke="#14294d" stroke-width="3"/>
 <path d="M683 344V478" stroke="#1661ac" stroke-width="4"/><path d="M683 496L671 474H695Z" fill="#1661ac"/>
+<text x="16" y="550">3b · mm</text>
+<g stroke="#1b374d" stroke-width="2">
+<rect x="168" y="644" width="400" height="80" rx="38" fill="#657786"/>
+<circle cx="210" cy="684" r="26" fill="white"/>
+<circle cx="290" cy="684" r="26" fill="white"/>
+<rect x="310" y="564" width="400" height="120" fill="#fae1bf" fill-opacity=".87" stroke="#914411"/>
+<path d="M568 724H790M710 684H790M765 684V724M758 692L765 684L772 692M758 716L765 724L772 716" fill="none"/>
+</g><text x="785" y="711" font-weight="bold">4</text>
+<text x="454" y="607">40 × 12</text>
+<text x="18" y="648">Cam</text><text x="18" y="671">Kam</text><text x="18" y="694">Кулачок</text><text x="18" y="717">Nocke</text><path d="M130 686H180" stroke="#1661ac" stroke-width="3"/>
 </g></svg>

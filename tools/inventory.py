@@ -15,7 +15,7 @@ def load(path):
     return json.loads(path.read_text(encoding="utf8"))
 
 
-def illustrated_steps(name, source, guide):
+def illustrated_steps(name, source, guide, *, accessories=False):
     """Keep the four sets of captions with the numbered, boxed drawings on GitHub."""
     terms = "CC BY-SA 4.0" if guide["license"] == "https://creativecommons.org/licenses/by-sa/4.0/" else "CC BY-NC-SA 4.0"
     lines = ["# " + name, "", f"[{source['author']}]({source['url']}) · "
@@ -25,6 +25,8 @@ def illustrated_steps(name, source, guide):
     for translated in guide["use"][:1]:
         for note in translated:
             lines.extend([note, ""])
+    if accessories:
+        lines.extend(["[FEED.md](FEED.md)", ""])
     previous = None
     for number, step in enumerate(guide["steps"], 1):
         option = step.get("optional")
@@ -33,6 +35,10 @@ def illustrated_steps(name, source, guide):
         previous = option
         lines.extend([f"### {number} / {len(guide['steps'])}", "",
                       f"![{number}](guide/{number}.webp)", ""])
+        if accessories:
+            for view in range(1, step.get("detail", 0) + 1):
+                suffix = str(view) if view > 1 else ""
+                lines.extend([f"![{number} · {view}](guide/{number}-d{suffix}.webp)", ""])
         for lang, caption in zip(("EN", "NB", "RU", "DE"), step["text"], strict=True):
             lines.extend([f"**{lang}**", ""])
             lines.extend(f"{i}. {text}" for i, text in enumerate(caption.splitlines(), 1))
@@ -217,7 +223,8 @@ def documents():
                 if (folder / "patterns.py").is_file():  # The last steps send the reader to this file.
                     files = ["**Model files · Modellfiler · Файлы модели · Modelldateien** · "
                              "[patterns.py](patterns.py) · [PATTERNS.md](PATTERNS.md)", ""]
-                yield folder / "BUILD.md", illustrated_steps(name, catalogue[key], data) + files
+                yield folder / "BUILD.md", illustrated_steps(
+                    name, catalogue[key], data, accessories=r.get("feedGuide", False)) + files
                 page[4:4] = ["[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)", ""]
                 if model and "/by-nc-sa/" in data.get("license", "") and (credits := (ROOT / model).with_name("CREDITS.md")).is_file():
                     page += [f"Design, CAD, drawings and captions · {data['designer']} · [CC BY-NC-SA 4.0]({data['license']}) · "

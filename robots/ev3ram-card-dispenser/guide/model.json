@@ -2188,10 +2188,10 @@
     },
     {
       "text": [
-        "Model files below → FEED.md.\nFit the gate and ramp first.\nOpen deal.py in Brick Studio. See Projects.",
-        "Modellfiler nederst → FEED.md.\nMonter sperra og rampa først.\nÅpne deal.py i Brick Studio. Se Prosjekter.",
-        "Файлы модели внизу → FEED.md.\nПоставьте заслонку и горку.\nОткройте deal.py в Brick Studio. См. проекты.",
-        "Modelldateien unten → FEED.md.\nMontiere zuerst Sperre und Rampe.\nÖffne deal.py in Brick Studio. Siehe Projekte."
+        "Open FEED.md in Model files below.\nFit the gate and ramp with an adult. Check Projects before loading.\nIn Brick Studio choose Open code → deal.py.",
+        "Åpne FEED.md i Modellfiler nedenfor.\nMonter sperren og rampen med en voksen. Se Prosjekter før du legger i kort.\nVelg Åpne kode → deal.py i Brick Studio.",
+        "Откройте FEED.md в файлах модели ниже.\nСо взрослым установите заслонку и скат. Перед загрузкой откройте «Проекты».\nВ Brick Studio выберите «Открыть код» → deal.py.",
+        "Öffne FEED.md unten in den Modelldateien.\nMontiere Sperre und Rampe mit einem Erwachsenen. Lies vor dem Beladen die Projekte.\nWähle in Brick Studio Code öffnen → deal.py."
       ],
       "parts": ""
     },
