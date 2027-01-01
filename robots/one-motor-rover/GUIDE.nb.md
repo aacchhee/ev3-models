@@ -98,46 +98,44 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![7](guide/7.webp)
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **1×** 2780
 
-1. Hold en bjelke med 3 hull over hver med 5 hull.
-2. Pek begge bakover og støtt broen til og med trinn 15.
+1. Trykk den svarte pinnen fra venstre inn midt på bjelken med 5 hull.
 
 ## 8 / 148
 
 ![8](guide/8.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-1. Hold hylsen mellom de midtre hullene til trinn 9.
-2. Støtt den løse broen til trinn 15.
+1. Tre hull 1 på den lange akselen utenfra.
+2. Trykk hull 2 inn på den svarte pinnen.
 
 ## 9 / 148
 
 ![9](guide/9.webp)
 
-<img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
+<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-1. Skyv inn fra høyre til begge akselender flukter med yttersidene.
-2. Sentrer hylsen inni med en halv bjelkebredde fri på hver side.
-3. Støtt den løse broen til trinn 15.
+1. Tre nederste hull på den lange akselen helt inn til bjelken med 5 hull.
+2. Hold bjelken loddrett til neste pinne er på plass.
 
 ## 10 / 148
 
 ![10](guide/10.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **1×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
 
-1. Trykk den svarte pinnen fra venstre inn midt på bjelken med 5 hull.
+1. Skyv den lange enden fra høyre gjennom begge stolpene rett over den lange akselen.
 
 ## 11 / 148
 
 ![11](guide/11.webp)
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Tre nederste hull på den lange akselen utenfra.
-2. Hold bjelken loddrett til neste pinne.
+1. Senk en bjelke med 3 hull på venstre side. Den peker bakover.
+2. Hold den til neste pinne er på plass.
 
 ## 12 / 148
 
@@ -147,16 +145,15 @@ Veiledning og tegninger av Andrey Chesnokov
 
 1. Skyv den lange enden utenfra gjennom bjelken med 7 hull og inn i den med 3 hull.
 2. La den korte bjelken peke bakover.
-3. Støtt den løse broen til trinn 15.
 
 ## 13 / 148
 
 ![13](guide/13.webp)
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Tre nederste hull på den lange akselen utenfra.
-2. Hold bjelken loddrett til neste pinne.
+1. Senk en bjelke med 3 hull på høyre side. Den peker bakover.
+2. Hold den til neste pinne er på plass.
 
 ## 14 / 148
 
@@ -164,17 +161,18 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
 
-1. Skyv den lange enden fra høyre gjennom begge stolpene rett over den lange akselen.
+1. Skyv den lange enden utenfra gjennom bjelken med 7 hull og inn i den med 3 hull.
+2. La den korte bjelken peke bakover.
 
 ## 15 / 148
 
 ![15](guide/15.webp)
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713  <img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
 
-1. Skyv den lange enden utenfra gjennom bjelken med 7 hull og inn i den med 3 hull.
-2. La den korte bjelken peke bakover.
-3. Nå sitter broen fast.
+1. Start i det midtre hullet til høyre.
+2. Tre på hylsen og skyv akselen gjennom den andre bjelken. Endene skal ligge i flukt.
+3. Sentrer hylsen med en halv bjelkebredde fri på hver side.
 
 ## 16 / 148
 
@@ -197,55 +195,56 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![18](guide/18.webp)
 
-<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+<img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
-1. Skyv akselen fra høyre gjennom det bakerste hullet til den flukter på innsiden.
-2. Støtt akselen til skinnen er på i trinn 31.
+1. Legg broen til side. Bygg motorenheten til og med steg 27.
+2. Rødt nav frem, kontakt bak.
 
 ## 19 / 148
 
 ![19](guide/19.webp)
 
-<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
+<img src="../../studio/guides/own/parts/3708-0.webp" width="73" alt="3708"> **1×** 3708 <img src="../../studio/guides/length-12.svg" width="25" alt="12">
 
-1. Skyv tannhjulet med 16 tenner fra høyre til øvre bjelke med 3 hull.
-2. La tre bredder stå ut.
-3. Støtt akselen mens du legger ned broen i trinn 20.
+1. Før 12L-akslingen inn i krysset i midten fra høyre.
+2. Sentrer den. La 36 mm stå ut på hver side av det røde navet.
 
 ## 20 / 148
 
 ![20](guide/20.webp)
 
-<img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Legg broen på venstre side med den løse akselen opp.
-2. Bygg motorenheten for seg til og med trinn 27.
-3. Vend det røde navet framover og kontakten bakover.
+1. Skyv hylsen inn fra venstre. Stopp 4 mm fra det røde navet.
+2. Hold en gul halvhylse ved siden av gapet. Legg den tilbake.
+3. La 24 mm av akslingen stå ut.
 
 ## 21 / 148
 
 ![21](guide/21.webp)
 
-<img src="../../studio/guides/own/parts/3708-0.webp" width="73" alt="3708"> **1×** 3708 <img src="../../studio/guides/length-12.svg" width="25" alt="12">
+<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
 
-1. Skyv den lange akselen inn fra høyre i krysset i midten.
-2. La fire bredder stå ut på hver side av navet.
+1. Skyv tannhjulet med 16 tenner inn fra høyre.
+2. La det være 4 mm til det røde navet og 24 mm utenfor.
 
 ## 22 / 148
 
 ![22](guide/22.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Skyv hylsen fra venstre til navet.
+1. Hold bjelken nedenfra ved de nedre hullene bak på motoren.
+2. Hold den der til begge pinnene er på plass.
 
 ## 23 / 148
 
 ![23](guide/23.webp)
 
-<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
 
-1. Skyv det andre tannhjulet med 16 tenner fra høyre til navet.
+1. Trykk de lange endene gjennom ytterhullene inn i motoren.
+2. Korte ender ut til bjelken.
 
 ## 24 / 148
 
@@ -262,52 +261,51 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
 
-1. Trykk begge lange ender utenfra gjennom endene av bjelken og inn i motoren.
-2. Spar de korte endene til sidebjelken.
+1. Trykk de lange endene gjennom ytterhullene inn i motoren.
+2. Korte ender ut til bjelken.
 
 ## 26 / 148
 
 ![26](guide/26.webp)
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Hold bjelken nedenfra ved de nedre hullene bak på motoren.
-2. Hold den der til begge pinnene er på plass.
+1. Skyv hull 5 i den lange bjelken inn på akslingen fra venstre.
+2. Tell forfra. Trykk hull 12 og 14 på pinnene.
 
 ## 27 / 148
 
 ![27](guide/27.webp)
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+<img src="../../studio/guides/own/parts/43093-1.webp" width="73" alt="43093"> **1×** 43093
 
-1. Trykk begge lange ender utenfra gjennom endene av bjelken og inn i motoren.
-2. Spar de korte endene til sidebjelken.
+1. Trykk den runde enden inn fra venstre i tredje hull forfra.
+2. Kryssenden stopper svingarmen.
 
 ## 28 / 148
 
 ![28](guide/28.webp)
 
-1. Hold akselen mens du løfter broen og fører motoren inn bakfra.
-2. La de like tannhjulene på høyre side gripe i hverandre.
-3. Hold begge delene til trinn 31.
+1. Før motorenheten mot broen fra venstre.
+2. Trykk det første hullet på den øverste blå pinnen.
+3. Hold broen rett til og med 31. Den kan svinge til de nedre rammene er på.
 
 ## 29 / 148
 
 ![29](guide/29.webp)
 
-<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">  <img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
 
-1. Skyv den lange bjelken utenfra over akslene.
-2. Trykk på de blå pinnene. La ett hull stå bak siste pinne.
+1. Skyv tannhjulet med 16 tenner inn på 5L-akslingen.
+2. La én bjelkebredde være fri i den ene enden og tre i den andre.
 
 ## 30 / 148
 
 ![30](guide/30.webp)
 
-<img src="../../studio/guides/own/parts/43093-1.webp" width="73" alt="43093"> **1×** 43093
-
-1. Trykk den runde enden inn fra venstre i tredje hull forfra.
-2. Kryssenden stopper svingarmen.
+1. Sett den korte enden fra høyre i det bakerste hullet i øvre 3-hullsbjelke.
+2. Vri lett til tennene griper. Spissen flukter på innsiden.
+3. Støtt akslingen til bjelken er på.
 
 ## 31 / 148
 
@@ -315,9 +313,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Skyv den lange bjelken utenfra over akslene.
-2. Trykk på de blå pinnene med ett hull fritt bak.
-3. Slipp akselen og sjekk at den går fritt.
+1. Sett bjelken på begge akslinger og pinnene. Siste hull fritt.
+2. Rett inn begge tannhjulene ved bjelken. Ikke klem dem.
+3. Vri det ene. Det andre skal gå lett motsatt vei. Hvis ikke, sjekk 19–21 og 30.
 
 ## 32 / 148
 
@@ -342,8 +340,8 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/92911-72.webp" width="73" alt="92911"> **1×** 92911
 
-1. Hold koppen under motoren bak, med åpningen ned.
-2. Støtt den til trinn 36.
+1. Legg motordelen til side. Bygg på bordet.
+2. Hold koppen med åpningen ned.
 
 ## 35 / 148
 
@@ -360,8 +358,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **2×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
-1. Sentrer begge akslene fra høyre gjennom koppen.
-2. Hold dem vannrett til de nedre bjelkene holder dem i trinn 39 og 50.
+1. Skyv begge akslene gjennom fra høyre.
+2. La 32 mm stå igjen på hver side fra flatene ved hullene.
+3. Hold vannrett til begge skinnene er på i 50.
 
 ## 37 / 148
 
@@ -369,8 +368,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Skyv en kort bjelke utenfra langs begge aksler til koppen.
-2. Støtt koppen mens du arbeider.
+1. Skyv den korte bjelken på begge akslene utenfra.
+2. La det stå 4 mm til den flate siden på koppen. Sammenlign med en gul ring.
+3. Hold avstanden.
 
 ## 38 / 148
 
@@ -387,8 +387,8 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Sett den lange nedre bjelken utenfra på alle tre akslene.
-2. Bruk fremste hull på sensorakselen.
+1. Venstre skinne. Hull 1 og 3 bakfra. Lang ende frem.
+2. Skyv inn til den andre bjelken. La 4 mm stå igjen.
 
 ## 40 / 148
 
@@ -396,7 +396,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **2×** 32123
 
-1. Skyv gule ringer utenfra inn på de bakre akslene til bjelken.
+1. Begge gule ringer inntil venstre skinne.
+2. Fremste hull på sensorakselen inn til grå stolpe. La 16 mm stå igjen.
+3. Støtt bakakslene til 50.
 
 ## 41 / 148
 
@@ -437,28 +439,27 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![45](guide/45.webp)
 
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9"> <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-1. Hold bjelken med 9 hull fem hull over øvre skinne.
-2. La to hull stå utenfor hver pinnerekke.
+1. Legg bjelken med 9 hull flatt på bordet.
+2. Trykk inn pinner i hull 3 og 7.
 
 ## 46 / 148
 
 ![46](guide/46.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-1. Trykk begge pinnene inn utenfra i disse hullene.
-2. Hold bjelken til neste trinn.
+1. Trykk de røde stolpene på hver sin pinne. Bruk hull 2 ovenfra.
+2. La begge lange ender peke samme vei.
 
 ## 47 / 148
 
 ![47](guide/47.webp)
 
-<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
-
-1. Trykk hver stolpe med 11 hull på tre pinner utenfra.
-2. La ett hull stå fritt over øverste pinne.
+1. Hold de røde stolpene ytterst med de lange endene ned.
+2. Før alle fire pinnene inn i hull 1 og 5 nedenfra.
+3. Trykk begge stolpene helt inn.
 
 ## 48 / 148
 
@@ -466,8 +467,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Skyv en kort bjelke utenfra langs begge aksler til koppen.
-2. Støtt koppen mens du arbeider.
+1. Skyv den korte bjelken på begge akslene utenfra.
+2. La det stå 4 mm til den flate siden på koppen. Sammenlign med en gul ring.
+3. Hold avstanden.
 
 ## 49 / 148
 
@@ -485,7 +487,7 @@ Veiledning og tegninger av Andrey Chesnokov
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
 1. Sett den lange nedre bjelken utenfra på alle tre akslene.
-2. Bruk fremste hull på sensorakselen.
+2. Fremste hull på sensorakselen. Sentrer koppen. La 4 mm stå igjen til de gule ringene.
 
 ## 51 / 148
 
@@ -534,28 +536,27 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![56](guide/56.webp)
 
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9"> <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-1. Hold bjelken med 9 hull fem hull over øvre skinne.
-2. La to hull stå utenfor hver pinnerekke.
+1. Legg bjelken med 9 hull flatt på bordet.
+2. Trykk inn pinner i hull 3 og 7.
 
 ## 57 / 148
 
 ![57](guide/57.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-1. Trykk begge pinnene inn utenfra i disse hullene.
-2. Hold bjelken til neste trinn.
+1. Trykk de røde stolpene på hver sin pinne. Bruk hull 2 ovenfra.
+2. La begge lange ender peke samme vei.
 
 ## 58 / 148
 
 ![58](guide/58.webp)
 
-<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
-
-1. Trykk hver stolpe med 11 hull på tre pinner utenfra.
-2. La ett hull stå fritt over øverste pinne.
+1. Hold de røde stolpene ytterst med de lange endene ned.
+2. Før alle fire pinnene inn i hull 1 og 5 nedenfra.
+3. Trykk begge stolpene helt inn.
 
 ## 59 / 148
 
@@ -612,9 +613,10 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![65](guide/65.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
-1. Hold akselen og skyv hylsen innenfra til bjelken.
+1. Hold akselen. Skyv den gule ringen innenfra til bjelken.
+2. La 4 mm av akselen stikke ut på innsiden.
 
 ## 66 / 148
 
@@ -629,9 +631,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![67](guide/67.webp)
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Skyv den gule ringen utenfra til tannhjulet.
+1. Skyv den grå hylsen utenfra til tannhjulet. Behold litt slark.
 
 ## 68 / 148
 
@@ -654,9 +656,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![70](guide/70.webp)
 
-1. Skyv hjulet utenfra nesten til den gule ringen.
-2. La omtrent to bredder stikke ut ved dekket.
-3. Sjekk at hjulet går fritt.
+1. Skyv hjulet inn til midten av felgen møter den grå hylsen.
+2. Omtrent 18 mm av akselen skal stikke ut forbi dekket.
+3. Sjekk at tannhjulet har litt slark og at hjulet går fritt.
 
 ## 71 / 148
 
@@ -713,9 +715,10 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![77](guide/77.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
-1. Hold akselen og skyv hylsen innenfra til bjelken.
+1. Hold akselen. Skyv den gule ringen innenfra til bjelken.
+2. La 4 mm av akselen stikke ut på innsiden.
 
 ## 78 / 148
 
@@ -730,9 +733,9 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![79](guide/79.webp)
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Skyv den gule ringen utenfra til tannhjulet.
+1. Skyv den grå hylsen utenfra til tannhjulet. Behold litt slark.
 
 ## 80 / 148
 
@@ -755,25 +758,25 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![82](guide/82.webp)
 
-1. Skyv hjulet utenfra nesten til den gule ringen.
-2. La omtrent to bredder stikke ut ved dekket.
-3. Sjekk at hjulet går fritt.
+1. Skyv hjulet inn til midten av felgen møter den grå hylsen.
+2. Omtrent 18 mm av akselen skal stikke ut forbi dekket.
+3. Sjekk at tannhjulet har litt slark og at hjulet går fritt.
 
 ## 83 / 148
 
 ![83](guide/83.webp)
 
-1. Støtt rammen oppreist med begge dekkene fri.
-2. Drei navet på den frakoblede motoren sakte for hånd.
-3. Den ene armen skal gripe inn og den andre løfte seg fri.
+1. Støtt rammen med begge dekk fri. Sensor foran.
+2. Drei det frakoblede navet sakte til venstre tannhjul griper.
+3. Toppen av venstre dekk går mot sensoren. Fri åpning til høyre.
 
 ## 84 / 148
 
 ![84](guide/84.webp)
 
-1. Snu sakte til det andre hjulet går fremover.
-2. Sjekk at det løftede hjulet går klar av alle tennene.
-3. Møtes tannspissene, gå tilbake og sjekk de blå pinnene.
+1. Drei navet sakte motsatt vei.
+2. Nå går toppen av høyre dekk mot sensoren. Fri åpning til venstre.
+3. Møtes tannspissene? Drei tilbake og sjekk de blå pinnene.
 
 ## 85 / 148
 
@@ -1312,25 +1315,25 @@ Veiledning og tegninger av Andrey Chesnokov
 
 ![146](guide/146.webp)
 
-1. Slå av. Trekk ut B i begge ender.
-2. Støtte og seks merker per dekk (Prosjekter).
-3. Hent switch.py fra Modellfiler nederst.
+1. Av. Trekk ut begge ender av B.
+2. Fest stativet som i Prosjekter.
+3. Seks merker langs hver dekkant. Hold midten fri.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. Slå av. Koble B i begge ender på støtten.
-2. Sett stand = True. Kjør switch.py.
-3. Trykk høyre. Film seks par. Midten stopper.
+1. Av. På stativet kobler du til begge ender av B.
+2. Modellfiler nederst → switch.py. Brick Studio → Åpne kode.
+3. stand = True. Kjør. Trykk høyre. Film 6 par. Midten stopper.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. På flatt gulv, legg inn alle fire målene.
-2. Sett stand = False. Kjør switch.py og trykk høyre.
-3. Film 12 par. Sikt mot 147 mm.
+1. Modellfiler nederst → switch.py. Brick Studio → Åpne kode.
+2. Bruk 4 tall fra Prosjekter. Gulv → stand = False.
+3. Kjør. Trykk høyre. Film 12 par ved en linjal.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1356,13 +1359,15 @@ Veiledning og tegninger av Andrey Chesnokov
 
 Slå av og koble fra B. Be en voksen feste to lister på 8 × 36 × 78 mm på en bred plate, 56 mm fra midtlinje til midtlinje. Legg de to nedre svarte bjelkene på listene mellom kule og aksel. Fest rammen. Hjul og kule skal henge fritt. Klipp seks lyse teipbiter på 4 × 8 mm per dekk. Brett dem over ytterkanten som klokka 12, 2, 4, 6, 8 og 10. La midten være fri.
 
-Slå av og trekk ut B i begge ender. La en voksen dreie hvert hjul én runde framover for hånd. Ovenfra må skjermen og ett merke på hvert dekk være synlige hele tiden. Forkast forsøket hvis en start er skjult. Antallet alene er ikke nok.
+Slå av og trekk ut B i begge ender. La en voksen dreie hvert hjul én runde framover for hånd. Ovenfra må skjermen og ett merke på hvert dekk være synlige hele tiden. Forkast forsøket hvis en start er skjult. Antallet alene er ikke nok. Sjekk minst 1 mm klaring på begge sider av hvert dekk, også ved merkene. Stopp ved gnissing.
 
-Koble til B mens strømmen er av. Film skjermen og begge dekkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling.
+Koble til B mens strømmen er av. Film skjermen og begge dekkene ovenfra under testen på støtten. Hold avstand. Først går venstre, så høyre. Hopp over første par. For de fem neste parene skriver du vinkelen rett før hvert dekk starter, og første tall etterpå. Stopp ved feil eller baklengs rulling. Lengden på hvert par varierer for å prøve ulike tannstillinger.
+
+Programmet stopper hvis rammen vrir seg over 3° i ett slag. Slå av. Sjekk stativet og klaringen under begge dekk.
 
 Bruk laveste tall før start på hver side til left_min og right_min. Sorter de fem tallene etter start. Bruk det midterste til left_slack eller right_slack. Bruk alle fire i hvert program. Hold deg til 0–110°. Gjenta ved sprang over 10°.
 
-Last ned filen under Modellfiler og velg Åpne kode i Brick Studio. Sjekk portene. Velg Kjør på roboten for å overføre og starte etter hver endring. Hold i ro i ett sekund etter at du slipper høyre knapp.
+Last ned filen under Modellfiler og velg Åpne kode i Brick Studio. Sjekk portene. Velg Kjør på roboten for å overføre og starte etter hver endring. Hold i ro når du slipper høyre knapp. Vent 5 sekunder i square.py og 1 sekund ellers. Gyro moved? Start på nytt på stødig gulv.
 
 Gyroen sjekker svingene på gulvet. Hvis bilen ikke svinger, går B litt tilbake og prøver én gang til bare med minst 40° frigang på motsatt side. Hold midtknappen inne ved feil. Slå av og trekk ut B før du sjekker.
 
@@ -1386,9 +1391,9 @@ Sikt mot 117 mm sider og fire 90° høyresvinger. Gyroen stopper hver sving. Gre
 
 Last ned switch.py fra Modellfiler nederst på siden. Velg Åpne kode i Brick Studio.
 
-Etter testen i 146–147 setter du stand = False. Merk dekkene og trykk til høyre for 12 par. Prøv også 3 og 6.
+Etter 146–147 sett stand = False. Trykk høyre for 12 par. Film begge dekk. Stopp ved bom eller dobbelt inngrep. Sett coast til frirulling i prosent av drivhjulets vei, 0–12. Vanskelig å se? Sjekk om hjulene glir. Prøv 3 par med coast = 12 én gang. Mål veien til midten av akselen. Ca. 115, 122, 130, 138 eller 147 mm tyder på 0, 3, 6, 9 eller 12 %. Velg nærmeste verdi. Kjør 3 og 6 par med den.
 
-Sikt mot 147 mm. Film begge dekk. Sett coast til det frie dekkets vei i prosent av det drevne, 0–12. Stopp ved uteblitt bytte eller dobbelt inngrep.
+Sikt mot 147 mm. Regn med ca. 130–165 mm etter justering. Uten korreksjon for frirulling kan det bli opptil 190 mm. Film med en linjal langs banen. Tell mellomrom på hvert hjul, også deler og fri rulling. Ta snittet av de to tallene og gang med 29 mm. Følg banen til midten av akselen. Ved minst 29 mm forskjell, stopp. Slå av, sjekk dekk og gulv og prøv igjen.
 
 ## Modellfiler
 

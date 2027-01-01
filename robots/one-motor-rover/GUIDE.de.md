@@ -98,46 +98,44 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![7](guide/7.webp)
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **1×** 2780
 
-1. Halte über jeden 5-Loch-Balken einen 3-Loch-Balken.
-2. Richte beide nach hinten und stütze die Brücke bis zum Ende von Schritt 15.
+1. Drücke den schwarzen Stift von links in die Mitte des 5-Loch-Balkens.
 
 ## 8 / 148
 
 ![8](guide/8.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-1. Halte die Buchse bis Schritt 9 zwischen die mittleren Löcher.
-2. Halte die lose Brücke bis Schritt 15.
+1. Schieb Loch 1 von außen auf die lange Achse.
+2. Drück Loch 2 auf den schwarzen Stift.
 
 ## 9 / 148
 
 ![9](guide/9.webp)
 
-<img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
+<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-1. Schiebe die Achse von rechts ein, bis beide Enden außen bündig sind.
-2. Setze die Buchse innen mittig mit je einer halben Balkenbreite Abstand ein.
-3. Halte die lose Brücke bis Schritt 15.
+1. Schieb das unterste Loch auf der langen Achse bis zum 5-Loch-Balken.
+2. Halte den Balken für den nächsten Stift senkrecht.
 
 ## 10 / 148
 
 ![10](guide/10.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **1×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
 
-1. Drücke den schwarzen Stift von links in die Mitte des 5-Loch-Balkens.
+1. Drücke das lange Ende von rechts durch beide Stützen direkt über der langen Achse.
 
 ## 11 / 148
 
 ![11](guide/11.webp)
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Stecke das unterste Loch von außen auf die lange Achse.
-2. Halte den Balken für den nächsten Stift senkrecht.
+1. Setze links einen 3-Loch-Balken von oben ein. Er zeigt nach hinten.
+2. Halte ihn für den nächsten Stift fest.
 
 ## 12 / 148
 
@@ -147,16 +145,15 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 1. Drücke das lange Ende von außen durch den 7-Loch-Balken in den 3-Loch-Balken.
 2. Der kurze Balken zeigt nach hinten.
-3. Halte die lose Brücke bis Schritt 15.
 
 ## 13 / 148
 
 ![13](guide/13.webp)
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Stecke das unterste Loch von außen auf die lange Achse.
-2. Halte den Balken für den nächsten Stift senkrecht.
+1. Setze rechts einen 3-Loch-Balken von oben ein. Er zeigt nach hinten.
+2. Halte ihn für den nächsten Stift fest.
 
 ## 14 / 148
 
@@ -164,17 +161,18 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
 
-1. Drücke das lange Ende von rechts durch beide Stützen direkt über der langen Achse.
+1. Drücke das lange Ende von außen durch den 7-Loch-Balken in den 3-Loch-Balken.
+2. Der kurze Balken zeigt nach hinten.
 
 ## 15 / 148
 
 ![15](guide/15.webp)
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713  <img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
 
-1. Drücke das lange Ende von außen durch den 7-Loch-Balken in den 3-Loch-Balken.
-2. Der kurze Balken zeigt nach hinten.
-3. Jetzt sitzt die Brücke fest.
+1. Steck die Achse rechts ins mittlere Loch.
+2. Schieb die Hülse auf und die Achse durch den anderen Balken. Beide Enden schließen bündig ab.
+3. Lass neben der Hülse auf jeder Seite eine halbe Balkenbreite frei.
 
 ## 16 / 148
 
@@ -197,55 +195,56 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![18](guide/18.webp)
 
-<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+<img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
-1. Schiebe die Achse von rechts durchs hinterste Loch, bis sie innen bündig ist.
-2. Stütze die Achse bis zur Montage der Leiste in Schritt 31.
+1. Leg die Brücke beiseite. Baue den Motorblock bis einschließlich Schritt 27.
+2. Rote Nabe nach vorn, Buchse nach hinten.
 
 ## 19 / 148
 
 ![19](guide/19.webp)
 
-<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
+<img src="../../studio/guides/own/parts/3708-0.webp" width="73" alt="3708"> **1×** 3708 <img src="../../studio/guides/length-12.svg" width="25" alt="12">
 
-1. Schiebe das Rad mit 16 Zähnen von rechts an den oberen 3-Loch-Balken.
-2. Lass außen drei Breiten frei.
-3. Stütze die Achse beim Ablegen der Brücke in Schritt 20.
+1. Schiebe die 12L-Achse von rechts ins mittlere Kreuz.
+2. Zentriere sie. Lass an jeder Seite der roten Nabe 36 mm frei.
 
 ## 20 / 148
 
 ![20](guide/20.webp)
 
-<img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Lege die Brücke auf die linke Seite, die lose Achse zeigt nach oben.
-2. Baue die Motoreinheit bis einschließlich Schritt 27 separat.
-3. Rote Nabe nach vorn, Buchse nach hinten.
+1. Schiebe die Hülse von links auf. Stoppe 4 mm vor der roten Nabe.
+2. Halte eine gelbe Halbhülse neben die Lücke. Lege sie zurück.
+3. Lass außen 24 mm Achse frei.
 
 ## 21 / 148
 
 ![21](guide/21.webp)
 
-<img src="../../studio/guides/own/parts/3708-0.webp" width="73" alt="3708"> **1×** 3708 <img src="../../studio/guides/length-12.svg" width="25" alt="12">
+<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
 
-1. Schiebe die lange Achse von rechts ins mittlere Kreuz.
-2. Lass auf jeder Seite der Nabe vier Breiten frei.
+1. Schiebe das Zahnrad mit 16 Zähnen von rechts auf.
+2. Lass wieder 4 mm Platz zur roten Nabe und 24 mm außen.
 
 ## 22 / 148
 
 ![22](guide/22.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Schiebe die Buchse von links bis an die Nabe.
+1. Halte den Balken von unten an die unteren hinteren Motorlöcher.
+2. Halte ihn für die beiden Stifte fest.
 
 ## 23 / 148
 
 ![23](guide/23.webp)
 
-<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
 
-1. Schiebe das zweite Zahnrad mit 16 Zähnen von rechts zur Nabe.
+1. Drücke die langen Enden durch die äußeren Löcher in den Motor.
+2. Kurze Enden nach außen für den Balken.
 
 ## 24 / 148
 
@@ -262,52 +261,51 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
 
-1. Drücke beide langen Enden von außen durch die Balkenenden in den Motor.
-2. Die kurzen Enden bleiben für die Seitenleiste frei.
+1. Drücke die langen Enden durch die äußeren Löcher in den Motor.
+2. Kurze Enden nach außen für den Balken.
 
 ## 26 / 148
 
 ![26](guide/26.webp)
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Halte den Balken von unten an die unteren hinteren Motorlöcher.
-2. Halte ihn für die beiden Stifte fest.
+1. Schiebe Loch 5 des langen Balkens von links auf die Achse.
+2. Zähle von vorn. Drücke die Löcher 12 und 14 auf die Stifte.
 
 ## 27 / 148
 
 ![27](guide/27.webp)
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+<img src="../../studio/guides/own/parts/43093-1.webp" width="73" alt="43093"> **1×** 43093
 
-1. Drücke beide langen Enden von außen durch die Balkenenden in den Motor.
-2. Die kurzen Enden bleiben für die Seitenleiste frei.
+1. Drücke das runde Ende von links ins dritte Loch von vorn.
+2. Das Kreuzende begrenzt den Schwenkarm.
 
 ## 28 / 148
 
 ![28](guide/28.webp)
 
-1. Halte die Achse beim Anheben der Brücke fest und führe den Motor von hinten heran.
-2. Verzahne rechts die beiden gleichen Zahnräder.
-3. Halte beide Gruppen bis Schritt 31.
+1. Führe den Motorblock von links an die Brücke.
+2. Drücke das erste Loch auf den oberen blauen Stift.
+3. Halte sie bis Ende 31 gerade. Bis die unteren Rahmen sitzen, kann sie schwenken.
 
 ## 29 / 148
 
 ![29](guide/29.webp)
 
-<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">  <img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
 
-1. Schiebe den langen Balken von außen über die Achsen.
-2. Drücke ihn auf die blauen Stifte. Hinter dem letzten bleibt ein Loch frei.
+1. Schiebe das Zahnrad mit 16 Zähnen auf die 5L-Achse.
+2. Lass an einem Ende eine Balkenbreite frei, am anderen drei.
 
 ## 30 / 148
 
 ![30](guide/30.webp)
 
-<img src="../../studio/guides/own/parts/43093-1.webp" width="73" alt="43093"> **1×** 43093
-
-1. Drücke das runde Ende von links ins dritte Loch von vorn.
-2. Das Kreuzende begrenzt den Schwenkarm.
+1. Stecke das kurze Ende von rechts ins hintere Loch des oberen Dreierbalkens.
+2. Drehe vorsichtig, bis die Zähne greifen. Die Spitze schließt innen bündig ab.
+3. Stütze die Achse bis zum Einbau des Seitenbalkens.
 
 ## 31 / 148
 
@@ -315,9 +313,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Schiebe den langen Balken von außen über die Achsen.
-2. Drücke die Leiste mit einem freien Loch hinten auf die blauen Stifte.
-3. Lass die Achse los und prüfe, ob sie sich frei dreht.
+1. Setze den Balken auf beide Achsen und die Stifte. Letztes Loch frei.
+2. Richte beide Zahnräder am Balken aus. Klemme sie nicht ein.
+3. Drehe eins. Das andere muss leicht gegenläufig drehen. Sonst prüfe 19–21 und 30.
 
 ## 32 / 148
 
@@ -342,8 +340,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/92911-72.webp" width="73" alt="92911"> **1×** 92911
 
-1. Halte die Schale hinten unter den Motor, Öffnung nach unten.
-2. Stütze sie bis Schritt 36.
+1. Leg die Motorgruppe beiseite. Bau auf dem Tisch.
+2. Halte den Becher mit der Öffnung nach unten.
 
 ## 35 / 148
 
@@ -360,8 +358,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **2×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
-1. Schiebe beide Achsen von rechts mittig durch die Schale.
-2. Halte sie bis zu den unteren Leisten in Schritt 39 und 50 waagerecht.
+1. Schieb beide Achsen von rechts durch.
+2. Ab den Flächen an den Löchern auf jeder Seite 32 mm frei lassen.
+3. Bis zur zweiten Schiene in 50 waagerecht halten.
 
 ## 37 / 148
 
@@ -369,8 +368,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Schiebe von außen einen kurzen Balken auf beiden Achsen bis zur Schale.
-2. Halte die Schale dabei fest.
+1. Schieb den kurzen Balken von außen auf beide Achsen.
+2. 4 mm bis zur flachen Seite der Schale. Vergleiche mit einem gelben Ring.
+3. Abstand halten.
 
 ## 38 / 148
 
@@ -387,8 +387,8 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Schiebe die lange untere Leiste von außen über alle drei Achsen.
-2. Das vorderste Loch kommt auf die Sensorachse.
+1. Linke Schiene. Löcher 1 und 3 von hinten. Langes Ende vor.
+2. Bis zum zweiten Balken schieben. 4 mm frei lassen.
 
 ## 40 / 148
 
@@ -396,7 +396,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **2×** 32123
 
-1. Schiebe die gelben Ringe von außen auf die hinteren Achsen bis zur Leiste.
+1. Beide gelben Ringe bis an die linke Schiene.
+2. Vorderstes Loch auf die Sensorachse bis zur grauen Stütze. 16 mm frei lassen.
+3. Hintere Achsen bis 50 stützen.
 
 ## 41 / 148
 
@@ -437,28 +439,27 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![45](guide/45.webp)
 
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9"> <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-1. Halte den 9-Loch-Balken fünf Lochabstände über der oberen Leiste.
-2. Lass an beiden Enden zwei Löcher über die Stifte hinausragen.
+1. Lege den Balken mit 9 Löchern flach auf den Tisch.
+2. Drücke Stifte in Loch 3 und 7.
 
 ## 46 / 148
 
 ![46](guide/46.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-1. Drücke beide Stifte von außen in diese Löcher.
-2. Halte den Balken bis zum nächsten Schritt fest.
+1. Drücke jeden roten Pfosten auf einen Stift. Nimm Loch 2 von oben.
+2. Beide langen Enden zeigen in die gleiche Richtung.
 
 ## 47 / 148
 
 ![47](guide/47.webp)
 
-<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
-
-1. Drücke jede 11-Loch-Stütze von außen auf drei Stifte.
-2. Lass über dem obersten Stift ein Loch frei.
+1. Rote Pfosten außen, lange Enden nach unten.
+2. Setze alle vier Stifte in Loch 1 und 5 von unten an.
+3. Drücke beide Pfosten ganz an.
 
 ## 48 / 148
 
@@ -466,8 +467,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Schiebe von außen einen kurzen Balken auf beiden Achsen bis zur Schale.
-2. Halte die Schale dabei fest.
+1. Schieb den kurzen Balken von außen auf beide Achsen.
+2. 4 mm bis zur flachen Seite der Schale. Vergleiche mit einem gelben Ring.
+3. Abstand halten.
 
 ## 49 / 148
 
@@ -485,7 +487,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
 1. Schiebe die lange untere Leiste von außen über alle drei Achsen.
-2. Das vorderste Loch kommt auf die Sensorachse.
+2. Vorderes Loch auf die Sensorachse. Schale mittig halten. 4 mm für die gelben Ringe frei lassen.
 
 ## 51 / 148
 
@@ -534,28 +536,27 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![56](guide/56.webp)
 
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9"> <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-1. Halte den 9-Loch-Balken fünf Lochabstände über der oberen Leiste.
-2. Lass an beiden Enden zwei Löcher über die Stifte hinausragen.
+1. Lege den Balken mit 9 Löchern flach auf den Tisch.
+2. Drücke Stifte in Loch 3 und 7.
 
 ## 57 / 148
 
 ![57](guide/57.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-1. Drücke beide Stifte von außen in diese Löcher.
-2. Halte den Balken bis zum nächsten Schritt fest.
+1. Drücke jeden roten Pfosten auf einen Stift. Nimm Loch 2 von oben.
+2. Beide langen Enden zeigen in die gleiche Richtung.
 
 ## 58 / 148
 
 ![58](guide/58.webp)
 
-<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
-
-1. Drücke jede 11-Loch-Stütze von außen auf drei Stifte.
-2. Lass über dem obersten Stift ein Loch frei.
+1. Rote Pfosten außen, lange Enden nach unten.
+2. Setze alle vier Stifte in Loch 1 und 5 von unten an.
+3. Drücke beide Pfosten ganz an.
 
 ## 59 / 148
 
@@ -612,9 +613,10 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![65](guide/65.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
-1. Halte die Achse und schiebe die Buchse von innen an die Leiste.
+1. Halte die Achse. Schiebe den gelben Ring von innen an den Balken.
+2. Innen stehen 4 mm der Achse über.
 
 ## 66 / 148
 
@@ -629,9 +631,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![67](guide/67.webp)
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Schiebe den gelben Ring von außen bis zum Zahnrad.
+1. Schiebe die graue Buchse von außen bis zum Zahnrad. Lass etwas Spiel.
 
 ## 68 / 148
 
@@ -654,9 +656,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![70](guide/70.webp)
 
-1. Schiebe das Rad von außen fast bis zum gelben Ring.
-2. Lass etwa zwei Breiten über den Reifen hinausragen.
-3. Prüfe den freien Lauf.
+1. Schiebe das Rad auf, bis die Felgenmitte die graue Buchse berührt.
+2. Die Achse soll etwa 18 mm über den Reifen hinausragen.
+3. Prüfe, ob das Zahnrad etwas Spiel hat und das Rad frei läuft.
 
 ## 71 / 148
 
@@ -713,9 +715,10 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![77](guide/77.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
-1. Halte die Achse und schiebe die Buchse von innen an die Leiste.
+1. Halte die Achse. Schiebe den gelben Ring von innen an den Balken.
+2. Innen stehen 4 mm der Achse über.
 
 ## 78 / 148
 
@@ -730,9 +733,9 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![79](guide/79.webp)
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Schiebe den gelben Ring von außen bis zum Zahnrad.
+1. Schiebe die graue Buchse von außen bis zum Zahnrad. Lass etwas Spiel.
 
 ## 80 / 148
 
@@ -755,25 +758,25 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![82](guide/82.webp)
 
-1. Schiebe das Rad von außen fast bis zum gelben Ring.
-2. Lass etwa zwei Breiten über den Reifen hinausragen.
-3. Prüfe den freien Lauf.
+1. Schiebe das Rad auf, bis die Felgenmitte die graue Buchse berührt.
+2. Die Achse soll etwa 18 mm über den Reifen hinausragen.
+3. Prüfe, ob das Zahnrad etwas Spiel hat und das Rad frei läuft.
 
 ## 83 / 148
 
 ![83](guide/83.webp)
 
-1. Stütze den Rahmen aufrecht mit beiden Reifen in der Luft.
-2. Drehe die Nabe des abgesteckten Motors langsam von Hand.
-3. Ein Arm muss eingreifen und der andere ganz abheben.
+1. Stütz den Rahmen ab. Beide Reifen frei, Sensor vorn.
+2. Dreh die abgesteckte Nabe langsam bis links die Zähne greifen.
+3. Der linke Reifen läuft oben zum Sensor. Rechts bleibt Luft.
 
 ## 84 / 148
 
 ![84](guide/84.webp)
 
-1. Drehe langsam zurück, bis das andere Rad vorwärts läuft.
-2. Prüfe den Abstand des angehobenen Rads zu allen Zähnen.
-3. Stoßen Spitzen zusammen, drehe zurück und prüfe die blauen Stifte.
+1. Dreh die Nabe langsam zurück.
+2. Nun läuft der rechte Reifen oben zum Sensor. Links bleibt Luft.
+3. Zahn auf Zahn? Zurückdrehen und die blauen Stifte prüfen.
 
 ## 85 / 148
 
@@ -1312,25 +1315,25 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 ![146](guide/146.webp)
 
-1. Strom aus. Zieh B an beiden Enden ab.
-2. Ständer und sechs Marken je Reifen (Projekte).
-3. Hol switch.py unten aus Modelldateien.
+1. Aus. B beidseitig abziehen.
+2. Ständer wie in Projekte sichern.
+3. Sechs Marken an jedem Reifenrand. Mitte frei lassen.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. Strom aus. Steck B am Ständer beidseitig ein.
-2. Setz stand = True. Starte switch.py.
-3. Drück rechts. Filme sechs Paare. Mitte stoppt.
+1. Aus. Auf dem Ständer B beidseitig einstecken.
+2. Modelldateien unten → switch.py. Brick Studio → Code öffnen.
+3. stand = True. Start. Rechts drücken. 6 Paare filmen. Mitte stoppt.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. Am ebenen Boden vier Messwerte eingeben.
-2. Setz stand = False. Starte switch.py und drück rechts.
-3. Filme 12 Paare. Ziel sind 147 mm.
+1. Modelldateien unten → switch.py. Brick Studio → Code öffnen.
+2. 4 Werte aus „Projekte“ eintragen. Boden → stand = False.
+3. Starten. Rechts tippen. 12 Paare neben einem Lineal filmen.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1356,13 +1359,15 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · [CC BY-
 
 Schalte aus und ziehe B ab. Lass einen Erwachsenen zwei Leisten von 8 × 36 × 78 mm auf einem breiten Brett befestigen, Mitte zu Mitte 56 mm. Lege die unteren schwarzen Balken zwischen Kugel und Achse darauf. Sichere den Rahmen. Räder und Kugel hängen frei. Schneide je Reifen sechs helle Klebestreifen mit 4 × 8 mm zu. Falte sie wie bei 12, 2, 4, 6, 8 und 10 Uhr über die Außenkante. Lass die Lauffläche in der Mitte frei.
 
-Schalte aus und zieh B an beiden Enden ab. Lass einen Erwachsenen jedes Rad einmal von Hand vorwärts drehen. Von oben müssen Anzeige und je eine Marke durchgehend sichtbar sein. Verwirf den Versuch, wenn ein Start verdeckt ist. Zählen allein reicht nicht.
+Schalte aus und zieh B an beiden Enden ab. Lass einen Erwachsenen jedes Rad einmal von Hand vorwärts drehen. Von oben müssen Anzeige und je eine Marke durchgehend sichtbar sein. Verwirf den Versuch, wenn ein Start verdeckt ist. Zählen allein reicht nicht. Prüfe an beiden Seiten jedes Reifens mindestens 1 mm Luft, auch an den Marken. Bei Reibung anhalten.
 
-Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Reifen von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf.
+Schließe B bei ausgeschaltetem Gerät an. Filme Anzeige und beide Reifen von oben beim Test auf dem Ständer. Halte Abstand. Erst links, dann rechts. Überspringe das erste Paar. Notiere für die nächsten fünf Paare je Reifen den letzten Winkel vor der Bewegung und den ersten danach. Stoppe bei Aussetzern oder Rücklauf. Die Hublänge wechselt für verschiedene Zahnstellungen.
+
+Dreht sich der Rahmen in einem Hub um mehr als 3°, hält das Programm an. Schalte aus. Prüfe den Ständer und den Abstand unter beiden Reifen.
 
 Nutze je Seite den kleinsten Wert davor für left_min oder right_min. Ordne die fünf Werte danach. Trage den mittleren als left_slack oder right_slack ein. Nutze alle vier Werte in jedem Programm. Bleibe bei 0–110°. Wiederhole bei Sprüngen über 10°.
 
-Lade die Datei unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Prüfe die Anschlüsse. Wähle nach jeder Änderung „Auf Roboter starten“ zum Übertragen und Starten. Halte nach dem Loslassen der rechten Taste eine Sekunde still.
+Lade die Datei unter Modelldateien herunter und wähle in Brick Studio „Code öffnen“. Prüfe die Anschlüsse. Wähle nach jeder Änderung „Auf Roboter starten“ zum Übertragen und Starten. Nach dem Loslassen der rechten Taste stillhalten. Bei square.py 5 Sekunden, sonst 1 Sekunde. Gyro moved? Auf festem Boden neu starten.
 
 Am Boden prüft der Kreisel die Kurven. Bleibt die Drehung aus, läuft B kurz zurück und versucht es einmal neu, nur bei mindestens 40° Spiel auf der Gegenseite. Halte bei falscher Bewegung die Mitteltaste. Schalte vor der Prüfung aus und ziehe B ab.
 
@@ -1386,9 +1391,9 @@ Ziel sind 117 mm je Seite und vier 90° Rechtskurven. Der Gyro beendet jede Kurv
 
 Lade switch.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“.
 
-Setze nach der Probe 146–147 stand = False. Markiere beide Reifen und drücke rechts für 12 Paare. Probiere auch 3 und 6.
+Nach 146–147 setze stand = False. Drücke rechts für 12 Paare. Filme beide Reifen. Stopp bei fehlendem oder doppeltem Eingriff. Setze coast auf den Nachlauf in Prozent des Antriebswegs, 0–12. Kaum sichtbar? Prüfe auf Schlupf. Fahre einmal 3 Paare mit coast = 12. Miss den Weg der Achsmitte. Etwa 115, 122, 130, 138 oder 147 mm entsprechen 0, 3, 6, 9 oder 12 %. Trage den nächsten Wert ein. Fahre damit 3 und 6 Paare.
 
-Ziel sind 147 mm. Filme beide Reifen. Setze coast auf den Weg des freien Reifens in Prozent des angetriebenen, 0–12. Stoppe bei Schaltfehler oder doppeltem Eingriff.
+Ziel sind 147 mm. Nach dem Einstellen sind etwa 130–165 mm plausibel. Ohne Korrektur des Nachlaufs sind bis etwa 190 mm möglich. Filme mit einem Lineal neben der Spur. Zähle die Abstände der Marken pro Rad, auch Teilstücke und Nachlauf. Nimm den Mittelwert mal 29 mm. Miss die Bahn der Achsmitte. Bei mindestens 29 mm Unterschied anhalten. Ausschalten, Reifen und Boden prüfen und wiederholen.
 
 ## Modelldateien
 

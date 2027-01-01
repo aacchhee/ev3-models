@@ -98,46 +98,44 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![7](guide/7.webp)
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **2×** 32523
+<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **1×** 2780
 
-1. Hold a 3-hole beam above each 5-hole beam.
-2. Point both back and support the bridge through step 15.
+1. Press the black pin from the left into the centre of the 5-hole beam.
 
 ## 8 / 148
 
 ![8](guide/8.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-1. Hold the bush between the middle holes for step 9.
-2. Keep holding the loose bridge until step 15.
+1. Slide hole 1 over the long axle from outside.
+2. Press hole 2 onto the black pin.
 
 ## 9 / 148
 
 ![9](guide/9.webp)
 
-<img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
+<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
 
-1. Insert from the right until both axle ends are flush outside.
-2. Centre the bush inside with half a beam width free on each side.
-3. Keep holding the loose bridge until step 15.
+1. Slide the bottom hole along the long axle to the 5-hole beam.
+2. Hold it upright for the next pin.
 
 ## 10 / 148
 
 ![10](guide/10.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **1×** 2780
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
 
-1. Press the black pin from the left into the centre of the 5-hole beam.
+1. From the right, push the long end through both uprights just above the long axle.
 
 ## 11 / 148
 
 ![11](guide/11.webp)
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. From outside, slip the bottom hole over the long axle.
-2. Keep the beam upright for the next pin.
+1. Lower one 3-hole beam on the left, pointing back.
+2. Hold it for the next pin.
 
 ## 12 / 148
 
@@ -147,16 +145,15 @@ Guide redesign and drawings by Andrey Chesnokov
 
 1. Push the long end from outside through the 7-hole beam into the 3-hole beam.
 2. Keep the short beam pointing back.
-3. Keep holding the loose bridge until step 15.
 
 ## 13 / 148
 
 ![13](guide/13.webp)
 
-<img src="../../studio/guides/own/parts/32524-71.webp" width="73" alt="32524"> **1×** 32524 <img src="../../studio/guides/length-7.svg" width="25" alt="7">
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. From outside, slip the bottom hole over the long axle.
-2. Keep the beam upright for the next pin.
+1. Lower one 3-hole beam on the right, pointing back.
+2. Hold it for the next pin.
 
 ## 14 / 148
 
@@ -164,17 +161,18 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
 
-1. From the right, push the long end through both uprights just above the long axle.
+1. Push the long end from outside through the 7-hole beam into the 3-hole beam.
+2. Keep the short beam pointing back.
 
 ## 15 / 148
 
 ![15](guide/15.webp)
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **1×** 6558
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713  <img src="../../studio/guides/own/parts/3705-0.webp" width="73" alt="3705"> **1×** 3705 <img src="../../studio/guides/length-4.svg" width="25" alt="4">
 
-1. Push the long end from outside through the 7-hole beam into the 3-hole beam.
-2. Keep the short beam pointing back.
-3. Now the bridge is secure.
+1. Start the axle in the right middle hole.
+2. Slip on the bush and push through the other beam. Both ends sit flush.
+3. Centre the bush. Leave half a beam width each side.
 
 ## 16 / 148
 
@@ -197,55 +195,56 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![18](guide/18.webp)
 
-<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">
+<img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
 
-1. From the right, push the axle through the back hole until flush inside.
-2. Keep the shaft supported until the rail is on in step 31.
+1. Set the bridge aside. Build the motor unit through step 27.
+2. Red hub forward, socket back.
 
 ## 19 / 148
 
 ![19](guide/19.webp)
 
-<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
+<img src="../../studio/guides/own/parts/3708-0.webp" width="73" alt="3708"> **1×** 3708 <img src="../../studio/guides/length-12.svg" width="25" alt="12">
 
-1. From the right, slide the 16-tooth gear up to the top 3-hole beam.
-2. Leave three widths outside.
-3. Keep supporting the shaft as you lay the bridge down in step 20.
+1. Push the 12L axle into the centre cross from the right.
+2. Centre it. Leave 36 mm on each side of the red hub.
 
 ## 20 / 148
 
 ![20](guide/20.webp)
 
-<img src="../../studio/guides/own/parts/95658-15.webp" width="73" alt="95658"> **1×** 95658
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Rest the bridge on its left side with the loose shaft pointing up.
-2. Build the motor unit separately through step 27.
-3. Point the red hub forward and the socket back.
+1. Slide the bush on from the left. Stop 4 mm short of the red hub.
+2. Hold a yellow half bush beside the gap to check. Put it back.
+3. Leave 24 mm of axle outside.
 
 ## 21 / 148
 
 ![21](guide/21.webp)
 
-<img src="../../studio/guides/own/parts/3708-0.webp" width="73" alt="3708"> **1×** 3708 <img src="../../studio/guides/length-12.svg" width="25" alt="12">
+<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
 
-1. Push the long axle into the centre cross from the right.
-2. Leave four widths on each side of the hub.
+1. Slide the 16-tooth gear on from the right.
+2. Leave the same 4 mm gap at the red hub and 24 mm outside.
 
 ## 22 / 148
 
 ![22](guide/22.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. Slide the bush from the left up to the hub.
+1. Hold the beam against the lower rear motor holes from below.
+2. Keep it there for the two pins.
 
 ## 23 / 148
 
 ![23](guide/23.webp)
 
-<img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
+<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
 
-1. Slide the other 16-tooth gear from the right to the hub.
+1. Push the long ends through the outer holes into the motor.
+2. Short ends out for the rail.
 
 ## 24 / 148
 
@@ -262,52 +261,51 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
 
-1. From outside, press both long ends through the beam ends into the motor.
-2. Leave the short ends for the side rail.
+1. Push the long ends through the outer holes into the motor.
+2. Short ends out for the rail.
 
 ## 26 / 148
 
 ![26](guide/26.webp)
 
-<img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
+<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Hold the beam against the lower rear motor holes from below.
-2. Keep it there for the two pins.
+1. From the left, slide hole 5 of the long beam onto the axle.
+2. Count from the front. Press holes 12 and 14 onto the pins.
 
 ## 27 / 148
 
 ![27](guide/27.webp)
 
-<img src="../../studio/guides/own/parts/6558-1.webp" width="73" alt="6558"> **2×** 6558
+<img src="../../studio/guides/own/parts/43093-1.webp" width="73" alt="43093"> **1×** 43093
 
-1. From outside, press both long ends through the beam ends into the motor.
-2. Leave the short ends for the side rail.
+1. From the left, press the round end into the third hole from the front.
+2. The cross end stops the swinging arm.
 
 ## 28 / 148
 
 ![28](guide/28.webp)
 
-1. Hold the shaft as you lift the bridge and bring the motor in from behind.
-2. Mesh the two equal gears on the right.
-3. Hold both units until step 31.
+1. Bring the motor unit up to the bridge from the left.
+2. Press the first hole onto the top blue pin.
+3. Hold it square through 31. It can swing until the lower frames are on.
 
 ## 29 / 148
 
 ![29](guide/29.webp)
 
-<img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
+<img src="../../studio/guides/own/parts/32073-71.webp" width="73" alt="32073"> **1×** 32073 <img src="../../studio/guides/length-5.svg" width="25" alt="5">  <img src="../../studio/guides/own/parts/94925-72.webp" width="73" alt="94925"> **1×** 94925
 
-1. Slide the long beam in from outside over the shafts.
-2. Press onto the blue pins. Leave one hole behind the last pin.
+1. Slide the 16-tooth gear onto the 5L axle.
+2. Leave one beam width at one end and three at the other.
 
 ## 30 / 148
 
 ![30](guide/30.webp)
 
-<img src="../../studio/guides/own/parts/43093-1.webp" width="73" alt="43093"> **1×** 43093
-
-1. From the left, press the round end into the third hole from the front.
-2. The cross end stops the swinging arm.
+1. From the right, put the short end into the rear hole of the top 3-hole beam.
+2. Turn gently until the teeth mesh. The tip sits flush inside.
+3. Support the axle until the rail is on.
 
 ## 31 / 148
 
@@ -315,9 +313,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Slide the long beam in from outside over the shafts.
-2. Press onto the blue pins with one hole free at the back.
-3. Release the shaft and check it turns freely.
+1. Fit the rail over both shafts and onto the pins. Last hole free.
+2. Align both gears beside the rail. Do not squeeze them.
+3. Turn one. The other must turn freely the opposite way. If not, check 19–21 and 30.
 
 ## 32 / 148
 
@@ -342,8 +340,8 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/92911-72.webp" width="73" alt="92911"> **1×** 92911
 
-1. Hold the cup under the rear of the motor, opening down.
-2. Support it until step 36.
+1. Set the motor unit aside. Work on the table.
+2. Hold the cup with its opening down.
 
 ## 35 / 148
 
@@ -360,8 +358,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/60485-71.webp" width="73" alt="60485"> **2×** 60485 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
 
-1. From the right, centre both axles across the cup.
-2. Keep them level until the lower rails hold them in steps 39 and 50.
+1. Push both axles through from the right.
+2. Leave 32 mm each side from the flat faces by the holes.
+3. Keep level until both rails are on at 50.
 
 ## 37 / 148
 
@@ -369,8 +368,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. From outside, slide a short beam onto both axles up to the cup.
-2. Hold the cup while you work.
+1. Slide the short beam onto both axles from outside.
+2. Leave 4 mm to the flat face of the cup. Compare with a yellow ring.
+3. Hold the gap.
 
 ## 38 / 148
 
@@ -387,8 +387,8 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
-1. Fit the long lower rail from outside over all three axles.
-2. Use the front hole on the sensor axle.
+1. Left rail. Holes 1 and 3 from rear. Long end forward.
+2. Slide up to the second beam. Leave 4 mm.
 
 ## 40 / 148
 
@@ -396,7 +396,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **2×** 32123
 
-1. From outside, slide yellow rings onto the rear axles up to the rail.
+1. Both yellow rings against the left rail.
+2. Slide the front hole onto the sensor axle up to the grey upright. Leave 16 mm.
+3. Support rear axles until 50.
 
 ## 41 / 148
 
@@ -437,28 +439,27 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![45](guide/45.webp)
 
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9"> <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-1. Hold the 9-hole beam five holes above the top rail.
-2. Leave two holes beyond each row of pins.
+1. Lay the 9-hole beam flat on the table.
+2. Push pins into holes 3 and 7.
 
 ## 46 / 148
 
 ![46](guide/46.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-1. Press both pins into those holes from outside.
-2. Keep holding the beam until the next step.
+1. Press each red post onto a pin. Use hole 2 from the top.
+2. Point both long ends the same way.
 
 ## 47 / 148
 
 ![47](guide/47.webp)
 
-<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
-
-1. From outside, press each 11-hole post onto three pins.
-2. Leave one hole above the top pin.
+1. Hold the red posts outside, long ends down.
+2. Start all four pins in holes 1 and 5 from the bottom.
+3. Press both posts home.
 
 ## 48 / 148
 
@@ -466,8 +467,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 <img src="../../studio/guides/own/parts/32523-0.webp" width="73" alt="32523"> **1×** 32523
 
-1. From outside, slide a short beam onto both axles up to the cup.
-2. Hold the cup while you work.
+1. Slide the short beam onto both axles from outside.
+2. Leave 4 mm to the flat face of the cup. Compare with a yellow ring.
+3. Hold the gap.
 
 ## 49 / 148
 
@@ -485,7 +487,7 @@ Guide redesign and drawings by Andrey Chesnokov
 <img src="../../studio/guides/own/parts/32278-0.webp" width="73" alt="32278"> **1×** 32278 <img src="../../studio/guides/length-15.svg" width="25" alt="15">
 
 1. Fit the long lower rail from outside over all three axles.
-2. Use the front hole on the sensor axle.
+2. Front hole on the sensor axle. Keep the cup centred. Leave 4 mm for the yellow rings.
 
 ## 51 / 148
 
@@ -534,28 +536,27 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![56](guide/56.webp)
 
-<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9">
+<img src="../../studio/guides/own/parts/40490-0.webp" width="73" alt="40490"> **1×** 40490 <img src="../../studio/guides/length-9.svg" width="25" alt="9"> <img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
 
-1. Hold the 9-hole beam five holes above the top rail.
-2. Leave two holes beyond each row of pins.
+1. Lay the 9-hole beam flat on the table.
+2. Push pins into holes 3 and 7.
 
 ## 57 / 148
 
 ![57](guide/57.webp)
 
-<img src="../../studio/guides/own/parts/2780-0.webp" width="73" alt="2780"> **2×** 2780
+<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
 
-1. Press both pins into those holes from outside.
-2. Keep holding the beam until the next step.
+1. Press each red post onto a pin. Use hole 2 from the top.
+2. Point both long ends the same way.
 
 ## 58 / 148
 
 ![58](guide/58.webp)
 
-<img src="../../studio/guides/own/parts/32525-4.webp" width="73" alt="32525"> **2×** 32525 <img src="../../studio/guides/length-11.svg" width="25" alt="11">
-
-1. From outside, press each 11-hole post onto three pins.
-2. Leave one hole above the top pin.
+1. Hold the red posts outside, long ends down.
+2. Start all four pins in holes 1 and 5 from the bottom.
+3. Press both posts home.
 
 ## 59 / 148
 
@@ -612,9 +613,10 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![65](guide/65.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
-1. Hold the axle and slide the bush from inside to the rail.
+1. Hold the axle. Slide the yellow ring from inside to the rail.
+2. Leave 4 mm of axle sticking out inside.
 
 ## 66 / 148
 
@@ -629,9 +631,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![67](guide/67.webp)
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Slide the yellow ring from outside up to the gear.
+1. Slide the grey bush from outside up to the gear. Keep the slight play.
 
 ## 68 / 148
 
@@ -654,9 +656,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![70](guide/70.webp)
 
-1. From outside, slide the wheel almost up to the yellow ring.
-2. Leave about two widths beyond the tyre.
-3. Check that the wheel turns freely.
+1. Slide the wheel on until the centre of the rim touches the grey bush.
+2. About 18 mm of axle should stick out beyond the tyre.
+3. Check that the gear has slight play and the wheel turns freely.
 
 ## 71 / 148
 
@@ -713,9 +715,10 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![77](guide/77.webp)
 
-<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
+<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
 
-1. Hold the axle and slide the bush from inside to the rail.
+1. Hold the axle. Slide the yellow ring from inside to the rail.
+2. Leave 4 mm of axle sticking out inside.
 
 ## 78 / 148
 
@@ -730,9 +733,9 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![79](guide/79.webp)
 
-<img src="../../studio/guides/own/parts/32123-14.webp" width="73" alt="32123"> **1×** 32123
+<img src="../../studio/guides/own/parts/3713-71.webp" width="73" alt="3713"> **1×** 3713
 
-1. Slide the yellow ring from outside up to the gear.
+1. Slide the grey bush from outside up to the gear. Keep the slight play.
 
 ## 80 / 148
 
@@ -755,25 +758,25 @@ Guide redesign and drawings by Andrey Chesnokov
 
 ![82](guide/82.webp)
 
-1. From outside, slide the wheel almost up to the yellow ring.
-2. Leave about two widths beyond the tyre.
-3. Check that the wheel turns freely.
+1. Slide the wheel on until the centre of the rim touches the grey bush.
+2. About 18 mm of axle should stick out beyond the tyre.
+3. Check that the gear has slight play and the wheel turns freely.
 
 ## 83 / 148
 
 ![83](guide/83.webp)
 
-1. Support the frame upright with both tyres clear.
-2. Turn the unplugged motor hub slowly by hand.
-3. One arm must engage and the other lift clear.
+1. Support the frame with both tyres clear. Sensor ahead.
+2. Turn the unplugged hub slowly until the left gears mesh.
+3. The left tyre top moves towards the sensor. Right gears clear.
 
 ## 84 / 148
 
 ![84](guide/84.webp)
 
-1. Reverse slowly until the other wheel drives forward.
-2. Check the raised gear clears all teeth.
-3. If tips meet, back off and recheck the blue pins.
+1. Turn the hub slowly the other way.
+2. Now the right tyre top moves towards the sensor. Left gears clear.
+3. Teeth meeting tip to tip? Back off and check the blue pins.
 
 ## 85 / 148
 
@@ -1313,24 +1316,24 @@ Guide redesign and drawings by Andrey Chesnokov
 ![146](guide/146.webp)
 
 1. Off. Unplug both ends of B.
-2. Stand and six marks per tyre (Projects).
-3. Get switch.py from Model files at the bottom.
+2. Secure the stand as in Projects.
+3. Six marks round each tyre edge. Keep tread centre clear.
 
 ## 147 / 148
 
 ![147](guide/147.webp)
 
-1. Off. Refit both ends of B on the stand.
-2. Set stand = True. Run switch.py.
-3. Tap right. Film six pairs. Centre stops.
+1. Off. On stand connect both ends of B.
+2. Model files below → switch.py. Brick Studio → Open code.
+3. stand = True. Run. Tap Right. Film 6 pairs. Centre stops.
 
 ## 148 / 148
 
 ![148](guide/148.webp)
 
-1. On level ground enter all four readings.
-2. Set stand = False. Run switch.py and tap right.
-3. Film 12 pairs. Aim for 147 mm.
+1. Model files below → switch.py. Brick Studio → Open code.
+2. Enter 4 values from Projects. Floor → stand = False.
+3. Run. Tap Right. Film 12 pairs beside a ruler.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=One-motor-Rover)
 
@@ -1356,13 +1359,15 @@ Guide redesign and drawings by Andrey Chesnokov
 
 Power off, B out. Ask an adult to fix two equal strips 8 × 36 × 78 mm on a wide board, centres 56 mm apart. Rest the two low black rails on them between ball and axle. Secure the frame. Both wheels and the ball must hang free. Cut six bright 4 × 8 mm tape strips per tyre. Wrap each over the outer shoulder, equally spaced like the hours 12, 2, 4, 6, 8 and 10. Keep the middle tread bare.
 
-Power off. Remove both ends of B. Have an adult turn each wheel forward once by hand. From above keep the display and a mark on each tyre in sight throughout. Reject the run if any start is hidden. A stroke count alone proves nothing.
+Power off. Remove both ends of B. Have an adult turn each wheel forward once by hand. From above keep the display and a mark on each tyre in sight throughout. Reject the run if any start is hidden. A stroke count alone proves nothing. Check for at least 1 mm on both sides of each tyre, including the marks. Stop for rubbing.
 
-With power off reconnect both ends of B. Film the display and both tyres from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll.
+With power off reconnect both ends of B. Film the display and both tyres from above during the stand run. Keep clear. Left moves first, then right. Skip the first pair. For each of the next five pairs, note the last angle before each tyre starts and the first reading after. Stop for a skip or backwards roll. Pair lengths change to try different teeth.
+
+If the frame turns over 3° in a stroke the program stops. Switch off. Check the stand and the gap under both tyres.
 
 For each side take the smallest “before” reading for left_min or right_min. Sort the five “after” readings. Put the middle one in left_slack or right_slack. Use all four values in each program. Keep to 0–110°. Repeat if a gap exceeds 10°.
 
-Download the file under Model files and choose Open code in Brick Studio. Check the ports. Choose Run on robot to transfer and start after every edit. Keep still for one second after releasing right.
+Download the file under Model files and choose Open code in Brick Studio. Check the ports. Choose Run on robot to transfer and start after every edit. After releasing Right stay still for 5 seconds in square.py and 1 second in the others. Gyro moved? Restart on a steady floor.
 
 The gyro checks turns on the floor. If the rover fails to turn, B backs off and tries once more only with at least 40° free on the opposite side. Hold centre for any wrong movement. Switch off and unplug B before inspection.
 
@@ -1386,9 +1391,9 @@ Aim for 117 mm sides and four 90° right turns. The gyro stops each turn. The co
 
 Download switch.py under Model files at the bottom of the page. In Brick Studio choose Open code.
 
-After the stand check in 146–147, set stand = False. With the tyres marked, press right for 12 pairs. Try 3 and 6 too.
+After 146–147 set stand = False. Press Right for 12 pairs. Film both tyres. Stop for a miss or double pickup. Set coast to idle travel as a percentage of driven travel, 0–12. Hard to see? Check for slip. For one test use 3 pairs and coast = 12. Trace the axle centre path. About 115, 122, 130, 138 or 147 mm suggests 0, 3, 6, 9 or 12%. Enter the nearest estimate. Run 3 and 6 pairs with your value.
 
-Aim for 147 mm. Film both tyres. Set coast to the free tyre’s travel as a percentage of the driven one, 0–12. Stop for a missed change or two engaged gears.
+Aim for 147 mm. About 130–165 mm is plausible after tuning. Without coast correction it can reach about 190 mm. Film a ruler beside the path. Count the gaps between marks on each wheel, including fractions and coasting. Average the two counts and multiply by 29 mm. Trace the path of the axle centre. If it differs by 29 mm or more, stop. Switch off, check the tread and floor and repeat.
 
 ## Model files
 
