@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 
 import numpy as np
-from PIL import Image, ImageChops, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
@@ -133,20 +133,26 @@ def plate(n, second=False):
     return render(old, new, eye, (1270, 1300), arrows=arrows, tags=labels)
 
 
-def composite(main, others):
+def composite(main, others, numbered=False):
     if not others:
         return main
     height = (main.height - 12*(len(others)-1)) // len(others)
     for item in others:
         item.thumbnail((700, height-22), Image.Resampling.LANCZOS)
-    width = max(item.width for item in others)+22
+    gutter = 56 if numbered else 0
+    width = max(item.width for item in others)+22+gutter
     panel = Image.new('RGB', (main.width+18+width, main.height), 'white')
     panel.paste(main)
     for i, item in enumerate(others):
         x, y = main.width+18, i*(height+12)
-        panel.paste(item, (x+(width-item.width)//2, y+(height-item.height)//2))
+        panel.paste(item, (x+(width+gutter-item.width)//2, y+(height-item.height)//2))
         ImageDraw.Draw(panel).rounded_rectangle((x, y, x+width-1, y+height-1), 16,
                                                 outline=(120, 200, 165), width=4)
+        if numbered:
+            pen = ImageDraw.Draw(panel)
+            pen.ellipse((x+8, y+9, x+60, y+61), fill=(20, 103, 89))
+            pen.text((x+34, y+34), str(i+1), anchor="mm", fill="white",
+                     font=ImageFont.truetype("DejaVuSans-Bold.ttf", 35))
     return panel
 
 
@@ -233,7 +239,7 @@ def main():
             panels.append(installed_a())
         if 'second' in spec:
             panels.append(plate(n, True))
-        save(composite(image, panels), args.output / f'sambot-step-{n:02}.png')
+        save(composite(image, panels, numbered=n == 66), args.output / f'sambot-step-{n:02}.png')
         print('SamBot', n, len(panels), 'additional views', flush=True)
 
 

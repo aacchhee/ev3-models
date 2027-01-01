@@ -75,7 +75,7 @@ def lesson(robot: ClassroomRobot):
         right = robot.distance(RIGHT_EYE, "mm")
         mm = min(left, right)
         # Both returns must advance together. Stop on a stale eye.
-        if mm < 31 or max(left, right) > 260 or abs(left - right) > 8:
+        if mm < 51 or max(left, right) > 260 or abs(left - right) > 8:
             running = 0
         elif previous_left == 0 and (mm < 90 or abs(first - mm) > 20 or abs(inside - mm) > 25):
             running = 0
@@ -86,9 +86,10 @@ def lesson(robot: ClassroomRobot):
         else:
             previous_left = left
             previous_right = right
-            if mm > 58:
+            # The lip sticks out 20 mm so the sensor leads stay clear.
+            if mm > 78:
                 robot.drive(degrees=42, speed=18)
-            elif mm > 39:
+            elif mm > 59:
                 robot.drive(degrees=14, speed=12)
             else:
                 running = 0
