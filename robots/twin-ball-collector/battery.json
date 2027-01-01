@@ -1,0 +1,40 @@
+{
+  "power": [
+    "Charge at the rear. For the rechargeable pack remove the rear bar with the steel ball.",
+    "Lad bakfra. Ta av bakbjelken med stålkulen for batteripakken.",
+    "Заряжай сзади. Для замены аккумулятора сними заднюю балку с шариком.",
+    "Hinten laden. Für den Akku hinteren Balken mit Stahlkugel abziehen."
+  ],
+  "steps": [
+    {
+      "id": "remove-bar",
+      "text": [
+        "Switch off. For AA leave the bar and leads in place.\nFor the pack unplug B, C and D before turning the robot onto its side.\nPull the rear bar straight back for the pack only.",
+        "Slå av. For AA lar du bjelken og ledningene sitte.\nFor batteripakken, koble fra B, C og D før du legger roboten på siden.\nTrekk bjelken rett bakover bare for batteripakken.",
+        "Выключи питание. Для AA оставь балку и провода на месте.\nДля аккумулятора отсоедини B, C и D перед тем, как положить робота на бок.\nТолько для аккумулятора вытяни балку прямо назад.",
+        "Schalte aus. Für AA bleiben Balken und Kabel dran.\nFür den Akku ziehe B, C und D ab, bevor du den Roboter auf die Seite legst.\nZiehe den Balken nur für den Akku gerade nach hinten."
+      ],
+      "image": "guide/71.webp"
+    },
+    {
+      "id": "open-back",
+      "text": [
+        "Release both catches.\nLift out the pack as shown. For AA lift just the lid.\nFit the pack or six AA cells and the lid. Check both catches.",
+        "Løsne begge låser.\nLøft ut pakken som vist. For AA løfter du bare lokket.\nSett inn pakken eller seks AA og lokket. Sjekk låsene.",
+        "Открой обе защёлки.\nСними аккумулятор, как на рисунке. Для AA сними только крышку.\nПоставь аккумулятор или шесть AA и крышку. Проверь защёлки.",
+        "Löse beide Rasten.\nHebe den Akku wie gezeigt heraus. Bei AA hebe nur den Deckel ab.\nSetze den Akku oder sechs AA und den Deckel ein. Prüfe beide Rasten."
+      ],
+      "image": "guide/72.webp"
+    },
+    {
+      "id": "restore-bar",
+      "text": [
+        "If you removed the bar, slide it onto all four pins.\nCheck B, C and D against 67–69. Reconnect any loose ends.",
+        "Om du tok av bjelken, skyv den på alle fire pinnene.\nSjekk B, C og D mot 67–69. Sett tilbake løse ender.",
+        "Если снимал балку, надень её на четыре штифта.\nСверь B, C и D с шагами 67–69. Подключи свободные концы.",
+        "Schiebe den abgenommenen Balken auf alle vier Stifte.\nPrüfe B, C und D wie in 67–69. Stecke lose Enden wieder ein."
+      ],
+      "image": "guide/73.webp"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+[
+  {
+    "id": "fit-1",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "id": "fit-2",
+    "first": 2,
+    "last": 4
+  },
+  {
+    "id": "fit-5",
+    "first": 5,
+    "last": 7
+  },
+  {
+    "id": "fit-8",
+    "first": 8,
+    "last": 9
+  },
+  {
+    "id": "fit-10",
+    "first": 10,
+    "last": 15
+  },
+  {
+    "id": "fit-16",
+    "first": 16,
+    "last": 17
+  },
+  {
+    "id": "fit-18",
+    "first": 18,
+    "last": 19
+  },
+  {
+    "id": "fit-20",
+    "first": 20,
+    "last": 23
+  },
+  {
+    "id": "fit-24",
+    "first": 24,
+    "last": 25
+  },
+  {
+    "id": "fit-26",
+    "first": 26,
+    "last": 26,
+    "unit": "rear-support"
+  },
+  {
+    "id": "fit-27",
+    "first": 27,
+    "last": 28,
+    "unit": "rear-support"
+  },
+  {
+    "id": "fit-29",
+    "first": 29,
+    "last": 30,
+    "unit": "rear-support"
+  },
+  {
+    "id": "fit-35",
+    "first": 31,
+    "last": 32,
+    "unit": "rear-support"
+  },
+  {
+    "id": "fit-37",
+    "first": 33,
+    "last": 33,
+    "unit": "rear-support"
+  },
+  {
+    "id": "fit-38",
+    "first": 34,
+    "last": 34,
+    "unit": "rear-support"
+  },
+  {
+    "id": "fit-31",
+    "first": 35,
+    "last": 38
+  },
+  {
+    "id": "rear-support",
+    "first": 39,
+    "last": 38,
+    "join": [
+      "rear-support"
+    ]
+  },
+  {
+    "id": "fit-51",
+    "first": 39,
+    "last": 42
+  },
+  {
+    "id": "fit-55",
+    "first": 43,
+    "last": 44
+  },
+  {
+    "id": "fit-57",
+    "first": 45,
+    "last": 48
+  },
+  {
+    "id": "fit-61",
+    "first": 49,
+    "last": 49
+  },
+  {
+    "id": "fit-72",
+    "first": 50,
+    "last": 50,
+    "unit": "drive-shaft"
+  },
+  {
+    "id": "fit-73",
+    "first": 51,
+    "last": 51,
+    "unit": "drive-shaft"
+  },
+  {
+    "id": "drive-shaft",
+    "first": 52,
+    "last": 51,
+    "join": [
+      "drive-shaft"
+    ]
+  },
+  {
+    "id": "fit-74",
+    "first": 52,
+    "last": 52
+  },
+  {
+    "id": "fit-76",
+    "first": 53,
+    "last": 55
+  },
+  {
+    "id": "fit-79",
+    "first": 56,
+    "last": 56
+  },
+  {
+    "id": "fit-82",
+    "first": 57,
+    "last": 57
+  },
+  {
+    "id": "fit-80",
+    "first": 58,
+    "last": 58
+  },
+  {
+    "id": "fit-87",
+    "first": 59,
+    "last": 61
+  },
+  {
+    "id": "fit-83",
+    "first": 62,
+    "last": 62
+  },
+  {
+    "id": "fit-62",
+    "first": 63,
+    "last": 64,
+    "unit": "rail-join"
+  },
+  {
+    "id": "fit-106",
+    "first": 65,
+    "last": 68,
+    "unit": "rail-join"
+  },
+  {
+    "id": "fit-104",
+    "first": 69,
+    "last": 70,
+    "unit": "rail-join"
+  },
+  {
+    "id": "fit-110",
+    "first": 71,
+    "last": 71,
+    "unit": "rail-join"
+  },
+  {
+    "id": "fit-111",
+    "first": 72,
+    "last": 72,
+    "unit": "rail-join"
+  },
+  {
+    "id": "rail-join",
+    "first": 73,
+    "last": 72,
+    "join": [
+      "rail-join"
+    ]
+  },
+  {
+    "id": "fit-81",
+    "first": 73,
+    "last": 73
+  },
+  {
+    "id": "fit-39",
+    "first": 74,
+    "last": 74,
+    "unit": "wheel-0"
+  },
+  {
+    "id": "fit-41",
+    "first": 75,
+    "last": 75,
+    "unit": "wheel-0"
+  },
+  {
+    "id": "fit-43",
+    "first": 76,
+    "last": 76,
+    "unit": "wheel-0"
+  },
+  {
+    "id": "fit-45",
+    "first": 77,
+    "last": 78,
+    "unit": "wheel-0"
+  },
+  {
+    "id": "wheel-0",
+    "first": 79,
+    "last": 78,
+    "join": [
+      "wheel-0"
+    ]
+  },
+  {
+    "id": "fit-49",
+    "first": 79,
+    "last": 79
+  },
+  {
+    "id": "fit-40",
+    "first": 80,
+    "last": 80,
+    "unit": "wheel-1"
+  },
+  {
+    "id": "fit-42",
+    "first": 81,
+    "last": 81,
+    "unit": "wheel-1"
+  },
+  {
+    "id": "fit-44",
+    "first": 82,
+    "last": 82,
+    "unit": "wheel-1"
+  },
+  {
+    "id": "fit-46",
+    "first": 83,
+    "last": 84,
+    "unit": "wheel-1"
+  },
+  {
+    "id": "wheel-1",
+    "first": 85,
+    "last": 84,
+    "join": [
+      "wheel-1"
+    ]
+  },
+  {
+    "id": "fit-50",
+    "first": 85,
+    "last": 85
+  },
+  {
+    "id": "fit-63",
+    "first": 86,
+    "last": 86,
+    "unit": "stop-join"
+  },
+  {
+    "id": "fit-64",
+    "first": 87,
+    "last": 88,
+    "unit": "stop-join"
+  },
+  {
+    "id": "fit-66",
+    "first": 89,
+    "last": 89,
+    "unit": "stop-join"
+  },
+  {
+    "id": "fit-67",
+    "first": 90,
+    "last": 91,
+    "unit": "stop-join"
+  },
+  {
+    "id": "fit-69",
+    "first": 92,
+    "last": 92,
+    "unit": "stop-join"
+  },
+  {
+    "id": "fit-70",
+    "first": 93,
+    "last": 94,
+    "unit": "stop-join"
+  },
+  {
+    "id": "stop-join",
+    "first": 95,
+    "last": 94,
+    "join": [
+      "stop-join"
+    ]
+  },
+  {
+    "id": "fit-88",
+    "first": 95,
+    "last": 97
+  },
+  {
+    "id": "fit-91",
+    "first": 98,
+    "last": 98
+  },
+  {
+    "id": "fit-92",
+    "first": 99,
+    "last": 99,
+    "unit": "motor-join"
+  },
+  {
+    "id": "fit-93",
+    "first": 100,
+    "last": 101,
+    "unit": "motor-join"
+  },
+  {
+    "id": "fit-95",
+    "first": 102,
+    "last": 103,
+    "unit": "motor-join"
+  },
+  {
+    "id": "fit-97",
+    "first": 104,
+    "last": 104,
+    "unit": "motor-join"
+  },
+  {
+    "id": "fit-98",
+    "first": 105,
+    "last": 107,
+    "unit": "motor-join"
+  },
+  {
+    "id": "fit-101",
+    "first": 108,
+    "last": 109
+  },
+  {
+    "id": "motor-join",
+    "first": 110,
+    "last": 109,
+    "join": [
+      "motor-join"
+    ]
+  },
+  {
+    "id": "wire-b",
+    "first": 110,
+    "last": 109
+  },
+  {
+    "id": "wire-c",
+    "first": 110,
+    "last": 109
+  },
+  {
+    "id": "wire-d",
+    "first": 110,
+    "last": 109
+  },
+  {
+    "id": "ready",
+    "first": 110,
+    "last": 109
+  }
+]

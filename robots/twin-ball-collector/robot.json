@@ -1,0 +1,10 @@
+{
+  "simulation": true,
+  "name": "Twin Ball Collector",
+  "guide": "illustrated",
+  "model": "cad/machines/geometry/models/fll-159/model.ldr",
+  "api": [
+    "twin-ball-collector"
+  ],
+  "inspiration": "fll-159"
+}

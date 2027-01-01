@@ -1,0 +1,11 @@
+# Reviewed model inputs: 34a4a14b806736db709fb058d131392a77490cf497f8f0cc2f82cbd75c46fc51
+# Paddles forward. Direct drive, B on the left and C on the right.
+# Two 41897 tyres at X = ±211 LDU give 168.8 mm between centres.
+# Nominal unloaded diameter. The floor test also models slip and the D gate.
+twin-ball-collector:
+  ports: BC
+  sign: 1
+  diameter: 56
+  spacing: 168.8
+  sensors: ['', '', '', '']
+  driveRatio: 1
