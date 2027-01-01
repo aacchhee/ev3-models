@@ -62,3 +62,6 @@ Source · [Brick Studio](https://liga.robotika.sk/?id-assignment=74&id-team=213&
 [Step 44](guide/44.webp)
 [Step 45](guide/45.webp)
 [Step 46](guide/46.webp)
+[Step 47](guide/47.webp)
+[Step 48](guide/48.webp)
+[Step 49](guide/49.webp)

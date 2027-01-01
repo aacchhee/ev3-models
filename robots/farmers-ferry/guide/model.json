@@ -615,7 +615,8 @@
         "Выступающая ступица должна смотреть наружу.\nНаденьте колесо на ось.\nПоверните колесо рукой и проверьте, что оно не задевает распорку.\nОставьте около 7 мм за ступицей для фиксатора.",
         "Die vorstehende Nabe zeigt nach außen.\nSchiebe das Rad auf die Achse.\nDrehe das Rad vorsichtig und prüfe, ob es an der Strebe vorbeiläuft.\nEtwa 7 mm für die Sicherung aus der Nabe ragen lassen."
       ],
-      "source": 39
+      "source": 39,
+      "detail": 1
     },
     {
       "id": "right-cap",
@@ -670,7 +671,8 @@
         "Выступающая ступица должна смотреть наружу.\nНаденьте колесо на ось.\nПоверните колесо рукой и проверьте, что оно не задевает распорку.\nОставьте около 7 мм за ступицей для фиксатора.",
         "Die vorstehende Nabe zeigt nach außen.\nSchiebe das Rad auf die Achse.\nDrehe das Rad vorsichtig und prüfe, ob es an der Strebe vorbeiläuft.\nEtwa 7 mm für die Sicherung aus der Nabe ragen lassen."
       ],
-      "source": 42
+      "source": 42,
+      "detail": 1
     },
     {
       "id": "left-cap",

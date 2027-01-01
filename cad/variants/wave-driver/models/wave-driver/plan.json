@@ -1826,39 +1826,88 @@
       ],
       "text": [
         [
-          "1. Centre the 320 × 170 mm guard footprint on a rigid 360 × 220 mm board.",
-          "2. Shaft 98 mm from left, outer face of rear wall 122 mm behind the moving eye.",
-          "3. Trace the feet.",
-          "4. An adult drills for six ties.",
-          "5. Strap both ends of each foot.",
-          "6. Clamp the board at a bench edge above open space."
+          "1. Keep the wheel nearest you and the red eye on your right.",
+          "2. Centre the 320 × 170 mm guard footprint on a rigid 360 × 220 mm board.",
+          "3. Shaft 98 mm from left, outer face of rear wall 122 mm behind the moving eye."
         ],
         [
-          "1. Sentrer omrisset på 320 × 170 mm på en stiv plate på 360 × 220 mm.",
-          "2. Akselen 98 mm fra venstre vegg, utsiden av bakveggen 122 mm bak øyet.",
-          "3. Tegn rundt føttene.",
-          "4. En voksen borer hull til seks stropper.",
-          "5. Fest begge ender av hver fot.",
-          "6. Spenn fast plata ved bordkanten mot et åpent spenn."
+          "1. Ha hjulet nærmest deg og det røde øyet til høyre.",
+          "2. Sentrer omrisset på 320 × 170 mm på en stiv plate på 360 × 220 mm.",
+          "3. Akselen 98 mm fra venstre vegg, utsiden av bakveggen 122 mm bak øyet."
         ],
         [
-          "1. По центру жёсткой плиты 360 × 220 мм разметьте кожух 320 × 170 мм.",
-          "2. Вал в 98 мм от левой стенки, внешняя поверхность задней стенки в 122 мм за ушком.",
-          "3. Обведите опоры.",
-          "4. Взрослый сверлит отверстия для шести стяжек.",
-          "5. Закрепите оба конца каждой опоры.",
-          "6. Прижмите плиту струбцинами у края стола перед свободным пролётом."
+          "1. Колесо ближе к вам, красное ушко справа.",
+          "2. По центру жёсткой плиты 360 × 220 мм разметьте кожух 320 × 170 мм.",
+          "3. Вал в 98 мм от левой стенки, внешняя поверхность задней стенки в 122 мм за ушком."
         ],
         [
-          "1. Auf fester Platte 360 × 220 mm mittig 320 × 170 mm anzeichnen.",
-          "2. Welle 98 mm ab linker Wand, Außenseite der Rückwand 122 mm hinter der Öse.",
-          "3. Füße nachzeichnen.",
-          "4. Erwachsene bohren für sechs Binder.",
-          "5. Jeden Fuß an beiden Enden verzurren.",
-          "6. Brett an Tischkante vor freier Strecke festklemmen."
+          "1. Handrad zu euch, rote Öse rechts.",
+          "2. Auf fester Platte 360 × 220 mm mittig 320 × 170 mm anzeichnen.",
+          "3. Welle 98 mm ab linker Wand, Außenseite der Rückwand 122 mm hinter der Öse."
         ]
       ],
       "picture": "../../../../../robots/wave-driver/guide/39.webp"
+    },
+    {
+      "id": "secure-feet",
+      "refs": [],
+      "eye": [
+        1,
+        -1,
+        1
+      ],
+      "text": [
+        [
+          "1. Trace the feet.",
+          "2. An adult drills for six ties.",
+          "3. Strap both ends of each foot.",
+          "4. Clamp the board at a bench edge above open space."
+        ],
+        [
+          "1. Tegn rundt føttene.",
+          "2. En voksen borer hull til seks stropper.",
+          "3. Fest begge ender av hver fot.",
+          "4. Spenn fast plata ved bordkanten mot et åpent spenn."
+        ],
+        [
+          "1. Обведите опоры.",
+          "2. Взрослый сверлит отверстия для шести стяжек.",
+          "3. Закрепите оба конца каждой опоры.",
+          "4. Прижмите плиту струбцинами у края стола перед свободным пролётом."
+        ],
+        [
+          "1. Füße nachzeichnen.",
+          "2. Erwachsene bohren für sechs Binder.",
+          "3. Jeden Fuß an beiden Enden verzurren.",
+          "4. Brett an Tischkante vor freier Strecke festklemmen."
+        ]
+      ],
+      "picture": "../../../../../robots/wave-driver/guide/40.webp"
+    },
+    {
+      "id": "cut-panels",
+      "refs": [],
+      "eye": [
+        1,
+        -1,
+        1
+      ],
+      "text": [
+        [
+          "1. An adult cuts 2 mm clear panels as in 45.",
+          "2. Round all edges."
+        ],
+        [
+          "1. En voksen skjærer klare plater på 2 mm som i 45 og runder av kantene."
+        ],
+        [
+          "1. Взрослый вырезает прозрачные панели 2 мм по шагу 45 и скругляет кромки."
+        ],
+        [
+          "1. Erwachsene schneiden klare Platten 2 mm nach 45 und runden Kanten ab."
+        ]
+      ],
+      "picture": "../../../../../robots/wave-driver/guide/41.webp"
     },
     {
       "id": "setup-stopper",
@@ -1870,36 +1919,31 @@
       ],
       "text": [
         [
-          "1. An adult cuts 2 mm clear panels as in 42.",
-          "2. Round all edges.",
-          "3. Thread 1–2 mm soft elastic through the red eye and lower wall slot.",
-          "4. Tie a thick double stopper in front and test it.",
-          "5. Dot the eye.",
-          "6. Mark both extremes and the midpoint."
+          "1. Thread 1–2 mm soft elastic through the red eye and lower wall slot.",
+          "2. Tie a thick double stopper in front and test it.",
+          "3. Dot the eye.",
+          "4. Mark both extremes and the midpoint."
         ],
         [
-          "1. En voksen skjærer klare plater på 2 mm som i 42 og runder av kantene.",
-          "2. Tre myk elastisk snor på 1–2 mm gjennom det røde øyet og sporet i nedre bakvegg.",
-          "3. Knyt og prøv en tykk dobbel stoppknute foran.",
-          "4. Sett en prikk på øyet.",
-          "5. Merk begge ytterstillinger og midten."
+          "1. Tre myk elastisk snor på 1–2 mm gjennom det røde øyet og sporet i nedre bakvegg.",
+          "2. Knyt og prøv en tykk dobbel stoppknute foran.",
+          "3. Sett en prikk på øyet.",
+          "4. Merk begge ytterstillinger og midten."
         ],
         [
-          "1. Взрослый вырезает прозрачные панели 2 мм по шагу 42 и скругляет кромки.",
-          "2. Проденьте мягкий эластичный шнур 1–2 мм через ушко и паз нижней панели.",
-          "3. Завяжите спереди толстый двойной стопор и проверьте.",
-          "4. Поставьте точку на ушке.",
-          "5. Отметьте крайние положения и середину."
+          "1. Проденьте мягкий эластичный шнур 1–2 мм через ушко и паз нижней панели.",
+          "2. Завяжите спереди толстый двойной стопор и проверьте.",
+          "3. Поставьте точку на ушке.",
+          "4. Отметьте крайние положения и середину."
         ],
         [
-          "1. Erwachsene schneiden klare Platten 2 mm nach 42 und runden Kanten ab.",
-          "2. Weiche elastische Schnur 1–2 mm durch Öse und unteren Schlitz führen.",
-          "3. Dicken doppelten Stopperknoten vorne binden und prüfen.",
-          "4. Öse mit Punkt markieren.",
-          "5. Endlagen und Mitte markieren."
+          "1. Weiche elastische Schnur 1–2 mm durch Öse und unteren Schlitz führen.",
+          "2. Dicken doppelten Stopperknoten vorne binden und prüfen.",
+          "3. Öse mit Punkt markieren.",
+          "4. Endlagen und Mitte markieren."
         ]
       ],
-      "picture": "../../../../../robots/wave-driver/guide/40.webp"
+      "picture": "../../../../../robots/wave-driver/guide/42.webp"
     },
     {
       "id": "setup-anchor",
@@ -1913,40 +1957,60 @@
         [
           "1. Clamp a smooth eye 2.4 m behind midstroke at equal height.",
           "2. Tie a double loop.",
-          "3. Adjust for 120 ±4 mm sag halfway.",
-          "4. Allow 200 mm clear below the span.",
-          "5. Keep everyone to the side.",
-          "6. Cover the far knot with a fixed cup.",
-          "7. Mark A and B beside the line at 0.45 and 1.05 m."
+          "3. Adjust for 120 ±4 mm sag halfway."
         ],
         [
           "1. Spenn fast et glatt øye 2,4 m bak midtstillingen i samme høyde.",
           "2. Knyt dobbel løkke.",
-          "3. Juster nedhenget på midten til 120 ±4 mm.",
-          "4. Ha 200 mm fritt under spennet.",
-          "5. Stå på siden.",
-          "6. Fest en kopp over den andre knuten.",
-          "7. Merk A og B ved siden av snora ved 0,45 og 1,05 m."
+          "3. Juster nedhenget på midten til 120 ±4 mm."
         ],
         [
           "1. Закрепите гладкое кольцо на той же высоте в 2,4 м от середины хода.",
           "2. Завяжите двойную петлю.",
-          "3. Провис в центре 120 ±4 мм.",
-          "4. Оставьте 200 мм свободными под пролётом.",
-          "5. Стойте сбоку.",
-          "6. Закройте дальний узел закреплённым стаканом.",
-          "7. Отметьте A и B рядом со шнуром на 0,45 и 1,05 м."
+          "3. Провис в центре 120 ±4 мм."
         ],
         [
           "1. Glatte Öse 2,4 m hinter Hubmitte auf gleicher Höhe festklemmen.",
           "2. Doppelschlaufe knüpfen.",
-          "3. Mittig 120 ±4 mm Durchhang einstellen. 200 mm darunter frei halten.",
-          "4. Seitlich stehen.",
-          "5. Ferne Schlaufe mit fester Kappe schützen.",
-          "6. A und B neben der Schnur bei 0,45 und 1,05 m markieren."
+          "3. Mittig 120 ±4 mm Durchhang einstellen. 200 mm darunter frei halten."
         ]
       ],
-      "picture": "../../../../../robots/wave-driver/guide/41.webp"
+      "picture": "../../../../../robots/wave-driver/guide/43.webp"
+    },
+    {
+      "id": "secure-anchor",
+      "refs": [],
+      "eye": [
+        1,
+        -1,
+        1
+      ],
+      "text": [
+        [
+          "1. Allow 200 mm clear below the span.",
+          "2. Keep everyone to the side.",
+          "3. Cover the far knot with a fixed cup.",
+          "4. Mark A and B beside the line at 0.45 and 1.05 m."
+        ],
+        [
+          "1. Ha 200 mm fritt under spennet.",
+          "2. Stå på siden.",
+          "3. Fest en kopp over den andre knuten.",
+          "4. Merk A og B ved siden av snora ved 0,45 og 1,05 m."
+        ],
+        [
+          "1. Оставьте 200 мм свободными под пролётом.",
+          "2. Стойте сбоку.",
+          "3. Закройте дальний узел закреплённым стаканом.",
+          "4. Отметьте A и B рядом со шнуром на 0,45 и 1,05 м."
+        ],
+        [
+          "1. Seitlich stehen.",
+          "2. Ferne Schlaufe mit fester Kappe schützen.",
+          "3. A und B neben der Schnur bei 0,45 und 1,05 m markieren."
+        ]
+      ],
+      "picture": "../../../../../robots/wave-driver/guide/44.webp"
     },
     {
       "id": "setup-guard",
@@ -1982,7 +2046,7 @@
           "4. Zum Rad 2–4 mm lassen."
         ]
       ],
-      "picture": "../../../../../robots/wave-driver/guide/42.webp"
+      "picture": "../../../../../robots/wave-driver/guide/45.webp"
     },
     {
       "id": "setup-filming",
@@ -2016,7 +2080,7 @@
           "3. Bei Reiben, Versatz oder Hub außerhalb 15–17 mm stoppen."
         ]
       ],
-      "picture": "../../../../../robots/wave-driver/guide/43.webp"
+      "picture": "../../../../../robots/wave-driver/guide/46.webp"
     },
     {
       "id": "pulse-film",
@@ -2039,7 +2103,8 @@
         [
           "1. Von oben mit 120 Bildern/s, Maßstab, Punkt, A und B filmen. Ganz rechts starten, eine Runde in etwa 0,3 s drehen und stoppen. Rücklauf filmen."
         ]
-      ]
+      ],
+      "picture": "../../../../../robots/wave-driver/guide/47.webp"
     },
     {
       "id": "nodes-film",
@@ -2062,7 +2127,8 @@
         [
           "1. Spannung halten. Langsam beginnen. 2,6 Runden/s versuchen. Erste bis elfte rechte Umkehr zählen. Nachbarknoten samt festem Ende markieren. Tempo nicht erzwingen. Im Zweifel Kursfilm nehmen."
         ]
-      ]
+      ],
+      "picture": "../../../../../robots/wave-driver/guide/48.webp"
     },
     {
       "id": "save-measurements",
@@ -2093,7 +2159,8 @@
           "Bild, Ort und Auslenkung desselben Gipfels bei A und B eintragen. Rücklauf getrennt erfassen.",
           "Nachbarknoten und erstes und letztes Bild von zehn Runden sichern. motorfil leer lassen."
         ]
-      ]
+      ],
+      "picture": "../../../../../robots/wave-driver/guide/49.webp"
     }
   ],
   "views": {
