@@ -41,6 +41,8 @@ def sources():
     for number, url in re.findall(r"\[(\d+) [^\]]+\]\((https://[^)]+)\)",
                                   (ROOT / "FLLCASTS.md").read_text(encoding="utf-8")):
         add("fll-" + number, "FLLCasts", "FLLCasts", url, "subscription")
+    add("ball-staircase", "Brick Studio", "Brick Studio",
+        "https://github.com/aacchhee/ev3-models/tree/main/robots/ball-staircase", "ownModel")
     for key in ("formula-ev3", "sk3tchbot", "snatch3r", "lava-r3x"):
         add(key, "Robotsquare", "Laurens Valk", "https://robotsquare.com/books/ev3discovery/", "book")
     add("explor3r", "Robotsquare", "Laurens Valk",
@@ -53,6 +55,8 @@ def sources():
     add("ev3ram-radar", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-radar-system/")
     add("ev3ram-never-ending-game", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/")
     add("ev3ram-never-ending-game-core", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-never-ending-game/")
+    add("ev3ram-coin-pusher", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-coin-pusher/")
+    add("ev3ram-table-tennis", "EV3 Robots and More", "EV3 Robots and More", "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-tabel-tennis-robot/")
     add("ev3ram-candy-machine", "EV3 Robots and More", "EV3 Robots and More",
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-sweet-machine/")
     add("droidbot-model-c", "FLL Tutorials", "Sanjay and Arvind Seshan / FLL Tutorials",

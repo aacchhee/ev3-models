@@ -559,8 +559,8 @@ function printLeaf({about,paging,position=el('stepNumber').selectedIndex,step,
     words.append(box('printText',...[chapter.querySelector('h2'),caption,!frameHint.hidden && frameHint]
       .map(part=>part && paper(part))));
   }
-  // As on the screen, the ports come with the last building step, not with the batteries after it.
-  const last=paging ? current===pagesFor(section).length : !about && position===Number(steps.dataset.built)-1;
+  // The final displayed sheet includes service steps, just like the Build tab.
+  const last=paging ? current===pagesFor(section).length : !about && position===steps.options.length-1;
   if (last && !el('guideWiring').hidden)
     words.append(box('printPorts',node('h2',el('wiring').textContent),paper(el('ports'))));
   return box('printLeaf',head,!about && warning,box('printMain',figure,words),printCredits(step?.caption.dataset));
@@ -671,6 +671,9 @@ function revealChapter() {
   if (chapter.left<view.left) strip.scrollLeft+=chapter.left-view.left;
   else if (chapter.right>view.right) strip.scrollLeft+=chapter.right-view.right;
 }
+// A font, zoom or orientation change can narrow the strip after the selection.
+const chapterSize=new ResizeObserver(revealChapter);
+chapterSize.observe(el('chapters'));
 // A step with several actions reads as numbered lines. The English text tells which sentences are actions.
 // A remark or a warning stays on the line of the action before it, and remarks before the first action stay on top.
 const doing='Add|Adapt|Align|Assemble|Attach|Bend|Brace|Bridge|Bring|Build|Carry|Centre|Check|Clip|Close|Compare|Complete|Confirm|Connect|Copy|Drop|Extend|Fasten|Feed|Fit|Fix|Fold|Follow|Gather|Guide|Hang|Hold|Hook|Insert|Install|Join|Lay|Lead|Lift|Line|Lock|Look|Loop|Lower|Make|Mark|Mesh|Mirror|Mount|Move|Open|Pass|Pin|Place|Plug|Point|Prepare|Press|Pull|Push|Put|Raise|Remove|Rest|Return|Roll|Rotate|Route|Run|Screw|Seat|Secure|Set|Slide|Slip|Snap|Spread|Stack|Stand|Start|Straddle|Stretch|Support|Swing|Take|Test|Thread|Tie|Tilt|Trace|Trap|Tuck|Turn|Unplug|Wrap';
@@ -887,7 +890,7 @@ function showCourse() {
     for (const span of step.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
     numberLines(step);
     progress.set(section,position);
-    el('guideWiring').open=position===built-1;
+    el('guideWiring').open=position===route.length-1;
     select.parentElement.style.setProperty('--done',Math.min(1,(position+1)/built));
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
@@ -1092,8 +1095,8 @@ function about(steps) {
   const unchecked=colourOf(version)==='red';
   el('facts').replaceChildren(node('span',facts.join(' · ')),...unchecked ? [] : [versionMark(version,true)]);
   el('unchecked').hidden=!unchecked;
-  // A trial is complete and checked. Its own sentence says what is still open.
-  el('unchecked').textContent=status[version]==='trial' ? reasons.trial.text[locale] : t('unchecked');
+  // A trial is complete and checked. Its own sentence says what is still open. Some guides have a sentence of their own.
+  el('unchecked').textContent=['trial',version].includes(status[version]) ? reasons[status[version]].text[locale] : t('unchecked');
   el('shortNotes').hidden=!onlyNotes();
   el('shortNotes').textContent=onlyNotes() ? reasons[status[version]].text[locale] : '';
   const rows=whole && (overviews[version] || overviews[guide]) || [];

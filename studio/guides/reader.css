@@ -388,6 +388,7 @@ html:not(.side) #portrait .portrait>img{height:auto;min-height:8rem;max-height:v
 main:has(>#detail:not([hidden])){max-width:120rem}
 #workshop{margin-top:.6rem;padding:.7rem clamp(.7rem,2vw,1.2rem)}
 #chapters button{flex-grow:0}
+#chapters button[aria-current]{max-width:100%;white-space:normal;overflow-wrap:anywhere;text-wrap:balance}
 #guideContent,#frameHint,#workshop .bar,#drawings{max-width:none}
 #guideContent p{max-width:70ch}
 #frameHint{margin-top:.4rem;font-size:.92rem}

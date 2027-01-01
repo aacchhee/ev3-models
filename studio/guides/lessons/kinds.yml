@@ -2,11 +2,11 @@
 vehicles:
   name: [Vehicles, Kjøretøy, Транспорт, Fahrzeuge]
   cover: enterprise
-  robots: [driving-base, droidbot-2, cor3, droidbot-jr, droidbot-model-c, homi3, enterprise, endeavour, discovery, compact-bot, cyberbot, nxt-rov3r, nxtbot, nxt-driving-base, nxt-camp-bot, domabot, ev3meg, explor3r, balanc3r, upright-rover-core, raised-load-cart, relay-rover, passive-scoop, rac3r, track3r, simple-sugo, triple-torque, sambot, flipper-sumo, four-wheel-sumo, chebyshev-wheelchair, paddle-skiff, through-shaft, one-motor-rover]
+  robots: [driving-base, droidbot-2, cor3, droidbot-jr, droidbot-model-c, homi3, enterprise, endeavour, discovery, compact-bot, cyberbot, nxt-rov3r, nxtbot, nxt-driving-base, nxt-camp-bot, domabot, ev3meg, explor3r, balanc3r, upright-rover-core, raised-load-cart, relay-rover, passive-scoop, rac3r, track3r, simple-sugo, triple-torque, sambot, flipper-sumo, four-wheel-sumo, chebyshev-wheelchair, paddle-skiff, through-shaft, twin-trail, one-motor-rover]
 machines:
   name: [Working machines, Maskiner, Рабочие машины, Maschinen]
   cover: bobb3e
-  robots: [paper-scanner, light-follower, wave-driver, sorting-carousel, farmers-ferry, sample-lab, bobb3e, robot-arm, gripp3r, driving-bas3, robodoz3r, color-sorter, plott3r, quadcopter, seesaw, mr-b3am, wack3m, sh3ll-game, el3ctric-guitar, egg-decorator, egg-decorator-core, ev3ram-candy-machine, ev3ram-clock-2, ev3ram-card-dispenser, ev3ram-card-shuffler, ev3ram-radar, ev3ram-never-ending-game, ev3ram-never-ending-game-core, low-tower-crane, spirograph, open-rocker, rope-maker]
+  robots: [paper-scanner, light-follower, wave-driver, sorting-carousel, farmers-ferry, sample-lab, bobb3e, robot-arm, gripp3r, driving-bas3, robodoz3r, color-sorter, plott3r, quadcopter, seesaw, mr-b3am, wack3m, sh3ll-game, el3ctric-guitar, egg-decorator, egg-decorator-core, ev3ram-candy-machine, ev3ram-clock-2, ev3ram-card-dispenser, ev3ram-card-shuffler, ev3ram-radar, ev3ram-never-ending-game, ev3ram-never-ending-game-core, low-tower-crane, spirograph, open-rocker, rope-maker, twin-ball-collector, ball-staircase, ev3ram-coin-pusher, ev3ram-table-tennis]
 characters:
   name: [Characters, Figurer, Персонажи, Figuren]
   cover: gyro-boy
