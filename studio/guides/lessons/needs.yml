@@ -598,6 +598,7 @@ low-tower-crane:
     - ["One 25 cm lead and one 35 cm lead. Both are black.", "Én kabel på 25 cm og én på 35 cm. Begge er svarte.", "Чёрные кабели 25 см и 35 см, по одному.", "Ein 25-cm-Kabel und ein 35-cm-Kabel, beide schwarz."]
   materials:
     - ["Paper, tape, tongs, 30 mm cup under 4 g, 60° gauge, locking roller stand and rising tray. See PYTHON.md.", "Papir, teip, tang, kopp på 30 mm under 4 g, mal på 60°, rullestativ med sperre og løftebrett. Se PYTHON.md.", "Бумага, скотч, пинцет, стакан 30 мм до 4 г, шаблон 60°, роликовая опора со стопором и подъёмный поднос. См. PYTHON.md.", "Papier, Klebeband, Zange, 30-mm-Becher unter 4 g, 60°-Schablone, Rollenstütze mit Sperre und Hebetablett. Siehe PYTHON.md."]
+    - ["Clear 30 × 40 × 2 mm keeper, two 4.5 × 10 mm pegs, 1 mm spacers and a 4.5 × 17 mm locking pin. Two scales and a backup rest.", "Klar låseplate 30 × 40 × 2 mm, to stifter 4,5 × 10 mm, 1 mm avstandsstykker og låsestift 4,5 × 17 mm. To skalaer og ekstra støtte.", "Прозрачная пластина 30 × 40 × 2 мм, два штифта 4,5 × 10 мм, прокладки 1 мм и фиксатор 4,5 × 17 мм. Две шкалы и страховочная опора.", "Klare Platte 30 × 40 × 2 mm, zwei Stifte 4,5 × 10 mm, 1 mm Abstandhalter und Sicherungsstift 4,5 × 17 mm. Zwei Skalen und zweite Stütze."]
 six-foot-crawler:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]

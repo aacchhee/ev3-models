@@ -94,6 +94,15 @@ def sequence():
     return data
 
 
+def free_lead(key):
+    # Both plugs at the EV3 remain 22 mm out along the socket axis.
+    base = plan['routes'][key]
+    socket = lead.ends(base,parts)[1]
+    path = np.array(base['points'], dtype=float)
+    path[-4:-1,1] -= 28 if key == 'D' else 48
+    return dict(base,points=path.tolist()), (0,55*socket[:3,2])
+
+
 def check_assembly():
     if set(plan['cover']['refs']) != set(parts):
         raise ValueError('Incomplete cover')
@@ -102,7 +111,8 @@ def check_assembly():
     view = lead.scene(geometry)
     previous = []
     for key, route in plan['routes'].items():
-        rings, plugs = lead.check(key, route, parts, view)
+        route, offsets = free_lead(key)
+        rings, plugs = lead.check(key, route, parts, view, offsets)
         if previous and lead.gap(lead.scene(previous), rings) <= .5:
             raise ValueError(f'Check clearance at {key}')
         previous.extend(lead.solids(rings, plugs))
@@ -184,8 +194,8 @@ def section(image, detail, view, flipped):
 def cable_parts(step):
     result = []
     for key in step.get('routes',[]):
-        route = plan['routes'][key]
-        code = lead.solid(draw,'lead-'+key,*lead.lead(route,parts))
+        route, offsets = free_lead(key)
+        code = lead.solid(draw,'lead-'+key,*lead.lead(route,parts,offsets))
         result.append((code,route['colour'],np.eye(4),key not in step.get('fixedRoutes',[])))
     return result
 
@@ -291,13 +301,13 @@ def wiring(step):
         ends = ends[1:]  # An earlier step took this cable and plugged in the other end.
     for j,(i,pose) in enumerate(ends):
         axis,latch = pose[:3,2],pose[:3,1]
-        # Show the real keyed plug just before seating. The large view shows the seated ends.
+        # Show the real keyed plug just before seating. Leave the EV3 end out in both views.
         eye = .55*axis-.95*pose[:3,0]+.8*latch
         centre = pose[:3,3]+31*axis+4*latch
         x,y = (draw.camera(eye)@centre)[:2]
         scale = 4.6
         code,c,_,_ = leads[-1]
-        free = (code,c,assembly.shift(*(53*axis)),True)
+        free = (code,c,np.eye(4) if i == 1 else assembly.shift(*(53*axis)),True)
         context = [(*parts[i],False)]
         pixels,_ = draw.raster(context+[free],eye,700,330,
                                  (x-350/scale,y-165/scale,scale),2)
@@ -306,6 +316,9 @@ def wiring(step):
         label.rounded_rectangle((left,1140,left+700,1470),10,outline=colour,width=5)
         label.rounded_rectangle((left+10,1150,left+82,1222),10,fill=colour)
         label.text((left+46,1186),key,font=draw.F(41),fill='white',anchor='mm')
+        if i == 1:
+            label.rounded_rectangle((left+490,1150,left+687,1218),12,fill='#a33b2d')
+            label.text((left+589,1184),'22 mm',font=draw.F(37),fill='white',anchor='mm')
     return plate
 
 

@@ -1044,10 +1044,10 @@
     {
       "parts": {},
       "text": [
-        "Connect the large motor to D. Run the 25 cm lead down, then up the back of the EV3, close to the brick and clear of both tyres.",
-        "Koble den store motoren til D. Før kabelen på 25 cm ned og så opp langs baksiden av EV3, tett inntil klossen og unna dekkene.",
-        "Подключите большой мотор к D. Проведите кабель 25 см вниз и вверх по задней стороне EV3, ближе к блоку и подальше от шин.",
-        "Verbinde den großen Motor mit D. Führe das 25-cm-Kabel nach unten und dann hinten am EV3 hoch, dicht am Stein und weg von den Reifen."
+        "Power off. Route the 25 cm lead from the large motor down and up the back towards D. Clear both tyres. Leave the EV3 plug out.",
+        "Slå av. Før kabelen på 25 cm fra den store motoren ned og opp bak mot D. Gå klar av begge dekk. La pluggen være ute av EV3.",
+        "Выключите питание. Проведите кабель 25 см от большого мотора вниз и вверх сзади к D. Обойдите шины. Не вставляйте штекер в EV3.",
+        "Ausschalten. Das 25-cm-Kabel vom großen Motor hinten nach unten und wieder zu D hochführen. Beide Reifen frei lassen. Stecker am EV3 draußen lassen."
       ],
       "cables": {
         "11145": 1
@@ -1059,10 +1059,10 @@
     {
       "parts": {},
       "text": [
-        "With power off route the 35 cm lead to A in a wide left loop. Check slack at level and unplug both motors before tilting.",
-        "Med strømmen av legger du 35 cm kabel til A i en vid løkke til venstre. Sjekk slakk med vannrett arm og trekk ut begge motorer før vipping.",
-        "При выключенном питании проведи кабель 35 см к A широкой петлёй слева. Проверь запас при горизонтальной стреле и отключи оба мотора перед наклоном.",
-        "Strom aus. 35-cm-Kabel links in weitem Bogen zu A legen. Bei waagerechtem Arm Spiel prüfen und vor dem Kippen beide Motoren abstecken."
+        "Loop the 35 cm lead to A on the left. Keep both plugs out of the EV3. With help, check slack from level to 23° by hand.",
+        "Legg en bue til venstre mot A med kabelen på 35 cm. La begge pluggene være ute av EV3. Sjekk slakken for hånd fra vannrett til 23° med hjelp.",
+        "Уложите кабель 35 см петлёй слева к A. Оба штекера вне EV3. Вдвоём проверьте запас провода вручную от горизонтали до 23°.",
+        "35-cm-Kabel links im Bogen zu A führen. Beide Stecker am EV3 draußen lassen. Zu zweit den Spielraum von waagerecht bis 23° von Hand prüfen."
       ],
       "cables": {
         "11146": 1
@@ -1074,10 +1074,10 @@
     {
       "parts": {},
       "text": [
-        "Support the arm at level. Leave A and D unplugged for hand checks.\nSee the 60° gauge, handle and stand under Model files in PYTHON.md.",
-        "Støtt armen vannrett. La A og D være frakoblet ved håndprøve.\nSe malen på 60°, hanken og stativet i PYTHON.md under Modellfiler.",
-        "Подопри стрелу горизонтально. Для ручной проверки отключи A и D.\nСм. шаблон 60°, ручку и опору в PYTHON.md в файлах модели.",
-        "Arm waagerecht stützen. Für den Handtest A und D abstecken.\n60°-Schablone, Henkel und Stütze in PYTHON.md unter Modelldateien ansehen."
+        "Support the arm at level. Leave A and D unplugged for hand checks.\nUnder Model files open PYTHON.md. Use the 60° gauge, locking plate and stand shown there.",
+        "Støtt armen vannrett. La A og D være frakoblet ved håndprøve.\nÅpne PYTHON.md under Modellfiler. Bruk 60°-malen, låseplaten og stativet der.",
+        "Подопри стрелу горизонтально. Для ручной проверки отключи A и D.\nВ файлах модели откройте PYTHON.md. Там показаны шаблон 60°, пластина со штифтом и стойка.",
+        "Arm waagerecht stützen. Für den Handtest A und D abstecken.\nUnter Modelldateien PYTHON.md öffnen. Die abgebildete 60°-Lehre, Sicherungsplatte und Stütze verwenden."
       ],
       "cables": {},
       "pictures": [

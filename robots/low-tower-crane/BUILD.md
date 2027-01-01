@@ -24,41 +24,55 @@ A motor tilts the arm while two wheels balance the gripper at the front. Feel by
 - The red gate keeps the paper handle on two grey shelves.
 - The wheels pull the rear down and balance the cup. Keep both on, except to feel the difference by hand.
 
-Switch off and support the crane on its side to charge from below. Pull the pack or the AA lid out of the open back between the wheels and the feet.
+Switch off. Unplug both leads. Remove cup, plate and stand. Support the crane on its side to charge from below. Return upright to change the pack at the back.
 
 Our own design, checked in CAD, not built yet.
 
 A moves the red gate. Negative D lifts the arm. Keep both wheels on.
 
-Both leads are black. Colours show the routes. Keep the plugs out of the EV3.
+Both leads are black. Colours show the routes. Keep the plugs out of the EV3. The loops are set aside in 73 and 74.
 
-Hand trial only. Power off. Unplug both motors. Fit both wheels. Keep out of the arc. Get an adult to help.
+Hand trial only. Power off. Unplug both motors. Fit both wheels. Keep out of the arc. Get an adult to help. Secure a flat 5 mm board under both whole feet. End it 63 mm ahead of D. Measure all crane and stand heights from the board top.
 
 Clamp a roller stand 130 mm ahead of D, 56 mm inwards from the jaw centre. Width under 26 mm. At level the roller touches A at 112 mm.
 
-Use a pawl with 1 mm pitch or less. Test 112–170 mm travel away from the crane. A spring scale must show 0–0.05 N upward force.
+Use a 0.5 mm ratchet. Allow 0.20 mm play and 0.15 mm flex. Test 112–170 mm away from the crane. A spring scale must read 0–0.05 N upwards.
 
 Test just the stand with 210 g at all heights for a minute. Reject more than 1 mm settlement or any creep. Never put this mass on the crane.
 
-Open the gate 60° from the empty stop. Check by hand up to 23° lift. Support the arm before resetting the pawl.
+An adult makes the clear 30 × 40 × 2 mm plate shown at 73. Total at most 6 g. Fit the 10 mm hole over the outer bush opposite A. Never drill a brick.
 
-Make a 30 mm paper cup under 4 g with a stiff 18 × 5 × 5 mm bar. Centre the 3 mm neck underneath. Base to bar underside 115 mm. Test just the handle at 12 g for a minute. Keep at least 80 mm of the neck flexible.
+Use two smooth pegs 4.5 × 10 mm. Fit them in the white holes 8 and 16 mm above the axle. Allow 1 mm behind the plate. Tape only to the white part.
 
-Use long tongs. Raise the bar centre to 116 mm high and 116 mm ahead of D. Slide back to 96 mm and rest on both shelves. Compare empty and loaded stops. Reject a pinch or any difference.
+Mark the second round hole on the red arm through the clear plate at the empty stop and again 60° open. Drill the loose plate only. Two 4.6 mm holes.
 
-Raise the arm by hand. Slide a 60 × 60 mm tray in from the side with a 25 cm handle. Lift it level on a wedge from 5 to 65 mm until the base rests flat with 6–8 mm slack. Lock the wedge.
+Fit one smooth 4.5 mm pin with a head. Insert 17 mm from the outer face. Try both locks empty. Reject over 1.5° play or any rub. Pin open to load.
 
-When the gate is fully open, unplug both motors. Raise the tray another 12 mm and lock it. Check 18–20 mm of slack. Keep the base flat.
+With the gate pinned open check up to 23° lift by hand. Support the arm before resetting the catch. Set a level 60 × 60 mm tray on the bench under the jaws. Centre it 97.5 mm ahead of D. Point its 25 cm handle away from the stand. Check the wedge moves straight up from 5 to 65 mm above the bench. Start flush with the board.
 
-Use tongs. Lift the bar 2 mm off both shelves. Slide it 20 mm parallel to them towards the mouth. Lower it between the tips. Stop if the neck tightens or the cup moves.
+Make a 30 mm paper cup under 4 g with a stiff 18 × 5 × 5 mm bar. Centre the 3 mm neck underneath. Base to bar underside 114 mm. Test just the handle at 12 g for a minute. Keep at least 80 mm of the neck flexible. Fold up a centred tab on the bar. Width 4 mm, height 6 mm, thickness at most 0.3 mm. Hold this tab for the load test.
 
-Support cup and arm if anything slips. Open only on the tray. Remove the bar with tongs and take the cup away before lowering the supported arm by hand.
+Pin open. Raise the tray 7 mm and lock it. Keep the cup still, centred 94 mm ahead of D. Pinch the tab front to back from above. Use long tweezers with tips within 4 × 3 mm. Lift only the bar at 116 mm ahead of D. Set its centre 116 mm above the board. Slide back to 96 mm. Lower both ends onto the shelves. Slide to green. Lower the tray flush and lock it. Centre the neck. Check both ends and 2.5–3 mm slack before marking. Stop for a snag or tilt.
+
+Pull the pin and close gently by hand. Compare with the empty stop. Stop for a pinch or any difference. Check both ends still rest flat. Pin closed and secure the head through the lift.
+
+Raise by hand. Mark slide and cup heights on fixed scales. Keep a backup rest just below. Let the catch take the weight. At most 1 mm drop at each mark. Stop for creep or pin load. Hold for one minute. Reject any further drop.
+
+Raise the same tray straight up. Keep it level. Lock with the cup flat and 6–8 mm slack. Measure the rise from first contact with the cup base.
+
+Keep both leads out. Check the slide mark and the 6–8 mm slack again. Only then pull the pin and open by hand. Pin the gate at 60°.
+
+Lift the tray another 12 mm and lock it. Check 18–20 mm of slack and a flat base. Stop if the gate shifts.
+
+Grip the tab again from above. Lift the bar 2 mm off both shelves. Slide it 20 mm parallel to them towards the mouth. Lower it between the tips. Stop if the neck tightens or the cup moves.
+
+Support cup and arm if anything slips. Open only on the tray. Remove the bar by the tab and take the cup away before lowering the supported arm by hand.
 
 Simulation only. Check A and D are different. Open code shows the program. Run the following command in the models folder with ev3libs installed. It adds the gate stop and presses the keys.
 
 python cad/machines/geometry/models/fll-576/trial.py
 
-Expect two landings and six fault stops. Without a gate stop the plain simulator stops red too.
+Expect two landings and twelve fault stops. At key the helper skips Down. The gate must stay shut.
 
 🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
@@ -70,41 +84,55 @@ En motor vipper armen mens to hjul balanserer griperen foran. Kjenn for hånd hv
 - Den røde porten holder papirhanken på to grå hyller.
 - Hjulene trekker bakenden ned og balanserer koppen. Ha begge på, unntatt når du vil kjenne forskjellen for hånd.
 
-Slå av og støtt kranen på siden for å lade nedenfra. Ta ut batteripakken eller AA-dekselet bak, mellom hjulene og føttene.
+Slå av. Trekk ut begge kablene. Fjern kopp, plate og stativ. Støtt kranen på siden for å lade nedenfra. Reis opp for å bytte batteri bak.
 
 Vår egen modell, kontrollert i CAD, ennå ikke bygd.
 
 A beveger den røde porten. Negativ D løfter armen. Behold begge hjulene.
 
-Begge kablene er svarte. Fargene viser veien. La pluggene være ute av EV3.
+Begge kablene er svarte. Fargene viser veien. La pluggene være ute av EV3. Løkkene er lagt til side i 73 og 74.
 
-Bare håndprøve. Slå av, koble fra begge motorer og sett på begge hjul. Hold avstand og be en voksen hjelpe.
+Bare håndprøve. Slå av, koble fra begge motorer og sett på begge hjul. Hold avstand og be en voksen hjelpe. Fest en plan plate på 5 mm under begge føttene. Støtt hele lengden. Forkanten skal være 63 mm foran D. Mål høydene for kran og stativ fra oversiden.
 
 Fest rullestøtten 130 mm foran D og 56 mm innover fra midten av kjeven. Bredde under 26 mm. Rullen berører A ved 112 mm med vannrett arm.
 
-Bruk sperre med trinn på høyst 1 mm. Test 112–170 mm uten kranen. En fjærvekt skal vise 0–0,05 N oppover.
+Bruk sperre med 0,5 mm trinn. Maks 0,20 mm slark og 0,15 mm bøy. Prøv 112–170 mm uten kran. Fjærvekten skal vise 0–0,05 N oppover.
 
 Test kun stativet med 210 g i alle høyder i ett minutt. Stopp ved mer enn 1 mm fall eller videre sig. Aldri bruk denne vekten på kranen.
 
-Åpne porten 60° fra tomt stopp. Sjekk opptil 23° løft for hånd. Støtt armen før du løser ut sperren.
+En voksen lager den klare platen på 30 × 40 × 2 mm vist i 73. Maks 6 g i alt. Sett hullet på 10 mm over ytterhylsen motsatt A. Bor aldri i en kloss.
 
-Lag en 30 mm papirkopp under 4 g med fast tverrstykke 18 × 5 × 5 mm. Fest en 3 mm bred hals midt under. Fra bunn til undersiden er det 115 mm. Test hanken alene med 12 g i ett minutt. Minst 80 mm av halsen må være bøyelig.
+Bruk to glatte stifter 4,5 × 10 mm. Sett dem i de hvite hullene 8 og 16 mm over akselen. La det være 1 mm bak platen. Teip bare på den hvite delen.
 
-Bruk lang tang. Løft midten til 116 mm høyde og 116 mm foran D. Skyv tilbake til 96 mm og legg på begge hyllene. Sammenlign stopp med og uten last. Stopp ved klem eller ulik stilling.
+Merk det andre runde hullet på den røde armen gjennom platen ved tomt stopp og ved 60° åpning. Bor to hull på 4,6 mm kun i den løse platen.
 
-Løft armen for hånd. Skyv et brett 60 × 60 mm inn fra siden med 25 cm håndtak. Hev vannrett med kile fra 5 til 65 mm til bunnen står flatt med 6–8 mm slakk. Lås kilen.
+Bruk én glatt stift på 4,5 mm med hode. Før den 17 mm inn fra utsiden. Test begge låser uten last. Stopp ved gnissing eller over 1,5° slark. Lås åpen før lasting.
 
-Når porten er helt åpen, koble fra begge motorer. Hev brettet 12 mm til og lås det. Sjekk 18–20 mm slakk. Hele bunnen skal stå flatt.
+Med porten låst åpen prøver du opptil 23° løft for hånd. Støtt armen før du løser ut sperren. Sett et vannrett brett på 60 × 60 mm på benken under kjevene. Midten skal være 97,5 mm foran D. Vend håndtaket på 25 cm bort fra stativet. Sjekk at kilen løfter rett opp fra 5 til 65 mm over benken. Start i flukt med platen.
 
-Bruk tang. Løft tverrstykket 2 mm fra begge hyller. Skyv det 20 mm parallelt med dem mot åpningen. Senk mellom spissene. Stopp hvis halsen strammes eller koppen flytter seg.
+Lag en 30 mm papirkopp under 4 g med fast tverrstykke 18 × 5 × 5 mm. Fest en 3 mm bred hals midt under. Fra bunn til undersiden er det 114 mm. Test hanken alene med 12 g i ett minutt. Minst 80 mm av halsen må være bøyelig. Brett opp en flik midt på stangen. Bredde 4 mm, høyde 6 mm, tykkelse høyst 0,3 mm. Hold i fliken når du tester vekten.
 
-Støtt kopp og arm hvis noe glipper. Åpne bare på brettet. Fjern hanken med tang og ta bort koppen før du senker den støttede armen for hånd.
+Lås åpen. Hev brettet 7 mm og lås det. La koppen stå i ro med midten 94 mm foran D. Grip fliken ovenfra, forfra og bakfra. Bruk lang pinsett med spisser innenfor 4 × 3 mm. Løft bare stangen 116 mm foran D. Sett midten 116 mm over platen. Skyv tilbake til 96 mm. Legg begge ender på hyllene. Skyv til grønt. Senk brettet i flukt med platen og lås. Sentrer remsen. Sjekk begge ender og 2,5–3 mm slakk før merking. Stopp hvis noe hekter seg eller vipper.
+
+Trekk ut stiften og lukk forsiktig for hånd. Sammenlign med tomt stopp. Stopp ved klem eller forskjell. Begge ender må ligge flatt. Lås lukket og sikre stifthodet under hele løftet.
+
+Løft for hånd. Merk høyden på sleiden og koppen på faste skalaer. Ha en ekstra støtte like under. La sperren ta vekten. Maks 1 mm fall ved hvert merke. Stopp ved sig eller trykk på stiften. Vent ett minutt. Stopp ved videre fall.
+
+Hev det samme brettet rett opp. Hold det vannrett. Lås med koppen flatt på brettet og 6–8 mm slakk. Mål løftet fra første berøring av bunnen.
+
+La begge kablene være ute. Sjekk merket på sleiden og 6–8 mm slakk igjen. Trekk først da ut stiften og åpne for hånd. Lås ved 60°.
+
+Hev brettet 12 mm til og lås det. Sjekk 18–20 mm slakk og flat bunn. Stopp hvis porten flytter seg.
+
+Grip fliken ovenfra igjen. Løft stangen 2 mm fra begge hyllene. Skyv den 20 mm langs hyllene mot åpningen. Senk den mellom spissene. Stopp hvis remsen strammes eller koppen flytter seg.
+
+Støtt kopp og arm hvis noe glipper. Åpne bare på brettet. Fjern hanken i fliken og ta bort koppen før du senker den støttede armen for hånd.
 
 Bare simulering. A og D må være ulike. Åpne kode viser programmet. Kjør kommandoen i modellmappen med ev3libs installert. Den legger til stopp og trykker på knappene.
 
 python cad/machines/geometry/models/fll-576/trial.py
 
-Vent to landinger og seks feilstopp. Uten stopp for porten viser enkel simulator også rødt.
+Vent to landinger og tolv feilstopp. Ved key hopper hjelperen over Ned. Porten må forbli lukket.
 
 🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
@@ -116,41 +144,55 @@ Vent to landinger og seks feilstopp. Uten stopp for porten viser enkel simulator
 - Красная заслонка удерживает бумажную ручку на двух серых полках.
 - Колёса тянут заднюю часть вниз и уравновешивают стаканчик. Оставь оба, кроме проверки разницы рукой.
 
-Выключите кран и положите на бок на опору для зарядки снизу. Выньте аккумулятор или крышку AA сзади между колёсами и опорами.
+Выключите питание. Отсоедините оба кабеля. Снимите стакан, пластину и стойку. Для зарядки снизу положите кран на бок на опору. Для замены батареи сзади поставьте кран прямо.
 
 Наша разработка, проверена в САПР, ещё не собрана.
 
 A двигает красную заслонку. Минус на D поднимает стрелу. Оставь оба колеса.
 
-Оба кабеля чёрные. Цвет показывает путь. Не вставляйте штекеры в EV3.
+Оба кабеля чёрные. Цвет показывает путь. Не вставляйте штекеры в EV3. На шагах 73 и 74 петли отведены в сторону.
 
-Ручная проверка. Выключи питание и отключи оба мотора. Поставь оба колеса. Не стой под стрелой. Позови взрослого.
+Ручная проверка. Выключи питание и отключи оба мотора. Поставь оба колеса. Не стой под стрелой. Позови взрослого. Закрепите ровную плиту толщиной 5 мм под обеими опорами по всей длине. Передний край в 63 мм перед D. Отсчитывайте высоты крана и стойки от верха плиты.
 
 Закрепи стойку на 130 мм впереди D и 56 мм к центру от середины захвата. Ширина до 26 мм. При горизонтальной стреле ролик касается A на высоте 112 мм.
 
-Шаг стопора до 1 мм. Отдельно от крана проверь ход 112–170 мм. Усилие вверх по динамометру 0–0,05 Н.
+Шаг защёлки 0,5 мм. Люфт до 0,20 мм, прогиб до 0,15 мм. Проверьте ход 112–170 мм отдельно от крана. Усилие вверх по динамометру 0–0,05 Н.
 
 Испытай только стойку грузом 210 г по минуте на всех высотах. Допуск 1 мм без дальнейшего сползания. На кран этот груз не ставь.
 
-Открой створку на 60° от упора без груза. Вручную проверь подъём до 23°. Поддержи стрелу перед снятием стопора.
+Взрослый делает прозрачную пластину 30 × 40 × 2 мм по рисунку 73. Всего до 6 г. Наденьте отверстие 10 мм на наружную втулку напротив A. Не сверлите детали конструктора.
 
-Сделай бумажный стаканчик 30 мм легче 4 г с жёсткой планкой 18 × 5 × 5 мм. Подклей шейку шириной 3 мм по центру снизу. От дна до низа планки 115 мм. Отдельно испытай ручку грузом 12 г минуту. Оставь не меньше 80 мм гибкой ленты.
+Вставьте два гладких штифта 4,5 × 10 мм в белые отверстия на 8 и 16 мм выше оси. За пластиной зазор 1 мм. Крепите лентой только к белой детали.
 
-Длинными щипцами подними центр планки на высоту 116 мм в 116 мм перед D. Сдвинь к башне до 96 мм и положи на обе полки. Сравни упор с грузом и без. При зажиме или разнице остановись.
+Через пластину отметьте второе круглое отверстие красного рычага у упора без груза и при открытии на 60°. Снимите пластину и просверлите только в ней два отверстия 4,6 мм.
 
-Подними стрелу рукой. Сбоку подведи площадку 60 × 60 мм ручкой 25 см. Подними клином в пределах 5–65 мм без наклона до полной опоры дна с провисом 6–8 мм. Зафиксируй клин.
+Вставьте гладкий штифт 4,5 мм с головкой на 17 мм от наружной поверхности. Проверьте оба положения без груза. Стоп при трении или люфте больше 1,5°. Для загрузки зафиксируйте открытым.
 
-Полностью открой ворота и отключи оба мотора. Подними площадку ещё на 12 мм и закрепи. Проверь провис 18–20 мм. Всё дно стоит ровно.
+Зафиксируйте створку открытой. Вручную проверьте подъём до 23°. Поддержите стрелу перед сбросом защёлки. Поставьте на стол под захват ровный поднос 60 × 60 мм. Центр в 97,5 мм перед D. Направьте ручку длиной 25 см от стойки. Проверьте, что клин поднимает поднос строго вертикально от 5 до 65 мм над столом. Начните вровень с плитой.
 
-Щипцами приподними планку на 2 мм над полками. Сдвинь её на 20 мм параллельно им к выходу. Опусти между концами. Остановись, если подвес натянулся или стаканчик сдвинулся.
+Сделай бумажный стаканчик 30 мм легче 4 г с жёсткой планкой 18 × 5 × 5 мм. Подклей шейку шириной 3 мм по центру снизу. От дна до низа планки 114 мм. Отдельно испытай ручку грузом 12 г минуту. Оставь не меньше 80 мм гибкой ленты. Сверху по центру перекладины отогните язычок шириной 4 мм, высотой 6 мм и толщиной до 0,3 мм. При испытании грузом держите за язычок.
 
-При срыве поддержи стаканчик и стрелу. Открывай только на площадке. Вынь планку щипцами и убери стаканчик. Придерживая стрелу, опусти её вручную.
+Зафиксируйте открытый захват. Поднимите поднос на 7 мм и закрепите. Стаканчик стоит на месте, центр в 94 мм перед D. Длинным пинцетом зажмите язычок сверху, спереди и сзади. Концы вместе не более 4 × 3 мм. Поднимите только перекладину в 116 мм перед D. Центр на высоте 116 мм над плитой. Сдвиньте назад до 96 мм. Опустите концы на полки. Сдвиньте до зелёного упора. Опустите поднос вровень с плитой и закрепите. Выровняйте полоску. До разметки проверьте оба конца и запас 2,5–3 мм. Остановитесь при зацепе или наклоне.
+
+Выньте штифт и плавно закройте вручную. Сравните с упором без груза. Стоп при защемлении или разнице. Оба конца ровно лежат на полках. Вставьте штифт и закрепите головку на всё время подъёма.
+
+Поднимите вручную. Отметьте высоту ползунка и стакана на неподвижных шкалах. Подставьте страховочную опору чуть ниже. Передайте вес защёлке. Допустимо падение до 1 мм по каждой метке. Стоп при сползании или нагрузке на штифт. Выждите минуту. При дальнейшем опускании остановитесь.
+
+Поднимите тот же поднос строго вверх без наклона. Закрепите, когда дно лежит ровно и запас равен 6–8 мм. Считайте подъём от первого касания дна.
+
+Кабели отключены. Ещё раз проверьте метку ползунка и слабину 6–8 мм. Только тогда выньте штифт и откройте вручную. Зафиксируйте при 60°.
+
+Поднимите поднос ещё на 12 мм и закрепите. Слабина 18–20 мм. Дно ровно лежит. Если створка сдвинется, остановитесь.
+
+Снова возьмитесь пинцетом за язычок сверху. Приподнимите перекладину на 2 мм над полками. Сдвиньте её вдоль них на 20 мм к выходу. Опустите между концами. Остановитесь, если полоска натянулась или стаканчик сдвинулся.
+
+При срыве поддержи стаканчик и стрелу. Открывай только на площадке. Вынь планку за язычок и убери стаканчик. Придерживая стрелу, опусти её вручную.
 
 Только симуляция. Проверь, что A и D различны. «Открыть код» показывает программу. Выполни команду в папке моделей с установленной ev3libs. Она добавляет упор и нажимает кнопки.
 
 python cad/machines/geometry/models/fll-576/trial.py
 
-Ожидай две посадки и шесть остановок при сбоях. Обычный симулятор без упора тоже остановится с красным сигналом.
+Ожидайте две посадки и двенадцать остановок при сбоях. В случае key помощник пропускает «Вниз». Створка остаётся закрытой.
 
 🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
@@ -162,41 +204,55 @@ Ein Motor neigt den Arm und zwei Räder gleichen den Greifer vorne aus. Spüre v
 - Das rote Tor hält den Papierhenkel auf zwei grauen Auflagen.
 - Die Räder ziehen das Heck nach unten und gleichen den Becher aus. Lass beide dran, außer beim Fühlen des Unterschieds von Hand.
 
-Schalte den Kran aus und stütze ihn zum Laden von unten auf der Seite ab. Ziehe Akku oder AA-Deckel hinten zwischen Rädern und Füßen heraus.
+Ausschalten. Beide Kabel abziehen. Becher, Platte und Stütze entfernen. Zum Laden von unten den Kran auf der Seite abstützen. Zum Akkuwechsel hinten wieder aufstellen.
 
 Unser eigener Entwurf, im CAD geprüft, noch nicht gebaut.
 
 A bewegt das rote Tor. D hebt bei negativer Drehung. Beide Räder bleiben dran.
 
-Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Die Stecker bleiben aus dem EV3 heraus.
+Beide Kabel sind schwarz. Die Farben zeigen den Verlauf. Die Stecker bleiben aus dem EV3 heraus. In 73 und 74 sind die Schlaufen zur Seite gelegt.
 
-Handprobe. Ausschalten, beide Motoren abstecken und beide Räder aufsetzen. Hebebereich meiden. Erwachsene helfen.
+Handprobe. Ausschalten, beide Motoren abstecken und beide Räder aufsetzen. Hebebereich meiden. Erwachsene helfen. Befestige eine ebene 5-mm-Platte unter beiden Füßen. Beide müssen ganz aufliegen. Vorderkante 63 mm vor D. Miss die Höhen von Kran und Ständer ab Plattenoberseite.
 
 Rollenstütze 130 mm vor D und 56 mm von der Greifermitte nach innen festklemmen. Unter 26 mm breit. Bei waagerechtem Arm berührt die Rolle A bei 112 mm.
 
-Sperrklinke mit höchstens 1 mm Teilung verwenden. Hub von 112 bis 170 mm getrennt vom Kran prüfen. Federwaage soll 0–0,05 N nach oben zeigen.
+Sperrklinke mit 0,5 mm Teilung verwenden. Bis 0,20 mm Spiel und 0,15 mm Durchbiegung. Hub 112–170 mm ohne Kran prüfen. Federwaage soll 0–0,05 N aufwärts zeigen.
 
 Nur die Stütze in allen Höhen eine Minute mit 210 g prüfen. Höchstens 1 mm Absinken ohne Nachrutschen. Dieses Gewicht nie an den Kran hängen.
 
-Klappe vom leeren Anschlag aus 60° öffnen. Bis 23° Hub von Hand prüfen. Vor dem Lösen der Sperre Arm abstützen.
+Ein Erwachsener baut die klare Platte aus 73 mit 30 × 40 × 2 mm. Insgesamt höchstens 6 g. Das 10-mm-Loch über die äußere Buchse gegenüber A setzen. Keine Bausteine bohren.
 
-30-mm-Papierbecher unter 4 g mit steifem Steg 18 × 5 × 5 mm falten. 3 mm breiten Hals mittig darunter befestigen. Boden bis Stegunterseite 115 mm. Nur Griff eine Minute mit 12 g prüfen. Mindestens 80 mm des Halses müssen biegsam bleiben.
+Zwei glatte Stifte 4,5 × 10 mm in die weißen Löcher 8 und 16 mm über der Achse setzen. 1 mm Abstand hinter der Platte lassen. Nur am weißen Teil festkleben.
 
-Mit langer Zange Stegmitte auf 116 mm Höhe und 116 mm vor D heben. Auf 96 mm zurückschieben und auf beide Ablagen legen. Anschlag mit und ohne Last vergleichen. Bei Klemmen oder Unterschied abbrechen.
+Das zweite Rundloch am roten Arm durch die Platte markieren, leer am Anschlag und bei 60° Öffnung. Platte abnehmen. Nur in die lose Platte zwei Löcher mit 4,6 mm bohren.
 
-Arm von Hand heben. Platte 60 × 60 mm mit 25 cm Griff seitlich einschieben. Mit Keil waagerecht zwischen 5 und 65 mm anheben bis der Boden flach steht und der Hals 6–8 mm Spiel hat. Keil sichern.
+Einen glatten Kopfstift mit 4,5 mm von außen 17 mm einführen. Beide Sperren leer testen. Bei Reibung oder über 1,5° Spiel stoppen. Zum Beladen offen sichern.
 
-Bei ganz offenem Tor beide Motoren abstecken. Platte weitere 12 mm anheben und sichern. 18–20 mm Spiel prüfen. Boden flach halten.
+Mit offen gesichertem Tor von Hand bis 23° heben. Arm vor dem Lösen der Sperre abstützen. Stelle ein waagerechtes Tablett von 60 × 60 mm unter die Backen auf den Tisch. Mitte 97,5 mm vor D. Richte den 25 cm langen Griff vom Ständer weg. Prüfe den senkrechten Hub mit dem Keil von 5 bis 65 mm über dem Tisch. Starte bündig mit der Platte.
 
-Steg mit Zange 2 mm von den Ablagen abheben. 20 mm parallel dazu zur Öffnung schieben. Zwischen den Spitzen absenken. Bei Zug am Hals oder Bewegung des Bechers stoppen.
+30-mm-Papierbecher unter 4 g mit steifem Steg 18 × 5 × 5 mm falten. 3 mm breiten Hals mittig darunter befestigen. Boden bis Stegunterseite 114 mm. Nur Griff eine Minute mit 12 g prüfen. Mindestens 80 mm des Halses müssen biegsam bleiben. Falte oben in der Mitte des Stegs eine Lasche hoch. Breite 4 mm, Höhe 6 mm, Dicke höchstens 0,3 mm. Halte sie beim Belastungstest fest.
 
-Bei Rutschen Becher und Arm stützen. Erst auf der Platte öffnen. Steg mit Zange lösen und Becher entfernen. Abgestützten Arm von Hand senken.
+Offen verriegeln. Hebe das Tablett um 7 mm und sichere es. Der Becher bleibt mittig 94 mm vor D stehen. Greife die Lasche von oben, vorn und hinten. Lange Pinzette, Spitzen zusammen höchstens 4 × 3 mm. Hebe nur den Steg 116 mm vor D. Mitte 116 mm über der Platte. Zurück auf 96 mm schieben. Lege beide Enden auf die Ablagen. Schiebe bis Grün. Senke das Tablett bündig ab und sichere es. Zentriere den Streifen. Prüfe beide Enden und 2,5–3 mm Spiel vor dem Markieren. Bei Klemmen oder Kippen stoppen.
+
+Stift ziehen und vorsichtig von Hand schließen. Mit leerem Anschlag vergleichen. Bei Klemmen oder Abweichung stoppen. Beide Enden müssen flach aufliegen. Geschlossen sichern und Stiftkopf vor dem Heben festkleben.
+
+Von Hand anheben. An festen Skalen die Höhe von Schieber und Becher markieren. Zweite Stütze knapp darunter halten. Sperre belasten. Höchstens 1 mm Abfall je Marke. Bei Nachgeben oder Druck auf den Stift stoppen. Eine Minute warten. Bei weiterem Absinken stoppen.
+
+Hebe dasselbe Tablett senkrecht an. Halte es waagerecht. Verriegle es bei flach aufliegendem Becher und 6–8 mm Spiel. Miss den Hub ab der ersten Berührung des Becherbodens.
+
+Beide Kabel bleiben ab. Marke am Schieber und 6–8 mm Spiel erneut prüfen. Erst dann Stift ziehen und von Hand öffnen. Bei 60° sichern.
+
+Tablett weitere 12 mm anheben und sichern. 18–20 mm Spiel und flache Auflage prüfen. Bei Torbewegung stoppen.
+
+Greife die Lasche wieder von oben. Hebe den Steg 2 mm von beiden Ablagen ab. Schiebe ihn 20 mm parallel zu den Ablagen zur Öffnung. Senke ihn zwischen den Spitzen ab. Stopp, wenn der Streifen straff wird oder der Becher sich bewegt.
+
+Bei Rutschen Becher und Arm stützen. Erst auf der Platte öffnen. Steg an der Lasche lösen und Becher entfernen. Abgestützten Arm von Hand senken.
 
 Nur Simulation. A und D müssen verschieden sein. Code öffnen zeigt das Programm. Befehl im Modellordner mit installiertem ev3libs ausführen. Er ergänzt Anschlag und Tastendrücke.
 
 python cad/machines/geometry/models/fll-576/trial.py
 
-Zwei Landungen und sechs Fehlerstopps erwarten. Ohne Anschlag stoppt auch der einfache Simulator mit Rot.
+Zwei Landungen und zwölf Fehlerstopps erwarten. Bei key wird die Taste Unten ausgelassen. Das Tor muss zu bleiben.
 
 ## 1 · Build · Bygg · Сборка · Bauen
 
@@ -1898,25 +1954,25 @@ Zwei Landungen und sechs Fehlerstopps erwarten. Ohne Anschlag stoppt auch der ei
 
 **EN**
 
-1. Connect the large motor to D. Run the 25 cm lead down, then up the back of the EV3, close to the brick and clear of both tyres.
+1. Power off. Route the 25 cm lead from the large motor down and up the back towards D. Clear both tyres. Leave the EV3 plug out.
 
 The real cables are black. The colours show their routes.
 
 **NB**
 
-1. Koble den store motoren til D. Før kabelen på 25 cm ned og så opp langs baksiden av EV3, tett inntil klossen og unna dekkene.
+1. Slå av. Før kabelen på 25 cm fra den store motoren ned og opp bak mot D. Gå klar av begge dekk. La pluggen være ute av EV3.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 **RU**
 
-1. Подключите большой мотор к D. Проведите кабель 25 см вниз и вверх по задней стороне EV3, ближе к блоку и подальше от шин.
+1. Выключите питание. Проведите кабель 25 см от большого мотора вниз и вверх сзади к D. Обойдите шины. Не вставляйте штекер в EV3.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
 
 **DE**
 
-1. Verbinde den großen Motor mit D. Führe das 25-cm-Kabel nach unten und dann hinten am EV3 hoch, dicht am Stein und weg von den Reifen.
+1. Ausschalten. Das 25-cm-Kabel vom großen Motor hinten nach unten und wieder zu D hochführen. Beide Reifen frei lassen. Stecker am EV3 draußen lassen.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
@@ -1930,25 +1986,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. With power off route the 35 cm lead to A in a wide left loop. Check slack at level and unplug both motors before tilting.
+1. Loop the 35 cm lead to A on the left. Keep both plugs out of the EV3. With help, check slack from level to 23° by hand.
 
 The real cables are black. The colours show their routes.
 
 **NB**
 
-1. Med strømmen av legger du 35 cm kabel til A i en vid løkke til venstre. Sjekk slakk med vannrett arm og trekk ut begge motorer før vipping.
+1. Legg en bue til venstre mot A med kabelen på 35 cm. La begge pluggene være ute av EV3. Sjekk slakken for hånd fra vannrett til 23° med hjelp.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 **RU**
 
-1. При выключенном питании проведи кабель 35 см к A широкой петлёй слева. Проверь запас при горизонтальной стреле и отключи оба мотора перед наклоном.
+1. Уложите кабель 35 см петлёй слева к A. Оба штекера вне EV3. Вдвоём проверьте запас провода вручную от горизонтали до 23°.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
 
 **DE**
 
-1. Strom aus. 35-cm-Kabel links in weitem Bogen zu A legen. Bei waagerechtem Arm Spiel prüfen und vor dem Kippen beide Motoren abstecken.
+1. 35-cm-Kabel links im Bogen zu A führen. Beide Stecker am EV3 draußen lassen. Zu zweit den Spielraum von waagerecht bis 23° von Hand prüfen.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
@@ -1960,22 +2016,22 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Support the arm at level. Leave A and D unplugged for hand checks.
-2. See the 60° gauge, handle and stand under Model files in PYTHON.md.
+2. Under Model files open PYTHON.md. Use the 60° gauge, locking plate and stand shown there.
 
 **NB**
 
 1. Støtt armen vannrett. La A og D være frakoblet ved håndprøve.
-2. Se malen på 60°, hanken og stativet i PYTHON.md under Modellfiler.
+2. Åpne PYTHON.md under Modellfiler. Bruk 60°-malen, låseplaten og stativet der.
 
 **RU**
 
 1. Подопри стрелу горизонтально. Для ручной проверки отключи A и D.
-2. См. шаблон 60°, ручку и опору в PYTHON.md в файлах модели.
+2. В файлах модели откройте PYTHON.md. Там показаны шаблон 60°, пластина со штифтом и стойка.
 
 **DE**
 
 1. Arm waagerecht stützen. Für den Handtest A und D abstecken.
-2. 60°-Schablone, Henkel und Stütze in PYTHON.md unter Modelldateien ansehen.
+2. Unter Modelldateien PYTHON.md öffnen. Die abgebildete 60°-Lehre, Sicherungsplatte und Stütze verwenden.
 
 ## 2 · Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
 

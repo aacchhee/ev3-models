@@ -30,4 +30,4 @@ One Education Core Set 45544. Fit its rechargeable battery before mounting the f
 
 ## Cup exercise
 
-Paper and tape, flat 30 mm cup and folded handle below 4 g in total. Use long tongs, a 60° angle gauge, a level, a one-way roller stand and a guided tray with a wedge. See the [fixture and proof loads](PYTHON.md).
+Paper and tape, flat 30 mm cup and folded handle below 4 g in total. Use long tongs, a 60° angle gauge, a level, a one-way roller stand and a guided tray with a wedge. Add a 30 × 40 × 2 mm clear plate, two smooth 4.5 × 10 mm pegs, 1 mm spacers and a headed 4.5 mm pin with 17 mm shaft. Keep the complete keeper under 6 g. Use two height scales and a backup rest. See the [fixture and proof loads](PYTHON.md).
