@@ -49,6 +49,12 @@
         "Stelle ans Ende einen geparkten Roboter mit zwei festen Kartons von 160 × 120 mm senkrecht und quer zur Bahn. Ihre Mitte liegt 116 mm über dem Boden, ihr Abstand beträgt 60 mm."
       ],
       [
+        "Fold two card spacers 60 mm deep. Tape them to the outer edges of the back card. Add loose paper loops as guides. Slide the front card up and down in them.",
+        "Brett to avstandsstykker av kartong, 60 mm dype. Teip dem langs ytterkantene på bakplaten. Lag løse papirløkker og skyv frontplaten opp og ned i dem.",
+        "Согните две картонные распорки глубиной 60 мм. Приклейте их по краям задней карточки. Сделайте свободные петли из бумаги. Проверьте, что передняя карточка ходит в них вверх и вниз.",
+        "Falte zwei 60 mm tiefe Abstandhalter aus Karton. Klebe sie außen an die hintere Karte. Schiebe die vordere Karte in lockeren Papierschlaufen auf und ab."
+      ],
+      [
         "Tape the back card to that robot. Slide the front card straight up by a tab only at «Lift flag». Keep hands above the beam.",
         "Fest den bakerste platen til roboten med teip. Trekk den fremste rett opp etter en flik først ved «Lift flag». Hold hendene over strålen.",
         "Приклейте заднюю картонку к роботу. Только по сигналу «Lift flag» поднимите переднюю за язычок строго вверх. Держите руки выше луча.",
@@ -2249,9 +2255,9 @@
           "Проведите B над передней рамой и вниз между EV3 и балкой. Обведите C вокруг правого конца."
         ],
         [
-          "Nimm zwei Kabel mit 35 cm, Rastnasen oben.",
-          "Von hinten gesehen gehört der linke Motor neben Anschluss 1 an B und der rechte neben 4 an C.",
-          "Führe B über den vorderen Rahmen und zwischen EV3 und Balken nach unten. Lege C um die rechte Spitze."
+          "Zwei Kabel, je 35 cm. Rastnasen oben.",
+          "Von hinten links neben 1 an B, rechts neben 4 an C.",
+          "Führe B über den Frontrahmen zwischen EV3 und Balken. Lege C um die rechte Spitze."
         ]
       ],
       "eye": [

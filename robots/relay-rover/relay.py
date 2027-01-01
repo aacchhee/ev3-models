@@ -23,13 +23,19 @@ def lesson(robot: ClassroomRobot):
         start = robot.distance(RANGE, "mm")
         if start >= 220 and start <= 390 and not robot.pressed(SWITCH):
             last = start
+            mark = start
+            slow = 0
             lost = 0
             hops = 0
             while active == 1 and hops < 30:
                 hops += 1
                 mm = robot.distance(RANGE, "mm")
                 light = robot.reflection(FLOOR)
-                if mm < 120 or mm > last + 18 or mm < last - 35:
+                # Four moves must bring the flag at least 5 mm closer.
+                if mm <= mark - 5:
+                    mark = mm
+                    slow = 0
+                if slow >= 4 or mm < 120 or mm > last + 18 or mm < last - 35:
                     active = 0
                 else:
                     if light < 22 or light > 68:
@@ -42,16 +48,18 @@ def lesson(robot: ClassroomRobot):
                         active = 0
                         robot.wait(0.18)
                         rest = robot.distance(RANGE, "mm")
-                        if rest >= mm - 8 and rest <= mm + 8 and start - rest >= 35:
+                        edge = robot.reflection(FLOOR)
+                        if edge >= 22 and edge <= 68 and rest >= mm - 8 and rest <= mm + 8 and start - rest >= 35:
                             arrived = rest
                     else:
                         last = mm
+                        slow = slow + 1
                         if light < 35:
-                            robot.drive(seconds=0.12, speed=14, turn=40)
+                            robot.drive(seconds=0.20, speed=14, turn=40)
                         elif light > 55:
-                            robot.drive(seconds=0.12, speed=14, turn=-40)
+                            robot.drive(seconds=0.20, speed=14, turn=-40)
                         else:
-                            robot.drive(seconds=0.12, speed=14)
+                            robot.drive(seconds=0.20, speed=14)
     votes = 0
     if arrived > 0:
         robot.write("Lift flag", 2)
