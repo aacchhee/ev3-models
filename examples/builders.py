@@ -213,7 +213,79 @@ def open_rocker_contact(r):
         r.wait(0.1)
 
 
+from builders import Mechanism
+
+
+@brick_lesson(robot=Mechanism)
+def check_paper_scanner(r):
+    if r.button(3):
+        r.led("green")
+    r.wait(0.2)
+    r.led("off")
+
+
+from builders import Mechanism
+
+
+@brick_lesson(robot=Mechanism)
+def check_light_follower(r):
+    if r.button(3):
+        r.led("green")
+    r.wait(0.2)
+    r.led("off")
+
+
+from builders import Mechanism
+
+
+@brick_lesson(robot=Mechanism)
+def check_paper_conveyor(r):
+    if r.button(3):
+        r.led("green")
+    r.wait(0.2)
+    r.led("off")
+
+
+from builders import HandWheel
+
+
+@brick_lesson(robot=HandWheel)
+def check_wave_driver(r):
+    if r.button(3):
+        r.led("green")
+    r.wait(0.2)
+    r.led("off")
+
+
+from builders import Mechanism
+
+
+@brick_lesson(robot=Mechanism)
+def check_sorting_carousel(r):
+    if r.button(3):
+        r.led("green")
+    r.wait(0.2)
+    r.led("off")
+
+
+from builders import Mechanism
+
+
+@brick_lesson(robot=Mechanism)
+def check_farmers_ferry(r):
+    if r.button(3):
+        r.led("green")
+    r.wait(0.2)
+    r.led("off")
+
+
 def cases(demo):
+    yield "paper-scanner", demo(check_paper_scanner, "https://github.com/aacchhee/ev3-models/tree/main/robots/paper-scanner", "Check the centre button without moving the mechanism")
+    yield "light-follower", demo(check_light_follower, "https://github.com/aacchhee/ev3-models/tree/main/robots/light-follower", "Check the centre button without moving the mechanism")
+    yield "paper-conveyor", demo(check_paper_conveyor, "https://github.com/aacchhee/ev3-models/tree/main/robots/paper-conveyor", "Check the centre button without moving the mechanism")
+    yield "wave-driver", demo(check_wave_driver, "https://github.com/aacchhee/ev3-models/tree/main/robots/wave-driver", "Check the centre button without moving the mechanism")
+    yield "sorting-carousel", demo(check_sorting_carousel, "https://github.com/aacchhee/ev3-models/tree/main/robots/sorting-carousel", "Check the centre button without moving the mechanism")
+    yield "farmers-ferry", demo(check_farmers_ferry, "https://github.com/aacchhee/ev3-models/tree/main/robots/farmers-ferry", "Check the centre button without moving the mechanism")
     yield "sample-lab", demo(sample_lab_echo, "https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot",
                            "Fit the loaded 12 mm gauge and check for green below 165 mm", {4: (30, [152])})
     yield "open-rocker", demo(open_rocker_contact, "https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3",
