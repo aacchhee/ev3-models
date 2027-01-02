@@ -1,6 +1,7 @@
 """A finite offline challenge for each additional build."""
 
 from builders import (
+    CableCar,
     BallStaircase, CandyMachine, CardDispenser, CardShuffler, ChebyshevWalker,
     ChebyshevWheelchair, ClockTwo, DroidBotModelC, EggDecorator, EggDecoratorCore,
     Ev3RamCoinPusher, Ev3RamNeverEndingGame, Ev3RamNeverEndingGameCore, Ev3RamRadar,
@@ -283,7 +284,16 @@ def ev3ram_table_tennis(r):
         r.wait(0.1)
 
 
+@brick_lesson(robot=CableCar)
+def cable_car(r):
+    if r.pressed(1):
+        r.signal_switch()
+    else:
+        r.wait(0.1)
+
+
 def cases(demo):
+    yield "cable-car", demo(cable_car, "https://github.com/aacchhee/ev3-models", "Show a green light for the touch input", {1: (16, [1])})
     yield "paper-scanner", demo(check_paper_scanner, "https://github.com/aacchhee/ev3-models/tree/main/robots/paper-scanner", "Check the centre button without moving the mechanism")
     yield "light-follower", demo(check_light_follower, "https://github.com/aacchhee/ev3-models/tree/main/robots/light-follower", "Check the centre button without moving the mechanism")
     yield "paper-conveyor", demo(check_paper_conveyor, "https://github.com/aacchhee/ev3-models/tree/main/robots/paper-conveyor", "Check the centre button without moving the mechanism")

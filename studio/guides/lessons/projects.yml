@@ -978,6 +978,22 @@ activities:
     task: ["Start surprise.py. Read the three numbers. Do only actions 2 and 3 of step 85.", "Start surprise.py. Les de tre tallene. Gjør bare punkt 2 og 3 i trinn 85.", "Запусти surprise.py. Прочитай три числа. Выполни только пункты 2 и 3 шага 85.", "Starte surprise.py. Lies die drei Zahlen ab. Führe nur Punkt 2 und 3 von Schritt 85 aus."]
     check: ["At Lift pen, take out the pen. Copy the three counts before pressing Centre. Try them in numbers.py. Does the preview repeat?", "Ved Lift pen ta ut pennen. Skriv ned de tre tallene før du trykker midtknappen. Prøv dem i numbers.py. Blir bildet likt?", "При Lift pen вынь перо. Запиши три числа до нажатия центра. Попробуй их в numbers.py. Эскиз совпал?", "Bei Lift pen Stift herausnehmen. Vor Druck auf die Mitte die drei Zahlen notieren. Probiere sie in numbers.py. Ist die Vorschau gleich?"]
 
+  skyride-1:
+    name: ["Wheel turns", "Hjulomdreininger", "Обороты колеса", "Radumdrehungen"]
+    setup: ["At the bottom choose Model files → shuttle.py → Open code in Brick Studio.", "Velg Modellfiler → shuttle.py → Åpne kode i Brick Studio nederst.", "Внизу выберите Файлы модели → shuttle.py → Открыть код в Brick Studio.", "Unten Modelldateien → shuttle.py → Code öffnen in Brick Studio wählen."]
+    task: ["Mark a tyre. Count full turns between stops.", "Merk dekket. Tell hele runder mellom stoppene.", "Пометьте шину. Считайте полные обороты между упорами.", "Markiert den Reifen. Zählt volle Umdrehungen zwischen den Stopps."]
+    check: ["Compare turns × 176 mm with a ruler. Where did the wheel slip?", "Sammenlign runder × 176 mm med en linjal. Hvor glapp hjulet?", "Сравните число оборотов × 176 мм с линейкой. Где колесо скользило?", "Vergleicht Umdrehungen × 176 mm mit dem Lineal. Wo rutschte das Rad?"]
+  skyride-2:
+    name: ["A shorter ride", "Kortere tur", "Короткий рейс", "Kürzere Fahrt"]
+    setup: ["At the bottom choose Model files → shuttle.py → Open code in Brick Studio.", "Velg Modellfiler → shuttle.py → Åpne kode i Brick Studio nederst.", "Внизу выберите Файлы модели → shuttle.py → Открыть код в Brick Studio.", "Unten Modelldateien → shuttle.py → Code öffnen in Brick Studio wählen."]
+    task: ["Move the stop at 3 inward by 10 cm. Repeat the hand check.", "Flytt stopper 3 innover 10 cm. Prøv for hånd igjen.", "Сместите упор 3 на 10 см к центру. Повторите ручную проверку.", "Verschiebt Anschlag 3 um 10 cm nach innen. Von Hand erneut prüfen."]
+    check: ["Time both legs. Which distance changed?", "Ta tiden begge veier. Hvilken avstand endret seg?", "Засеките время в обе стороны. Как изменились расстояния?", "Messt beide Fahrzeiten. Welche Strecke hat sich geändert?"]
+  skyride-3:
+    name: ["Watch the swing", "Se på svingen", "Раскачивание", "Pendeln beobachten"]
+    setup: ["At the bottom choose Model files → shuttle.py → Open code in Brick Studio.", "Velg Modellfiler → shuttle.py → Åpne kode i Brick Studio nederst.", "Внизу выберите Файлы модели → shuttle.py → Открыть код в Brick Studio.", "Unten Modelldateien → shuttle.py → Code öffnen in Brick Studio wählen."]
+    task: ["Compare 12 and 14 percent motor power. Never increase beyond 14.", "Sammenlign 12 og 14 prosent motorkraft. Ikke gå over 14.", "Сравните мощность 12 и 14 процентов. Не превышайте 14.", "Vergleicht 12 und 14 Prozent Motorleistung. Nie über 14 gehen."]
+    check: ["Count swings after each stop. Which ride was calmer?", "Tell svingninger etter hvert stopp. Hvilken tur var roligst?", "Посчитайте качания после остановок. Какой рейс спокойнее?", "Zählt die Schwingungen nach jedem Halt. Welche Fahrt war ruhiger?"]
+
 robots:
   - models: ["driving-base"]
     summary: ["A two-wheel base for learning to steer. Clip on a sensor to let the robot decide when to turn.","En tohjulsbase for å øve på styring. Monter en sensor så roboten kan velge når den skal svinge.","Двухколёсная база для обучения управлению. Добавьте датчик, чтобы робот сам выбирал момент поворота.","Eine Basis mit zwei Rädern zum Lenkenlernen. Mit einem Sensor entscheidet der Roboter selbst, wann er abbiegt."]

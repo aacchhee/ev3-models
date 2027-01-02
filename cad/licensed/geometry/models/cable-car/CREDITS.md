@@ -1,0 +1,6 @@
+# Cable Car • design sources
+Consulted 30 December 2026. Our own design, checked in CAD, not built yet. Drawn by Brick Studio. Original guide and geometry CC BY-SA 4.0. [LDraw contributors](../../../../../ldraw/AUTHORS.md), CC BY 2.0 and 4.0. The sources below inspired functions only. No borrowed geometry, images or captions.
+
+* [Ben Finio, Science Buddies, 2013](https://www.sciencebuddies.org/science-fair-projects/project-ideas/Robotics_p008/robotics/build-lego-cable-car) and [video](https://www.youtube.com/watch?v=hKS_HpV85AI), 6 March 2013. All rights reserved. Credit for the project idea goes to Tufts University Center for Engineering Education and Outreach. Used the suspended indoor crossing as a design problem.
+* [Rope Slid3r, hugbug, 9 March 2020](https://rebrickable.com/mocs/MOC-37257/hugbug/rope-slid3r/). No reuse licence established. A 31313 example, useful for considering traction. The reported slope and nylon line do not rate this machine.
+* [pasquentmax, Eurobricks, December 2018](https://www.eurobricks.com/forum/forums/topic/168693-ev3-climber-robot/). Indexed discussion, no reuse licence established. Two closed frames and a low test height limit the drop. No parts, program or test data transferred.

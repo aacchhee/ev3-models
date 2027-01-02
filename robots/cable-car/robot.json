@@ -1,0 +1,9 @@
+{
+ "name": "Cable Car",
+ "guide": "illustrated",
+ "model": "cad/licensed/geometry/models/cable-car/model.ldr",
+ "api": [
+  "cable-car"
+ ],
+ "boxedGuide": true
+}

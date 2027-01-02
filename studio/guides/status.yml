@@ -40,7 +40,7 @@ review-pending:
 trial:
   colour: red
   text: ["The steps are complete, but this mechanism is new and only worked out on the computer. Build it as a test. It may not work as planned yet.", "Trinnene er komplette, men mekanismen er ny og bare prøvd på datamaskinen. Bygg den som en prøve. Den virker kanskje ikke som planlagt ennå.", "Все шаги готовы, но механизм новый и проверен только на компьютере. Собирайте его как пробу. Возможно, он пока работает не так, как задумано.", "Die Schritte sind vollständig, aber der Mechanismus ist neu und nur am Computer erprobt. Baue ihn als Versuch. Vielleicht läuft er noch nicht wie geplant."]
-  models: [rope-maker, one-motor-rover, ball-staircase]
+  models: [cable-car, rope-maker, one-motor-rover, ball-staircase]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]

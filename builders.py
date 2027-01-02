@@ -509,7 +509,18 @@ class Ev3RamTableTennis(Mechanism):
         self.led("off")
 
 
+class CableCar(Mechanism):
+    """Show a touch with the drive at rest."""
+
+    @command
+    def signal_switch(self):
+        self.led("green")
+        self.wait(0.15)
+        self.led("off")
+
+
 BUILDERS = {
+    "cable-car": Model(45544, "Cable Car", CableCar, "cable-car", {"A": "medium", "1": "touch", "3": "touch"}),
     "paper-scanner": Model(45544, "Paper scanner", Mechanism, "paper-scanner", {"1": "touch", "2": "ultrasonic", "3": "color", "C": "large", "B": "large"}),
     "light-follower": Model(45544, "Light follower", Mechanism, "light-follower", {"1": "touch", "3": "color", "B": "large", "C": "large"}),
     "paper-conveyor": Model(45544, "Paper conveyor", Mechanism, "paper-conveyor", {"1": "touch", "2": "ultrasonic", "3": "color", "C": "large", "4": "color"}),

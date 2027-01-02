@@ -11,6 +11,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Bevel-wing Bird](robots/bevel-wing-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-646/model.ldr) |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
 | [Braill3 Mk2](robots/jander-braill3-mk2) | Candidate | [LDraw](cad/licensed/geometry/models/jander-braill3-mk2/model.ldr) |
+| [Cable Car](robots/cable-car) | Illustrated | [LDraw](cad/licensed/geometry/models/cable-car/model.ldr) |
 | [Chebyshev Walker](robots/chebyshev-walker) | Illustrated | [LDraw](robots/chebyshev-walker/cad/model.ldr) |
 | [Chebyshev Wheelchair](robots/chebyshev-wheelchair) | Illustrated | [LDraw](robots/chebyshev-wheelchair/cad/model.ldr) |
 | [Coin Pusher](robots/ev3ram-coin-pusher) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-coin-pusher/model.ldr) |

@@ -75,6 +75,7 @@ def sources():
         "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-rudolpf-the-rendeer/")
     add("chebyshev-walker", "Brick Studio", "Brick Studio",
         "https://en.tcheb.ru/plantigrade-machine/", "ownModel")
+    add("cable-car", "Brick Studio", "Brick Studio", "https://github.com/aacchhee/ev3-models", "ownModel")
     add("rope-maker", "Brick Studio", "Brick Studio",
         "https://ropesandpoles.blogspot.com/2016/12/lego-machines-to-make-rope.html", "ownModel")
     add("one-motor-rover", "Brick Studio", "Brick Studio",

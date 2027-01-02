@@ -221,3 +221,18 @@ class StepPlan(TestCase):
             self.assertEqual(set(base[field]), {"drive"})
             self.assertEqual(set(full[field]), {"drive", "A", "A-fit"})
         self.assertEqual(base["cover"], {"refs": [1], "routes": ["drive"], "fixedRoutes": []})
+
+
+class LessonSnapshots(TestCase):
+    def test_cable_car_guide_axles_pause_for_bushes(self):
+        _, parts, frames = load(ROOT / "cad/licensed/geometry/models/cable-car")
+        stages = {f.step["id"]: f for f in frames}
+        for key, side in (("28", -1), ("50", 1)):
+            start = stages["rail-shafts-" + key]
+            finish = stages["inner-stops-" + key]
+            self.assertEqual(start.end_offsets, finish.start_offsets)
+            self.assertFalse(finish.end_offsets)
+            for stage, z in ((start, 80 * side), (finish, 70 * side)):
+                placed = dict(part_rows(assembly_lines(stage, parts, [])))
+                for shaft in start.step["refs"]:
+                    self.assertEqual(float(placed[shaft].split()[4]), z)
