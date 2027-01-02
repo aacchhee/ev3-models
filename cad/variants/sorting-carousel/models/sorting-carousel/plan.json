@@ -5791,22 +5791,22 @@
       "text": [
         [
           "1. Power off. Turn three times loaded. Stop for rubbing or slip.",
-          "2. Record only. Check empty 2, 4, 7, 9 and C from 0 to 1.",
+          "2. EV3 Port View. Check empty 2, 4, 7, 9 and C from 0 to 1.",
           "3. Reset 0 from 11. Follow Projects. Stop if any number is wrong."
         ],
         [
           "1. Slå av. Drei tre runder med brikkene. Stopp ved gnissing eller glidning.",
-          "2. Bare registrer. Sjekk tomme 2, 4, 7, 9 og C fra 0 til 1.",
+          "2. Bruk Port View på EV3. Sjekk tomme 2, 4, 7, 9 og C fra 0 til 1.",
           "3. Still 0 fra 11. Følg Prosjekter. Stopp ved feil nummer."
         ],
         [
           "1. Выключите питание. Трижды поверните с образцами. При трении или сдвиге стоп.",
-          "2. Только запись. Проверьте пустые 2, 4, 7, 9 и C от 0 до 1.",
+          "2. В Port View на EV3 проверьте пустые 2, 4, 7, 9 и C от 0 до 1.",
           "3. Верните 0 от 11. Следуйте проектам. При ошибке номера остановитесь."
         ],
         [
           "1. Stromlos drei Runden mit Proben drehen. Bei Reiben oder Schlupf stoppen.",
-          "2. Nur messen. Leerplätze 2, 4, 7, 9 und C von 0 auf 1 prüfen.",
+          "2. EV3 Port View. Leerplätze 2, 4, 7, 9 und C von 0 auf 1 prüfen.",
           "3. Von 11 auf 0. Projekte folgen. Bei falscher Nummer stoppen."
         ]
       ],

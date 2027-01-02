@@ -1124,10 +1124,10 @@
     },
     {
       "text": [
-        "1. Record only. Roll both ways by hand. Check 1 and 2 separately.\n2. Towards 1 both B and C should rise about 205° per 100 mm. If both fall set mot_h = -1.\n3. Stop if they disagree, a wheel rubs or a switch misses.",
-        "1. Velg Bare registrer. Trill begge veier for hånd. Prøv 1 og 2 hver for seg.\n2. Mot 1 skal B og C øke ca. 205° per 100 mm. Hvis begge synker, sett mot_h = -1.\n3. Stopp ved ulike utslag, hjul som subber eller brytere som ikke virker.",
-        "1. Только запись. Прокатите в обе стороны. Проверьте 1 и 2 отдельно.\n2. К 1 оба счётчика B и C растут примерно на 205° за 100 мм. Если оба убывают, задайте mot_h = -1.\n3. При расхождении, трении или пропуске контакта остановитесь.",
-        "1. Nur messen. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.\n2. Zu 1 steigen B und C um etwa 205° pro 100 mm. Fallen beide, mot_h = -1 setzen.\n3. Bei Abweichung, Reiben oder fehlendem Kontakt stoppen."
+        "1. EV3 Port View. Roll both ways by hand. Check 1 and 2 separately.\n2. Towards 1 both B and C should rise about 205° per 100 mm. If both fall set mot_h = -1.\n3. Stop if they disagree, a wheel rubs or a switch misses.",
+        "1. Bruk Port View på EV3. Trill begge veier for hånd. Prøv 1 og 2 hver for seg.\n2. Mot 1 skal B og C øke ca. 205° per 100 mm. Hvis begge synker, sett mot_h = -1.\n3. Stopp ved ulike utslag, hjul som subber eller brytere som ikke virker.",
+        "1. В Port View на EV3 прокатите в обе стороны. Проверьте 1 и 2 отдельно.\n2. К 1 оба счётчика B и C растут примерно на 205° за 100 мм. Если оба убывают, задайте mot_h = -1.\n3. При расхождении, трении или пропуске контакта остановитесь.",
+        "1. EV3 Port View. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.\n2. Zu 1 steigen B und C um etwa 205° pro 100 mm. Fallen beide, mot_h = -1 setzen.\n3. Bei Abweichung, Reiben oder fehlendem Kontakt stoppen."
       ],
       "parts": ""
     },
@@ -1227,54 +1227,6 @@
       "Finn fram lim og 2 mm skum. Lad før montering av den avtakbare masta. For lading gjentar dere 104–105 og setter masta tilbake. For seks AA-batterier fortsetter dere til 109.",
       "Нужны клей и пена 2 мм. Зарядите до установки съёмной стойки. Для зарядки повторите 104–105 и верните стойку. Для шести AA продолжайте до 109.",
       "Kleber und 2 mm Schaum bereitlegen. Vor Montage des abnehmbaren Masts laden. Zum Laden 104–105 wiederholen und Mast zurücksetzen. Für sechs AA weiter bis 109."
-    ],
-    [
-      "At the bottom open Model files → D3.py → Download raw file. In Studio choose Open code.",
-      "Velg Modellfiler nederst → D3.py → Download raw file. Velg Åpne kode i Studio.",
-      "Внизу выберите Файлы модели → D3.py → Download raw file. В Studio выберите Открыть код.",
-      "Unten Modelldateien → D3.py → Download raw file wählen. In Studio Code öffnen."
-    ],
-    [
-      "Run normally for each colour. Grey is a rejection test only. Read four different codes with forsok = 0. Test each switch. Use templates.pdf at 100%. Test 1, 2, 3 (Colour ID), B° and C° with Record only. Back stops.",
-      "Kjør vanlig for hver farge. Grått er bare til avvisningsprøven. Les fire ulike koder med forsok = 0. Prøv hver bryter. Bruk templates.pdf i 100 %. Prøv 1, 2, 3 (Fargekode), B° og C° med Bare registrer. Tilbake stopper.",
-      "Обычный запуск для каждого цвета. Серый — только для проверки отказа. Считайте четыре разных кода при forsok = 0. Проверьте обе кнопки. Печатайте templates.pdf в масштабе 100 %. Только запись · 1, 2, 3 (Код цвета), B° и C°. Назад — стоп.",
-      "Jede Farbe einzeln normal starten. Grau nur zum Ablehnungstest. Lest vier verschiedene Codes mit forsok = 0. Prüft beide Taster. templates.pdf bei 100 % drucken. Nur messen · 1, 2, 3 (Farbcode), B° und C°. Zurück stoppt."
-    ],
-    [
-      "In D3.py replace tom, ulv, geit, kaal with the four measured IDs 1–7 for empty, wolf, goat and cabbage. Centre confirms within 15 s whenever orange.",
-      "I D3.py erstatter dere tom, ulv, geit, kaal med de fire målte kodene 1–7 for tom, ulv, geit og kål. Bekreft med midtknappen innen 15 s ved oransje lys.",
-      "В D3.py замените tom, ulv, geit, kaal измеренными кодами 1–7 для пустого кармана, волка, козы и капусты. При оранжевом свете нажмите центр за 15 с.",
-      "In D3.py tom, ulv, geit, kaal durch die vier gemessenen IDs 1–7 für leer, Wolf, Ziege und Kohl ersetzen. Bei Orange binnen 15 s mit Mitte bestätigen."
-    ],
-    [
-      "Roll 100 mm towards 1. Check the CSV for about +205° on both wheels, or set mot_h = -1 for −205° on both. Otherwise stop.",
-      "Trill 100 mm mot 1. Sjekk ca. +205° på begge hjul i CSV-fila. Ved −205° på begge setter dere mot_h = -1. Stopp ellers.",
-      "Прокатите 100 мм к 1. В CSV ожидайте около +205° на обоих колёсах. При −205° на обоих задайте mot_h = -1. Иначе стоп.",
-      "100 mm zu 1 rollen. In der CSV etwa +205° an beiden Rädern prüfen. Bei zweimal −205° mot_h = -1 setzen. Sonst stoppen."
-    ],
-    [
-      "1 · Set b,u,g,k to the last confirmed sides (V=0, H=1). Start docked, goat first. 2 · b=0, empty, both switches free.",
-      "1 · Sett b,u,g,k til siste bekreftede sider (V=0, H=1). Start ved kai med geita først. 2 · b=0, tom, begge brytere ute.",
-      "1 · Задайте b,u,g,k по последним подтверждённым берегам (V=0, H=1). Начните у причала с козой. 2 · b=0, пусто, обе кнопки свободны.",
-      "1 · b,u,g,k auf letzte bestätigte Seiten setzen (V=0, H=1). Am Anleger mit der Ziege beginnen. 2 · b=0, leer, beide Taster frei."
-    ],
-    [
-      "D3.py · 1 2 3 Colour ID B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Record markers for 1 only · Record data already has the right choices. Start with Run code and record.",
-      "D3.py · 1 2 3 Fargekode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Registrer markører bare for 1 · Registrer data har allerede riktige valg. Start med Kjør kode og registrer.",
-      "D3.py · 1 2 3 Код цвета B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Записать метки только для 1 · Настройки записи уже выбраны. Пуск — Запустить код и записать.",
-      "D3.py · 1 2 3 Farbcode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Markierungen aufzeichnen nur bei 1 · Die Messung ist schon eingestellt. Start mit Code starten und messen."
-    ],
-    [
-      "On orange press and release Centre within 15 s. 1 · After stopping wait for orange, unload and confirm empty. 2 · On orange push to V until 2 closes, then confirm within the same 15 s for six round trips.",
-      "Ved oransje lys trykker og slipper dere midt innen 15 s. 1 · Etter stopp venter dere på oransje, losser og bekrefter tom lomme. 2 · Ved oransje skyver dere til V til 2 slår inn og bekrefter innen de samme 15 s for seks rundturer.",
-      "При оранжевом свете нажмите и отпустите центр за 15 с. 1 · После остановки дождитесь оранжевого, разгрузите и подтвердите пустой карман. 2 · На оранжевом подведите к V до нажатия 2 и подтвердите за те же 15 с для шести рейсов туда и обратно.",
-      "Bei Orange Mitte binnen 15 s drücken und loslassen. 1 · Nach Halt Orange abwarten, entladen und leer bestätigen. 2 · Bei Orange bis Taster 2 nach V schieben und innerhalb derselben 15 s für sechs Rundfahrten bestätigen."
-    ],
-    [
-      "Refresh → Save CSV. Last two CSV samples · v_feilkode = 0. Expect v_ferdig = 1 for success or 2 for rejection. event 1 → 3 → 4 / 1 → 2 (forsok = 1).",
-      "Oppdater → Lagre CSV. Begge siste målerader i CSV-fila skal ha v_feilkode = 0 og v_ferdig = 1 ved fullføring eller 2 ved avvisning. event 1 → 3 → 4 / 1 → 2 (forsok = 1).",
-      "Обновить → Сохранить CSV. Два последних замера CSV · v_feilkode = 0 и v_ferdig = 1 при завершении или 2 при отказе. event 1 → 3 → 4 / 1 → 2 (forsok = 1).",
-      "Aktualisieren → CSV speichern. Letzte zwei Messzeilen der CSV · v_feilkode = 0 und v_ferdig = 1 bei Erfolg oder 2 bei Ablehnung. event 1 → 3 → 4 / 1 → 2 (forsok = 1)."
     ]
   ]
 }
