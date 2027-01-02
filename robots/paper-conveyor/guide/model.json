@@ -783,10 +783,10 @@
       "Vor dem Start das Blatt mit Druck nach oben an beide Reifen legen. 2 frei lassen. Unten Modelldateien → C1.py → Code öffnen wählen. Code mit Aufzeichnung starten."
     ],
     [
-      "C1.py · 3 (%) 4 (%) C° · 25 ms × 60 s · fart 10/20 · events off",
-      "C1.py · 3 (%) 4 (%) C° · 25 ms × 60 s · fart 10/20 · uten hendelser",
-      "C1.py · 3 (%) 4 (%) C° · 25 ms × 60 s · fart 10/20 · без событий",
-      "C1.py · 3 (%) 4 (%) C° · 25 ms × 60 s · fart 10/20 · ohne Ereignisse"
+      "C1.py · 3 (%) 4 (%) C° · 25 ms × 60 s · fart (10/20), vei, godkjent · events off",
+      "C1.py · 3 (%) 4 (%) C° · 25 ms × 60 s · fart (10/20), vei, godkjent · uten hendelser",
+      "C1.py · 3 (%) 4 (%) C° · 25 ms × 60 s · fart (10/20), vei, godkjent · без событий",
+      "C1.py · 3 (%) 4 (%) C° · 25 ms × 60 s · fart (10/20), vei, godkjent · ohne Ereignisse"
     ],
     [
       "Centre within 8 s. After feed compare both trailing corners, not the hidden ticks. Right within 10 s only if both are within 1 mm. Otherwise Back.",
@@ -795,10 +795,10 @@
       "Mitte binnen 8 s drücken und loslassen. Nach Einzug beide hinteren Ecken prüfen. Rechts binnen 10 s drücken und loslassen, nur wenn beide auf 1 mm stimmen. Sonst Zurück."
     ],
     [
-      "Check both channels for two black marks, then grey and white again. Save the complete CSV for each speed.",
-      "Sjekk to svarte merker, så grått og hvitt igjen på begge spor. Lagre hele CSV-fila for hver fart.",
-      "На каждом канале две чёрные метки, затем серое и снова белое. Сохраните полный CSV для каждой скорости.",
-      "Beide Spuren auf zwei schwarze Marken, dann Grau und wieder Weiß prüfen. Pro Tempo vollständige CSV speichern."
+      "Save the full CSV at each speed. Check v_godkjent = 1 in both final rows. Predict the result before viewing channel 4.",
+      "Lagre hele CSV-fila for hver fart. Sjekk v_godkjent = 1 på begge de siste radene. Skriv ned anslaget før dere ser på spor 4.",
+      "Сохраните весь CSV для каждой скорости. Проверьте v_godkjent = 1 в двух последних строках. Запишите прогноз до просмотра канала 4.",
+      "Für jedes Tempo die ganze CSV speichern. In den letzten beiden Zeilen v_godkjent = 1 prüfen. Erst die Vorhersage aufschreiben, dann Spur 4 ansehen."
     ],
     [
       "To scan again undo 72–69 and reconnect B.",

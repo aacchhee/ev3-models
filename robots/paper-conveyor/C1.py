@@ -1,3 +1,5 @@
+# Registrer reflektert lys på 3 og 4, grader på C og fart, vei, godkjent.
+# 25 ms, 60 s, uten hendelser. Sjekk v_godkjent = 1 på de to siste radene.
 # Transportbånd. Sjekk hele bevegelsen for hånd før start.
 # Lås hodet i midten. Koble B helt fra. C mater arket.
 # Bryter 1, arkdetektor 2, reflektert lys først på 3 og så på 4.
@@ -8,6 +10,7 @@ with robot.start():
     skala_c = 10.23
     tillegg = 10
     ferdig = 0
+    godkjent = 0
     puls = 0
     aktiv = 0
     robot.motor_brake("C", "brake")
@@ -182,10 +185,12 @@ with robot.start():
     if abs((robot.degrees("C") - ark) / skala_c - 180) > 2:
         ok = False
     if ok:
+        godkjent = 1
         robot.write("Sjekk begge spor", 3)
     else:
         robot.write("Sjekk. Prov igjen", 3)
     ferdig = 1
+    robot.wait(0.3)
 
 # Egen vakt på klossen. Stopp også ved manglende svar i kjøreløkka.
 with robot.start():
