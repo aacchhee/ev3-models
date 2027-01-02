@@ -27,5 +27,5 @@ class CatalogueImages(TestCase):
                 continue
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             count += 1
-        self.assertEqual(count, 85)
-        self.assertEqual(digest.hexdigest(), "5c0df8d19f94808efe8fedb1238228dffd7f2ee5e865f8c940c1a789b97276e6")
+        self.assertEqual(count, 86)
+        self.assertEqual(digest.hexdigest(), "937508f76d1693cb5b4746e8845b3aa4c2bb2a2feb56b27780f194b96d583fe5")
