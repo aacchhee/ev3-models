@@ -145,3 +145,8 @@ farmers-ferry:
   text:
     - ["To charge, remove the rear mast in 104–105. For six AA cells continue to 109.", "For lading tar dere av masta i 104–105. For seks AA-batterier fortsetter dere til 109.", "Для зарядки снимите стойку на шагах 104–105. Для шести AA продолжайте до 109.", "Zum Laden Mast gemäß 104–105 abnehmen. Für sechs AA weiter bis 109."]
   robots: [farmers-ferry]
+
+cable-car:
+  text:
+    - ["Use the rechargeable pack or six AA cells. Off the rope, charge in place or lower both seats for AA access.", "Bruk batteripakken eller seks AA-batterier. Ta av tauet før lading eller senk begge setene for AA-bytte.", "Аккумулятор или шесть батареек AA. Снимите вагон с каната для зарядки. Для замены AA опустите обе опоры.", "Akku oder sechs AA-Zellen. Zum Laden vom Seil nehmen. Für AA beide Auflagen absenken."]
+  robots: [cable-car]
