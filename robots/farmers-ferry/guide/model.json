@@ -1114,10 +1114,10 @@
     },
     {
       "text": [
-        "1. At the bottom select Model files → D3.py → Open code. Use forsok = 0.\n2. Press and release Centre on orange within 15 s. Restart for each reading.\n3. Test every card and empty three times. Use four distinct stable codes. Grey must match none.",
-        "1. Nederst velger dere Modellfiler → D3.py → Åpne kode. Bruk forsok = 0.\n2. Trykk og slipp midt ved oransje lys innen 15 s. Start på nytt for hver avlesning.\n3. Prøv hvert kort og tom lomme tre ganger. Bruk fire ulike stabile koder. Grått må skille seg ut.",
-        "1. Внизу выберите Файлы модели → D3.py → Открыть код. Задайте forsok = 0.\n2. При оранжевом свете нажмите и отпустите центр за 15 с. Каждый отсчёт — новый запуск.\n3. Трижды проверьте каждую карту и пустой карман. Четыре разных устойчивых кода. Серый не совпадает ни с одним.",
-        "1. Unten Modelldateien → D3.py → Code öffnen. forsok = 0 einstellen.\n2. Bei Orange Mitte binnen 15 s drücken und loslassen. Für jede Messung neu starten.\n3. Jede Karte und leere Tasche dreimal prüfen. Vier verschiedene stabile Codes. Grau darf keinem entsprechen."
+        "1. Below, Model files → D3.py → Download raw file. In Studio, Open code. Run normally with forsok = 0.\n2. Press and release Centre on orange within 15 s. Restart for each reading.\n3. Test every card and empty three times. Use four distinct stable codes. Grey must match none.",
+        "1. Nederst, Modellfiler → D3.py → Download raw file. I Studio, Åpne kode. Kjør vanlig med forsok = 0.\n2. Trykk og slipp midt ved oransje lys innen 15 s. Start på nytt for hver avlesning.\n3. Prøv hvert kort og tom lomme tre ganger. Bruk fire ulike stabile koder. Grått må skille seg ut.",
+        "1. Внизу Файлы модели → D3.py → Download raw file. В Studio Открыть код. Обычный запуск с forsok = 0.\n2. При оранжевом свете нажмите и отпустите центр за 15 с. Каждый отсчёт — новый запуск.\n3. Трижды проверьте каждую карту и пустой карман. Четыре разных устойчивых кода. Серый не совпадает ни с одним.",
+        "1. Unten Modelldateien → D3.py → Download raw file. In Studio Code öffnen. Normal starten mit forsok = 0.\n2. Bei Orange Mitte binnen 15 s drücken und loslassen. Für jede Messung neu starten.\n3. Jede Karte und leere Tasche dreimal prüfen. Vier verschiedene stabile Codes. Grau darf keinem entsprechen."
       ],
       "parts": "",
       "detail": 1
@@ -1247,22 +1247,34 @@
       "In D3.py tom, ulv, geit, kaal durch die vier gemessenen IDs 1–7 für leer, Wolf, Ziege und Kohl ersetzen. Bei Orange binnen 15 s mit Mitte bestätigen."
     ],
     [
-      "1 · Set b,u,g,k to last farmer, wolf, goat, cabbage sides (V=0, H=1). Start docked. Try the goat first. Confirm, wait for orange after stopping, unload and confirm empty.\n2 · Set b=0. Start empty with both switches free. Push to V until 2 closes, then confirm for six round trips.",
-      "1 · Sett b,u,g,k til siste side for bonde, ulv, geit og kål (V=0, H=1). Start ved kai. Prøv geita først. Bekreft, vent på oransje lys etter stopp, loss og bekreft tom lomme.\n2 · Sett b=0. Start tom med begge brytere ute. Skyv til V til 2 slår inn og bekreft for seks rundturer.",
-      "1 · В b,u,g,k задайте стороны фермера, волка, козы и капусты (V=0, H=1). Начните у причала с козой. Подтвердите, после остановки дождитесь оранжевого света, выгрузите и подтвердите пустой карман.\n2 · b=0. Старт без груза с отпущенными кнопками. Подведите к V до срабатывания 2 и подтвердите шесть рейсов туда и обратно.",
-      "1 · b,u,g,k sind die letzten Seiten von Bauer, Wolf, Ziege und Kohl (V=0, H=1). Am Anleger mit Ziege beginnen. Bestätigen, nach Stopp auf Orange warten, entladen und leer bestätigen.\n2 · b=0. Leer mit freien Tastern starten. Bis Kontakt 2 nach V schieben und sechs Rundfahrten bestätigen."
+      "Roll 100 mm towards 1. Check the CSV for about +205° on both wheels, or set mot_h = -1 for −205° on both. Otherwise stop.",
+      "Trill 100 mm mot 1. Sjekk ca. +205° på begge hjul i CSV-fila. Ved −205° på begge setter dere mot_h = -1. Stopp ellers.",
+      "Прокатите 100 мм к 1. В CSV ожидайте около +205° на обоих колёсах. При −205° на обоих задайте mot_h = -1. Иначе стоп.",
+      "100 mm zu 1 rollen. In der CSV etwa +205° an beiden Rädern prüfen. Bei zweimal −205° mot_h = -1 setzen. Sonst stoppen."
     ],
     [
-      "D3.py · 1 2 3 Colour ID B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · events for 1 only · After setup reselect all channels in Record data. Start with Run code and record.",
+      "1 · Set b,u,g,k to the last confirmed sides (V=0, H=1). Start docked, goat first. 2 · b=0, empty, both switches free.",
+      "1 · Sett b,u,g,k til siste bekreftede sider (V=0, H=1). Start ved kai med geita først. 2 · b=0, tom, begge brytere ute.",
+      "1 · Задайте b,u,g,k по последним подтверждённым берегам (V=0, H=1). Начните у причала с козой. 2 · b=0, пусто, обе кнопки свободны.",
+      "1 · b,u,g,k auf letzte bestätigte Seiten setzen (V=0, H=1). Am Anleger mit der Ziege beginnen. 2 · b=0, leer, beide Taster frei."
+    ],
+    [
+      "D3.py · 1 2 3 Colour ID B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Record markers for 1 only · After setup reselect all channels in Record data. Start with Run code and record.",
       "D3.py · 1 2 3 Fargekode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Registrer markører bare for 1 · Etter klargjøring velger dere alt på nytt i Registrer data. Start med Kjør kode og registrer.",
-      "D3.py · 1 2 3 Код цвета B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · события только для 1 · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
-      "D3.py · 1 2 3 Farbcode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Ereignisse nur bei 1 · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
+      "D3.py · 1 2 3 Код цвета B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Записать метки только для 1 · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
+      "D3.py · 1 2 3 Farbcode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Markierungen aufzeichnen nur bei 1 · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
     ],
     [
-      "Last two CSV samples · v_feilkode = 0. Expect v_ferdig = 1 for success or 2 for rejection. event 1 → 3 → 4 / 1 → 2 (forsok = 1). Refresh → Save CSV.",
-      "Begge siste målerader i CSV-fila skal ha v_feilkode = 0 og v_ferdig = 1 ved fullføring eller 2 ved avvisning. event 1 → 3 → 4 / 1 → 2 (forsok = 1). Oppdater → Lagre CSV.",
-      "Два последних замера CSV · v_feilkode = 0 и v_ferdig = 1 при завершении или 2 при отказе. event 1 → 3 → 4 / 1 → 2 (forsok = 1). Обновить → Сохранить CSV.",
-      "Letzte zwei Messzeilen der CSV · v_feilkode = 0 und v_ferdig = 1 bei Erfolg oder 2 bei Ablehnung. event 1 → 3 → 4 / 1 → 2 (forsok = 1). Aktualisieren → CSV speichern."
+      "On orange press and release Centre within 15 s. 1 · After stopping wait for orange, unload and confirm empty. 2 · On orange push to V until 2 closes, then confirm within the same 15 s for six round trips.",
+      "Ved oransje lys trykker og slipper dere midt innen 15 s. 1 · Etter stopp venter dere på oransje, losser og bekrefter tom lomme. 2 · Ved oransje skyver dere til V til 2 slår inn og bekrefter innen de samme 15 s for seks rundturer.",
+      "При оранжевом свете нажмите и отпустите центр за 15 с. 1 · После остановки дождитесь оранжевого, разгрузите и подтвердите пустой карман. 2 · На оранжевом подведите к V до нажатия 2 и подтвердите за те же 15 с для шести рейсов туда и обратно.",
+      "Bei Orange Mitte binnen 15 s drücken und loslassen. 1 · Nach Halt Orange abwarten, entladen und leer bestätigen. 2 · Bei Orange bis Taster 2 nach V schieben und innerhalb derselben 15 s für sechs Rundfahrten bestätigen."
+    ],
+    [
+      "Refresh → Save CSV. Last two CSV samples · v_feilkode = 0. Expect v_ferdig = 1 for success or 2 for rejection. event 1 → 3 → 4 / 1 → 2 (forsok = 1).",
+      "Oppdater → Lagre CSV. Begge siste målerader i CSV-fila skal ha v_feilkode = 0 og v_ferdig = 1 ved fullføring eller 2 ved avvisning. event 1 → 3 → 4 / 1 → 2 (forsok = 1).",
+      "Обновить → Сохранить CSV. Два последних замера CSV · v_feilkode = 0 и v_ferdig = 1 при завершении или 2 при отказе. event 1 → 3 → 4 / 1 → 2 (forsok = 1).",
+      "Aktualisieren → CSV speichern. Letzte zwei Messzeilen der CSV · v_feilkode = 0 und v_ferdig = 1 bei Erfolg oder 2 bei Ablehnung. event 1 → 3 → 4 / 1 → 2 (forsok = 1)."
     ]
   ]
 }

@@ -6065,22 +6065,22 @@
       ],
       "text": [
         [
-          "1. At the bottom select Model files → D3.py → Open code. Use forsok = 0.",
+          "1. Below, Model files → D3.py → Download raw file. In Studio, Open code. Run normally with forsok = 0.",
           "2. Press and release Centre on orange within 15 s. Restart for each reading.",
           "3. Test every card and empty three times. Use four distinct stable codes. Grey must match none."
         ],
         [
-          "1. Nederst velger dere Modellfiler → D3.py → Åpne kode. Bruk forsok = 0.",
+          "1. Nederst, Modellfiler → D3.py → Download raw file. I Studio, Åpne kode. Kjør vanlig med forsok = 0.",
           "2. Trykk og slipp midt ved oransje lys innen 15 s. Start på nytt for hver avlesning.",
           "3. Prøv hvert kort og tom lomme tre ganger. Bruk fire ulike stabile koder. Grått må skille seg ut."
         ],
         [
-          "1. Внизу выберите Файлы модели → D3.py → Открыть код. Задайте forsok = 0.",
+          "1. Внизу Файлы модели → D3.py → Download raw file. В Studio Открыть код. Обычный запуск с forsok = 0.",
           "2. При оранжевом свете нажмите и отпустите центр за 15 с. Каждый отсчёт — новый запуск.",
           "3. Трижды проверьте каждую карту и пустой карман. Четыре разных устойчивых кода. Серый не совпадает ни с одним."
         ],
         [
-          "1. Unten Modelldateien → D3.py → Code öffnen. forsok = 0 einstellen.",
+          "1. Unten Modelldateien → D3.py → Download raw file. In Studio Code öffnen. Normal starten mit forsok = 0.",
           "2. Bei Orange Mitte binnen 15 s drücken und loslassen. Für jede Messung neu starten.",
           "3. Jede Karte und leere Tasche dreimal prüfen. Vier verschiedene stabile Codes. Grau darf keinem entsprechen."
         ]

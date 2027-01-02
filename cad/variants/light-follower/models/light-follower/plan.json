@@ -8362,7 +8362,7 @@
           "Шкала 5°, 65° прямо, 125° даёт α = −60°, 0°, +60°. Проверьте +5° по B на градус положительного наклона."
         ],
         [
-          "1. Nur messen. Sensorfläche senkrecht halten. Mit freiem Taster 1 jede Marke 2 s halten. Null ist die erste gedrückte Marke in der CSV. Waagerecht 0° markieren und + dort, wo B beim Kippen steigt.",
+          "1. Nur messen. Sensorfläche senkrecht halten. Mit freiem Taster 1 beginnen, langsam annähern, je Marke 2 s halten. Null ist die erste gedrückte Marke in der CSV. Waagerecht 0° markieren und + dort, wo B beim Kippen steigt.",
           "2. 5° wegdrehen. 1 muss frei sein, C um 15° sinken. Sonst stoppen.",
           "3. ±40° bei 5° und 125° prüfen. Für jede Aufnahme Projekte folgen.",
           "5°, 65° geradeaus, 125° ergeben α = −60°, 0°, +60°. Je Grad positiver Neigung B +5° prüfen."
