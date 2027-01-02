@@ -1,5 +1,8 @@
 # Lysfølger. Sjekk hele bevegelsen for hånd før start.
 # Forsøk: 1 fram, 2 tilbake, 3 nett, 4 kontrollsteg.
+# record: 1 touch, 3 ambient, B degrees, C degrees, 50 ms, 330 s, a0, b0, a1, b1, ready, ferdig
+# names: ut, tilbake, nett, steg
+# project: https://aacchhee.github.io/ev3-teaching/lysfolger.html
 forsok = 1
 a0 = 0
 b0 = 0

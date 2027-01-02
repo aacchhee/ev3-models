@@ -1387,19 +1387,27 @@ function introduction(id) {
                        : activities[key][field][locale];
       brief.append(node('dt',t(label)),node('dd',body));
     }
-    li.append(node('h3',activities[key].name[locale]),brief);
-    if (sources[key]) {
-      const [author,url]=sources[key];
-      const link=node('a',t('inspired')+' '+author+' ↗');
+    const outside=(text,url,id)=>{
+      const link=node('a',text+' ↗');
       link.href=url;
       if (args.has('native')) link.onclick=event=>{
         event.preventDefault();
-        parent.postMessage({guide:'source',id:'project/'+key},'*');
+        parent.postMessage({guide:'source',id},'*');
       };
       link.target='_blank';
       link.rel='noopener noreferrer';
-      li.append(link);
-    }
+      return link;
+    };
+    li.append(node('h3',activities[key].name[locale]));
+    if (pages[key]) {
+      const course=node('p',t('coursePage')), alone=node('details','');
+      course.className='coursePage';
+      course.append(node('br',''));
+      for (const [name,url] of Object.entries(pages[key])) course.append(outside(name,url,'project/'+key+'/'+name),' ');
+      alone.append(node('summary',t('withoutCourse')),brief);
+      li.append(course,alone);
+    } else li.append(brief);
+    if (sources[key]) li.append(outside(t('inspired')+' '+sources[key][0],sources[key][1],'project/'+key));
     return li;
   }));
 }

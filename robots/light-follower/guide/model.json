@@ -1308,10 +1308,10 @@
       "Vor jedem Start waagerecht zum ersten Schaltpunkt zurück."
     ],
     [
-      "A2.py · 1 3 Ambient light (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · events off · After setup reselect all channels in Record data. Start with Run code and record.",
-      "A2.py · 1 3 Omgivelseslys (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · uten hendelser · Etter klargjøring velger dere alt på nytt i Registrer data. Start med Kjør kode og registrer.",
-      "A2.py · 1 3 Освещённость (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · без событий · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
-      "A2.py · 1 3 Umgebungslicht (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · ohne Ereignisse · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
+      "A2.py · 1 3 Ambient light (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · events off · Record data already has the right choices. Start with Run code and record.",
+      "A2.py · 1 3 Omgivelseslys (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · uten hendelser · Registrer data har allerede riktige valg. Start med Kjør kode og registrer.",
+      "A2.py · 1 3 Освещённость (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · без событий · Настройки записи уже выбраны. Пуск — Запустить код и записать.",
+      "A2.py · 1 3 Umgebungslicht (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · ohne Ereignisse · Die Messung ist schon eingestellt. Start mit Code starten und messen."
     ],
     [
       "On orange, move off 1 by hand within 10 s. Set C to −18…−15° and hold B at 0 ±1°. Hands clear. Press Centre by 22 s and release by 24 s. Back stops.",

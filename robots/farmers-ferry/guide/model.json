@@ -1259,10 +1259,10 @@
       "1 · b,u,g,k auf letzte bestätigte Seiten setzen (V=0, H=1). Am Anleger mit der Ziege beginnen. 2 · b=0, leer, beide Taster frei."
     ],
     [
-      "D3.py · 1 2 3 Colour ID B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Record markers for 1 only · After setup reselect all channels in Record data. Start with Run code and record.",
-      "D3.py · 1 2 3 Fargekode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Registrer markører bare for 1 · Etter klargjøring velger dere alt på nytt i Registrer data. Start med Kjør kode og registrer.",
-      "D3.py · 1 2 3 Код цвета B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Записать метки только для 1 · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
-      "D3.py · 1 2 3 Farbcode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Markierungen aufzeichnen nur bei 1 · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
+      "D3.py · 1 2 3 Colour ID B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Record markers for 1 only · Record data already has the right choices. Start with Run code and record.",
+      "D3.py · 1 2 3 Fargekode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Registrer markører bare for 1 · Registrer data har allerede riktige valg. Start med Kjør kode og registrer.",
+      "D3.py · 1 2 3 Код цвета B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Записать метки только для 1 · Настройки записи уже выбраны. Пуск — Запустить код и записать.",
+      "D3.py · 1 2 3 Farbcode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Markierungen aufzeichnen nur bei 1 · Die Messung ist schon eingestellt. Start mit Code starten und messen."
     ],
     [
       "On orange press and release Centre within 15 s. 1 · After stopping wait for orange, unload and confirm empty. 2 · On orange push to V until 2 closes, then confirm within the same 15 s for six round trips.",

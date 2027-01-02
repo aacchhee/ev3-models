@@ -129,6 +129,8 @@ need-details: [Part details, Mer om delene, Подробнее о деталях
 projectSetup: [Set up, Gjør klart, Подготовка, Vorbereitung]
 projectTask: [Your task, Oppgave, Задание, Aufgabe]
 projectCheck: [Check the result, Sjekk resultatet, Проверка, Ergebnis prüfen]
+coursePage: ["Taking IMAG2024? Work on the project page. It has the task and keeps your measurements.", "Tar dere IMAG2024? Jobb på prosjektsiden. Der står oppgaven, og der samler dere målingene.", "Проходите курс IMAG2024? Работайте на странице проекта. Там задание и ваши измерения.", "Im Kurs IMAG2024? Arbeitet auf der Projektseite. Dort stehen die Aufgabe und eure Messungen."]
+withoutCourse: [Without the course, Uten kurset, Вне курса, Ohne den Kurs]
 inspired: [Inspired by, Inspirert av, По материалам, Inspiriert von]
 resetZoom: [Reset zoom, Tilbakestill zoom, Сбросить масштаб, Zoom zurücksetzen]
 zoom: [Zoom, Zoom, Масштаб, Zoom]

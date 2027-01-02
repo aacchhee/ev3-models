@@ -1,8 +1,9 @@
-# Registrer reflektert lys på 3 og 4, grader på C og fart, vei, godkjent.
-# 25 ms, 60 s, uten hendelser. Sjekk v_godkjent = 1 på de to siste radene.
 # Transportbånd. Sjekk hele bevegelsen for hånd før start.
 # Lås hodet i midten. Koble B helt fra. C mater arket.
 # Bryter 1, arkdetektor 2, reflektert lys først på 3 og så på 4.
+# record: 3 reflection, 4 reflection, C degrees, 25 ms, 60 s, fart, vei, godkjent
+# names: A, B
+# project: https://aacchhee.github.io/ev3-teaching/transportband.html
 with robot.start():
     # Etter kalibrering av tillegg endrer dere bare fart. Velg 10 eller 20. Ta ett opptak om gangen.
     fart = 10
