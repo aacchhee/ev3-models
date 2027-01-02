@@ -7,6 +7,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [BALANC3R](robots/balanc3r) | Original guide only | — |
 | [Ball Staircase](robots/ball-staircase) | Illustrated | [LDraw](robots/ball-staircase/cad/model.ldr) |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
+| [Cable Car](robots/cable-car) | Illustrated | [LDraw](cad/licensed/geometry/models/cable-car/model.ldr) |
 | [Chebyshev Walker](robots/chebyshev-walker) | Illustrated | [LDraw](robots/chebyshev-walker/cad/model.ldr) |
 | [Chebyshev Wheelchair](robots/chebyshev-wheelchair) | Illustrated | [LDraw](robots/chebyshev-wheelchair/cad/model.ldr) |
 | [Coin Pusher](robots/ev3ram-coin-pusher) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-coin-pusher/model.ldr) |

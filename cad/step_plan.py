@@ -52,7 +52,7 @@ LESSON_KEYS = {
     "id", "refs", "text", "eye", "pull", "only", "join", "away", "draw",
     "detail", "routes", "tags", "arrows", "optional", "chapter", "sourceStep", "second",
     "secondWhole", "fixedRoutes", "restore", "closeup", "flip", "slide", "turned", "off", "side", "cables", "page",
-    "stay", "back", "secondFocus", "over", "lid", "sockets",
+    "stay", "back", "offsets", "secondFocus", "over", "lid", "sockets",
 }
 
 
