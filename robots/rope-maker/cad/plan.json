@@ -4462,19 +4462,19 @@
       "text": [
         [
           "At least 200 mm of sound rope between the ties?",
-          "Never lift loads. Reset by hand with D released."
+          "Never lift loads. To reset by hand, pull the 8L axle out of D."
         ],
         [
           "Minst 200 mm fast tau mellom knutene?",
-          "Ikke løft last. Før foten tilbake for hånd med D frikoblet."
+          "Ikke løft last. Trekk 8L-akselen ut av D og før foten tilbake for hånd."
         ],
         [
           "Между обвязками хотя бы 200 мм плотного каната?",
-          "Не поднимайте грузы. При отключённом D верните башмак рукой."
+          "Не поднимайте грузы. Выньте ось 8L из D и верните башмак рукой."
         ],
         [
           "Mindestens 200 mm festes Seil zwischen den Knoten?",
-          "Keine Lasten heben. Stelle bei gelöstem D von Hand zurück."
+          "Keine Lasten heben. Ziehe zum Zurückstellen die 8L-Achse aus D."
         ]
       ]
     }
@@ -4570,10 +4570,10 @@
         "Klebe die vier Füße, den Sensorsockel und die EV3-Schienen am glatten Tisch fest. Der Schlitten bleibt frei. Farben zeigen die Kabelwege. Nahansichten lassen andere Baugruppen weg."
       ],
       [
-        "With an adult, power off and check that both slides move and the four eyes turn. D must pull from below. With D released, unwind by hand to reset. A loose line is fine if the shoe runs ahead.",
-        "Slå av sammen med en voksen. Sjekk begge glidedelene og drei de fire øynene. D skal trekke nedenfra. Spol ut for hånd med D frikoblet. Slakk er greit når foten går foran.",
-        "Со взрослым выключите питание. Проверьте ход обеих деталей и вращение четырёх ушек. D тянет снизу. Для возврата размотайте нить рукой при отключённом D. Если башмак опережает катушку, допустима слабина.",
-        "Schalte mit einem Erwachsenen aus. Prüfe beide Gleitbahnen und drehe die vier Ösen. D muss von unten ziehen. Wickle bei gelöstem D von Hand ab. Eilt der Fuß voraus, darf der Faden durchhängen."
+        "With an adult, power off and check that both slides move and the four eyes turn. D must pull from below. To reset, pull the 8L axle out of D and unwind by hand. A loose line is fine if the shoe runs ahead.",
+        "Slå av sammen med en voksen. Sjekk begge glidedelene og drei de fire øynene. D skal trekke nedenfra. Trekk 8L-akselen ut av D og spol ut for hånd når du skal starte på nytt. Slakk er greit når foten går foran.",
+        "Со взрослым выключите питание. Проверьте ход обеих деталей и вращение четырёх ушек. D тянет снизу. Для возврата выньте ось 8L из D и размотайте нить рукой. Если башмак опережает катушку, допустима слабина.",
+        "Schalte mit einem Erwachsenen aus. Prüfe beide Gleitbahnen und drehe die vier Ösen. D muss von unten ziehen. Ziehe zum Zurückstellen die 8L-Achse aus D und wickle von Hand ab. Eilt der Fuß voraus, darf der Faden durchhängen."
       ],
       [
         "Set the gap to 360 mm. Step 63 spreads the three eyes out so you can follow each colour. At each eye, pass the end around its own strand and through the loop twice, one hitch at a time. Point short tails away from the separator. At the sled, straighten all three without moving the sled before tying each separately.",

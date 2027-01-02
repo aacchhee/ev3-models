@@ -24,7 +24,7 @@ Sett skillehjulet 88 mm fra sledeøyet. Det glir mye lenger mot rammen enn slede
 
 Foten skal nå stoppen, 35 mm fra trinsens midtpunkt til de tre øynene. Tillat høyst 25 mm tilbake til tvisten. Stopp straks ved trådbrudd. Check thread betyr at sensoren ikke så den hvite fliken. Check yarn betyr for lite forkorting.
 
-Slå av sammen med en voksen. Sjekk begge glidedelene og drei de fire øynene. D skal trekke nedenfra. Spol ut for hånd med D frikoblet. Slakk er greit når foten går foran.
+Slå av sammen med en voksen. Sjekk begge glidedelene og drei de fire øynene. D skal trekke nedenfra. Trekk 8L-akselen ut av D og spol ut for hånd når du skal starte på nytt. Slakk er greit når foten går foran.
 
 Sett avstanden til 360 mm. Trinn 63 viser øynene på rad så du kan følge hver farge. Ved hvert øye fører du enden rundt egen tråd og gjennom løkken to ganger, ett halvstikk om gangen. Vend de korte endene bort fra skillehjulet. Rett ut alle tre uten å flytte sleden før du fester dem hver for seg.
 
@@ -625,7 +625,7 @@ Ny utforming og tegninger · Andrey Chesnokov
 ![69](guide/69.webp)
 
 1. Minst 200 mm fast tau mellom knutene?
-2. Ikke løft last. Før foten tilbake for hånd med D frikoblet.
+2. Ikke løft last. Trekk 8L-akselen ut av D og før foten tilbake for hånd.
 
 [Meld fra om et problem](https://github.com/aacchhee/ev3-models/issues/new?title=Rope-Maker)
 

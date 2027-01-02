@@ -21,7 +21,7 @@ def lesson(robot: ClassroomRobot):
             last = 0
             moving = True
             leaving = leg == 1
-            robot.motor_power(DRIVE, direction * 14)
+            robot.motor_start_at(DRIVE, direction * 14)
             while moving:
                 robot.wait(0.025)
                 left = robot.pressed(LEFT)
@@ -30,7 +30,7 @@ def lesson(robot: ClassroomRobot):
                 sample = sample + 1
                 if not right:
                     leaving = False
-                if robot.button_is("center") or travel < -3 or (leg == 0 and travel >= 1200) or travel >= 2300 or robot.timer() >= 30:
+                if robot.button_is("center") or travel < -3 or (leg == 0 and travel >= 1500) or travel >= 2700 or robot.timer() >= 30:
                     safe = False
                 elif (left and right) or (leg == 0 and left) or (leg == 1 and right and (not leaving or travel > 45)):
                     safe = False

@@ -83,7 +83,7 @@ def lesson(robot: ClassroomRobot):
                     robot.motor_start_at(HEAD, 16)
                 else:
                     robot.motor_start_at(SLED, robot.round(10 * 237 / (8 * MM_PER_TURN)))
-                    robot.motor_start_at(FEED, -10)
+                    robot.motor_start_at(FEED, 10)
                     feeding = True
             while ok and (winding or feeding):
                 robot.wait(0.025)
@@ -97,7 +97,7 @@ def lesson(robot: ClassroomRobot):
                     progress = robot.degrees(HEAD)
                 else:
                     progress = robot.degrees(SLED)
-                    pulled = -robot.degrees(FEED)
+                    pulled = robot.degrees(FEED)
                 if ok:
                     gap = robot.distance(RANGE, "mm")
                     if abs(last - gap) > 4 or gap > first + 3 or first - gap >= 48:

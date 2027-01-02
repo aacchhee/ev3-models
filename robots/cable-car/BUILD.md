@@ -1497,22 +1497,22 @@ Der EV3 fährt am Seil über einem dicken Kissen und kehrt am Anschlag von Taste
 **EN**
 
 1. Fit both outer half bushes flush. Check the axle cannot slide.
-2. Turn both tyres and all four side rollers by hand. Stop if they rub or bind. Check both bars stay square.
+2. Turn both tyres and all four side rollers by hand. Rubbing? Seat the tyre fully on its rim and press the frame pins home. Check both bars stay square.
 
 **NB**
 
 1. Sett på begge ytre halvbøssinger. Sjekk at akslene ikke glir.
-2. Drei dekkene og alle fire siderullene for hånd. Stopp ved gnissing eller treghet. Begge tverrbjelker må sitte rett.
+2. Drei dekkene og alle fire siderullene for hånd. Gnisser det? Trykk dekket helt på felgen og rammepinnene helt inn. Begge tverrbjelker må sitte rett.
 
 **RU**
 
 1. Поставьте обе наружные полувтулки заподлицо. Оси не должны сдвигаться.
-2. Прокрутите обе шины и четыре боковых ролика вручную. Стоп при трении или заедании. Обе поперечины должны стоять ровно.
+2. Прокрутите обе шины и четыре боковых ролика вручную. Трётся? Наденьте шину на обод до конца и дожмите штифты рамы. Обе поперечины должны стоять ровно.
 
 **DE**
 
 1. Beide äußeren Halbbuchsen bündig aufsetzen. Achsen dürfen nicht rutschen.
-2. Beide Reifen und alle vier Seitenrollen von Hand drehen. Bei Reiben oder Klemmen anhalten. Querträger müssen gerade sitzen.
+2. Beide Reifen und alle vier Seitenrollen von Hand drehen. Reibt etwas? Reifen ganz auf die Felge und Rahmenpins ganz hineindrücken. Querträger müssen gerade sitzen.
 
 ### 72 / 123
 
@@ -2646,25 +2646,25 @@ Der EV3 fährt am Seil über einem dicken Kissen und kehrt am Anschlag von Taste
 
 **EN**
 
-1. Power off and support the car. Remove stops and open both loops.
+1. Power off and support the car. An adult frees one rope end. Remove stops and open both loops.
 2. Free the three ties. Withdraw the loose rope and unplug leads.
 3. Support both seats. Pull only their eight red pins straight out. Leave 34–35 in place.
 
 **NB**
 
-1. Slå av og støtt vogna. Fjern stopperne og åpne begge løkkene.
+1. Slå av og støtt vogna. En voksen løsner én ende av tauet. Fjern stopperne og åpne begge løkkene.
 2. Løsne tre bånd. Trekk ut løst tau og koble fra kablene.
 3. Støtt begge setene. Trekk bare de åtte røde setepinnene rett ut. La 34–35 stå.
 
 **RU**
 
-1. Выключите и подоприте вагон. Снимите упоры и раскройте обе петли.
+1. Выключите и подоприте вагон. Взрослый отвязывает один конец каната. Снимите упоры и раскройте обе петли.
 2. Развяжите три завязки. Вытяните ослабленный канат и отключите кабели.
 3. Поддержите обе опоры. Вытяните прямо только восемь красных штифтов опор. Не трогайте 34–35.
 
 **DE**
 
-1. Ausschalten und Wagen stützen. Anschläge abnehmen und beide Schlaufen öffnen.
+1. Ausschalten und Wagen stützen. Ein Erwachsener löst ein Seilende. Anschläge abnehmen und beide Schlaufen öffnen.
 2. Drei Schnüre lösen. Loses Seil herausziehen und Kabel abziehen.
 3. Beide Auflagen stützen. Nur ihre acht roten Stifte gerade herausziehen. 34–35 bleiben montiert.
 

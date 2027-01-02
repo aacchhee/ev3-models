@@ -991,7 +991,7 @@ activities:
   skyride-3:
     name: ["Watch the swing", "Se på svingen", "Раскачивание", "Pendeln beobachten"]
     setup: ["At the bottom choose Model files → shuttle.py → Open code in Brick Studio.", "Velg Modellfiler → shuttle.py → Åpne kode i Brick Studio nederst.", "Внизу выберите Файлы модели → shuttle.py → Открыть код в Brick Studio.", "Unten Modelldateien → shuttle.py → Code öffnen in Brick Studio wählen."]
-    task: ["Compare 12 and 14 percent motor power. Never increase beyond 14.", "Sammenlign 12 og 14 prosent motorkraft. Ikke gå over 14.", "Сравните мощность 12 и 14 процентов. Не превышайте 14.", "Vergleicht 12 und 14 Prozent Motorleistung. Nie über 14 gehen."]
+    task: ["In shuttle.py compare 8 and 14 percent motor speed. Never go above 14.", "Sammenlign 8 og 14 prosent motorfart i shuttle.py. Ikke gå over 14.", "Сравните в shuttle.py скорость мотора 8 и 14 процентов. Не превышайте 14.", "Vergleicht in shuttle.py 8 und 14 Prozent Motortempo. Nie über 14 gehen."]
     check: ["Count swings after each stop. Which ride was calmer?", "Tell svingninger etter hvert stopp. Hvilken tur var roligst?", "Посчитайте качания после остановок. Какой рейс спокойнее?", "Zählt die Schwingungen nach jedem Halt. Welche Fahrt war ruhiger?"]
 
 robots:

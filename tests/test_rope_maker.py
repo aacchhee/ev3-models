@@ -1,5 +1,6 @@
 """Exercise the same sources the builder opens, with simulated inputs only."""
 from functools import cache
+import re
 from math import acos, cos, exp, pi, radians, sin, sqrt
 from pathlib import Path
 from unittest import TestCase
@@ -124,7 +125,7 @@ class Ropewalk(Simulator):
         # Explicit force budget at a 90 degree fairlead. 0.75 mN m at
         # the drum and a guide coefficient of 0.25 are trial inputs.
         available = .75 / (237 / (16 * pi) / 1000) / exp(.25 * pi/2)
-        wound = -self.position["D"] * 237 / 2880
+        wound = self.position["D"] * 237 / 2880
         net = feed(360-self.shoe, self.gap, .35, self.friction, 5, .25)
         if wound <= self.break_at:
             self.pull = max(self.pull, -net)
@@ -197,7 +198,7 @@ class LoadedRopeTests(TestCase):
                         self.assertGreater((rig.length-18)*.90, 200)
                         self.assertLess(rig.eye, 48)
                         self.assertAlmostEqual(rig.position["B"], case[2]*360, delta=7)
-                        self.assertAlmostEqual(-rig.position["D"], 2881, delta=3)
+                        self.assertAlmostEqual(rig.position["D"], 2881, delta=3)
                         turns = rig.position["C"]/360
                         if case[3]:
                             self.assertAlmostEqual(turns, case[3], delta=.014)
@@ -206,6 +207,20 @@ class LoadedRopeTests(TestCase):
                             self.assertAlmostEqual(rig.eye-rig.initial, 21, delta=1)
                         if mu == .4:
                             self.assertGreater(rig.pull, 0)
+
+    def test_feed_winds_from_below(self):
+        # A large motor turns about its local -X at positive speed. The
+        # thread comes from the stop at lower x and meets the sleeve from
+        # below, so its lowest point has to move toward +x.
+        rows = [r.split() for r in (FOLDER / "cad/model.ldr").read_text().splitlines()]
+        _, d = [r for r in rows if r[-1:] == ["95658.dat"]]
+        x, _, _, a, _, _, b, _, _, c, _, _ = map(float, d[2:14])
+        self.assertEqual((x, a, b, c), (410, 0, 0, 1))
+        bottom = c  # x component of (-a, -b, -c) x (0, 1, 0)
+        for name in ("turns", "travel", "compare"):
+            source = (FOLDER / f"{name}.py").read_text()
+            speed, = re.findall(r"motor_start_at\(FEED, (-?\d+)\)", source)
+            self.assertGreater(bottom * int(speed), 0)
 
     def test_force_envelope(self):
         self.assertLess(feed(35, 22, friction=.2), 0)
@@ -252,7 +267,7 @@ class LoadedRopeTests(TestCase):
         class NoLay(Ropewalk):
             def read(self, kind, port=0):
                 if kind == "reflection":
-                    return 65 if self.position["D"] < -2800 else 9
+                    return 65 if self.position["D"] > 2800 else 9
                 return super().read(kind, port)
 
         for case in CASES:

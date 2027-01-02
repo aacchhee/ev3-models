@@ -24,7 +24,7 @@ Starte den Trenner 88 mm vor der Schlittenöse. Er gleitet viel weiter zum Rahme
 
 Am Anschlag sind es 35 mm von der Rollenmitte zu den drei Ösen. Bis zur Verdrillung höchstens 25 mm zurück. Bei Fadenriss sofort anhalten. Check thread bedeutet, dass der Sensor die weiße Lasche nicht sah. Check yarn bedeutet zu wenig Verkürzung.
 
-Schalte mit einem Erwachsenen aus. Prüfe beide Gleitbahnen und drehe die vier Ösen. D muss von unten ziehen. Wickle bei gelöstem D von Hand ab. Eilt der Fuß voraus, darf der Faden durchhängen.
+Schalte mit einem Erwachsenen aus. Prüfe beide Gleitbahnen und drehe die vier Ösen. D muss von unten ziehen. Ziehe zum Zurückstellen die 8L-Achse aus D und wickle von Hand ab. Eilt der Fuß voraus, darf der Faden durchhängen.
 
 Stelle den Abstand auf 360 mm. In Schritt 63 siehst du die Ösen in einer Reihe, damit du jeder Farbe folgen kannst. Führe das Ende an jeder Öse um den eigenen Faden und durch die Schlaufe. Wiederhole das für den zweiten halben Schlag. Richte die kurzen Enden vom Trenner weg. Ziehe alle drei Fäden gerade, ohne den Schlitten zu bewegen, und knüpfe jeden einzeln fest.
 
@@ -625,7 +625,7 @@ Gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0, 4.0) · Les Gab
 ![69](guide/69.webp)
 
 1. Mindestens 200 mm festes Seil zwischen den Knoten?
-2. Keine Lasten heben. Stelle bei gelöstem D von Hand zurück.
+2. Keine Lasten heben. Ziehe zum Zurückstellen die 8L-Achse aus D.
 
 [Problem melden](https://github.com/aacchhee/ev3-models/issues/new?title=Rope-Maker)
 

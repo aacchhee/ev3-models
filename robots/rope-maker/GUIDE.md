@@ -24,7 +24,7 @@ Start the separator 88 mm from the sled eye. It slides much farther than the sle
 
 The foot must reach the bar, leaving 35 mm to the three eyes. Allow up to 25 mm from the pulley centre back to the twist. Stop at once for a broken line. Check thread means the sensor missed the white tab. Check yarn means too little shortening.
 
-With an adult, power off and check that both slides move and the four eyes turn. D must pull from below. With D released, unwind by hand to reset. A loose line is fine if the shoe runs ahead.
+With an adult, power off and check that both slides move and the four eyes turn. D must pull from below. To reset, pull the 8L axle out of D and unwind by hand. A loose line is fine if the shoe runs ahead.
 
 Set the gap to 360 mm. Step 63 spreads the three eyes out so you can follow each colour. At each eye, pass the end around its own strand and through the loop twice, one hitch at a time. Point short tails away from the separator. At the sled, straighten all three without moving the sled before tying each separately.
 
@@ -625,7 +625,7 @@ Guide redesign and drawings · Andrey Chesnokov
 ![69](guide/69.webp)
 
 1. At least 200 mm of sound rope between the ties?
-2. Never lift loads. Reset by hand with D released.
+2. Never lift loads. To reset by hand, pull the 8L axle out of D.
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=Rope-Maker)
 
