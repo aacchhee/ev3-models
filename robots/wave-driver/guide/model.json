@@ -23,12 +23,6 @@
       "Bruk bare håndhjulet. La motoren stå uten kabel.",
       "Только ручной привод. Мотор не подключайте.",
       "Nur Handrad verwenden. Motor ausgesteckt lassen."
-    ],
-    [
-      "2.4 m · two clips with separate scales, no motor log. Film from above at 120 fps with ruler, dot, A and B. From the right extreme turn once in about 0.3 s and stop. Film the return.\nKeep tension. Start slowly. Try 2.6 turns/s. Count from right reversal 1 to 11. Record adjacent nodes including the fixed end. Never force speed. If unclear, use simulated course data. kilde = \"sim\" (1.1 m)",
-      "2,4 m · to filmer med hver sin målestokk, ingen motorlogg. Film rett ovenfra med 120 bilder/s med linjal, prikk, A og B. Start helt til høyre, drei én runde på ca. 0,3 s og stopp. Film returen.\nBehold strekket. Start sakte. Prøv 2,6 runder/s. Tell fra første til ellevte vending mot høyre. Merk naboknuter medregnet fast ende. Ikke press farten. Bruk simulerte kursdata ved tvil. kilde = \"sim\" (1,1 m)",
-      "2,4 м · два видео с отдельными масштабами, без записи мотора. Снимайте сверху при 120 кадрах/с с линейкой, точкой, A и B. Справа сделайте оборот за 0,3 с и остановитесь. Снимите возврат.\nСохраните натяжение. Начните медленно. Попробуйте 2,6 об/с. Считайте от первого до одиннадцатого правого разворота. Отметьте соседние узлы с учётом закреплённого конца. Не форсируйте. При сомнениях используйте данные моделирования из курса. kilde = \"sim\" (1,1 m)",
-      "2,4 m · zwei Filme mit eigener Skala, keine Motordaten. Von oben mit 120 Bildern/s, Maßstab, Punkt, A und B filmen. Ganz rechts starten, eine Runde in etwa 0,3 s drehen und stoppen. Rücklauf filmen.\nSpannung halten. Langsam beginnen. 2,6 Runden/s versuchen. Erste bis elfte rechte Umkehr zählen. Nachbarknoten samt festem Ende markieren. Tempo nicht erzwingen. Im Zweifel simulierte Kursdaten nehmen. kilde = \"sim\" (1,1 m)"
     ]
   ],
   "projects": [
