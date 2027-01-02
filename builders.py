@@ -387,7 +387,7 @@ class ChebyshevWalker(Mechanism):
         self.motor(WALKER_PORTS["crank"], seconds=0.25, speed=6)
 
 
-ROPE_PORTS = {"head": "B", "sled": "C", "range_sensor": "1"}
+ROPE_PORTS = {"head": "B", "sled": "C", "feed": "D", "range_sensor": "1", "gate": "2"}
 
 
 class RopeMaker(Mechanism):
@@ -538,7 +538,7 @@ BUILDERS = {
     "chebyshev-walker": Model("2 × 45544", "Chebyshev Walker", ChebyshevWalker, "chebyshev-walker",
                               {"B": "large", "1": "gyro", "2": "ultrasonic", "3": "touch"}, roles=WALKER_PORTS),
     "rope-maker": Model(45544, "Rope Maker", RopeMaker, "rope-maker",
-                        {"B": "medium", "C": "large", "1": "ultrasonic"}, roles=ROPE_PORTS),
+                        {"B": "medium", "C": "large", "D": "large", "1": "ultrasonic", "2": "color"}, roles=ROPE_PORTS),
     "one-motor-rover": Model(45544, "One-motor Rover", OneMotorRover, "one-motor-rover",
                              {"B": "large", "2": "gyro", "3": "color"}, roles=ROVER_PORTS),
     "chebyshev-wheelchair": Model(45544, "Chebyshev Wheelchair", ChebyshevWheelchair, "chebyshev-wheelchair",

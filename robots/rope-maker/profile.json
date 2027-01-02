@@ -13,7 +13,9 @@
       "ports": {
         "B": "medium",
         "C": "large",
-        "1": "ultrasonic"
+        "D": "large",
+        "1": "ultrasonic",
+        "2": "color"
       },
       "optional": ""
     }
