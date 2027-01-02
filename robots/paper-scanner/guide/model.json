@@ -715,22 +715,16 @@
       "An beiden Seiten des Kartons Blattlänge minus 50 mm ab Achse markieren (247 mm für A4). Beide Marken vor dem Einlegen auf feste Klebestreifen neben dem Blatt verlängern."
     ],
     [
-      "Record only · 1, B°, C°, 3 reflected light. Measure all five map shades separately. Hold each marked position for 2 s. After recording find the first pressed position in the CSV. With motors idle, move B away from switch 1 and feed C forward by 10 mm each. Expect about +102° each. Check black and white on 3. Back off 4 mm from the first pressed mark. Verify 1 is released.",
-      "Bare registrer · 1, B°, C°, 3 reflektert lys. Mål de fem gråtonene på kartet hver for seg. Hold hver merket stilling i 2 s. Finn den første med inntrykt bryter i CSV-fila etterpå. Med motorene i ro flytter dere B bort fra bryter 1 og C i materetningen, begge 10 mm. Vent omtrent +102° på hver. Prøv svart og hvitt på 3. Trekk 4 mm tilbake fra første merke med 1 inne. Sjekk at 1 er ute.",
-      "Только запись · 1, B°, C°, 3 отражённый свет. Измерьте все пять оттенков карты отдельно. Удерживайте каждую отметку 2 с. После записи найдите в CSV первую точку нажатия. Вручную сдвиньте B от кнопки и C вперёд на 10 мм. Ожидайте около +102° на каждой оси. Проверьте чёрное и белое на 3. Отступите 4 мм от первой отметки с нажатием и проверьте отпускание.",
-      "Nur messen · 1, B°, C°, 3 Reflexion. Alle fünf Graustufen der Karte einzeln messen. Jede markierte Stellung 2 s halten. Danach in der CSV die erste gedrückte Stellung suchen. Bewegt B vom Taster und C in Vorschubrichtung je 10 mm von Hand. Erwartet je etwa +102°. Prüft Schwarz und Weiß auf 3. Von der ersten gedrückten Marke 4 mm zurückgehen und Freigabe prüfen."
+      "Record only · 1, B°, C°, 3 Reflected light. Move B away from 1 and C forward by 10 mm each. Measure all five map shades at scan height. Approach 1 in small marked steps, holding each for 2 s. After recording check the CSV for about +102° each and mark the first pressed position.",
+      "Bare registrer · 1, B°, C°, 3 Reflektert lys. Flytt B bort fra 1 og C fram, begge 10 mm. Mål fem gråtoner i skannehøyde. Gå mot 1 i små merkede trinn, 2 s per trinn. Etter opptaket sjekker dere ca. +102° på begge i CSV-fila og merker første stilling med 1 inne.",
+      "Только запись · 1, B°, C°, 3 Отражённый свет. Сдвиньте B от кнопки и C вперёд на 10 мм каждый. Измерьте пять оттенков на высоте сканирования. Подведите B к кнопке по мелким меткам, по 2 с на каждой. После записи проверьте в CSV около +102° на обеих осях и отметьте первое нажатие.",
+      "Nur messen · 1, B°, C°, 3 Reflexion. B vom Taster, C vorwärts um je 10 mm bewegen. Fünf Graustufen auf Scanhöhe messen. Taster 1 in kleinen markierten Schritten anfahren, je 2 s halten. Danach CSV auf je etwa +102° prüfen und erste gedrückte Stellung markieren."
     ],
     [
       "Before every attempt, including after Back, return B by hand to 4 mm from first electrical contact. Check that 1 is released.",
       "Før hvert forsøk, også etter Tilbake, stiller dere B for hånd 4 mm fra første elektriske kontakt. Sjekk at 1 er ute.",
       "Перед каждой попыткой, в том числе после отмены, вручную верните B на 4 мм от первого срабатывания. Проверьте, что 1 отпущена.",
       "Vor jedem Versuch, auch nach Zurück, B von Hand auf 4 mm Abstand zum ersten Schaltpunkt stellen. Prüfen, dass 1 frei ist."
-    ],
-    [
-      "First do two feed tests. Press Back at the prompt. If both corners stop consistently 2 mm short, add 2 to tillegg. Subtract any excess instead. Keep 3–20 mm. Reload and check again. Stop for skew, slip or reverse travel.",
-      "Prøv matingen to ganger først. Trykk Tilbake ved meldingen. Stopper begge hjørnene hver gang 2 mm for tidlig, øk tillegg med 2. Trekk fra hvis arket går for langt. Hold tillegg innen 3–20 mm. Legg inn på nytt og sjekk. Stopp ved skjevhet, sluring eller feil retning.",
-      "Дважды проверьте подачу, выходя по запросу кнопкой Назад. При постоянной недодаче 2 мм с обеих сторон прибавьте 2 к tillegg. Избыток вычтите. Пределы 3–20 мм. Загрузите снова и проверьте. При перекосе, скольжении или обратном ходе остановитесь.",
-      "Zweimal beim Hinweis mit Zurück abbrechen. Fehlen an beiden Ecken jedes Mal 2 mm, tillegg um 2 erhöhen. Überschuss abziehen. Bereich 3–20 mm. Neu einlegen und prüfen. Bei Schieflauf, Schlupf oder falscher Richtung stoppen."
     ],
     [
       "Feed the sheet face up against both tyres. Keep 2 clear.",
@@ -745,16 +739,28 @@
       "A1_B2.py · B° C° 3 Reflexion (%) row col ready · 25 ms × 300 s · ohne Ereignisse · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
     ],
     [
-      "Press and release Centre within 8 s. After feed compare both trailing corners, not the hidden ticks. Press and release Right within 10 s only if both are within 1 mm. Otherwise Back.",
-      "Trykk og slipp midt innen 8 s. Etter mating sjekker dere de to bakre hjørnene. Trykk og slipp høyre innen 10 s bare hvis begge treffer innen 1 mm. Ellers Tilbake.",
-      "Нажмите и отпустите центр за 8 с. После подачи сверьте оба задних угла. Нажмите и отпустите правую за 10 с только при отклонениях до 1 мм. Иначе Назад.",
-      "Mitte binnen 8 s drücken und loslassen. Nach Einzug beide hinteren Ecken prüfen. Rechts binnen 10 s drücken und loslassen, nur wenn beide auf 1 mm stimmen. Sonst Zurück."
+      "Two feed tests first. Press and release Centre within 8 s. At “50 mm? Hoyre” use Back on both tests.",
+      "To mateprøver først. Trykk og slipp midt innen 8 s. Trykk Tilbake ved «50 mm? Hoyre» på begge prøvene.",
+      "Сначала две проверки подачи. Нажмите и отпустите центр за 8 с. При «50 mm? Hoyre» оба раза нажмите Назад.",
+      "Zuerst zwei Einzugstests. Mitte binnen 8 s drücken und loslassen. Bei „50 mm? Hoyre“ beide Male Zurück drücken."
     ],
     [
-      "Save the full CSV. Require 121 points and at least two final rows with v_ready = 2. Find the origin and signed steps for each file. Refresh → Save CSV.",
-      "Lagre hele CSV-fila. Krev 121 punkter og minst to siste rader med v_ready = 2. Finn nullpar og trinn med fortegn for hver fil. Oppdater → Lagre CSV.",
-      "Сохраните весь CSV. Нужны 121 точка и минимум две последние строки с v_ready = 2. Для каждого файла найдите начало и шаги со знаком. Обновить → Сохранить CSV.",
-      "Ganze CSV speichern. 121 Punkte und mindestens zwei Schlusszeilen mit v_ready = 2 prüfen. Nullpunkt und Schritte mit Vorzeichen je Datei ermitteln. Aktualisieren → CSV speichern."
+      "If both corners stop consistently 2 mm short, add 2 to tillegg. Subtract any excess instead. Keep 3–20 mm. Reload and check again. Stop for skew, slip or reverse travel.",
+      "Stopper begge hjørnene hver gang 2 mm for tidlig, øk tillegg med 2. Trekk fra hvis arket går for langt. Hold tillegg innen 3–20 mm. Legg inn på nytt og sjekk. Stopp ved skjevhet, sluring eller feil retning.",
+      "При постоянной недодаче 2 мм с обеих сторон прибавьте 2 к tillegg. Избыток вычтите. Пределы 3–20 мм. Загрузите снова и проверьте. При перекосе, скольжении или обратном ходе остановитесь.",
+      "Fehlen an beiden Ecken jedes Mal 2 mm, tillegg um 2 erhöhen. Überschuss abziehen. Bereich 3–20 mm. Neu einlegen und prüfen. Bei Schieflauf, Schlupf oder falscher Richtung stoppen."
+    ],
+    [
+      "For the actual scan: Press and release Centre within 8 s. After feed compare both trailing corners, not the hidden ticks. Press and release Right within 10 s only if both are within 1 mm. Otherwise Back.",
+      "Ved selve skanningen: Trykk og slipp midt innen 8 s. Etter mating sjekker dere de to bakre hjørnene. Trykk og slipp høyre innen 10 s bare hvis begge treffer innen 1 mm. Ellers Tilbake.",
+      "Для сканирования: Нажмите и отпустите центр за 8 с. После подачи сверьте оба задних угла. Нажмите и отпустите правую за 10 с только при отклонениях до 1 мм. Иначе Назад.",
+      "Beim Scannen: Mitte binnen 8 s drücken und loslassen. Nach Einzug beide hinteren Ecken prüfen. Rechts binnen 10 s drücken und loslassen, nur wenn beide auf 1 mm stimmen. Sonst Zurück."
+    ],
+    [
+      "Refresh → Save CSV. Save the full CSV. Require 121 points and at least two final rows with v_ready = 2. Find the origin and signed steps for each file.",
+      "Oppdater → Lagre CSV. Lagre hele CSV-fila. Krev 121 punkter og minst to siste rader med v_ready = 2. Finn nullpar og trinn med fortegn for hver fil.",
+      "Обновить → Сохранить CSV. Сохраните весь CSV. Нужны 121 точка и минимум две последние строки с v_ready = 2. Для каждого файла найдите начало и шаги со знаком.",
+      "Aktualisieren → CSV speichern. Ganze CSV speichern. 121 Punkte und mindestens zwei Schlusszeilen mit v_ready = 2 prüfen. Nullpunkt und Schritte mit Vorzeichen je Datei ermitteln."
     ]
   ]
 }
