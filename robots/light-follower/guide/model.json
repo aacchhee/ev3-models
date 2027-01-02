@@ -1222,10 +1222,10 @@
     },
     {
       "text": [
-        "1. Record only. Hold the lens face vertical. Mark zero when 1 first changes from released to pressed. Mark level 0° and mark + where hand tilt increases B.\n2. Turn away 5°. Expect 1 released and C down 15°. Stop otherwise.\n3. Check both tilts ±40° at 5° and 125°. Follow Projects for each recording.\nScale 5°, 65° straight ahead, 125° gives α = −60°, 0°, +60°. Check +5° on B per degree of positive tilt.",
-        "1. Bare registrer. Hold linseflaten loddrett. Merk null idet 1 går fra ute til inne. Merk vannrett 0° og + der B øker ved håndvipp.\n2. Drei 5° bort. Sjekk at 1 er ute og C har gått ned 15°. Stopp ellers.\n3. Prøv ±40° ved 5° og 125°. Følg Prosjekter for hvert opptak.\n5°, 65° rett fram og 125° gir α = −60°, 0°, +60°. Sjekk +5° på B per grad positiv vipp.",
-        "1. Только запись. Держите окно вертикально. Ноль при первом срабатывании 1 из свободного положения. Отметьте горизонталь 0° и знаком + наклон, при котором B растёт.\n2. Отведите на 5°. Кнопка отпущена, изменение C −15°. Иначе стоп.\n3. Проверьте ±40° при 5° и 125°. Для каждой записи смотрите проекты.\nШкала 5°, 65° прямо, 125° даёт α = −60°, 0°, +60°. Проверьте +5° по B на градус положительного наклона.",
-        "1. Nur aufzeichnen. Sensorfläche senkrecht halten. Erstes Schalten von 1 aus freier Lage als Null markieren. Waagerecht 0° markieren und + dort, wo B beim Kippen steigt.\n2. 5° wegdrehen. 1 muss frei sein, C um 15° sinken. Sonst stoppen.\n3. ±40° bei 5° und 125° prüfen. Für jede Aufnahme Projekte folgen.\n5°, 65° geradeaus, 125° ergeben α = −60°, 0°, +60°. Je Grad positiver Neigung B +5° prüfen."
+        "1. Record only. Hold the lens face vertical. From released, hold each mark 2 s. Zero is the first pressed mark in the CSV. Mark level 0° and mark + where hand tilt increases B.\n2. Turn away 5°. Expect 1 released and C down 15°. Stop otherwise.\n3. Check both tilts ±40° at 5° and 125°. Follow Projects for each recording.\nScale 5°, 65° straight ahead, 125° gives α = −60°, 0°, +60°. Check +5° on B per degree of positive tilt.",
+        "1. Bare registrer. Hold linseflaten loddrett. Start med 1 ute. Hold hvert merke i 2 s. Null er første merke med 1 inne i CSV-fila. Merk vannrett 0° og + der B øker ved håndvipp.\n2. Drei 5° bort. Sjekk at 1 er ute og C har gått ned 15°. Stopp ellers.\n3. Prøv ±40° ved 5° og 125°. Følg Prosjekter for hvert opptak.\n5°, 65° rett fram og 125° gir α = −60°, 0°, +60°. Sjekk +5° på B per grad positiv vipp.",
+        "1. Только запись. Держите окно вертикально. Начните с отпущенной кнопкой 1. На каждой метке ждите 2 с. Ноль — первая метка с нажатием в CSV. Отметьте горизонталь 0° и знаком + наклон, при котором B растёт.\n2. Отведите на 5°. Кнопка отпущена, изменение C −15°. Иначе стоп.\n3. Проверьте ±40° при 5° и 125°. Для каждой записи смотрите проекты.\nШкала 5°, 65° прямо, 125° даёт α = −60°, 0°, +60°. Проверьте +5° по B на градус положительного наклона.",
+        "1. Nur messen. Sensorfläche senkrecht halten. Mit freiem Taster 1 jede Marke 2 s halten. Null ist die erste gedrückte Marke in der CSV. Waagerecht 0° markieren und + dort, wo B beim Kippen steigt.\n2. 5° wegdrehen. 1 muss frei sein, C um 15° sinken. Sonst stoppen.\n3. ±40° bei 5° und 125° prüfen. Für jede Aufnahme Projekte folgen.\n5°, 65° geradeaus, 125° ergeben α = −60°, 0°, +60°. Je Grad positiver Neigung B +5° prüfen."
       ],
       "parts": "",
       "detail": 2
@@ -1278,40 +1278,40 @@
   ],
   "use": [
     [
-      "Sweep both axes by hand. Keep the loop outside the gears.",
-      "Prøv begge aksene for hånd. Hold løkken unna girene.",
-      "Вручную проверьте обе оси. Уберите петлю от шестерён.",
-      "Prüft beide Achsen von Hand. Haltet die Schlaufe vom Getriebe fern."
+      "Sweep both axes by hand. Keep the loop outside the gears. Record only · 1, B°, C°. Approach 1 slowly from the released side. Hold each marked position for 2 s. After recording find the first pressed position in the CSV.",
+      "Prøv begge aksene for hånd. Hold løkken unna girene. Bare registrer · 1, B°, C°. Gå sakte mot 1 fra fri side. Hold hver merket stilling i 2 s. Finn den første med inntrykt bryter i CSV-fila etterpå.",
+      "Вручную проверьте обе оси. Уберите петлю от шестерён. Только запись · 1, B°, C°. Медленно подведите головку к отпущенной кнопке 1. Удерживайте каждую отметку 2 с. После записи найдите в CSV первую точку нажатия.",
+      "Prüft beide Achsen von Hand. Haltet die Schlaufe vom Getriebe fern. Nur messen · 1, B°, C°. Langsam an den freien Taster 1 heranfahren. Jede markierte Stellung 2 s halten. Danach in der CSV die erste gedrückte Stellung suchen."
     ],
     [
-      "At the bottom choose Model files → A2.py → Open code. Select Run code and record.",
-      "Nederst velger dere Modellfiler → A2.py → Åpne kode. Velg Kjør kode og registrer.",
-      "Внизу выберите Файлы модели → A2.py → Открыть код. Запустите код с записью.",
-      "Unten Modelldateien → A2.py → Code öffnen wählen. Code ausführen und aufzeichnen."
+      "At the bottom open Model files → A2.py → Download raw file. In Studio choose Open code.",
+      "Velg Modellfiler nederst → A2.py → Download raw file. Velg Åpne kode i Studio.",
+      "Внизу выберите Файлы модели → A2.py → Download raw file. В Studio выберите Открыть код.",
+      "Unten Modelldateien → A2.py → Download raw file wählen. In Studio Code öffnen."
     ],
     [
-      "Before every run return to first contact with the head level. Move off 1 by hand within 10 s. Set C to −18…−15° and hold B at 0 ±1°. Hands clear. Press Centre by 22 s and release by 24 s. Back stops.",
-      "Før hver kjøring går dere tilbake til første innslag med hodet vannrett. Drei bort fra 1 for hånd innen 10 s. Still C på −18…−15° og hold B på 0 ±1°. Hendene unna. Trykk midt innen 22 s og slipp innen 24 s. Tilbake stopper.",
-      "Перед каждым пуском вернитесь к первому срабатыванию с горизонтальной головкой. За 10 с отведите от 1 вручную. C от −18 до −15°, B удерживайте на 0 ±1°. Уберите руки. Центр до 22 с, отпустите до 24 с. Назад — стоп.",
-      "Vor jedem Start waagerecht zum ersten Schaltpunkt zurück. Binnen 10 s von Hand von 1 wegdrehen. C auf −18…−15° stellen, B auf 0 ±1° halten. Hände weg. Mitte bis 22 s drücken, bis 24 s loslassen. Zurück stoppt."
+      "Four files · sweeps 1/2 (9 stops each), grid 3 (63), step 4 (2). Start 4 inside the grid, off the edges. For forsok = 4 copy the grid angles to a0, b0 and the target to a1, b1 in A2.py. Try 0, 0, 15, 0 degrees. At least one change must exceed 2°.",
+      "Fire filer · sveip 1/2 (9 stopp hver), nett 3 (63), steg 4 (2). Start 4 i et indre nettpunkt. Ved forsok = 4 setter dere nettvinklene i a0, b0 og målvinklene i a1, b1 i A2.py. Prøv 0, 0, 15, 0 grader. Minst én endring må være over 2°.",
+      "Четыре файла · проходы 1/2 (по 9 остановок), сетка 3 (63), шаг 4 (2). Начните 4 во внутренней точке сетки. Для forsok = 4 задайте углы сетки в a0, b0, а цель в a1, b1 файла A2.py. Пример в градусах 0, 0, 15, 0. Хотя бы одно изменение больше 2°.",
+      "Vier Dateien · Fahrten 1/2 (je 9 Stopps), Raster 3 (63), Schritt 4 (2). Für 4 innen im Raster starten. Bei forsok = 4 tragt die Rasterwinkel in a0, b0 und das Ziel in a1, b1 in A2.py ein. Beispiel in Grad 0, 0, 15, 0. Mindestens eine Änderung über 2°."
     ],
     [
-      "For forsok = 4 copy the grid angles to a0, b0 and the target to a1, b1 in A2.py. Try 0, 0, 15, 0 degrees. At least one change must exceed 2°.",
-      "Ved forsok = 4 setter dere nettvinklene i a0, b0 og målvinklene i a1, b1 i A2.py. Prøv 0, 0, 15, 0 grader. Minst én endring må være over 2°.",
-      "Для forsok = 4 задайте углы сетки в a0, b0, а цель в a1, b1 файла A2.py. Пример в градусах 0, 0, 15, 0. Хотя бы одно изменение больше 2°.",
-      "Bei forsok = 4 tragt die Rasterwinkel in a0, b0 und das Ziel in a1, b1 in A2.py ein. Beispiel in Grad 0, 0, 15, 0. Mindestens eine Änderung über 2°."
+      "A2.py · 1 3 Ambient light (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · events off · After setup reselect all channels in Record data. Start with Run code and record.",
+      "A2.py · 1 3 Omgivelseslys (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · uten hendelser · Etter klargjøring velger dere alt på nytt i Registrer data. Start med Kjør kode og registrer.",
+      "A2.py · 1 3 Освещённость (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · без событий · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
+      "A2.py · 1 3 Umgebungslicht (%) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · ohne Ereignisse · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
     ],
     [
-      "A2.py · 1 3 (☀) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · events off",
-      "A2.py · 1 3 (☀) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · uten hendelser",
-      "A2.py · 1 3 (☀) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · без событий",
-      "A2.py · 1 3 (☀) B° C° ready ferdig · 50 ms × 330 s · forsok 1/2/3/4 · ohne Ereignisse"
+      "Before every run return to first contact with the head level. Start the recording. On orange, move off 1 by hand within 10 s. Set C to −18…−15° and hold B at 0 ±1°. Hands clear. Press Centre by 22 s and release by 24 s. Back stops.",
+      "Før hver kjøring går dere tilbake til første innslag med hodet vannrett. Start opptaket. Ved oransje lys, drei bort fra 1 for hånd innen 10 s. Still C på −18…−15° og hold B på 0 ±1°. Hendene unna. Trykk midt innen 22 s og slipp innen 24 s. Tilbake stopper.",
+      "Перед каждым пуском вернитесь к первому срабатыванию с горизонтальной головкой. Начните запись. При оранжевом свете за 10 с отведите от 1 вручную. C от −18 до −15°, B удерживайте на 0 ±1°. Уберите руки. Центр до 22 с, отпустите до 24 с. Назад — стоп.",
+      "Vor jedem Start waagerecht zum ersten Schaltpunkt zurück. Aufnahme starten. Bei Orange binnen 10 s von Hand von 1 wegdrehen. C auf −18…−15° stellen, B auf 0 ±1° halten. Hände weg. Mitte bis 22 s drücken, bis 24 s loslassen. Zurück stoppt."
     ],
     [
-      "Save the full CSV. Repeat if readings are missing.",
-      "Lagre hele CSV-fila. Gjenta hvis avlesninger mangler.",
-      "Сохраните весь CSV. При пропусках повторите.",
-      "Speichert die ganze CSV-Datei. Bei Lücken wiederholen."
+      "Save each full CSV. Check the last two rows for v_ferdig = 1. Zero for each file at 0 ms (C_deg − 195, B_deg). Refresh → Save CSV.",
+      "Lagre hver CSV-fil i sin helhet. Sjekk v_ferdig = 1 på begge de siste radene. Nullpar for hver fil ved 0 ms (C_deg − 195, B_deg). Oppdater → Lagre CSV.",
+      "Сохраните каждый CSV целиком. В двух последних строках проверьте v_ferdig = 1. Ноль каждого файла при 0 мс (C_deg − 195, B_deg). Обновить → Сохранить CSV.",
+      "Jede CSV vollständig speichern. In den letzten beiden Zeilen v_ferdig = 1 prüfen. Nullpunkt je Datei bei 0 ms (C_deg − 195, B_deg). Aktualisieren → CSV speichern."
     ]
   ]
 }
