@@ -32,10 +32,10 @@ def dressing():
     extras=[]
     # A card fastened to the side of the sled and three yarn centrelines.
     for i,(x,y,u,w,colour) in enumerate([(-40,0,-17.32,10,4),(0,-40,0,-20,1),(40,0,17.32,10,2)]):
-        pts=[[x,y,-90],[x,y,-115],[(x+u)/2,(y+w)/2,-420],[u,w,-758.5],[u,w,-775.5],[0,-2.5,-940]]
+        pts=[[x,y,-90],[x,y,-115],[(x+u)/2,(y+w-13.5)/2,-420],[u,w-13.5,-760],[u,w-13.5,-777],[0,-2.5,-990]]
         extras.append((v.draw.tube('strand'+str(i),pts,2.5,0),colour,np.eye(4)))
     extras += surfaces()
-    a,b,c,d=[[x,y,-927] for x,y in [(87,36.5),(287,36.5),(287,-113.5),(87,-113.5)]]
+    a,b,c,d=[[x,y,-977] for x,y in [(87,36.5),(287,36.5),(287,-113.5),(87,-113.5)]]
     v.draw.TUBE['target.dat']=(np.array([[a,b,c],[c,d,a]]),np.full(2,16))
     extras.append(('target',14,np.eye(4)))
     return extras
@@ -62,6 +62,17 @@ for n,f in enumerate(frames,1):
         if kind!='base':
             sled+=dressing()[-1:]
         image=platform(sled,kind)
+    elif kind == 'bed':
+        from layout import bed
+        image=bed()
+    elif kind in ('flag','drum','size','mount','post','line','gate','reset','run','cut'):
+        from layout import drive
+        image=drive(kind, parts)
+        if kind=='gate':
+            image=v.beside(v.draw_step(draft/name,plan,parts,f,settings,scene,False),image)
+    elif kind=='rope':
+        from layout import released
+        image=released()
     elif kind=='channel':
         image=tracks(False)
     elif kind=='lips':
@@ -74,14 +85,12 @@ for n,f in enumerate(frames,1):
         image=knot(False,kind=='start')
     elif kind != 'thread':
         image=v.draw_step(draft/name,plan,parts,f,settings,scene,False)
-    if kind=='lead-1':
-        image=v.beside(image,layout([parts[k] for k in plan['loose'][0]+plan['loose'][1]]+surfaces(False)+dressing()[-1:],'card').resize((720,385)))
     if step["id"].startswith("lead-"):
         image=append_wiring(image,plan,parts,[step["routes"][-1]])
     if step["id"]=="thread":
         placed=[parts[k] for k in plan["cover"]["refs"]]+v.cables(plan,step,parts)+dressing()
         image=v.trim(v.draw.straight([(*a,True) for a in placed],step["eye"],1650,1200))
-        detail=v.trim(v.draw.straight([(*parts[k],True) for k in (67,68,69,70)],[0,0,-1],480,500))
+        detail=v.trim(v.draw.straight([(*parts[k],True) for k in (67,)],[0,0,-1],480,500))
         from PIL import ImageDraw
         pen=ImageDraw.Draw(detail)
         # Both details look from the sled back to the head.

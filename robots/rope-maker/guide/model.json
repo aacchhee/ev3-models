@@ -4,16 +4,18 @@
   "ports": {
     "B": "medium",
     "C": "large",
-    "1": "ultrasonic"
+    "1": "ultrasonic",
+    "D": "large",
+    "2": "color"
   },
   "lesson": "rope-maker",
   "optional": "",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "summary": [
-    "Twist three threads, then let a sliding motor wind them into rope.",
-    "Tvinn tre tråder og la en glidende motor slå dem til tau.",
-    "Скрутите три нити, затем подвижный мотор совьёт из них канат.",
-    "Verdrehe drei Fäden und lass den gleitenden Motor daraus ein Seil drehen."
+    "Three eyes twist the strands. Two large motors wind the rope and pull the separator.",
+    "Tre øyne tvinner trådene. To store motorer slår tauet og trekker skillehjulet.",
+    "Три ушка скручивают нити. Два больших мотора свивают канат и тянут разделитель.",
+    "Drei Ösen verdrillen die Fäden. Zwei große Motoren drehen das Seil und ziehen den Trenner."
   ],
   "use": [
     [
@@ -23,52 +25,52 @@
       "Unser eigener Entwurf, in CAD geprüft, noch nicht gebaut. Schritt 17 zeigt den gesamten Drehkopf."
     ],
     [
-      "Tie back hair. Keep sleeves and fingers away from the eyes. Press the centre button to stop. Switch off before touching the yarn. Never use the cord for lifting.",
-      "Sett opp håret. Hold ermer og fingre unna øynene. Stopp med midtknappen. Slå av før du tar på garnet. Ikke løft med tauet.",
-      "Уберите волосы, рукава и пальцы подальше от ушек. Средняя кнопка останавливает моторы. Перед касанием нити выключите питание. Не поднимайте грузы этим шнуром.",
-      "Binde die Haare zusammen. Halte Ärmel und Finger von den Ösen fern. Die Mitteltaste stoppt die Motoren. Schalte vor dem Anfassen aus. Hebe keine Lasten mit dem Seil."
+      "Tie hair back. Keep hands and sleeves away. Centre stops all three motors. Switch off before touching yarn. Never lift loads.",
+      "Sett opp håret. Hold hender og ermer unna. Midtknappen stopper alle tre motorene. Slå av før du tar på garnet. Ikke løft last.",
+      "Уберите волосы, руки и рукава. Средняя кнопка останавливает все три мотора. Прежде чем коснуться нити, отключите питание. Не поднимайте грузы.",
+      "Binde Haare zurück. Hände und Ärmel weg. Die Mitteltaste stoppt alle drei Motoren. Vor dem Berühren des Garns ausschalten. Keine Lasten heben."
     ],
     [
-      "Tape the four feet, sensor feet and EV3 rails to a smooth table. Leave the sled free. The cable colours show the routes. Close-ups omit other units.",
-      "Teip de fire føttene, sensorføttene og EV3-skinnene til et glatt bord. La sleden gli fritt. Fargene viser kabelveiene. Nærbilder utelater andre deler.",
-      "Закрепите лентой четыре ножки, опоры датчика и планки EV3 на гладком столе. Салазки оставьте свободными. Цвета показывают трассы кабелей. На крупных планах другие узлы скрыты.",
-      "Klebe die vier Füße, die Sensorfüße und die EV3-Schienen am glatten Tisch fest. Der Schlitten bleibt frei. Farben zeigen die Kabelwege. Nahansichten lassen andere Baugruppen weg."
+      "Tape the four feet, raised sensor base and EV3 rails to a smooth table. Leave the sled free. The cable colours show the routes. Close-ups omit other units.",
+      "Teip de fire føttene, den hevede sensorbasen og EV3-skinnene til et glatt bord. La sleden gli fritt. Fargene viser kabelveiene. Nærbilder utelater andre deler.",
+      "Закрепите лентой четыре ножки, подставку датчика и планки EV3 на гладком столе. Салазки оставьте свободными. Цвета показывают трассы кабелей. На крупных планах другие узлы скрыты.",
+      "Klebe die vier Füße, den Sensorsockel und die EV3-Schienen am glatten Tisch fest. Der Schlitten bleibt frei. Farben zeigen die Kabelwege. Nahansichten lassen andere Baugruppen weg."
     ],
     [
-      "Test with an adult. Before threading, check both slides and turn each empty eye by hand with power off. Use smooth yarn that slips freely through the holes.",
-      "Prøv med en voksen. Før du trer, sjekk begge glidedeler og drei de tomme øynene for hånd med strømmen av. Bruk glatt garn som glir lett gjennom hullene.",
-      "Проверяйте со взрослым. До заправки отключите питание, проверьте скольжение обеих деталей и прокрутите пустые ушки рукой. Гладкая нить должна свободно проходить в отверстия.",
-      "Teste mit einem Erwachsenen. Prüfe vor dem Einfädeln beide Gleitteile und drehe jede leere Öse bei ausgeschaltetem Gerät von Hand. Nimm glattes Garn, das leicht durch die Löcher gleitet."
+      "With an adult, power off and check that both slides move and the four eyes turn. D must pull from below. To reset, pull the 8L axle out of D and unwind by hand. A loose line is fine if the shoe runs ahead.",
+      "Slå av sammen med en voksen. Sjekk begge glidedelene og drei de fire øynene. D skal trekke nedenfra. Trekk 8L-akselen ut av D og spol ut for hånd når du skal starte på nytt. Slakk er greit når foten går foran.",
+      "Со взрослым выключите питание. Проверьте ход обеих деталей и вращение четырёх ушек. D тянет снизу. Для возврата выньте ось 8L из D и размотайте нить рукой. Если башмак опережает катушку, допустима слабина.",
+      "Schalte mit einem Erwachsenen aus. Prüfe beide Gleitbahnen und drehe die vier Ösen. D muss von unten ziehen. Ziehe zum Zurückstellen die 8L-Achse aus D und wickle von Hand ab. Eilt der Fuß voraus, darf der Faden durchhängen."
     ],
     [
-      "Set the gap to 340 mm. Step 52 spreads the three eyes out so you can follow each colour. At each eye, pass the end around its own strand and through the loop twice, one hitch at a time. Point short tails away from the separator. At the sled, straighten all three without moving the sled before tying each separately.",
-      "Sett avstanden til 340 mm. Trinn 52 viser øynene på rad så du kan følge hver farge. Ved hvert øye fører du enden rundt egen tråd og gjennom løkken to ganger, ett halvstikk om gangen. Vend de korte endene bort fra skillehjulet. Rett ut alle tre uten å flytte sleden før du fester dem hver for seg.",
-      "Установите зазор 340 мм. В шаге 52 ушки показаны в ряд, чтобы было легче проследить каждый цвет. У каждого ушка обведите конец вокруг своей нити и проденьте в петлю. Повторите для второго полуштыка. Отведите короткие концы от разделителя. Выпрямите все три нити, не сдвигая салазки, затем привяжите каждую отдельно.",
-      "Stelle den Abstand auf 340 mm. In Schritt 52 siehst du die Ösen in einer Reihe, damit du jeder Farbe folgen kannst. Führe das Ende an jeder Öse um den eigenen Faden und durch die Schlaufe. Wiederhole das für den zweiten halben Schlag. Richte die kurzen Enden vom Trenner weg. Ziehe alle drei Fäden gerade, ohne den Schlitten zu bewegen, und knüpfe jeden einzeln fest."
+      "Set the gap to 360 mm. Step 63 spreads the three eyes out so you can follow each colour. At each eye, pass the end around its own strand and through the loop twice, one hitch at a time. Point short tails away from the separator. At the sled, straighten all three without moving the sled before tying each separately.",
+      "Sett avstanden til 360 mm. Trinn 63 viser øynene på rad så du kan følge hver farge. Ved hvert øye fører du enden rundt egen tråd og gjennom løkken to ganger, ett halvstikk om gangen. Vend de korte endene bort fra skillehjulet. Rett ut alle tre uten å flytte sleden før du fester dem hver for seg.",
+      "Установите зазор 360 мм. В шаге 63 ушки показаны в ряд, чтобы было легче проследить каждый цвет. У каждого ушка обведите конец вокруг своей нити и проденьте в петлю. Повторите для второго полуштыка. Отведите короткие концы от разделителя. Выпрямите все три нити, не сдвигая салазки, затем привяжите каждую отдельно.",
+      "Stelle den Abstand auf 360 mm. In Schritt 63 siehst du die Ösen in einer Reihe, damit du jeder Farbe folgen kannst. Führe das Ende an jeder Öse um den eigenen Faden und durch die Schlaufe. Wiederhole das für den zweiten halben Schlag. Richte die kurzen Enden vom Trenner weg. Ziehe alle drei Fäden gerade, ohne den Schlitten zu bewegen, und knüpfe jeden einzeln fest."
     ],
     [
-      "Start the separator 68 mm from the sled eye. It slides much farther than the sled toward the frame. Press centre at 48 mm total sled travel from the 340 mm start, including pre-twist. Stop sooner if the shoe tips, yarn bunches or either slide sticks. Switch off before touching anything.",
-      "Sett skillehjulet 68 mm fra sledeøyet. Det glir mye lenger mot rammen enn sleden. Trykk midtknappen når sleden har gått totalt 48 mm fra starten ved 340 mm, medregnet forsnurring. Stopp før hvis foten velter, garnet klumper seg eller noe går tregt. Slå av før du rører noe.",
-      "Поставьте разделитель в 68 мм от ушка салазок. Он скользит к раме гораздо дальше салазок. Нажмите среднюю кнопку при ходе салазок 48 мм от начального зазора 340 мм с учётом скрутки нитей. При наклоне опоры, спутывании нитей или заедании остановите машину сразу. Выключите питание до касания.",
-      "Starte den Trenner 68 mm vor der Schlittenöse. Er gleitet viel weiter zum Rahmen als der Schlitten. Drücke die Mitteltaste bei 48 mm Schlittenweg ab dem Start bei 340 mm, einschließlich Vordrehen. Stoppe früher, wenn der Fuß kippt, das Garn sich staut oder ein Teil klemmt. Schalte vor jeder Berührung aus."
+      "Start the separator 88 mm from the sled eye. It slides much farther than the sled toward the frame. Press centre at 48 mm total sled travel from the 360 mm start, including pre-twist. Stop sooner if the shoe tips, yarn bunches or either slide sticks. Switch off before touching anything.",
+      "Sett skillehjulet 88 mm fra sledeøyet. Det glir mye lenger mot rammen enn sleden. Trykk midtknappen når sleden har gått totalt 48 mm fra starten ved 360 mm, medregnet forsnurring. Stopp før hvis foten velter, garnet klumper seg eller noe går tregt. Slå av før du rører noe.",
+      "Поставьте разделитель в 88 мм от ушка салазок. Он скользит к раме гораздо дальше салазок. Нажмите среднюю кнопку при ходе салазок 48 мм от начального зазора 360 мм с учётом скрутки нитей. При наклоне опоры, спутывании нитей или заедании остановите машину сразу. Выключите питание до касания.",
+      "Starte den Trenner 88 mm vor der Schlittenöse. Er gleitet viel weiter zum Rahmen als der Schlitten. Drücke die Mitteltaste bei 48 mm Schlittenweg ab dem Start bei 360 mm, einschließlich Vordrehen. Stoppe früher, wenn der Fuß kippt, das Garn sich staut oder ein Teil klemmt. Schalte vor jeder Berührung aus."
     ],
     [
-      "Mark 48 mm of sled travel. Mark the last 35 mm before the three eyes. The separator must reach that zone. Switch off. Bind within 9 mm of each end of the twist. Check at least 200 mm between ties after release. Check yarn means too little shortening. Check sled means a bad echo or too much travel.",
-      "Merk 48 mm sledevei. Merk de siste 35 mm før de tre øynene. Skillehjulet må nå dette feltet. Slå av. Bind høyst 9 mm fra hver ende av tvisten. Mål minst 200 mm mellom knutene etterpå. Check yarn betyr for lite forkorting. Check sled betyr dårlig ekko eller for lang vei.",
-      "Отметьте ход салазок 48 мм и последние 35 мм перед тремя ушками. Разделитель должен дойти до этой зоны. Выключите питание. Перевяжите шнур не дальше 9 мм от каждого края скрутки. После снятия между узлами должно остаться хотя бы 200 мм. Check yarn означает слабое укорочение. Check sled означает плохое эхо или слишком большой ход.",
-      "Markiere 48 mm Schlittenweg und die letzten 35 mm vor den drei Ösen. Die Scheibe muss diese Zone erreichen. Schalte aus. Binde höchstens 9 mm von jedem Ende der Drehung ab. Miss nach dem Lösen mindestens 200 mm zwischen den Knoten. Check yarn bedeutet zu wenig Verkürzung. Check sled bedeutet schlechtes Echo oder zu viel Weg."
+      "The foot must reach the bar, leaving 35 mm to the three eyes. Allow up to 25 mm from the pulley centre back to the twist. Stop at once for a broken line. Check thread means the sensor missed the white tab. Check yarn means too little shortening.",
+      "Foten skal nå stoppen, 35 mm fra trinsens midtpunkt til de tre øynene. Tillat høyst 25 mm tilbake til tvisten. Stopp straks ved trådbrudd. Check thread betyr at sensoren ikke så den hvite fliken. Check yarn betyr for lite forkorting.",
+      "У упора от центра шкива до трёх ушек 35 мм. От центра назад до свивки не более 25 мм. При обрыве сразу остановите моторы. Check thread — датчик не увидел белый язычок. Check yarn — недостаточное укорочение.",
+      "Am Anschlag sind es 35 mm von der Rollenmitte zu den drei Ösen. Bis zur Verdrillung höchstens 25 mm zurück. Bei Fadenriss sofort anhalten. Check thread bedeutet, dass der Sensor die weiße Lasche nicht sah. Check yarn bedeutet zu wenig Verkürzung."
     ],
     [
-      "B twists each thread first. C then turns the other way as seen from its own eye. After stopping, switch off and tie the rope at both ends before taking it off.",
-      "B tvinner først hver tråd. C går så motsatt vei sett fra sitt eget øye. Slå av etter stopp og knyt begge tauendene før du tar tauet av.",
-      "Сначала B закручивает каждую нить. Затем C крутит в другую сторону, если смотреть со стороны его ушка. После остановки выключите питание и завяжите оба конца перед снятием.",
-      "B verdreht zuerst jeden Faden. Dann dreht C von seiner Öse aus gesehen andersherum. Schalte nach dem Stopp aus und binde vor dem Abnehmen beide Enden ab."
+      "B twists the strands first. C winds the rope while D pulls. At eight drum turns sensor 2 checks for white. Always check actual contact by eye. A slipped sleeve or a late break can escape this check.",
+      "B tvinner trådene først. C slår tauet mens D trekker. Etter åtte trommelrunder ser sensor 2 etter hvitt. Se selv at foten når helt fram. Hylsen kan glippe eller tråden ryke sent.",
+      "Сначала B скручивает нити. C свивает канат, D тянет. Через восемь оборотов катушки датчик 2 ищет белый цвет. Сами проверьте касание упора. Возможны проскальзывание и поздний обрыв.",
+      "B verdrillt zuerst die Fäden. C dreht das Seil, D zieht. Nach acht Trommelrunden prüft Sensor 2 auf Weiß. Prüfe den Kontakt selbst. Eine rutschende Hülse oder ein später Riss kann unbemerkt bleiben."
     ],
     [
-      "If the EV3 stops early, switch it off. Check the gears and slack before restarting with fresh yarn. Charge in place. For AA cells, release the tape on the rails and turn the EV3 over.",
-      "Slå av EV3-en ved tidlig stopp. Sjekk tannhjul og slakk før du starter med nytt garn. Lad på plass. For AA-batterier, løsne teipen på skinnene og snu EV3-en.",
-      "При ранней остановке выключите EV3. Проверьте шестерни и натяжение, возьмите новые нити. Заряжайте на месте. Для замены AA отклейте планки от стола и переверните блок.",
-      "Schalte bei vorzeitigem Stopp aus. Prüfe Zahnräder und Spiel vor dem Neustart mit frischem Garn. Lade am Modell. Löse für AA-Zellen das Klebeband der Schienen und drehe den EV3 um."
+      "Early stop? Switch off, inspect the line and reset by hand. Use fresh yarn. Charge in place. For six AA cells untape the rails and turn the EV3 over.",
+      "Tidlig stopp? Slå av, sjekk tråden og still tilbake for hånd. Bruk nytt garn. Lad på plass. For seks AA-batterier løsner du teipen på skinnene og snur EV3.",
+      "Ранняя остановка? Отключите питание, проверьте нить и верните башмак рукой. Возьмите новую пряжу. Заряжайте на месте. Для шести батареек AA отклейте планки и переверните EV3.",
+      "Früher Stopp? Ausschalten, Faden prüfen und von Hand zurückstellen. Frisches Garn nehmen. Lade direkt am Modell. Für sechs AA-Zellen löse das Klebeband der Schienen und drehe den EV3 um."
     ],
     [
       "Download turns.py under Model files at the bottom of the page. In Brick Studio choose Open code.",
@@ -89,28 +91,28 @@
       "Lade compare.py unten unter Modelldateien herunter. Wähle in Brick Studio „Code öffnen“."
     ],
     [
-      "Ideal helix over all 340 mm. The fan, ties and relaxation shorten the result. Measure between ties after release. Diameter · span · sled turns · ideal length",
-      "Ideell spiral over alle 340 mm. Viften, knutene og avspenningen gjør tauet kortere. Mål mellom knutene når tauet er løst. Diameter · spenn · omdreininger · ideell lengde",
-      "Идеальная спираль на всех 340 мм. Веер, обвязки и усадка уменьшают длину. После снятия измерьте между обвязками. Диаметр · пролёт · обороты · идеальная длина",
-      "Ideale Spirale über alle 340 mm. Fächer, Knoten und Entspannung verkürzen das Seil. Miss nach dem Lösen zwischen den Knoten. Durchmesser · Abstand · Umdrehungen · ideale Länge"
+      "Ideal helix over all 360 mm. The fan, ties and relaxation shorten the result. Measure between ties after release. Diameter · span · sled turns · ideal length",
+      "Ideell spiral over alle 360 mm. Viften, knutene og avspenningen gjør tauet kortere. Mål mellom knutene når tauet er løst. Diameter · spenn · omdreininger · ideell lengde",
+      "Идеальная спираль на всех 360 мм. Веер, обвязки и усадка уменьшают длину. После снятия измерьте между обвязками. Диаметр · пролёт · обороты · идеальная длина",
+      "Ideale Spirale über alle 360 mm. Fächer, Knoten und Entspannung verkürzen das Seil. Miss nach dem Lösen zwischen den Knoten. Durchmesser · Abstand · Umdrehungen · ideale Länge"
     ],
     [
-      "2 mm · 340 mm · 10 · ≈ 332 mm",
-      "2 mm · 340 mm · 10 · ≈ 332 mm",
-      "2 мм · 340 мм · 10 · ≈ 332 мм",
-      "2 mm · 340 mm · 10 · ≈ 332 mm"
+      "2 mm · 360 mm · 14 · ≈ 345 mm",
+      "2 mm · 360 mm · 14 · ≈ 345 mm",
+      "2 мм · 360 мм · 14 · ≈ 345 мм",
+      "2 mm · 360 mm · 14 · ≈ 345 mm"
     ],
     [
-      "2 mm · 340 mm · 12 · ≈ 329 mm",
-      "2 mm · 340 mm · 12 · ≈ 329 mm",
-      "2 мм · 340 мм · 12 · ≈ 329 мм",
-      "2 mm · 340 mm · 12 · ≈ 329 mm"
+      "2 mm · 360 mm · 15 · ≈ 343 mm",
+      "2 mm · 360 mm · 15 · ≈ 343 mm",
+      "2 мм · 360 мм · 15 · ≈ 343 мм",
+      "2 mm · 360 mm · 15 · ≈ 343 mm"
     ],
     [
-      "2 mm · 340 mm · 16 · ≈ 320 mm",
-      "2 mm · 340 mm · 16 · ≈ 320 mm",
-      "2 мм · 340 мм · 16 · ≈ 320 мм",
-      "2 mm · 340 mm · 16 · ≈ 320 mm"
+      "2 mm · 360 mm · 16 · ≈ 341 mm",
+      "2 mm · 360 mm · 16 · ≈ 341 mm",
+      "2 мм · 360 мм · 16 · ≈ 341 мм",
+      "2 mm · 360 mm · 16 · ≈ 341 mm"
     ]
   ],
   "credit": [
@@ -451,37 +453,37 @@
     },
     {
       "text": [
-        "Insert the 2L axle from the three-eye side.\nLeave one hole on that side.",
-        "Sett inn 2L-akselen fra siden med tre øyne.\nLa én hullbredde stå ut på den siden.",
-        "Вставьте ось 2L со стороны трёх ушек.\nОставьте с этой стороны одну ширину отверстия.",
-        "Schiebe die 2L-Achse von der Seite der drei Ösen ein.\nLass dort eine Lochbreite frei."
-      ],
-      "parts": "32062-4:1"
-    },
-    {
-      "text": [
-        "Fit the long bush from the three-eye side.\nFit the thin one from the sled side.",
-        "Sett den lange hylsen på fra siden med tre øyne.\nSett på den tynne fra sledesiden.",
-        "Со стороны трёх ушек наденьте длинную втулку.\nСо стороны салазок наденьте тонкую.",
-        "Stecke die lange Buchse von der Seite der drei Ösen auf.\nSetze die dünne von der Schlittenseite auf."
-      ],
-      "parts": "32123-14:1 3713-71:1"
-    },
-    {
-      "text": [
-        "Centre a 6 × 24 mm notch on both short edges of the 60 × 44 mm card.\nCrease along the dashed lines. Tape the 12 mm faces together.\nKeep both 10 mm feet flat and 60 mm wide.",
-        "Klipp et hakk på 6 × 24 mm midt på hver kortside av kortet på 60 × 44 mm.\nBrett langs strekene. Teip de to 12 mm flatene sammen.\nLa begge 10 mm føtter være flate og 60 mm brede.",
-        "На каждой короткой стороне карточки 60 × 44 мм вырежьте посередине выемку 6 × 24 мм.\nСогните по пунктиру. Склейте две грани по 12 мм.\nОбе ножки по 10 мм остаются плоскими, ширина 60 мм.",
-        "Schneide mittig aus beiden kurzen Seiten der Karte von 60 × 44 mm je 6 × 24 mm aus.\nFalte an den gestrichelten Linien. Klebe die beiden 12-mm-Flächen zusammen.\nLass beide 10-mm-Füße flach und 60 mm breit."
+        "Centre a 6 × 32 mm notch on both short edges of the 60 × 52 mm card.\nCrease along the dashed lines. Tape the 16 mm faces together.\nKeep both 10 mm feet flat and 60 mm wide.",
+        "Klipp et hakk på 6 × 32 mm midt på hver kortside av kartongen på 60 × 52 mm.\nBrett langs strekene. Teip sidene på 16 mm sammen.\nHold føttene på 10 mm flate og 60 mm brede.",
+        "По центру коротких сторон заготовки 60 × 52 мм вырежьте по выемке 6 × 32 мм.\nСогните по пунктиру. Склейте стенки по 16 мм лентой.\nОставьте обе лапки 10 × 60 мм плоскими.",
+        "Schneide mittig an den kurzen Seiten des Kartons von 60 × 52 mm je 6 × 32 mm aus.\nKnicke an den Strichen. Klebe die 16-mm-Flächen zusammen.\nLass die beiden Füße von 10 × 60 mm flach."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Stand the pulley against the fold, top hole up.\nTape the bottom rim to the fold, axle 20 mm high.\nKeep the three marked holes open.",
-        "Sett trinsen mot bretten med øverste hull opp.\nTeip nedre kant til bretten med akselen 20 mm over bordet.\nHold de tre merkede hullene åpne.",
-        "Прислоните шкив к сгибу, верхнее отверстие сверху.\nПриклейте нижний край к сгибу, оставив ось на высоте 20 мм.\nНе закройте три отмеченных отверстия.",
-        "Stelle die Scheibe mit dem oberen Loch nach oben an den Falz.\nKlebe den unteren Rand am Falz fest, Achshöhe 20 mm.\nHalte die drei markierten Löcher frei."
+        "Face the pulley toward the three eyes. Top hole up.\nTape the lower rim to the fold. Centre 24 mm above the feet.\nLeave the centre and three marked holes free.",
+        "Vend hjulet mot de tre øynene. Øverste hull opp.\nTeip nedre kant til bretten. Midten skal være 24 mm over føttene.\nLa midten og de tre merkede hullene være fri.",
+        "Обратите шкив к трём ушкам. Верхнее отверстие смотрит вверх.\nПриклейте нижний край к сгибу. Центр на 24 мм выше лапок.\nОставьте центр и три отмеченных отверстия свободными.",
+        "Richte die Rolle zu den drei Ösen. Das obere Loch zeigt nach oben.\nKlebe den unteren Rand an den Falz. Mitte 24 mm über den Füßen.\nLass die Mitte und die drei markierten Löcher frei."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Use a smooth rigid strip, 270 × 90 × 1 mm.\nCentre the shoe. Fix both long rails with ½ mm gaps.\nTape the 13 mm lids to the rails. Overhang 3 mm inside.",
+        "Bruk en stiv, glatt plate på 270 × 90 × 1 mm.\nSentrer foten. Fest de lange skinnene med ½ mm klaring.\nTeip lokkene på 13 mm til skinnene. La 3 mm stikke inn.",
+        "Возьмите гладкую жёсткую пластину 270 × 90 × 1 мм.\nПоставьте башмак по центру. Закрепите длинные рейки с зазором ½ мм.\nПриклейте к рейкам крышки шириной 13 мм. Выступ внутрь 3 мм.",
+        "Nimm eine glatte, steife Platte mit 270 × 90 × 1 mm.\nSetze den Fuß mittig ein. Befestige die langen Leisten mit ½ mm Spiel.\nKlebe die 13 mm breiten Deckel auf. Lass sie 3 mm nach innen ragen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Tape a 22 × 30 mm tab behind the sensor side of the fold.\nBrace it level with tape above and below, 9 mm above the table.\nBlacken the first 14 mm. Leave the tip white.",
+        "Teip en flik på 22 × 30 mm bak bretten på sensorsiden.\nStøtt den vannrett 9 mm over bordet med teip over og under.\nFarg de første 14 mm svarte. La spissen være hvit.",
+        "За сгибом со стороны датчика приклейте язычок 22 × 30 мм.\nЗакрепите горизонтально в 9 мм над столом лентой сверху и снизу.\nЗакрасьте первые 14 мм чёрным. Конец оставьте белым.",
+        "Klebe eine Lasche von 22 × 30 mm hinter die Falte zur Sensorseite.\nStütze sie 9 mm über dem Tisch mit Klebeband oben und unten waagerecht ab.\nSchwärze die ersten 14 mm. Das Ende bleibt weiß."
       ],
       "parts": ""
     },
@@ -496,55 +498,136 @@
     },
     {
       "text": [
-        "Tape the card to the two black bars facing the sensor.\nKeep the bottom edge 5 mm above the table.\nAim the sensor at the card, about 30 cm away.",
-        "Teip kortet på de to svarte bjelkene mot sensoren.\nLa underkanten være 5 mm over bordet.\nRett sensoren mot kortet omtrent 30 cm unna.",
-        "Приклейте карточку к двум чёрным балкам со стороны датчика.\nОставьте 5 мм между столом и нижним краем.\nНаправьте датчик на карточку примерно в 30 см от него.",
-        "Klebe die Karte an die zwei schwarzen Balken zum Sensor hin.\nHalte die Unterkante 5 mm über dem Tisch.\nRichte den Sensor aus etwa 30 cm auf die Karte."
+        "Face the blank side toward the sensor. Tape the back to both bars.\nMark the outer bottom corner, 5 mm above the table.\nSet the sensor face 318 mm from the card.",
+        "Snu siden uten teip mot sensoren. Teip baksiden til begge stengene.\nMerk nedre ytterhjørne 5 mm over bordet.\nSett forsiden av sensoren 318 mm fra kortet.",
+        "Чистая сторона к датчику. Приклейте заднюю к обеим балкам.\nОтметьте нижний внешний угол в 5 мм над столом.\nОт лицевой стороны датчика до карточки 318 мм.",
+        "Leere Seite zum Sensor. Klebe die Rückseite an beide Stangen.\nMarkiere die untere Außenecke 5 mm über dem Tisch.\nStelle die Sensorfront 318 mm vor die Karte."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Set the single eye 340 mm from the three eyes.\nTape the frame feet, sensor feet and EV3 rails to the table.\nLeave the sled free.",
-        "Sett det ene øyet 340 mm fra de tre øynene.\nTeip rammeføttene, sensorføttene og EV3-skinnene til bordet.\nLa sleden være fri.",
-        "Поставьте одиночное ушко в 340 мм от трёх ушек.\nПриклейте к столу ножки рамы, опоры датчика и планки EV3.\nСалазки оставьте свободными.",
-        "Stelle die einzelne Öse 340 mm von den drei Ösen entfernt auf.\nKlebe Rahmenfüße, Sensorfüße und EV3-Schienen am Tisch fest.\nLass den Schlitten frei."
+        "Set the single eye 360 mm from the three eyes.\nTape a 32 × 25 × 10 mm card stack under both sensor feet, flush at the back.\nTape the frame feet, stack and EV3 rails down. Leave the sled free.",
+        "Sett det ene øyet 360 mm fra de tre øynene.\nTeip en 32 × 25 × 10 mm kartongstabel under begge sensorføttene, kant i kant bak.\nTeip rammeføttene, stabelen og EV3-skinnene fast. La sleden være fri.",
+        "Поставьте одиночное ушко в 360 мм от трёх ушек.\nПод обе опоры датчика приклейте стопку картона 32 × 25 × 10 мм вровень с задним краем.\nЗакрепите опоры рамы, стопку и планки EV3 на столе. Оставьте салазки свободными.",
+        "Stelle die einzelne Öse 360 mm von den drei Ösen entfernt auf.\nKlebe einen 32 × 25 × 10 mm großen Pappstapel hinten bündig unter beide Sensorfüße.\nKlebe Rahmenfüße, Stapel und EV3-Schienen fest. Lass den Schlitten frei."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Tape the two 160 mm strips beside the sled base.\nLeave ½ mm on each side and 55 mm ahead.\nSlide out and back. Check target clearance. Reset the eye gap to 340 mm.",
-        "Teip de to 160 mm listene langs sledeplaten.\nLa det være ½ mm på hver side og 55 mm foran.\nSkyv frem og tilbake. Sjekk at målet går fritt. Sett øyeavstanden tilbake til 340 mm.",
-        "Приклейте две планки 160 мм вдоль основания салазок.\nОставьте по ½ мм с боков и 55 мм спереди.\nСдвиньте сани и верните назад. Проверьте зазор мишени. Восстановите расстояние 340 мм между ушками.",
-        "Klebe die zwei 160-mm-Leisten neben die Schlittenplatte.\nLass je ½ mm seitlich und 55 mm nach vorn frei.\nSchieb hin und zurück. Prüfe den Freiraum der Zielkarte. Stell den Ösenabstand wieder auf 340 mm."
+        "Tape the 160 mm rails beside the base. Extend 55 mm ahead.\nLeave ½ mm each side. Slide 48 mm. Card clear?\nReset to 360 mm. Mark zero at the single eye.",
+        "Teip 160 mm lister langs platen. La 55 mm stikke fram.\nLa det stå ½ mm på hver side. Skyv 48 mm. Går kortet fritt?\nTilbake til 360 mm. Merk null ved enkeltøyet.",
+        "Приклейте планки 160 мм вдоль основания. Впереди оставьте 55 мм.\nЗазоры по ½ мм. Сдвиньте на 48 мм. Карточка не задевает?\nВерните на 360 мм. Поставьте ноль у одиночного ушка.",
+        "Klebe die 160-mm-Schienen neben die Platte. Vorn 55 mm Überstand.\nJe ½ mm Luft. Schiebe 48 mm. Karte frei?\nZurück auf 360 mm. Null an der Einzelöse markieren."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Mark zero under the single eye. Centre the pulley 68 mm from zero.\nTape both 270 mm strips beside its feet, starting 55 mm from zero.\nLeave ½ mm on each side.",
-        "Merk null under det ene øyet. Sett trinsens sentrum 68 mm fra null.\nTeip de to 270 mm stripene ved føttene fra 55 mm etter null.\nLa det være ½ mm på hver side.",
-        "Отметьте ноль под одиночным ушком. Центр шкива поставьте в 68 мм от нуля.\nПриклейте две полоски 270 мм вдоль опор, начиная в 55 мм от нуля.\nОставьте по ½ мм с обеих сторон.",
-        "Markiere null unter der einzelnen Öse. Setz die Rollenmitte 68 mm von null weg.\nKleb beide 270-mm-Streifen neben die Füße. Beginne bei 55 mm ab null.\nLass je ½ mm an den Seiten frei."
+        "Centre the track 75 mm from the single eye. Tape the edges.\nFix the red stop flush at the far end between the lids.\nSet the pulley centre at 88 mm.",
+        "Legg banen rett, 75 mm fra enkeltøyet. Teip kantene.\nFest den røde stoppen mellom lokkene i flukt med enden lengst unna.\nSett midten av trinsen ved 88 mm.",
+        "Начало дорожки в 75 мм от одиночного ушка. Приклейте края.\nМежду крышками закрепите красный упор вровень с дальним краем.\nЦентр шкива на 88 мм.",
+        "Richte die Bahn 75 mm ab der Einzelöse aus. Klebe die Ränder fest.\nBefestige den roten Anschlag bündig am fernen Ende zwischen den Deckeln.\nScheibenmitte auf 88 mm."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Tape each 13 mm lid to its strip. Extend 3 mm past it, 2½ mm over the card.\nLeave slides untaped. Mark 48 mm from zero and 35 mm before the three eyes.\nMove the pulley to the far mark and back, then the sled to 48 and back. No lift or snag.",
-        "Teip hvert 13 mm lokk til stripen. La det stikke 3 mm ut, 2½ mm over pappen.\nHold glideflatene fri. Merk 48 mm fra null og 35 mm før de tre øynene.\nFør trinsen til det fjerne merket og tilbake, så sleden til 48 og tilbake. Ingen løft eller stopp.",
-        "Приклейте крышки 13 мм к полоскам. Выпуск 3 мм, из них 2½ мм над картоном.\nНе заклеивайте пути. Отметьте 48 мм от нуля и 35 мм до трёх ушек.\nПроведите шкив до дальней метки и обратно, затем сани до 48 и обратно. Без подъёма и заедания.",
-        "Kleb die 13-mm-Deckel auf die Streifen. Lass 3 mm überstehen, davon 2½ mm über der Pappe.\nLass die Gleitflächen frei. Markiere 48 mm ab null und 35 mm vor den drei Ösen.\nSchieb die Rolle zur fernen Marke und zurück, dann den Schlitten bis 48 und zurück. Nichts darf kippen oder haken."
+        "Tape the 160 mm lids to the sled rails. Overhang 3 mm inside.\nMark 48 mm from zero. Move sled there and shoe to red stop.\nPulley 35 mm from three eyes? Both free? Reset.",
+        "Teip 160 mm lokk på sledeskinnene. La 3 mm stikke inn.\nMerk 48 mm fra null. Skyv sleden dit og foten til rød stopp.\nTrinse 35 mm fra de tre øynene? Fri vei? Tilbake.",
+        "Приклейте крышки 160 мм к рельсам салазок. По 3 мм внутрь.\nОтметьте 48 мм от нуля. Салазки туда, башмак до упора.\nОт шкива до трёх ушек 35 мм? Ход свободный? Верните назад.",
+        "Klebe die 160-mm-Deckel auf die Schlittenschienen. 3 mm nach innen.\nMarkiere 48 mm ab null. Schlitten dorthin, Fuß bis Rot.\nScheibe 35 mm vor den drei Ösen? Beide frei? Zurück."
       ],
       "parts": ""
     },
     {
       "text": [
-        "With an adult, switch off and turn all four empty eyes by hand.\nConnect the medium motor to B with 35 cm.\nLoop the lead behind the frame.",
-        "Slå av sammen med en voksen og drei alle fire tomme øyne for hånd.\nKoble den mellomstore motoren til B med 35 cm.\nLegg ledningen i en bue bak rammen.",
-        "Со взрослым отключите питание и прокрутите вручную все четыре пустых ушка.\nПодключите средний мотор к B кабелем 35 см.\nПроложите кабель дугой за рамой.",
-        "Schalte mit einem Erwachsenen aus und drehe alle vier leeren Ösen von Hand.\nVerbinde den mittleren Motor über 35 cm mit B.\nLege die Schlaufe hinter den Rahmen."
+        "Take the second large motor.\nFace the red hub toward the sled.",
+        "Ta den andre store motoren.\nVend det røde navet mot sleden.",
+        "Возьмите второй большой мотор.\nРазверните красную ступицу к салазкам.",
+        "Nimm den zweiten großen Motor.\nRichte die rote Nabe zum Schlitten."
+      ],
+      "parts": "95658-15:1"
+    },
+    {
+      "text": [
+        "From the sled side, push the 8L axle into the hub.\nLeave five holes sticking out on this side.",
+        "Fra sledesiden skyver du 8L-akselen inn i navet.\nLa fem hull stikke ut på denne siden.",
+        "Со стороны салазок вставьте ось 8L в ступицу.\nС этой стороны оставьте снаружи пять отверстий.",
+        "Schiebe die 8L-Achse von der Schlittenseite in die Nabe.\nLass hier fünf Löcher herausragen."
+      ],
+      "parts": "3707-0:1"
+    },
+    {
+      "text": [
+        "Roll a 20 mm wide card sleeve around the axle.\nTape the seam only. It must slip if held.\nTape one end of the 600 mm pull thread to it.",
+        "Rull en 20 mm bred hylse av kartong rundt akselen.\nTeip bare skjøten. Hylsen skal kunne glippe.\nTeip fast enden av trekktråden på 600 mm.",
+        "Сверните вокруг оси картонную втулку шириной 20 мм.\nЗаклейте только шов. Втулка должна проскальзывать.\nПриклейте к ней конец тяговой нити длиной 600 мм.",
+        "Rolle eine 20 mm breite Papphülse um die Achse.\nKlebe nur die Naht. Festgehalten muss sie durchrutschen.\nKlebe ein Ende des 600 mm langen Zugfadens darauf."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Off. Mark the sleeve and wind eight turns from below.\nAdjust the layers until that takes up 237 mm.\nUnwind by hand. Keep one layer of thread.",
+        "Av. Merk hylsen og spol åtte runder nedenfra.\nJuster lagene til det tar inn 237 mm.\nSpol ut for hånd. Ha bare ett trådlag.",
+        "Питание выключено. Пометьте втулку и намотайте снизу восемь витков.\nПодберите число слоёв картона для намотки 237 мм.\nРазмотайте рукой. Нить должна лежать в один слой.",
+        "Aus. Markiere die Hülse und wickle von unten acht Windungen auf.\nPasse die Pappstärke an, bis das 237 mm einzieht.\nWickle von Hand ab. Nur eine Fadenlage."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Put two 16 × 12 × 10 mm card stacks under the flat spots on D.\nTape the level case down over each stack.\nOff. Turn the hub once by hand. Free all round?",
+        "Legg to stabler kartong på 16 × 12 × 10 mm under de flate feltene på D.\nTeip det vannrette huset fast over hver stabel.\nAv. Drei navet én runde for hånd. Går det fritt?",
+        "Под плоские участки D положите две стопки картона 16 × 12 × 10 мм.\nВыровняйте корпус и закрепите лентой над каждой стопкой.\nОтключите питание. Поверните ступицу рукой на полный оборот. Ничего не задевает?",
+        "Lege zwei Pappstapel von 16 × 12 × 10 mm unter die flachen Stellen von D.\nKlebe das waagerechte Gehäuse über beiden Stapeln fest.\nAus. Drehe die Nabe einmal von Hand. Rundum frei?"
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Tape a rolled card post on the red stop.\nPass the line under the raised feet, in front of the stack.\nTurn around the post to the track centre.",
+        "Teip en rullet kartongstolpe på den røde stoppen.\nFør tråden under de hevede føttene foran stabelen.\nRund stolpen til midten av sporet.",
+        "Приклейте столбик из свёрнутого картона на красный упор.\nПроведите нить под приподнятыми опорами перед стопкой.\nОбогните столбик и выйдите на середину дорожки.",
+        "Klebe eine Papprolle auf den roten Anschlag.\nFühre den Faden vor dem Stapel unter den erhöhten Füßen durch.\nLege ihn um die Rolle zur Bahnmitte."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Tape the end to the middle of the fold, 5 mm above the table.\nAt 88 mm remove slack and cut off the excess.\nPull by hand. Clear of eyes, gears and wires?",
+        "Teip enden midt på bretten, 5 mm over bordet.\nVed 88 mm tar du inn slakken og klipper av resten.\nTrekk for hånd. Fritt for øyne, gir og kabler?",
+        "Приклейте конец по центру сгиба в 5 мм над столом.\nНа отметке 88 мм выберите слабину и отрежьте лишнее.\nПотяните рукой. Ушки, шестерни и провода не мешают?",
+        "Klebe das Ende mittig auf die Falte, 5 mm über dem Tisch.\nNimm bei 88 mm den Durchhang auf und schneide den Rest ab.\nZiehe von Hand. Sind Ösen, Zahnräder und Kabel frei?"
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Point the colour sensor down.\nFrom the outside press two black pins into the end holes.",
+        "Rett fargesensoren ned.\nTrykk to svarte tapper inn i ytterhullene fra utsiden.",
+        "Направьте датчик цвета вниз.\nСнаружи вставьте два чёрных штифта в крайние отверстия.",
+        "Richte den Farbsensor nach unten.\nDrücke zwei schwarze Stifte von außen in die Endlöcher."
+      ],
+      "parts": "95650-15:1 2780-0:2"
+    },
+    {
+      "text": [
+        "Press a bar onto both pins from outside.\nTape the bar to a stiff card angle by the rail. Blacken the lid below.\nAt the stop aim 9 mm above white. Slide the shoe against each rail. Clear?",
+        "Trykk en bjelke på begge tappene utenfra.\nTeip bjelken til en stiv kartongvinkel ved skinnen. Farg lokket under svart.\nSikt 9 mm over det hvite ved stoppen. Skyv skoen mot hver skinne. Går den fri?",
+        "Снаружи наденьте планку на оба штифта.\nПриклейте её к картонному уголку у борта. Зачерните крышку под датчиком.\nУ упора направьте датчик на белое с высоты 9 мм. Прижмите башмак по очереди к обоим бортам. Проходит свободно?",
+        "Drücke einen Balken von außen auf beide Stifte.\nKlebe ihn an einen festen Pappwinkel neben der Schiene. Deckel darunter schwärzen.\nAm Anschlag 9 mm über Weiß ausrichten. Schiebe den Schuh an jede Schiene. Frei?"
+      ],
+      "parts": "32523-0:1"
+    },
+    {
+      "text": [
+        "Off. With an adult turn all four empty eyes by hand.\nMedium motor to B, 35 cm. Loop behind the frame.\nCable colours show paths. Tracks and cards hidden.",
+        "Slå av. Drei alle fire tomme øyne for hånd med en voksen.\nMellomstor motor til B, 35 cm. Løkke bak rammen.\nFargene viser kabelveiene. Baner og kort er skjult.",
+        "Выключите. Со взрослым прокрутите четыре пустых ушка.\nСредний мотор к B, 35 см. Петля за рамой.\nЦвета показывают путь кабелей. Дорожки и карточки скрыты.",
+        "Aus. Drehe mit einem Erwachsenen alle vier leeren Ösen von Hand.\nMittlerer Motor an B, 35 cm. Schlaufe hinter den Rahmen.\nFarben zeigen Kabelwege. Bahnen und Karten ausgeblendet."
       ],
       "parts": ""
     },
@@ -559,55 +642,109 @@
     },
     {
       "text": [
-        "Plug the distance sensor into 1 with 35 cm.\nAim at the card on the sled.\nRun only with an adult. The separator travels much farther than the sled.",
-        "Koble avstandssensoren til 1 med 35 cm.\nSikt mot kortet på sleden.\nKjør bare med en voksen. Skillehjulet går mye lenger enn sleden.",
-        "Подключите датчик расстояния к порту 1 кабелем 35 см.\nНаправьте его на карточку на салазках.\nЗапускайте только со взрослым. Разделитель проходит гораздо дальше салазок.",
-        "Verbinde den Abstandssensor über 35 cm mit 1.\nRichte ihn auf die Karte am Schlitten.\nStarte nur mit einem Erwachsenen. Der Trenner gleitet viel weiter als der Schlitten."
+        "Distance sensor to 1, 35 cm. Tape the loop high on its side above the thread.\nOff. Slide the sled 48 mm and back. No cable pull.",
+        "Avstandssensor til 1, 35 cm. Teip løkken høyt på siden av sensoren over tråden.\nAv. Skyv sleden 48 mm og tilbake. Kabelen skal ikke dra.",
+        "Датчик расстояния к 1, 35 см. Приклейте петлю сбоку датчика высоко над нитью.\nОтключите питание. Сдвиньте салазки на 48 мм и обратно. Кабель свободен?",
+        "Abstandssensor an 1, 35 cm. Klebe die Schlaufe seitlich am Sensor hoch über dem Faden fest.\nAus. Schiebe den Schlitten 48 mm und zurück. Das Kabel bleibt locker."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Power off. Check for 48 mm of free sled travel without cable pull.\nReset to 340 mm. Set one zero at the eye and one at the target.\nPress centre at 48 mm total sled travel including pre-twist.",
-        "Slå av. Sleden må gli 48 mm uten at kabelen strammer.\nTilbake til 340 mm. Sett ett nullmerke ved øyet og ett ved kortet.\nTrykk midtknappen ved 48 mm samlet sledevei med forsnurring.",
-        "Отключите питание. Салазки должны пройти 48 мм без натяжения кабеля.\nВерните зазор 340 мм. Совместите один ноль с ушком, другой с мишенью.\nПри общем ходе салазок 48 мм с учётом скрутки нитей нажмите среднюю кнопку.",
-        "Schalte aus. Der Schlitten muss 48 mm ohne Kabelzug frei gleiten.\nZurück auf 340 mm. Lege je eine Null an die Öse und an die Zielkarte.\nDrücke die Mitteltaste bei 48 mm Schlittenweg samt Vordrehen."
+        "Off. Connect the drum motor to D with 25 cm.\nLoop over the case, clear of the spool.",
+        "Av. Koble trommelmotoren til D med 25 cm.\nLegg en løkke over huset, unna spolen.",
+        "Питание выключено. Подключите мотор катушки к D кабелем 25 см.\nПетля идёт над корпусом в стороне от катушки.",
+        "Aus. Schließe den Trommelmotor mit 25 cm an D an.\nFühre die Schlaufe über das Gehäuse, weg von der Spule."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Power off. Tie one colour per frame eye with two half hitches (52).\nPass each end through its marked round hole.\nPull all three through the sled eye until just straight.",
-        "Slå av. Fest én farge per rammeøye med to halvstikk (52).\nTre hver ende gjennom det merkede runde hullet.\nTre alle tre gjennom sledeøyet til de er akkurat rette.",
-        "Отключите питание. В каждом ушке рамы закрепите одну нить двумя полуштыками (52).\nПроденьте концы в отмеченные круглые отверстия.\nПротяните все нити через ушко салазок до исчезновения провиса.",
-        "Schalte aus. Knote je eine Farbe mit zwei halben Schlägen an jede Rahmenöse (52).\nFühre jedes Ende durch das markierte runde Loch.\nZiehe alle drei durch die Schlittenöse, bis sie gerade straff sind."
+        "Colour sensor to 2, 25 cm.\nKeep the cable above the EV3 rail and clear of both slides.",
+        "Fargesensor til 2, 25 cm.\nHold kabelen over EV3-skinnen og unna begge glidedelene.",
+        "Датчик цвета к 2, 25 см.\nПровод над планкой EV3, вдали от обеих подвижных частей.",
+        "Farbsensor an 2, 25 cm.\nHalte das Kabel über der EV3-Schiene und weg von beiden Gleitbahnen."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Power off. Tie each colour separately at the sled eye, twice around itself as shown.\nTug each knot. Have an adult trim all six tails to 8 mm.\nSet the separator 68 mm from the sled eye.",
-        "Slå av. Fest hver farge for seg i sledeøyet med to halvstikk som vist.\nPrøv hver knute. La en voksen klippe alle seks endene til 8 mm.\nSett skillehjulet 68 mm fra sledeøyet.",
-        "Питание выключено. Каждую нить закрепите на ушке салазок отдельно двумя полуштыками по рисунку.\nПроверьте узлы. Попросите взрослого обрезать все шесть хвостиков до 8 мм.\nПоставьте разделитель в 68 мм от ушка салазок.",
-        "Strom aus. Knote jede Farbe einzeln mit zwei halben Schlägen an die Schlittenöse.\nPrüfe alle Knoten. Lass einen Erwachsenen die sechs Enden auf 8 mm kürzen.\nSetze den Trenner 68 mm vor die Schlittenöse."
+        "Mark the base 8 mm in from the left. Zero both scales.\nFilm both marks from above. Slide 15 mm with power off.\nBoth show 14–16 mm? Adjust if needed. Reset to 360 mm.",
+        "Merk basen 8 mm fra venstre. Nullstill begge skalaene.\nFilm begge merkene ovenfra. Skyv 15 mm uten strøm.\nViser begge 14–16 mm? Juster ved behov. Tilbake til 360 mm.",
+        "Отметьте на основании 8 мм слева. Обнулите обе шкалы.\nСнимайте обе метки сверху. Без питания сдвиньте на 15 мм.\nОбе показывают 14–16 мм? Поправьте. Верните на 360 мм.",
+        "Markiere die Platte 8 mm von links. Stelle beide Skalen auf null.\nFilme beide Marken von oben. Schiebe stromlos 15 mm.\nBeide bei 14–16 mm? Bei Bedarf nachstellen. Zurück auf 360 mm."
       ],
       "parts": ""
     },
     {
       "text": [
-        "Get turns.py from Model files below. In Brick Studio choose Open code.\nWith an adult, keep hands clear.\nPress right. Stop with centre if it sticks or the sled moves 48 mm.",
-        "Hent turns.py fra Modellfiler nederst. Velg Åpne kode i Brick Studio.\nHold hendene unna sammen med en voksen.\nTrykk høyre. Stopp med midtknappen hvis noe sitter fast eller sleden går 48 mm.",
-        "Внизу в «Файлах модели» возьмите turns.py. В Brick Studio выберите «Открыть код».\nРаботайте со взрослым. Уберите руки.\nНажмите вправо. При заедании или ходе салазок 48 мм нажмите центр.",
-        "Hol turns.py unten bei Modelldateien. Wähle in Brick Studio „Code öffnen“.\nMit einem Erwachsenen starten. Hände weg.\nDrück rechts. Bei Klemmen oder 48 mm Schlittenweg mit der Mitte stoppen."
+        "Read the setup in Projects before threading.\nOff. Wind D by hand to the stop. Thread clear of feet and leads?\nUnwind by hand to 88 mm.",
+        "Les oppsettet i Prosjekter før du trær.\nAv. Sveiv D for hånd helt til stoppen. Går tråden klar av føtter og kabler?\nSpol ut for hånd til 88 mm.",
+        "До заправки прочтите подготовку в проектах.\nОтключите питание. Вручную намотайте нить на D до упора. Нить не задевает опоры и провода?\nРазмотайте вручную до 88 мм.",
+        "Lies vor dem Einfädeln die Vorbereitung unter Projekte.\nAus. Wickle D von Hand bis zum Anschlag auf. Faden frei von Füßen und Kabeln?\nWickle von Hand auf 88 mm zurück."
       ],
       "parts": ""
     },
     {
       "text": [
-        "After both motors stop, switch off.\nBind within 9 mm of each end of the twist. Wrap twice. Tie right over left, then left over right.\nTest both ties before untying the eyes and unthreading.",
-        "Slå av når begge motorene står.\nBind innen 9 mm fra hver ende av tvisten. Surr to ganger. Knyt høyre over venstre, så venstre over høyre.\nPrøv begge knutene før du løsner og trekker ut trådene.",
-        "После остановки моторов выключите питание.\nПеревяжите в пределах 9 мм от концов скрутки. Обмотайте дважды. Завяжите правый поверх левого, затем левый поверх правого.\nПроверьте оба узла, затем отвяжите и вытяните нити.",
-        "Schalte nach Stillstand beider Motoren aus.\nBinde höchstens 9 mm von jedem Ende der Drehung ab. Wickle zweimal. Knote rechts über links, dann links über rechts.\nPrüfe beide Knoten vor dem Lösen und Ausfädeln."
+        "Off. Tie one colour per frame eye (two half hitches).\nPass each colour through its marked round hole.\nPull all three straight through the single eye.",
+        "Av. Fest én farge per rammeøye med to halvstikk.\nTre hver farge gjennom sitt merkede runde hull.\nTre alle tre rett gjennom det ene øyet.",
+        "Питание выключено. К каждому ушку рамы привяжите одну нить двумя полуштыками.\nПропустите каждую нить через отмеченное круглое отверстие.\nПроденьте все три прямо через общее ушко.",
+        "Aus. Binde je eine Farbe mit zwei halben Schlägen an jede Rahmenöse.\nFädle jede Farbe durch ihr markiertes Rundloch.\nZiehe alle drei gerade durch die einzelne Öse."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Loop each end around the rim. Tie three separate knots.\nTest each knot. An adult trims all six tails to 8 mm.",
+        "Legg hver ende rundt kanten. Knyt tre separate knuter.\nTest knutene. En voksen klipper alle seks ender til 8 mm.",
+        "Обведите каждый конец вокруг края ушка. Завяжите три отдельных узла.\nПроверьте узлы. Взрослый укорачивает шесть концов до 8 мм.",
+        "Führe jedes Ende um den Rand. Knüpfe drei getrennte Knoten.\nPrüfe jeden Knoten. Ein Erwachsener kürzt alle sechs Enden auf 8 mm."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Tie hair back. Keep hands and sleeves away.\nFilm from above. An adult watches both slides.\nPress Centre at 48 mm total, a snag, tip or thread break.",
+        "Sett opp håret. Hold hender og ermer unna.\nFilm ovenfra. En voksen følger begge glidedelene.\nTrykk midtknappen ved 48 mm totalt, stopp, velt eller trådbrudd.",
+        "Уберите волосы. Держите руки и рукава подальше.\nСнимайте сверху. Взрослый следит за обеими дорожками.\nСредняя кнопка при суммарном ходе 48 мм, заедании, наклоне или обрыве.",
+        "Binde Haare zurück. Hände und Ärmel weg.\nFilme von oben. Ein Erwachsener beobachtet beide Gleitbahnen.\nMitteltaste bei 48 mm insgesamt, Klemmen, Kippen oder Fadenriss."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Download turns.py under Model files at the bottom.\nIn Brick Studio choose Open code. Run on the EV3.\nTap Right. Never push the shoe.",
+        "Last ned turns.py under Modellfiler nederst.\nVelg Åpne kode i Brick Studio. Kjør på EV3.\nTrykk høyre. Ikke skyv foten.",
+        "Скачайте turns.py в разделе «Файлы модели» внизу.\nВ Brick Studio выберите «Открыть код». Запустите на EV3.\nНажмите вправо. Не толкайте башмак.",
+        "Lade turns.py unten bei den Modelldateien herunter.\nWähle „Code öffnen“ in Brick Studio. Starte auf dem EV3.\nDrücke rechts. Schiebe den Fuß nie an."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Wait for all motors to stop. Switch off.\nFoot at the bar? Gap at most 25 mm?\nBind within 9 mm of both ends. Wrap twice and tie a square knot.",
+        "Vent til alle motorene stopper. Slå av.\nFot mot stoppen? Høyst 25 mm åpning?\nBind høyst 9 mm fra begge ender. To runder og båtmannsknop.",
+        "Дождитесь остановки всех моторов. Отключите питание.\nБашмак у упора? Зазор не более 25 мм?\nОбвяжите в пределах 9 мм от обоих концов. Два витка и прямой узел.",
+        "Warte, bis alle Motoren stehen. Schalte aus.\nFuß am Anschlag? Lücke höchstens 25 mm?\nBinde höchstens 9 mm von beiden Enden ab. Zweimal wickeln und Kreuzknoten knüpfen."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Off. Check both ties.\nAn adult cuts outside both ties, clear of the pull thread.\nRemove scraps from four eyes and three holes.",
+        "Av. Sjekk begge knutene.\nEn voksen klipper utenfor knutene, unna trekktråden.\nFjern restene fra fire øyne og tre hull.",
+        "Питание выключено. Проверьте обвязки.\nВзрослый режет снаружи от обвязок, не задевая тяговую нить.\nУберите обрезки из четырёх ушек и трёх отверстий.",
+        "Aus. Prüfe beide Knoten.\nEin Erwachsener schneidet außerhalb der Knoten, abseits vom Zugfaden.\nEntferne Reste aus vier Ösen und drei Löchern."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "At least 200 mm of sound rope between the ties?\nNever lift loads. To reset by hand, pull the 8L axle out of D.",
+        "Minst 200 mm fast tau mellom knutene?\nIkke løft last. Trekk 8L-akselen ut av D og før foten tilbake for hånd.",
+        "Между обвязками хотя бы 200 мм плотного каната?\nНе поднимайте грузы. Выньте ось 8L из D и верните башмак рукой.",
+        "Mindestens 200 mm festes Seil zwischen den Knoten?\nKeine Lasten heben. Ziehe zum Zurückstellen die 8L-Achse aus D."
       ],
       "parts": ""
     }
