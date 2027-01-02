@@ -733,10 +733,10 @@
       "Blatt mit Druck nach oben an beide Reifen legen. 2 frei lassen."
     ],
     [
-      "A1_B2.py · B° C° 3 Reflected light (%) row col ready · 25 ms × 300 s · events off · After setup reselect all channels in Record data. Start with Run code and record.",
-      "A1_B2.py · B° C° 3 Reflektert lys (%) row col ready · 25 ms × 300 s · uten hendelser · Etter klargjøring velger dere alt på nytt i Registrer data. Start med Kjør kode og registrer.",
-      "A1_B2.py · B° C° 3 Отражённый свет (%) row col ready · 25 ms × 300 s · без событий · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
-      "A1_B2.py · B° C° 3 Reflexion (%) row col ready · 25 ms × 300 s · ohne Ereignisse · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
+      "A1_B2.py · B° C° 3 Reflected light (%) row col ready · 25 ms × 300 s · events off · Record data already has the right choices. Start with Run code and record.",
+      "A1_B2.py · B° C° 3 Reflektert lys (%) row col ready · 25 ms × 300 s · uten hendelser · Registrer data har allerede riktige valg. Start med Kjør kode og registrer.",
+      "A1_B2.py · B° C° 3 Отражённый свет (%) row col ready · 25 ms × 300 s · без событий · Настройки записи уже выбраны. Пуск — Запустить код и записать.",
+      "A1_B2.py · B° C° 3 Reflexion (%) row col ready · 25 ms × 300 s · ohne Ereignisse · Die Messung ist schon eingestellt. Start mit Code starten und messen."
     ],
     [
       "Two feed tests first. Press and release Centre within 8 s. At “50 mm? Hoyre” use Back on both tests.",

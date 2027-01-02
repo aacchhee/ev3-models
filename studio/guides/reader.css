@@ -181,6 +181,9 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 #use p{margin:.45rem 0 0;max-width:80ch}
 #ideas{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;padding:0}
 #ideas li{display:flex;flex-direction:column;align-items:start;gap:.5rem;padding:1rem;border-radius:1rem;border:1px solid #ccdbeb;background:white}
+#ideas .coursePage{margin:0;padding:.6rem .8rem;border-radius:.6rem;background:#e8f4f1;color:#1c2a4a}
+#ideas summary{cursor:pointer;min-height:2.75rem;display:flex;align-items:center;text-decoration:underline;text-underline-offset:.2em;color:#125a51}
+#ideas .coursePage a{display:inline-block;margin-right:.9rem;font-weight:700;font-size:1rem}
 #ideas h3{margin:0;font-size:1.2rem;color:#1c2a4a}
 #ideas dl,#ideas dd{margin:0}
 #ideas dt{font-weight:700;color:#125347;margin-bottom:.12rem}

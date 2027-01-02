@@ -1,5 +1,9 @@
 # Ferje. Sjekk hele bevegelsen for hånd før start.
 # 0 les farge, 1 én overfart, 2 egen tom rute fra V.
+# record (forsok = 2): 1 touch, 2 touch, 3 color, B degrees, C degrees, 50 ms, 510 s, feilkode, ferdig
+# record: 1 touch, 2 touch, 3 color, B degrees, C degrees, 20 ms, 80 s, b, u, g, k, cargo, feilkode, ferdig, events
+# names: prove1, prove2, prove3, prove4, tomtur
+# project: https://aacchhee.github.io/ev3-teaching/ferje.html
 forsok = 0
 # Siste bekreftede plass for bonde, ulv, geit, kål. V = 0, H = 1.
 b = 0

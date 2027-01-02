@@ -961,10 +961,10 @@
       "forsok = 2 → hopp = 2, ganger = 6. forsok = 3 → rute = [2, 5]. sperre = -1, bei gesperrtem Platz 10 auf 10 setzen."
     ],
     [
-      "D1.py · 3 Colour ID C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Record markers · After setup reselect all channels in Record data. Start with Run code and record.",
-      "D1.py · 3 Fargekode C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Registrer markører · Etter klargjøring velger dere alt på nytt i Registrer data. Start med Kjør kode og registrer.",
-      "D1.py · 3 Код цвета C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Записать метки · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
-      "D1.py · 3 Farbcode C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Markierungen aufzeichnen · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
+      "D1.py · 3 Colour ID C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Record markers · Record data already has the right choices. Start with Run code and record.",
+      "D1.py · 3 Fargekode C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Registrer markører · Registrer data har allerede riktige valg. Start med Kjør kode og registrer.",
+      "D1.py · 3 Код цвета C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Записать метки · Настройки записи уже выбраны. Пуск — Запустить код и записать.",
+      "D1.py · 3 Farbcode C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Markierungen aufzeichnen · Die Messung ist schon eingestellt. Start mit Code starten und messen."
     ],
     [
       "On orange press Centre by 12 s, release by 14 s. Back stops.",

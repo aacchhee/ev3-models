@@ -1,6 +1,7 @@
 # Fjellkartlegging og bilderekonstruksjon. Sjekk hele bevegelsen for hånd før start.
 # Vogn B, mating C, nullbryter 1, arkdetektor 2, lys 3. Ta av vognlåsene.
 # Midt starter. Høyre bekrefter begge 50 mm-merker. Tilbake avbryter.
+# record: 3 reflection, B degrees, C degrees, 25 ms, 300 s, row, col, ready
 with robot.start():
     # Mål grader per mm, retning, kanttillegg og avstand fra bryter.
     skala_b = 10.23

@@ -125,7 +125,7 @@ module.exports = function stage(dist) {
   const portraits=items.flatMap(item=>item.profiles.filter(p=>p.id!==item.id && !p.guide &&
     fs.existsSync(posters+'/'+p.id+'.png')).map(p=>p.id));
   // Related robots can share a challenge without copying four translations.
-  const {activities,sources,robots}=yaml.parse(get('lessons/projects.yml'));
+  const {activities,sources,pages,robots}=yaml.parse(get('lessons/projects.yml'));
   const introductions={};
   const translated=row=>Array.isArray(row) && row.length===4 && row.every(v=>typeof v==='string' && v.trim());
   const projectFields=['name','setup','task','check'];
@@ -163,6 +163,9 @@ module.exports = function stage(dist) {
 
   for (const [key,[author,url]] of Object.entries(sources)) {
     assert.ok(activities[key] && author && new URL(url).protocol==='https:',key);
+  }
+  for (const [key,links] of Object.entries(pages)) {
+    assert.ok(activities[key] && Object.values(links).every(url=>new URL(url).protocol==='https:'),key);
   }
   for (const id of excluded) delete introductions[id];
   for (const [id,{summary,projects,use,designer,variantOf}] of Object.entries(own).sort(([,a],[,b])=>Number(!!a.variantOf)-Number(!!b.variantOf))) {
@@ -263,8 +266,10 @@ module.exports = function stage(dist) {
     if (!publishedProjects.has(key)) {
       delete activities[key];
       delete sources[key];
-    } else if (Object.hasOwn(sources,key)) {
-      urls['project/'+key]=sources[key][1];
+      delete pages[key];
+    } else {
+      if (Object.hasOwn(sources,key)) urls['project/'+key]=sources[key][1];
+      for (const [name,url] of Object.entries(pages[key]||{})) urls['project/'+key+'/'+name]=url;
     }
   }
   // Each version carries its own assessment, even for shared instructions.
@@ -336,9 +341,9 @@ module.exports = function stage(dist) {
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries([...new Set([...inventory.map(({id})=>id),...illustrated])].map(id=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,search,levels,lengths,partCards,partAliases,offline,overviews,portraits}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,pages,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,search,levels,lengths,partCards,partAliases,offline,overviews,portraits}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,search,levels,lengths,partCards,partAliases,offline,overviews,portraits}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,pages,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,search,levels,lengths,partCards,partAliases,offline,overviews,portraits}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

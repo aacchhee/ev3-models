@@ -1,5 +1,8 @@
 # Sorteringskarusell. Sjekk hele bevegelsen for hånd før start.
 # Forsøk: 1 kalibrering, 2 faste hopp, 3 egen rute.
+# record: 3 color, C degrees, 50 ms, 270 s, place, ready, ferdig, fortegn, events
+# names: runde1, runde2, rute
+# project: https://aacchhee.github.io/ev3-teaching/sorteringskarusell.html
 forsok = 1
 fortegn = 1  # Fortegn på C ved hånddreining fra 0 til 1.
 hopp = 2
