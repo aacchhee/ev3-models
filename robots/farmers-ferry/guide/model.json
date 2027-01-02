@@ -1036,10 +1036,10 @@
       "id": "net",
       "parts": "",
       "text": [
-        "1. Print sheet 1 at 100%. Check the 50 mm bar.\n2. Cut the white sleeve and both lips. Fold the wings back 90°.\n3. Cut the U from firm 2 mm foam. Leave the top open.",
-        "1. Skriv ut ark 1 i 100 %. Kontroller 50 mm-streken.\n2. Klipp ut det hvite omslaget og begge listene. Brett vingene 90° bakover.\n3. Skjær U-en i fast 2 mm skum. La toppen stå åpen.",
-        "1. Печатайте лист 1 в масштабе 100 %. Проверьте отрезок 50 мм.\n2. Вырежьте белую обёртку и две планки. Загните боковины назад на 90°.\n3. Вырежьте П-образную рамку из плотной пены 2 мм. Оставьте верх открытым.",
-        "1. Drucke Blatt 1 mit 100 %. Prüfe die 50-mm-Linie.\n2. Schneide die weiße Hülle und beide Leisten aus. Falte die Flügel um 90° zurück.\n3. Schneide das U aus festem 2-mm-Schaum. Lass es oben offen."
+        "1. Print templates.pdf sheet 1 at 100%. Check the 50 mm bar.\n2. Cut the white sleeve and both lips. Fold the wings back 90°.\n3. Cut the U from firm 2 mm foam. Leave the top open.",
+        "1. Skriv ut ark 1 i templates.pdf i 100 %. Kontroller 50 mm-streken.\n2. Klipp ut det hvite omslaget og begge listene. Brett vingene 90° bakover.\n3. Skjær U-en i fast 2 mm skum. La toppen stå åpen.",
+        "1. Печатайте лист 1 из templates.pdf в масштабе 100 %. Проверьте отрезок 50 мм.\n2. Вырежьте белую обёртку и две планки. Загните боковины назад на 90°.\n3. Вырежьте П-образную рамку из плотной пены 2 мм. Оставьте верх открытым.",
+        "1. Drucke Blatt 1 aus templates.pdf mit 100 %. Prüfe die 50-mm-Linie.\n2. Schneide die weiße Hülle und beide Leisten aus. Falte die Flügel um 90° zurück.\n3. Schneide das U aus festem 2-mm-Schaum. Lass es oben offen."
       ]
     },
     {
@@ -1127,7 +1127,7 @@
         "1. Record only. Roll both ways by hand. Check 1 and 2 separately.\n2. Towards 1 both B and C should rise about 205° per 100 mm. If both fall set mot_h = -1.\n3. Stop if they disagree, a wheel rubs or a switch misses.",
         "1. Velg Bare registrer. Trill begge veier for hånd. Prøv 1 og 2 hver for seg.\n2. Mot 1 skal B og C øke ca. 205° per 100 mm. Hvis begge synker, sett mot_h = -1.\n3. Stopp ved ulike utslag, hjul som subber eller brytere som ikke virker.",
         "1. Только запись. Прокатите в обе стороны. Проверьте 1 и 2 отдельно.\n2. К 1 оба счётчика B и C растут примерно на 205° за 100 мм. Если оба убывают, задайте mot_h = -1.\n3. При расхождении, трении или пропуске контакта остановитесь.",
-        "1. Nur aufzeichnen. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.\n2. Zu 1 steigen B und C um etwa 205° pro 100 mm. Fallen beide, mot_h = -1 setzen.\n3. Bei Abweichung, Reiben oder fehlendem Kontakt stoppen."
+        "1. Nur messen. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.\n2. Zu 1 steigen B und C um etwa 205° pro 100 mm. Fallen beide, mot_h = -1 setzen.\n3. Bei Abweichung, Reiben oder fehlendem Kontakt stoppen."
       ],
       "parts": ""
     },
@@ -1229,16 +1229,16 @@
       "Kleber und 2 mm Schaum bereitlegen. Vor Montage des abnehmbaren Masts laden. Zum Laden 104–105 wiederholen und Mast zurücksetzen. Für sechs AA weiter bis 109."
     ],
     [
-      "Read four different codes with forsok = 0. Test each switch.",
-      "Les fire ulike koder med forsok = 0. Prøv hver bryter.",
-      "Считайте четыре разных кода при forsok = 0. Проверьте обе кнопки.",
-      "Lest vier verschiedene Codes mit forsok = 0. Prüft beide Taster."
+      "At the bottom open Model files → D3.py → Download raw file. In Studio choose Open code.",
+      "Velg Modellfiler nederst → D3.py → Download raw file. Velg Åpne kode i Studio.",
+      "Внизу выберите Файлы модели → D3.py → Download raw file. В Studio выберите Открыть код.",
+      "Unten Modelldateien → D3.py → Download raw file wählen. In Studio Code öffnen."
     ],
     [
-      "At the bottom choose Model files → D3.py → Open code → Run code and record. Centre starts. Back stops.",
-      "Velg Modellfiler → D3.py → Åpne kode → Kjør kode og registrer nederst. Midt starter. Tilbake stopper.",
-      "Внизу выберите Файлы модели → D3.py → Открыть код → Запустить с записью. Центр — пуск. Назад — стоп.",
-      "Unten Modelldateien → D3.py → Code öffnen → Code ausführen und aufzeichnen. Mitte startet. Zurück stoppt."
+      "Run normally for each colour. Grey is a rejection test only. Read four different codes with forsok = 0. Test each switch. Use templates.pdf at 100%. Test 1, 2, 3 (Colour ID), B° and C° with Record only. Back stops.",
+      "Kjør vanlig for hver farge. Grått er bare til avvisningsprøven. Les fire ulike koder med forsok = 0. Prøv hver bryter. Bruk templates.pdf i 100 %. Prøv 1, 2, 3 (Fargekode), B° og C° med Bare registrer. Tilbake stopper.",
+      "Обычный запуск для каждого цвета. Серый — только для проверки отказа. Считайте четыре разных кода при forsok = 0. Проверьте обе кнопки. Печатайте templates.pdf в масштабе 100 %. Только запись · 1, 2, 3 (Код цвета), B° и C°. Назад — стоп.",
+      "Jede Farbe einzeln normal starten. Grau nur zum Ablehnungstest. Lest vier verschiedene Codes mit forsok = 0. Prüft beide Taster. templates.pdf bei 100 % drucken. Nur messen · 1, 2, 3 (Farbcode), B° und C°. Zurück stoppt."
     ],
     [
       "In D3.py replace tom, ulv, geit, kaal with the four measured IDs 1–7 for empty, wolf, goat and cabbage. Centre confirms within 15 s whenever orange.",
@@ -1253,16 +1253,16 @@
       "1 · b,u,g,k sind die letzten Seiten von Bauer, Wolf, Ziege und Kohl (V=0, H=1). Am Anleger mit Ziege beginnen. Bestätigen, nach Stopp auf Orange warten, entladen und leer bestätigen.\n2 · b=0. Leer mit freien Tastern starten. Bis Kontakt 2 nach V schieben und sechs Rundfahrten bestätigen."
     ],
     [
-      "D3.py · 1 2 3 (ID) B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · events for 1 only",
-      "D3.py · 1 2 3 (ID) B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · hendelser bare for 1",
-      "D3.py · 1 2 3 (ID) B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · события только для 1",
-      "D3.py · 1 2 3 (ID) B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Ereignisse nur bei 1"
+      "D3.py · 1 2 3 Colour ID B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · events for 1 only · After setup reselect all channels in Record data. Start with Run code and record.",
+      "D3.py · 1 2 3 Fargekode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Registrer markører bare for 1 · Etter klargjøring velger dere alt på nytt i Registrer data. Start med Kjør kode og registrer.",
+      "D3.py · 1 2 3 Код цвета B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · события только для 1 · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
+      "D3.py · 1 2 3 Farbcode B° C° feilkode ferdig · forsok 1 + b u g k cargo · 20 ms × 80 s · forsok 2 · 50 ms × 510 s · Ereignisse nur bei 1 · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
     ],
     [
-      "Save the full CSV. Repeat if readings are missing.",
-      "Lagre hele CSV-fila. Gjenta hvis avlesninger mangler.",
-      "Сохраните весь CSV. При пропусках повторите.",
-      "Speichert die ganze CSV-Datei. Bei Lücken wiederholen."
+      "Last two CSV samples · v_feilkode = 0. Expect v_ferdig = 1 for success or 2 for rejection. event 1 → 3 → 4 / 1 → 2 (forsok = 1). Refresh → Save CSV.",
+      "Begge siste målerader i CSV-fila skal ha v_feilkode = 0 og v_ferdig = 1 ved fullføring eller 2 ved avvisning. event 1 → 3 → 4 / 1 → 2 (forsok = 1). Oppdater → Lagre CSV.",
+      "Два последних замера CSV · v_feilkode = 0 и v_ferdig = 1 при завершении или 2 при отказе. event 1 → 3 → 4 / 1 → 2 (forsok = 1). Обновить → Сохранить CSV.",
+      "Letzte zwei Messzeilen der CSV · v_feilkode = 0 und v_ferdig = 1 bei Erfolg oder 2 bei Ablehnung. event 1 → 3 → 4 / 1 → 2 (forsok = 1). Aktualisieren → CSV speichern."
     ]
   ]
 }

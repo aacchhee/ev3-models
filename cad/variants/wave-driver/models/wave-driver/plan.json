@@ -2116,16 +2116,16 @@
       ],
       "text": [
         [
-          "1. Keep tension. Start slowly. Try 2.6 turns/s. Count from right reversal 1 to 11. Record adjacent nodes including the fixed end. Never force speed. Use course film if unclear."
+          "1. Keep tension. Start slowly. Try 2.6 turns/s. Count from right reversal 1 to 11. Record adjacent nodes including the fixed end. Never force speed. If unclear, use simulated course data."
         ],
         [
-          "1. Behold strekket. Start sakte. Prøv 2,6 runder/s. Tell fra første til ellevte vending mot høyre. Merk naboknuter medregnet fast ende. Ikke press farten. Bruk kursfilm ved tvil."
+          "1. Behold strekket. Start sakte. Prøv 2,6 runder/s. Tell fra første til ellevte vending mot høyre. Merk naboknuter medregnet fast ende. Ikke press farten. Bruk simulerte kursdata ved tvil."
         ],
         [
-          "1. Сохраните натяжение. Начните медленно. Попробуйте 2,6 об/с. Считайте от первого до одиннадцатого правого разворота. Отметьте соседние узлы с учётом закреплённого конца. Не форсируйте. При сомнениях возьмите учебное видео."
+          "1. Сохраните натяжение. Начните медленно. Попробуйте 2,6 об/с. Считайте от первого до одиннадцатого правого разворота. Отметьте соседние узлы с учётом закреплённого конца. Не форсируйте. При сомнениях используйте данные моделирования из курса."
         ],
         [
-          "1. Spannung halten. Langsam beginnen. 2,6 Runden/s versuchen. Erste bis elfte rechte Umkehr zählen. Nachbarknoten samt festem Ende markieren. Tempo nicht erzwingen. Im Zweifel Kursfilm nehmen."
+          "1. Spannung halten. Langsam beginnen. 2,6 Runden/s versuchen. Erste bis elfte rechte Umkehr zählen. Nachbarknoten samt festem Ende markieren. Tempo nicht erzwingen. Im Zweifel simulierte Kursdaten nehmen."
         ]
       ],
       "picture": "../../../../../robots/wave-driver/guide/48.webp"

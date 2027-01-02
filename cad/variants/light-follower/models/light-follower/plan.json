@@ -8344,25 +8344,25 @@
       "refs": [],
       "text": [
         [
-          "1. Record only. Hold the lens face vertical. Mark zero when 1 first changes from released to pressed. Mark level 0° and mark + where hand tilt increases B.",
+          "1. Record only. Hold the lens face vertical. From released, hold each mark 2 s. Zero is the first pressed mark in the CSV. Mark level 0° and mark + where hand tilt increases B.",
           "2. Turn away 5°. Expect 1 released and C down 15°. Stop otherwise.",
           "3. Check both tilts ±40° at 5° and 125°. Follow Projects for each recording.",
           "Scale 5°, 65° straight ahead, 125° gives α = −60°, 0°, +60°. Check +5° on B per degree of positive tilt."
         ],
         [
-          "1. Bare registrer. Hold linseflaten loddrett. Merk null idet 1 går fra ute til inne. Merk vannrett 0° og + der B øker ved håndvipp.",
+          "1. Bare registrer. Hold linseflaten loddrett. Start med 1 ute. Hold hvert merke i 2 s. Null er første merke med 1 inne i CSV-fila. Merk vannrett 0° og + der B øker ved håndvipp.",
           "2. Drei 5° bort. Sjekk at 1 er ute og C har gått ned 15°. Stopp ellers.",
           "3. Prøv ±40° ved 5° og 125°. Følg Prosjekter for hvert opptak.",
           "5°, 65° rett fram og 125° gir α = −60°, 0°, +60°. Sjekk +5° på B per grad positiv vipp."
         ],
         [
-          "1. Только запись. Держите окно вертикально. Ноль при первом срабатывании 1 из свободного положения. Отметьте горизонталь 0° и знаком + наклон, при котором B растёт.",
+          "1. Только запись. Держите окно вертикально. Начните с отпущенной кнопкой 1. На каждой метке ждите 2 с. Ноль — первая метка с нажатием в CSV. Отметьте горизонталь 0° и знаком + наклон, при котором B растёт.",
           "2. Отведите на 5°. Кнопка отпущена, изменение C −15°. Иначе стоп.",
           "3. Проверьте ±40° при 5° и 125°. Для каждой записи смотрите проекты.",
           "Шкала 5°, 65° прямо, 125° даёт α = −60°, 0°, +60°. Проверьте +5° по B на градус положительного наклона."
         ],
         [
-          "1. Nur aufzeichnen. Sensorfläche senkrecht halten. Erstes Schalten von 1 aus freier Lage als Null markieren. Waagerecht 0° markieren und + dort, wo B beim Kippen steigt.",
+          "1. Nur messen. Sensorfläche senkrecht halten. Mit freiem Taster 1 jede Marke 2 s halten. Null ist die erste gedrückte Marke in der CSV. Waagerecht 0° markieren und + dort, wo B beim Kippen steigt.",
           "2. 5° wegdrehen. 1 muss frei sein, C um 15° sinken. Sonst stoppen.",
           "3. ±40° bei 5° und 125° prüfen. Für jede Aufnahme Projekte folgen.",
           "5°, 65° geradeaus, 125° ergeben α = −60°, 0°, +60°. Je Grad positiver Neigung B +5° prüfen."

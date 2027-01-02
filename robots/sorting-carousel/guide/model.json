@@ -880,7 +880,7 @@
         "1. Power off. Turn three times loaded. Stop for rubbing or slip.\n2. Record only. Check the empty ID and C from 0 to 1 as drawn.\n3. Reset 0 from 11. Follow Projects. Stop if any number is wrong.",
         "1. Slå av. Drei tre runder med brikkene. Stopp ved gnissing eller glidning.\n2. Bare registrer. Sjekk tomkoden og C fra 0 til 1 som vist.\n3. Still 0 fra 11. Følg Prosjekter. Stopp ved feil nummer.",
         "1. Выключите питание. Трижды поверните с образцами. При трении или сдвиге стоп.\n2. Только запись. Проверьте пустой код и C от 0 к 1 по рисунку.\n3. Верните 0 от 11. Следуйте проектам. При ошибке номера остановитесь.",
-        "1. Stromlos drei Runden mit Proben drehen. Bei Reiben oder Schlupf stoppen.\n2. Nur aufzeichnen. Leerwert und C von 0 auf 1 wie gezeigt prüfen.\n3. Von 11 auf 0. Projekte folgen. Bei falscher Nummer stoppen."
+        "1. Stromlos drei Runden mit Proben drehen. Bei Reiben oder Schlupf stoppen.\n2. Nur messen. Leerwert und C von 0 auf 1 wie gezeigt prüfen.\n3. Von 11 auf 0. Projekte folgen. Bei falscher Nummer stoppen."
       ],
       "parts": "",
       "detail": 1
@@ -931,40 +931,40 @@
   ],
   "use": [
     [
-      "Turn three times by hand with samples fitted.",
-      "Drei tre runder for hånd med brikkene på.",
-      "Вручную сделайте три оборота с образцами.",
-      "Dreht mit Proben dreimal von Hand."
+      "Turn three times by hand with samples fitted. Record only · 3 Colour ID, C°. Read the CSV afterwards.",
+      "Drei tre runder for hånd med brikkene på. Bare registrer · 3 Fargekode, C°. Les CSV-fila etterpå.",
+      "Вручную сделайте три оборота с образцами. Только запись · 3 Код цвета, C°. Затем проверьте CSV.",
+      "Dreht mit Proben dreimal von Hand. Nur messen · 3 Farbcode, C°. Danach die CSV prüfen."
     ],
     [
-      "At the bottom choose Model files → D1.py → Open code. Select Run code and record.",
-      "Nederst velger dere Modellfiler → D1.py → Åpne kode. Velg Kjør kode og registrer.",
-      "Внизу выберите Файлы модели → D1.py → Открыть код. Запустите код с записью.",
-      "Unten Modelldateien → D1.py → Code öffnen wählen. Code ausführen und aufzeichnen."
+      "At the bottom open Model files → D1.py → Download raw file. In Studio choose Open code.",
+      "Velg Modellfiler nederst → D1.py → Download raw file. Velg Åpne kode i Studio.",
+      "Внизу выберите Файлы модели → D1.py → Download raw file. В Studio выберите Открыть код.",
+      "Unten Modelldateien → D1.py → Download raw file wählen. In Studio Code öffnen."
     ],
     [
-      "Use forsok = 1 for calibration. In Record only turn 0 to 1. Set fortegn = 1 for +90° or −1 for −90°. Enter empty ID 6 or 7 in tom. Check that twelve moves return to 0. Back stops.",
-      "Bruk forsok = 1 for kalibrering. Drei 0 til 1 med Bare registrer. Sett fortegn = 1 ved +90° eller −1 ved −90°. Skriv tomkoden 6 eller 7 i tom. Sjekk retur til 0 etter tolv trekk. Tilbake stopper.",
-      "Для калибровки forsok = 1. В режиме записи поверните 0 к 1. Задайте fortegn = 1 при +90° или −1 при −90°. В tom введите код пустого места 6 или 7. Через 12 ходов проверьте возврат к 0. Назад — стоп.",
-      "Zur Kalibrierung forsok = 1. Bei Nur aufzeichnen 0 auf 1 drehen. fortegn = 1 bei +90° oder −1 bei −90°. Leerwert 6 oder 7 in tom eintragen. Nach zwölf Zügen Rückkehr zu 0 prüfen. Zurück stoppt."
+      "Use forsok = 1 for calibration. In Record only turn 0 to 1. Set fortegn = 1 for +90° or −1 for −90°. Enter empty ID 6 or 7 in tom. Check that twelve moves return to 0. Back stops. forsok = 2 → hopp = 2, ganger = 6. forsok = 3 → rute = [2, 5]. Use sperre = -1 except for a blocked route (10).",
+      "Bruk forsok = 1 for kalibrering. Drei 0 til 1 med Bare registrer. Sett fortegn = 1 ved +90° eller −1 ved −90°. Skriv tomkoden 6 eller 7 i tom. Sjekk retur til 0 etter tolv trekk. Tilbake stopper. forsok = 2 → hopp = 2, ganger = 6. forsok = 3 → rute = [2, 5]. Bruk sperre = -1 unntatt ved sperret rute (10).",
+      "Для калибровки forsok = 1. В режиме записи поверните 0 к 1. Задайте fortegn = 1 при +90° или −1 при −90°. В tom введите код пустого места 6 или 7. Через 12 ходов проверьте возврат к 0. Назад — стоп. forsok = 2 → hopp = 2, ganger = 6. forsok = 3 → rute = [2, 5]. sperre = -1, при запрете места 10 ставьте 10.",
+      "Zur Kalibrierung forsok = 1. Bei Nur messen 0 auf 1 drehen. fortegn = 1 bei +90° oder −1 bei −90°. Leerwert 6 oder 7 in tom eintragen. Nach zwölf Zügen Rückkehr zu 0 prüfen. Zurück stoppt. forsok = 2 → hopp = 2, ganger = 6. forsok = 3 → rute = [2, 5]. sperre = -1, bei gesperrtem Platz 10 auf 10 setzen."
     ],
     [
-      "Turn the free sector out from under the sensor for taping. Approach zero from 11. Press Centre before 12 s and release by 14 s. Try hopp = 2 with ganger = 6. Set sperre = 10 only for the blocked route.",
-      "Drei feltet ut fra sensoren før teiping. Gå til null fra 11. Trykk midt før 12 s og slipp innen 14 s. Prøv hopp = 2 og ganger = 6. Bruk sperre = 10 bare for sperret rute.",
-      "Для крепления выведите сектор из-под датчика. Идите от 11 к 0. Нажмите центр до 12 с и отпустите до 14 с. Попробуйте hopp = 2 и ganger = 6. Для маршрута с запретом задайте sperre = 10.",
-      "Dreht das Feld zum Kleben unter dem Sensor hervor. Von 11 auf 0. Mitte vor 12 s drücken und bis 14 s loslassen. Testet hopp = 2 und ganger = 6. Nur für die gesperrte Route sperre = 10."
+      "Move the sector clear of the sensor before taping. Power off for changes. Log all 13 positions twice (0 to 0). Swap red at 0 and blue at 10 before round two. Approach 0 from 11. Press Centre by 12 s, release by 14 s. Back stops.",
+      "Drei feltet ut fra sensoren før teiping. Slå av før endringer. Noter alle 13 plasser to ganger (0 til 0). Bytt rødt på 0 og blått på 10 før andre runde. Still 0 fra 11. Trykk midt innen 12 s, slipp innen 14 s. Tilbake stopper.",
+      "Перед наклейкой выведите сектор из-под датчика. Меняйте детали при выключенном питании. Запишите по 13 позиций (от 0 до 0). Перед вторым кругом поменяйте красную на 0 и синюю на 10 местами. С 11 на 0. Центр за 12 с, отпустить за 14 с. Назад — стоп.",
+      "Feld zum Kleben unter dem Sensor hervordrehen. Vor Änderungen ausschalten. Zweimal alle 13 Plätze notieren (0 bis 0). Vor Runde zwei Rot auf 0 mit Blau auf 10 tauschen. Von 11 auf 0. Mitte bis 12 s drücken, bis 14 s loslassen. Zurück stoppt."
     ],
     [
-      "D1.py · 3 (ID) C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · events",
-      "D1.py · 3 (ID) C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · hendelser",
-      "D1.py · 3 (ID) C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · события",
-      "D1.py · 3 (ID) C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Ereignisse"
+      "D1.py · 3 Colour ID C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Record markers · After setup reselect all channels in Record data. Start with Run code and record.",
+      "D1.py · 3 Fargekode C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Registrer markører · Etter klargjøring velger dere alt på nytt i Registrer data. Start med Kjør kode og registrer.",
+      "D1.py · 3 Код цвета C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Записать метки · Перед каждым запуском заново выберите все настройки. Пуск — Запустить код и записать.",
+      "D1.py · 3 Farbcode C° place ready ferdig · 50 ms × 270 s · forsok 1/2/3 · Markierungen aufzeichnen · Vor jedem Lauf alles neu auswählen. Start mit Code starten und messen."
     ],
     [
-      "Save the full CSV. Repeat if readings are missing.",
-      "Lagre hele CSV-fila. Gjenta hvis avlesninger mangler.",
-      "Сохраните весь CSV. При пропусках повторите.",
-      "Speichert die ganze CSV-Datei. Bei Lücken wiederholen."
+      "Save each full CSV. Check the last two rows for v_ferdig = 1. Refresh → Save CSV.",
+      "Lagre hver CSV-fil i sin helhet. Sjekk v_ferdig = 1 på begge de siste radene. Oppdater → Lagre CSV.",
+      "Сохраните каждый CSV целиком. В двух последних строках проверьте v_ferdig = 1. Обновить → Сохранить CSV.",
+      "Jede CSV vollständig speichern. In den letzten beiden Zeilen v_ferdig = 1 prüfen. Aktualisieren → CSV speichern."
     ]
   ]
 }

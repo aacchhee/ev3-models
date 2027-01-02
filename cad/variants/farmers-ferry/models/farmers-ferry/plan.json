@@ -5809,22 +5809,22 @@
       ],
       "text": [
         [
-          "1. Print sheet 1 at 100%. Check the 50 mm bar.",
+          "1. Print templates.pdf sheet 1 at 100%. Check the 50 mm bar.",
           "2. Cut the white sleeve and both lips. Fold the wings back 90°.",
           "3. Cut the U from firm 2 mm foam. Leave the top open."
         ],
         [
-          "1. Skriv ut ark 1 i 100 %. Kontroller 50 mm-streken.",
+          "1. Skriv ut ark 1 i templates.pdf i 100 %. Kontroller 50 mm-streken.",
           "2. Klipp ut det hvite omslaget og begge listene. Brett vingene 90° bakover.",
           "3. Skjær U-en i fast 2 mm skum. La toppen stå åpen."
         ],
         [
-          "1. Печатайте лист 1 в масштабе 100 %. Проверьте отрезок 50 мм.",
+          "1. Печатайте лист 1 из templates.pdf в масштабе 100 %. Проверьте отрезок 50 мм.",
           "2. Вырежьте белую обёртку и две планки. Загните боковины назад на 90°.",
           "3. Вырежьте П-образную рамку из плотной пены 2 мм. Оставьте верх открытым."
         ],
         [
-          "1. Drucke Blatt 1 mit 100 %. Prüfe die 50-mm-Linie.",
+          "1. Drucke Blatt 1 aus templates.pdf mit 100 %. Prüfe die 50-mm-Linie.",
           "2. Schneide die weiße Hülle und beide Leisten aus. Falte die Flügel um 90° zurück.",
           "3. Schneide das U aus festem 2-mm-Schaum. Lass es oben offen."
         ]
@@ -6112,7 +6112,7 @@
           "3. При расхождении, трении или пропуске контакта остановитесь."
         ],
         [
-          "1. Nur aufzeichnen. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.",
+          "1. Nur messen. Von Hand hin und her rollen. 1 und 2 einzeln prüfen.",
           "2. Zu 1 steigen B und C um etwa 205° pro 100 mm. Fallen beide, mot_h = -1 setzen.",
           "3. Bei Abweichung, Reiben oder fehlendem Kontakt stoppen."
         ]
