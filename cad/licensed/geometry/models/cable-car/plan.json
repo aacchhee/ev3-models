@@ -1,0 +1,5780 @@
+{
+ "format": "lessons",
+ "reader": {
+  "name": "Cable Car",
+  "kit": "45544",
+  "lesson": "cable-car",
+  "ports": {
+   "A": "medium",
+   "1": "touch",
+   "3": "touch"
+  },
+  "optional": "",
+  "boxed": true,
+  "credit": [
+   "Our own design, checked in CAD, not built yet · Brick Studio · LDraw.org CC BY 2.0 / 4.0",
+   "Vår egen konstruksjon, kontrollert i CAD, ennå ikke bygd · Brick Studio · LDraw.org CC BY 2.0 / 4.0",
+   "Собственная конструкция, проверена в САПР, ещё не собрана · Brick Studio · LDraw.org CC BY 2.0 / 4.0",
+   "Eigene Konstruktion, in CAD geprüft, noch nicht gebaut · Brick Studio · LDraw.org CC BY 2.0 / 4.0"
+  ],
+  "use": [
+   [
+    "The EV3 rides a rope over a thick cushion and returns when switch 3 hits its stop.",
+    "EV3 kjører på et tau over en tykk pute og snur når bryter 3 treffer stopperen.",
+    "EV3 едет по канату над толстой подушкой и возвращается, когда кнопка 3 касается упора.",
+    "Der EV3 fährt am Seil über einem dicken Kissen und kehrt am Anschlag von Taster 3 um."
+   ],
+   [
+    "Core 45544 plus four 15L beams (32278) and six 5L beams (32316).",
+    "45544 pluss fire 15L-bjelker (32278) og seks 5L-bjelker (32316).",
+    "45544 и дополнительно четыре балки 15L (32278) и шесть балок 5L (32316).",
+    "45544 plus vier 15L-Träger (32278) und sechs 5L-Träger (32316)."
+   ],
+   [
+    "2 m span, thick cushion, two firm foam discs Ø140 mm, two safety cords, felt and a 1 kg test bag. Two 1.5 mm braided motor cords and three soft cable ties. Red dashes mark ties. Blue A, orange 1, green 3. Use folded card for a 3 mm spacer.",
+    "2 m spenn, tykk pute, to faste skumskiver Ø140 mm, to sikkerhetssnorer, filt og prøvepose på 1 kg. To flettede motorsnorer på 1,5 mm og tre myke kabelbånd. Røde streker viser bånd. Blå A, oransje 1, grønn 3. Brett kartong til 3 mm mellomlegg.",
+    "Пролёт 2 м, толстая подушка, два плотных поролоновых диска Ø140 мм, два страховочных шнура, фетр и мешок 1 кг. Два плетёных шнура 1,5 мм для мотора и три мягкие завязки для кабелей. Красный пунктир отмечает завязки. Синий A, оранжевый 1, зелёный 3. Сложите картон до толщины 3 мм.",
+    "2 m Spannweite, dickes Kissen, zwei feste Schaumstoffscheiben Ø140 mm, zwei Sicherungsschnüre, Filz und 1-kg-Prüfbeutel. Zwei geflochtene Motorschnüre (1,5 mm) und drei weiche Kabelbänder. Rot gestrichelt sind die Bänder. Blau A, Orange 1, Grün 3. Karton auf 3 mm falten."
+   ],
+   [
+    "You need a strong rope, 5 mm, fixed by an adult to two points that can't move. Use braided low-stretch polyester, 4.8–5.2 mm.",
+    "Du trenger et sterkt tau på 5 mm som en voksen fester mellom to faste punkter. Bruk flettet polyester med lite strekk, 4,8–5,2 mm.",
+    "Нужен прочный канат 5 мм, закреплённый взрослым между двумя неподвижными точками. Плетёный малорастяжимый полиэстер, 4,8–5,2 мм.",
+    "Ein Erwachsener befestigt ein starkes 5-mm-Seil an zwei unbeweglichen Punkten. Geflochtenes, dehnungsarmes Polyester, 4,8–5,2 mm."
+   ],
+   [
+    "At the bottom choose Model files → shuttle.py → Open code in Brick Studio.\nStart midway with both switches free. Press and release centre. Expect 3 then 1. Back stops immediately.",
+    "Velg Modellfiler → shuttle.py → Åpne kode i Brick Studio nederst.\nStart midt på med frie brytere. Trykk og slipp midtknappen. Først 3, så 1. Tilbake stopper straks.",
+    "Внизу выберите Файлы модели → shuttle.py → Открыть код в Brick Studio.\nНачните в центре со свободными кнопками. Нажмите и отпустите центр. Сначала 3, затем 1. Назад прерывает поездку.",
+    "Unten Modelldateien → shuttle.py → Code öffnen in Brick Studio wählen.\nMittig mit freien Tastern starten. Mitte drücken und loslassen. Erst 3, dann 1. Zurück bricht ab."
+   ]
+  ],
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "extra": [
+   [
+    "Change the batteries",
+    "Bytt batteriene",
+    "Замена батарей",
+    "Batterien wechseln"
+   ]
+  ],
+  "summary": [
+   "The EV3 rides a rope over a thick cushion and returns when switch 3 hits its stop.",
+   "EV3 kjører på et tau over en tykk pute og snur når bryter 3 treffer stopperen.",
+   "EV3 едет по канату над толстой подушкой и возвращается, когда кнопка 3 касается упора.",
+   "Der EV3 fährt am Seil über einem dicken Kissen und kehrt am Anschlag von Taster 3 um."
+  ],
+  "projects": [
+   "skyride-1",
+   "skyride-2",
+   "skyride-3"
+  ],
+  "power": [
+   "Charge the rechargeable pack in place. For six AA cells follow 122–123.",
+   "Lad batteripakken i vogna. For seks AA-batterier, følg 122–123.",
+   "Заряжайте аккумулятор на месте. Для шести батареек AA см. 122–123.",
+   "Akku im Wagen laden. Für sechs AA-Zellen siehe 122–123."
+  ]
+ },
+ "cover": {
+  "refs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   57,
+   58,
+   59,
+   60,
+   61,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   92,
+   93,
+   94,
+   95,
+   96,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   56,
+   62,
+   91,
+   97,
+   125,
+   126,
+   127,
+   128,
+   129,
+   143,
+   144,
+   145,
+   146,
+   134,
+   135,
+   136,
+   137,
+   138,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   185,
+   186,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   187,
+   188,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184
+  ],
+  "eye": [
+   1,
+   -0.5,
+   1.5
+  ]
+ },
+ "routes": {
+  "A": {
+   "from": 11,
+   "to": [
+    116,
+    "A"
+   ],
+   "cm": 35,
+   "points": [
+    [
+     100.0,
+     2.0,
+     -256.0
+    ],
+    [
+     100.0,
+     2.0,
+     -306.0
+    ],
+    [
+     171,
+     80,
+     -375
+    ],
+    [
+     210,
+     220,
+     -255
+    ],
+    [
+     205,
+     260,
+     -90
+    ],
+    [
+     194.0,
+     218.0,
+     57.0
+    ],
+    [
+     144.0,
+     218.0,
+     57.0
+    ]
+   ],
+   "colour": 901
+  },
+  "1": {
+   "from": 106,
+   "to": [
+    116,
+    "1"
+   ],
+   "cm": 35,
+   "points": [
+    [
+     -126.0,
+     86.0,
+     140.0
+    ],
+    [
+     -76.0,
+     86.0,
+     140.0
+    ],
+    [
+     -15,
+     15,
+     212
+    ],
+    [
+     -141,
+     -70,
+     205
+    ],
+    [
+     -207,
+     105,
+     182
+    ],
+    [
+     -194.0,
+     218.0,
+     57.0
+    ],
+    [
+     -144.0,
+     218.0,
+     57.0
+    ]
+   ],
+   "colour": 902
+  },
+  "3": {
+   "from": 115,
+   "to": [
+    116,
+    "3"
+   ],
+   "cm": 50,
+   "points": [
+    [
+     126.0,
+     86.0,
+     140.0
+    ],
+    [
+     76.0,
+     86.0,
+     140.0
+    ],
+    [
+     0,
+     85,
+     210
+    ],
+    [
+     -68,
+     85,
+     228
+    ],
+    [
+     -65,
+     170,
+     233
+    ],
+    [
+     56,
+     238,
+     232
+    ],
+    [
+     5,
+     320,
+     220
+    ],
+    [
+     -142,
+     337,
+     176
+    ],
+    [
+     -217,
+     342,
+     64
+    ],
+    [
+     -220,
+     318,
+     -55
+    ],
+    [
+     -194,
+     218,
+     -19
+    ],
+    [
+     -144,
+     218,
+     -19
+    ]
+   ],
+   "colour": 904
+  }
+ },
+ "source": "model.ldr",
+ "steps": [
+  {
+   "id": "fit-1",
+   "refs": [
+    1,
+    2
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [],
+   "text": [
+    [
+     "Lay two 15L rails parallel, two holes apart."
+    ],
+    [
+     "Legg to 15L-bjelker parallelt med to hulls avstand."
+    ],
+    [
+     "Положите две балки 15L параллельно через два шага."
+    ],
+    [
+     "Lege zwei 15L-Träger parallel mit zwei Lochabständen."
+    ]
+   ],
+   "chapter": [
+    "Drive",
+    "Drift",
+    "Привод",
+    "Antrieb"
+   ]
+  },
+  {
+   "id": "fit-3",
+   "refs": [
+    3,
+    4
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      3
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      4
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-5",
+   "refs": [
+    5,
+    6
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      5
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      6
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-7",
+   "refs": [
+    7,
+    8
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      7
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      8
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit the frames with one row above the rails."
+    ],
+    [
+     "La én rad stikke opp over bjelkene."
+    ],
+    [
+     "Оставьте один ряд над балками."
+    ],
+    [
+     "Lass eine Reihe oben überstehen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-9",
+   "refs": [
+    9,
+    10
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      9
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      10
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-11",
+   "refs": [
+    11
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      11
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Upper rear 15L, count from motor end. Pass 1.5 mm braided cord out through 1 and 6 above the shaft.",
+     "Fit A from behind. Support until 55. Pass a second cord through the top hole nearest the socket."
+    ],
+    [
+     "Øvre bakre 15L, tell fra motorenden. Tre 1,5 mm flettet snor ut gjennom 1 og 6 over akselen.",
+     "Sett A inn bakfra. Støtt til 55. Tre en ny snor gjennom øvre hull nærmest kontakten."
+    ],
+    [
+     "На верхней задней 15L считайте от мотора. Выведите плетёный шнур 1,5 мм через 1 и 6 над осью.",
+     "Вставьте A сзади. Держите до шага 55. Второй шнур проденьте в верхнее отверстие ближе к разъёму."
+    ],
+    [
+     "Am oberen hinteren 15L vom Motorende zählen. Geflochtene Schnur (1,5 mm) über der Achse durch 1 und 6 nach außen führen.",
+     "A hinten aufsetzen. Bis 55 stützen. Zweite Schnur durch das obere Loch nahe der Buchse führen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-12",
+   "refs": [
+    12
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      12
+     ],
+     [
+      0.0,
+      0.0,
+      170.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push 8L into A from the front. Leave 47.8 mm clear. Pin 66 locks it."
+    ],
+    [
+     "Skyv 8L forfra inn i A. La 47,8 mm stå ut. Lås i 66."
+    ],
+    [
+     "Вставьте 8L спереди в A. Оставьте 47,8 мм. Фиксация на шаге 66."
+    ],
+    [
+     "8L von vorn in A schieben. 47,8 mm frei lassen. Sicherung in 66."
+    ]
+   ]
+  },
+  {
+   "id": "fit-13",
+   "refs": [
+    13
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      13
+     ],
+     [
+      0.0,
+      0.0,
+      170.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "7L flush behind. Support this axle until 26 and 62. Support the drive axle until 66."
+    ],
+    [
+     "7L i flukt bak. Støtt denne akselen til 26 og 62. Støtt drivakselen til 66."
+    ],
+    [
+     "Ось 7L заподлицо сзади. Поддерживайте её до шагов 26 и 62, ведущую ось до 66."
+    ],
+    [
+     "7L hinten bündig. Diese Achse bis 26 und 62 stützen. Antriebsachse bis 66 stützen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-14",
+   "refs": [
+    14,
+    15
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      14
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      15
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Slide rims on from the front. Leave 14.6 mm to each front tip and 6.8 mm to the rear rail."
+    ],
+    [
+     "Skyv på felgene forfra. La det være 14,6 mm til fremre spiss og 6,8 mm til bakbjelken."
+    ],
+    [
+     "Наденьте обода спереди. До переднего конца 14,6 мм, до задней балки 6,8 мм."
+    ],
+    [
+     "Felgen von vorn aufschieben. Zur vorderen Spitze 14,6 mm, zum hinteren Träger 6,8 mm lassen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-16",
+   "refs": [
+    16,
+    17
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      16
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      17
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Stretch each tyre over its rim."
+    ],
+    [
+     "Tre dekkene over felgene."
+    ],
+    [
+     "Натяните шины на обода."
+    ],
+    [
+     "Ziehe die Reifen auf die Felgen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-18",
+   "refs": [
+    18,
+    19
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      18
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      19
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-20",
+   "refs": [
+    20,
+    21
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      20
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      21
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-22",
+   "refs": [
+    22,
+    23
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      22
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      23
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Slide the front rails on. Spin both wheels."
+    ],
+    [
+     "Sett på bjelkene foran. Drei hjulene."
+    ],
+    [
+     "Наденьте передние балки. Прокрутите колёса."
+    ],
+    [
+     "Vordere Träger aufsetzen. Beide Räder drehen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-24",
+   "refs": [
+    24
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      24
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Support the rear lower rail flat until 21 and 23."
+    ],
+    [
+     "Støtt den bakre nedre bjelken flatt til 21 og 23."
+    ],
+    [
+     "Поддерживайте заднюю нижнюю балку горизонтально до шагов 21 и 23."
+    ],
+    [
+     "Unteren hinteren Träger bis 21 und 23 waagerecht stützen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-25",
+   "refs": [
+    25
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      25
+     ],
+     [
+      0.0,
+      0.0,
+      170.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Insert 7L flush at rear. Hold until 47 and 69."
+    ],
+    [
+     "Skyv 7L i flukt bak. Hold til 47 og 69."
+    ],
+    [
+     "Вставьте 7L заподлицо сзади. Держите до 47 и 69."
+    ],
+    [
+     "7L hinten bündig einsetzen. Bis 47 und 69 halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-26",
+   "refs": [
+    26,
+    27
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      26
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      27
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-28",
+   "refs": [
+    28,
+    29
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      28
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      29
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Slide both rollers against the bushes."
+    ],
+    [
+     "Skyv trinsene mot bøssingene."
+    ],
+    [
+     "Прижмите оба ролика к втулкам."
+    ],
+    [
+     "Schiebe beide Rollen bis an die Buchsen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-30",
+   "refs": [
+    30,
+    31
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      30
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      31
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-32",
+   "refs": [
+    32
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      32
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit the front lower rail. Support it flat until 57 and 59."
+    ],
+    [
+     "Sett på fremre nedre bjelke. Støtt den flatt til 57 og 59."
+    ],
+    [
+     "Установите переднюю нижнюю балку. Поддерживайте горизонтально до шагов 57 и 59."
+    ],
+    [
+     "Unteren vorderen Träger aufstecken. Bis 57 und 59 waagerecht stützen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-33",
+   "refs": [
+    33,
+    34,
+    35
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      33
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      34
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      35
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-36",
+   "refs": [
+    36
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      36
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-37",
+   "refs": [
+    37,
+    38,
+    39
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      37
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      38
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      39
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-40",
+   "refs": [
+    40
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      40
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-41",
+   "refs": [
+    41,
+    42
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      41
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      42
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra baksiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте сзади.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von hinten einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-43",
+   "refs": [
+    43
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      43
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-44",
+   "refs": [
+    44
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      44
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "This pin blocks the axle end."
+    ],
+    [
+     "Denne pinnen sperrer akselen."
+    ],
+    [
+     "Штифт закрывает торец оси."
+    ],
+    [
+     "Dieser Stift sperrt das Achsende."
+    ]
+   ]
+  },
+  {
+   "id": "fit-45",
+   "refs": [
+    45
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      45
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "idler-bar",
+   "refs": [
+    151
+   ],
+   "text": [
+    [
+     "Start a separate 5L bar. Holes face up."
+    ],
+    [
+     "Begynn med en løs 5L. Hullene opp."
+    ],
+    [
+     "Возьмите отдельную балку 5L отверстиями вверх."
+    ],
+    [
+     "Mit einem losen 5L beginnen. Löcher nach oben."
+    ]
+   ],
+   "eye": [
+    -1,
+    -0.85,
+    1.25
+   ],
+   "pull": [],
+   "only": []
+  },
+  {
+   "id": "idler-keys",
+   "refs": [
+    152,
+    153
+   ],
+   "text": [
+    [
+     "From below, blue pins in both ends. Crosses point down."
+    ],
+    [
+     "Blå pinner nedenfra i endene. Kryss ned."
+    ],
+    [
+     "Снизу вставьте синие штифты по краям. Кресты вниз."
+    ],
+    [
+     "Blaue Stifte von unten in die Enden. Kreuze nach unten."
+    ]
+   ],
+   "eye": [
+    -1,
+    0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      152,
+      153
+     ],
+     [
+      0,
+      72,
+      0
+     ]
+    ]
+   ],
+   "only": [
+    151
+   ]
+  },
+  {
+   "id": "idler-arms",
+   "refs": [
+    154,
+    155
+   ],
+   "text": [
+    [
+     "Press both black blocks onto the crosses. Point both arms the same way."
+    ],
+    [
+     "Trykk begge svarte klosser på kryssene. Begge armer samme vei."
+    ],
+    [
+     "Наденьте оба чёрных блока на кресты. Оба плеча в одну сторону."
+    ],
+    [
+     "Beide schwarzen Blöcke auf die Kreuze drücken. Beide Arme gleich ausrichten."
+    ]
+   ],
+   "eye": [
+    -1,
+    0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      154,
+      155
+     ],
+     [
+      0,
+      72,
+      0
+     ]
+    ]
+   ],
+   "only": [
+    151,
+    152,
+    153
+   ]
+  },
+  {
+   "id": "idler-spindles",
+   "refs": [
+    156,
+    157
+   ],
+   "text": [
+    [
+     "Tan pins from above in holes 2 and 4. Crosses up. Check free rotation."
+    ],
+    [
+     "Lysebrune pinner ovenfra i hull 2 og 4. Kryss opp. Sjekk fri rotasjon."
+    ],
+    [
+     "Бежевые штифты сверху в отверстия 2 и 4. Кресты вверх. Проверьте вращение."
+    ],
+    [
+     "Beige Stifte von oben in Loch 2 und 4. Kreuze nach oben. Freilauf prüfen."
+    ]
+   ],
+   "eye": [
+    -1,
+    -0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      156,
+      157
+     ],
+     [
+      0,
+      -72,
+      0
+     ]
+    ]
+   ],
+   "only": [
+    151,
+    152,
+    153,
+    154,
+    155
+   ]
+  },
+  {
+   "id": "idler-wheels",
+   "refs": [
+    185,
+    186
+   ],
+   "text": [
+    [
+     "Fit one red 1L bush (3713) fully onto each tan cross.",
+     "Spin each roller. Stop if it drags or lifts."
+    ],
+    [
+     "Trykk én rød 1L-bøssing (3713) helt inn på hvert beige kryss.",
+     "Drei hver rull. Stopp hvis den går tregt eller løfter seg."
+    ],
+    [
+     "До конца наденьте по одной красной втулке 1L (3713) на каждый бежевый крест.",
+     "Прокрутите оба ролика по очереди. Остановитесь, если ролик заедает или поднимается."
+    ],
+    [
+     "Je eine rote 1L-Buchse (3713) ganz auf jedes beige Kreuz schieben.",
+     "Jede Rolle drehen. Bei Widerstand oder Abheben stoppen."
+    ]
+   ],
+   "eye": [
+    -1,
+    -0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      185,
+      186
+     ],
+     [
+      0,
+      -72,
+      0
+     ]
+    ]
+   ],
+   "only": [
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ]
+  },
+  {
+   "id": "idler-join",
+   "refs": [],
+   "text": [
+    [
+     "Free wheel end.",
+     "Slide between the lowest rails. Rollers up, arms in. Hold until secured.",
+     "The two arm holes must line up with the last two rail holes on each side."
+    ],
+    [
+     "Ved løpehjulet.",
+     "Skyv inn mellom de nederste bjelkene. Ruller opp, armer inn. Hold fast.",
+     "Hullene i armene skal treffe de to siste hullene i hver bjelke."
+    ],
+    [
+     "У свободного колеса.",
+     "Вдвиньте между нижними балками. Ролики вверх, плечи внутрь. Удерживайте.",
+     "Совместите отверстия плеч с двумя крайними отверстиями каждой балки."
+    ],
+    [
+     "Am Laufrad.",
+     "Zwischen die untersten Träger schieben. Rollen oben, Arme innen. Bis zur Befestigung halten.",
+     "Armlöcher an den beiden letzten Löchern jedes Trägers ausrichten."
+    ]
+   ],
+   "eye": [
+    -1,
+    -0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      185,
+      186
+     ],
+     [
+      -100,
+      0,
+      0
+     ]
+    ]
+   ],
+   "join": [
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    185,
+    186
+   ]
+  },
+  {
+   "id": "lock-rear",
+   "refs": [
+    160,
+    161
+   ],
+   "text": [
+    [
+     "Push both red heads flush from outside through rail and arm."
+    ],
+    [
+     "Trykk begge røde pinner utenfra gjennom bjelke og arm til hodet ligger an."
+    ],
+    [
+     "Вставьте два красных штифта снаружи через балку и плечо до упора."
+    ],
+    [
+     "Beide roten Stifte von außen durch Träger und Arm bis zum Kopf drücken."
+    ]
+   ],
+   "eye": [
+    -1,
+    0.75,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      160,
+      161
+     ],
+     [
+      0,
+      0,
+      -75
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "lock-front",
+   "refs": [
+    162,
+    163
+   ],
+   "text": [
+    [
+     "Push both red heads flush from outside through rail and arm."
+    ],
+    [
+     "Trykk begge røde pinner utenfra gjennom bjelke og arm til hodet ligger an."
+    ],
+    [
+     "Вставьте два красных штифта снаружи через балку и плечо до упора."
+    ],
+    [
+     "Beide roten Stifte von außen durch Träger und Arm bis zum Kopf drücken."
+    ]
+   ],
+   "eye": [
+    -1,
+    0.75,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      162,
+      163
+     ],
+     [
+      0,
+      0,
+      75
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "drive-bar",
+   "refs": [
+    164
+   ],
+   "text": [
+    [
+     "Start a separate 5L bar. Holes face up."
+    ],
+    [
+     "Begynn med en løs 5L. Hullene opp."
+    ],
+    [
+     "Возьмите отдельную балку 5L отверстиями вверх."
+    ],
+    [
+     "Mit einem losen 5L beginnen. Löcher nach oben."
+    ]
+   ],
+   "eye": [
+    1,
+    -0.85,
+    1.25
+   ],
+   "pull": [],
+   "only": []
+  },
+  {
+   "id": "drive-keys",
+   "refs": [
+    165,
+    166
+   ],
+   "text": [
+    [
+     "From below, blue pins in both ends. Crosses point down."
+    ],
+    [
+     "Blå pinner nedenfra i endene. Kryss ned."
+    ],
+    [
+     "Снизу вставьте синие штифты по краям. Кресты вниз."
+    ],
+    [
+     "Blaue Stifte von unten in die Enden. Kreuze nach unten."
+    ]
+   ],
+   "eye": [
+    1,
+    0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      165,
+      166
+     ],
+     [
+      0,
+      72,
+      0
+     ]
+    ]
+   ],
+   "only": [
+    164
+   ]
+  },
+  {
+   "id": "drive-arms",
+   "refs": [
+    167,
+    168
+   ],
+   "text": [
+    [
+     "Press both black blocks onto the crosses. Point both arms the same way."
+    ],
+    [
+     "Trykk begge svarte klosser på kryssene. Begge armer samme vei."
+    ],
+    [
+     "Наденьте оба чёрных блока на кресты. Оба плеча в одну сторону."
+    ],
+    [
+     "Beide schwarzen Blöcke auf die Kreuze drücken. Beide Arme gleich ausrichten."
+    ]
+   ],
+   "eye": [
+    1,
+    0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      167,
+      168
+     ],
+     [
+      0,
+      72,
+      0
+     ]
+    ]
+   ],
+   "only": [
+    164,
+    165,
+    166
+   ]
+  },
+  {
+   "id": "drive-spindles",
+   "refs": [
+    169,
+    170
+   ],
+   "text": [
+    [
+     "Tan pins from above in holes 2 and 4. Crosses up. Check free rotation."
+    ],
+    [
+     "Lysebrune pinner ovenfra i hull 2 og 4. Kryss opp. Sjekk fri rotasjon."
+    ],
+    [
+     "Бежевые штифты сверху в отверстия 2 и 4. Кресты вверх. Проверьте вращение."
+    ],
+    [
+     "Beige Stifte von oben in Loch 2 und 4. Kreuze nach oben. Freilauf prüfen."
+    ]
+   ],
+   "eye": [
+    1,
+    -0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      169,
+      170
+     ],
+     [
+      0,
+      -72,
+      0
+     ]
+    ]
+   ],
+   "only": [
+    164,
+    165,
+    166,
+    167,
+    168
+   ]
+  },
+  {
+   "id": "drive-wheels",
+   "refs": [
+    187,
+    188
+   ],
+   "text": [
+    [
+     "Fit one red 1L bush (3713) fully onto each tan cross.",
+     "Spin each roller. Stop if it drags or lifts."
+    ],
+    [
+     "Trykk én rød 1L-bøssing (3713) helt inn på hvert beige kryss.",
+     "Drei hver rull. Stopp hvis den går tregt eller løfter seg."
+    ],
+    [
+     "До конца наденьте по одной красной втулке 1L (3713) на каждый бежевый крест.",
+     "Прокрутите оба ролика по очереди. Остановитесь, если ролик заедает или поднимается."
+    ],
+    [
+     "Je eine rote 1L-Buchse (3713) ganz auf jedes beige Kreuz schieben.",
+     "Jede Rolle drehen. Bei Widerstand oder Abheben stoppen."
+    ]
+   ],
+   "eye": [
+    1,
+    -0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      187,
+      188
+     ],
+     [
+      0,
+      -72,
+      0
+     ]
+    ]
+   ],
+   "only": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170
+   ]
+  },
+  {
+   "id": "drive-join",
+   "refs": [],
+   "text": [
+    [
+     "Motor end.",
+     "Slide between the lowest rails. Rollers up, arms in. Hold until secured.",
+     "The two arm holes must line up with the last two rail holes on each side."
+    ],
+    [
+     "Ved motoren.",
+     "Skyv inn mellom de nederste bjelkene. Ruller opp, armer inn. Hold fast.",
+     "Hullene i armene skal treffe de to siste hullene i hver bjelke."
+    ],
+    [
+     "У мотора.",
+     "Вдвиньте между нижними балками. Ролики вверх, плечи внутрь. Удерживайте.",
+     "Совместите отверстия плеч с двумя крайними отверстиями каждой балки."
+    ],
+    [
+     "Am Motor.",
+     "Zwischen die untersten Träger schieben. Rollen oben, Arme innen. Bis zur Befestigung halten.",
+     "Armlöcher an den beiden letzten Löchern jedes Trägers ausrichten."
+    ]
+   ],
+   "eye": [
+    1,
+    -0.85,
+    1.25
+   ],
+   "pull": [
+    [
+     [
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      187,
+      188
+     ],
+     [
+      100,
+      0,
+      0
+     ]
+    ]
+   ],
+   "join": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    187,
+    188
+   ]
+  },
+  {
+   "id": "rail-shafts-28",
+   "refs": [
+    173,
+    174
+   ],
+   "text": [
+    [
+     "Feed both 5L axles through the rail. Stop flush with the inside of the black arm. Leave 24 mm outside."
+    ],
+    [
+     "Før begge 5L-aksler gjennom bjelken. Stopp i flukt med innsiden av den svarte armen. La 24 mm stå ut."
+    ],
+    [
+     "Вставьте обе оси 5L через балку заподлицо с внутренней гранью чёрного плеча. Снаружи оставьте 24 мм."
+    ],
+    [
+     "Beide 5L-Achsen durch den Träger bis zur Innenfläche des schwarzen Arms schieben. Außen 24 mm stehen lassen."
+    ]
+   ],
+   "eye": [
+    1,
+    0.7,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      173,
+      174
+     ],
+     [
+      0,
+      0,
+      -115
+     ]
+    ]
+   ],
+   "offsets": [
+    [
+     [
+      173,
+      174
+     ],
+     [
+      0,
+      0,
+      -10
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "inner-stops-28",
+   "refs": [
+    175,
+    176
+   ],
+   "text": [
+    [
+     "Lift one yellow half bush from below against the arm. Align its cross with the axle.",
+     "Push the axle in 4 mm. Repeat for the second. Leave 20 mm outside.",
+     "Support both pairs until locked at 49 and 71."
+    ],
+    [
+     "Løft én gul halvbøssing nedenfra mot armen. Rett krysset inn mot akselen.",
+     "Skyv akselen 4 mm inn. Gjenta med den andre. La 20 mm stå ut.",
+     "Støtt begge par til de låses i 49 og 71."
+    ],
+    [
+     "Поднимите жёлтую полувтулку снизу к плечу. Совместите крест с осью.",
+     "Вдвиньте ось на 4 мм. Повторите со второй. Снаружи оставьте 20 мм.",
+     "Поддерживайте обе пары до фиксации на шагах 49 и 71."
+    ],
+    [
+     "Eine gelbe Halbbuchse von unten an den Arm heben. Kreuz zur Achse ausrichten.",
+     "Achse 4 mm einschieben. Bei der zweiten wiederholen. Außen 20 mm stehen lassen.",
+     "Beide Paare bis zur Sicherung in 49 und 71 stützen."
+    ]
+   ],
+   "eye": [
+    0.65,
+    1.3,
+    0.85
+   ],
+   "pull": [
+    [
+     [
+      175,
+      176
+     ],
+     [
+      0,
+      80,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "rail-shafts-50",
+   "refs": [
+    177,
+    178
+   ],
+   "text": [
+    [
+     "Feed both 5L axles through the rail. Stop flush with the inside of the black arm. Leave 24 mm outside."
+    ],
+    [
+     "Før begge 5L-aksler gjennom bjelken. Stopp i flukt med innsiden av den svarte armen. La 24 mm stå ut."
+    ],
+    [
+     "Вставьте обе оси 5L через балку заподлицо с внутренней гранью чёрного плеча. Снаружи оставьте 24 мм."
+    ],
+    [
+     "Beide 5L-Achsen durch den Träger bis zur Innenfläche des schwarzen Arms schieben. Außen 24 mm stehen lassen."
+    ]
+   ],
+   "eye": [
+    1,
+    0.7,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      177,
+      178
+     ],
+     [
+      0,
+      0,
+      115
+     ]
+    ]
+   ],
+   "offsets": [
+    [
+     [
+      177,
+      178
+     ],
+     [
+      0,
+      0,
+      10
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "inner-stops-50",
+   "refs": [
+    179,
+    180
+   ],
+   "text": [
+    [
+     "Lift one yellow half bush from below against the arm. Align its cross with the axle.",
+     "Push the axle in 4 mm. Repeat for the second. Leave 20 mm outside.",
+     "Support both pairs until locked at 49 and 71."
+    ],
+    [
+     "Løft én gul halvbøssing nedenfra mot armen. Rett krysset inn mot akselen.",
+     "Skyv akselen 4 mm inn. Gjenta med den andre. La 20 mm stå ut.",
+     "Støtt begge par til de låses i 49 og 71."
+    ],
+    [
+     "Поднимите жёлтую полувтулку снизу к плечу. Совместите крест с осью.",
+     "Вдвиньте ось на 4 мм. Повторите со второй. Снаружи оставьте 20 мм.",
+     "Поддерживайте обе пары до фиксации на шагах 49 и 71."
+    ],
+    [
+     "Eine gelbe Halbbuchse von unten an den Arm heben. Kreuz zur Achse ausrichten.",
+     "Achse 4 mm einschieben. Bei der zweiten wiederholen. Außen 20 mm stehen lassen.",
+     "Beide Paare bis zur Sicherung in 49 und 71 stützen."
+    ]
+   ],
+   "eye": [
+    0.65,
+    1.3,
+    -0.85
+   ],
+   "pull": [
+    [
+     [
+      179,
+      180
+     ],
+     [
+      0,
+      80,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fit-48",
+   "refs": [
+    48
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      48
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-49",
+   "refs": [
+    49
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      49
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Lock the roller axle."
+    ],
+    [
+     "Lås trinseakselen."
+    ],
+    [
+     "Зафиксируйте ось ролика."
+    ],
+    [
+     "Sichere die Rollenachse."
+    ]
+   ]
+  },
+  {
+   "id": "fit-50",
+   "refs": [
+    50
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      50
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "outer-stops-31",
+   "refs": [
+    181,
+    182
+   ],
+   "text": [
+    [
+     "Fit both outer half bushes flush. Check the axle cannot slide."
+    ],
+    [
+     "Sett på begge ytre halvbøssinger. Sjekk at akslene ikke glir."
+    ],
+    [
+     "Поставьте обе наружные полувтулки заподлицо. Оси не должны сдвигаться."
+    ],
+    [
+     "Beide äußeren Halbbuchsen bündig aufsetzen. Achsen dürfen nicht rutschen."
+    ]
+   ],
+   "eye": [
+    1,
+    0.6,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      181,
+      182
+     ],
+     [
+      0,
+      0,
+      -55
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fit-51",
+   "refs": [
+    51,
+    52
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      51
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      52
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra baksiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте сзади.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von hinten einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-53",
+   "refs": [
+    53
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      53
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-54",
+   "refs": [
+    54,
+    55
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      54
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      55
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-57",
+   "refs": [
+    57,
+    58
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      57
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      58
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "From behind, below A. Black pin above, blue below. Count 4 from the motor end.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Bakfra under A. Svart pinne øverst, blå nederst. Tell 4 fra motorenden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Сзади под A. Чёрный штифт сверху, синий снизу. Отсчитайте 4 от края у мотора.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von hinten unter A. Schwarz oben, blau unten. Vom Motorende bis 4 zählen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-59",
+   "refs": [
+    59
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      59
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "From behind, fit the ends of the 5L over both pins. One blue length stays out."
+    ],
+    [
+     "Bakfra, sett endene på 5L over begge pinnene. Én blå lengde stikker ut."
+    ],
+    [
+     "Сзади наденьте края 5L на штифты. Синий выступает на одно деление."
+    ],
+    [
+     "Von hinten beide Enden des 5L auf die Stifte stecken. Blau steht eine Länge vor."
+    ]
+   ]
+  },
+  {
+   "id": "fit-60",
+   "refs": [
+    60,
+    61
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      60
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      61
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit both pins from behind. Tie the red ends snugly under A, 28 mm from the rail.",
+     "Tie the green ends tightly around that knot. Keep axle, tyre and socket free.",
+     "Tug down and towards rail. Stop for sag or slip."
+    ],
+    [
+     "Sett i begge pinnene bakfra. Knyt de røde endene stramt under A, 28 mm fra bjelken.",
+     "Knyt de grønne endene stramt rundt knuten. Hold aksel, dekk og kontakt fri.",
+     "Trekk ned og mot bjelken. Stopp ved sig eller glidning."
+    ],
+    [
+     "Вставьте оба штифта сзади. Туго свяжите красные концы под A в 28 мм от балки.",
+     "Затяните зелёные концы вокруг узла. Не заденьте ось, шину и разъём.",
+     "Потяните вниз и к балке. При провисании или сдвиге остановитесь."
+    ],
+    [
+     "Beide Stifte von hinten einsetzen. Rote Enden 28 mm vom Träger straff unter A verknoten.",
+     "Grüne Enden fest um den Knoten binden. Achse, Reifen und Buchse frei halten.",
+     "Nach unten und zum Träger ziehen. Bei Absinken oder Verrutschen anhalten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-63",
+   "refs": [
+    63,
+    64,
+    65
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      63
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      64
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      65
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-66",
+   "refs": [
+    66
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      66
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-67",
+   "refs": [
+    67,
+    68,
+    69
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      67
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      68
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      69
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-70",
+   "refs": [
+    70
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      70
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-71",
+   "refs": [
+    71,
+    72
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      71
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      72
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra forsiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте спереди.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von vorne einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-73",
+   "refs": [
+    73
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      73
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-74",
+   "refs": [
+    74
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      74
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "This pin blocks the axle end."
+    ],
+    [
+     "Denne pinnen sperrer akselen."
+    ],
+    [
+     "Штифт закрывает торец оси."
+    ],
+    [
+     "Dieser Stift sperrt das Achsende."
+    ]
+   ]
+  },
+  {
+   "id": "fit-75",
+   "refs": [
+    75
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      75
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-76",
+   "refs": [
+    76,
+    77
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      76
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      77
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra forsiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте спереди.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von vorne einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-78",
+   "refs": [
+    78
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      78
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-79",
+   "refs": [
+    79
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      79
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "This pin blocks the axle end."
+    ],
+    [
+     "Denne pinnen sperrer akselen."
+    ],
+    [
+     "Штифт закрывает торец оси."
+    ],
+    [
+     "Dieser Stift sperrt das Achsende."
+    ]
+   ]
+  },
+  {
+   "id": "fit-80",
+   "refs": [
+    80
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      80
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-83",
+   "refs": [
+    83
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      83
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-84",
+   "refs": [
+    84
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      84
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Lock the roller axle."
+    ],
+    [
+     "Lås trinseakselen."
+    ],
+    [
+     "Зафиксируйте ось ролика."
+    ],
+    [
+     "Sichere die Rollenachse."
+    ]
+   ]
+  },
+  {
+   "id": "fit-85",
+   "refs": [
+    85
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      85
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "outer-stops-53",
+   "refs": [
+    183,
+    184
+   ],
+   "text": [
+    [
+     "Fit both outer half bushes flush. Check the axle cannot slide.",
+     "Turn both tyres and all four side rollers by hand. Rubbing? Seat the tyre fully on its rim and press the frame pins home. Check both bars stay square."
+    ],
+    [
+     "Sett på begge ytre halvbøssinger. Sjekk at akslene ikke glir.",
+     "Drei dekkene og alle fire siderullene for hånd. Gnisser det? Trykk dekket helt på felgen og rammepinnene helt inn. Begge tverrbjelker må sitte rett."
+    ],
+    [
+     "Поставьте обе наружные полувтулки заподлицо. Оси не должны сдвигаться.",
+     "Прокрутите обе шины и четыре боковых ролика вручную. Трётся? Наденьте шину на обод до конца и дожмите штифты рамы. Обе поперечины должны стоять ровно."
+    ],
+    [
+     "Beide äußeren Halbbuchsen bündig aufsetzen. Achsen dürfen nicht rutschen.",
+     "Beide Reifen und alle vier Seitenrollen von Hand drehen. Reibt etwas? Reifen ganz auf die Felge und Rahmenpins ganz hineindrücken. Querträger müssen gerade sitzen."
+    ]
+   ],
+   "eye": [
+    1,
+    0.6,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      183,
+      184
+     ],
+     [
+      0,
+      0,
+      55
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fit-86",
+   "refs": [
+    86,
+    87
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      86
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      87
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra forsiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте спереди.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von vorne einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-88",
+   "refs": [
+    88
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      88
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-89",
+   "refs": [
+    89,
+    90
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      89
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      90
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-92",
+   "refs": [
+    92,
+    93
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      92
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      93
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra forsiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте спереди.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von vorne einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-94",
+   "refs": [
+    94
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      94
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-95",
+   "refs": [
+    95,
+    96
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      95
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      96
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-98",
+   "refs": [
+    98,
+    99
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      98
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      99
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra forsiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте спереди.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von vorne einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-100",
+   "refs": [
+    100
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      100
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-101",
+   "refs": [
+    101
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      101
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-102",
+   "refs": [
+    102
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      102
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-103",
+   "refs": [
+    103,
+    104
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      103
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      104
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra forsiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте спереди.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von vorne einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-105",
+   "refs": [
+    105
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      105
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-106",
+   "refs": [
+    106
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      106
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Red button outwards. Fit from the front."
+    ],
+    [
+     "Rød knapp utover. Sett inn forfra."
+    ],
+    [
+     "Красная кнопка наружу. Наденьте спереди."
+    ],
+    [
+     "Rote Taste nach außen. Von vorn aufstecken."
+    ]
+   ]
+  },
+  {
+   "id": "fit-107",
+   "refs": [
+    107,
+    108
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      107
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      108
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra forsiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте спереди.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von vorne einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-109",
+   "refs": [
+    109
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      109
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-110",
+   "refs": [
+    110
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      110
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-111",
+   "refs": [
+    111
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      111
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-112",
+   "refs": [
+    112,
+    113
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      112
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      113
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front.",
+     "Blue pin, short end first. Hold until the next beam."
+    ],
+    [
+     "Sett inn fra forsiden.",
+     "Blå pinne, kort ende først. Hold til neste bjelke."
+    ],
+    [
+     "Вставьте спереди.",
+     "Синий штифт коротким концом вперёд. Держите до следующей балки."
+    ],
+    [
+     "Von vorne einsetzen.",
+     "Blauen Stift mit kurzem Ende zuerst einführen. Bis zum nächsten Träger halten."
+    ]
+   ]
+  },
+  {
+   "id": "fit-114",
+   "refs": [
+    114
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      114
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-115",
+   "refs": [
+    115
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      115
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Red button outwards. Fit from the front."
+    ],
+    [
+     "Rød knapp utover. Sett inn forfra."
+    ],
+    [
+     "Красная кнопка наружу. Наденьте спереди."
+    ],
+    [
+     "Rote Taste nach außen. Von vorn aufstecken."
+    ]
+   ]
+  },
+  {
+   "id": "fit-116",
+   "refs": [
+    116
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      116
+     ],
+     [
+      90.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit the rechargeable pack or six AA cells.",
+     "Support the EV3 through all four posts (97–100) and both seats until the check at 112."
+    ],
+    [
+     "Sett inn batteripakken eller seks AA-batterier.",
+     "Støtt EV3 gjennom alle fire stolpene (97–100) og begge setene til kontrollen i 112."
+    ],
+    [
+     "Установите аккумулятор или шесть батареек AA.",
+     "Поддерживайте EV3 при установке четырёх стоек (97–100) и обеих опор до проверки на шаге 112."
+    ],
+    [
+     "Setze den Akku oder sechs AA-Zellen ein.",
+     "EV3 beim Einbau aller vier Pfosten (97–100) und beider Auflagen bis zur Prüfung in 112 abstützen."
+    ]
+   ],
+   "chapter": [
+    "Cradle",
+    "Vugge",
+    "Подвес",
+    "Träger"
+   ]
+  },
+  {
+   "id": "fit-117",
+   "refs": [
+    117,
+    118
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      117
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      118
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-119",
+   "refs": [
+    119,
+    120
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      119
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      120
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the back."
+    ],
+    [
+     "Sett inn fra baksiden."
+    ],
+    [
+     "Вставьте сзади."
+    ],
+    [
+     "Von hinten einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-121",
+   "refs": [
+    121,
+    122
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      121
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      122
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-123",
+   "refs": [
+    123,
+    124
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      123
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      124
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Fit from the front."
+    ],
+    [
+     "Sett inn fra forsiden."
+    ],
+    [
+     "Вставьте спереди."
+    ],
+    [
+     "Von vorne einsetzen."
+    ]
+   ]
+  },
+  {
+   "id": "fit-56",
+   "refs": [
+    56
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      56
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push the 15L upright onto five pins."
+    ],
+    [
+     "Trykk 15L-stolpen på fem pinner."
+    ],
+    [
+     "Наденьте стойку 15L на пять штифтов."
+    ],
+    [
+     "Schiebe den 15L-Pfosten auf fünf Stifte."
+    ]
+   ]
+  },
+  {
+   "id": "fit-62",
+   "refs": [
+    62
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      62
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push the 15L upright onto five pins."
+    ],
+    [
+     "Trykk 15L-stolpen på fem pinner."
+    ],
+    [
+     "Наденьте стойку 15L на пять штифтов."
+    ],
+    [
+     "Schiebe den 15L-Pfosten auf fünf Stifte."
+    ]
+   ]
+  },
+  {
+   "id": "fit-91",
+   "refs": [
+    91
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      91
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push the 15L upright onto five pins."
+    ],
+    [
+     "Trykk 15L-stolpen på fem pinner."
+    ],
+    [
+     "Наденьте стойку 15L на пять штифтов."
+    ],
+    [
+     "Schiebe den 15L-Pfosten auf fünf Stifte."
+    ]
+   ]
+  },
+  {
+   "id": "fit-97",
+   "refs": [
+    97
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      97
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push the 15L upright onto five pins."
+    ],
+    [
+     "Trykk 15L-stolpen på fem pinner."
+    ],
+    [
+     "Наденьте стойку 15L на пять штифтов."
+    ],
+    [
+     "Schiebe den 15L-Pfosten auf fünf Stifte."
+    ]
+   ]
+  },
+  {
+   "id": "fit-125",
+   "refs": [
+    125
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [],
+   "text": [
+    [
+     "Lay down 9L. Wrap the middle five holes with snug felt.",
+     "Start with 1.2 mm over the top for the pack or 8.4 mm for AA."
+    ],
+    [
+     "Legg ned 9L. Fest filt stramt rundt de fem midterste hullene.",
+     "Start med 1,2 mm på toppen for pakken eller 8,4 mm for AA."
+    ],
+    [
+     "Положите 9L. Плотно оберните фетром пять средних отверстий.",
+     "Сверху 1,2 мм для аккумулятора или 8,4 мм для AA."
+    ],
+    [
+     "9L hinlegen. Mittlere fünf Löcher eng mit Filz umwickeln.",
+     "Oben 1,2 mm für Akku oder 8,4 mm für AA."
+    ]
+   ],
+   "only": []
+  },
+  {
+   "id": "fit-126",
+   "refs": [
+    126,
+    127
+   ],
+   "eye": [
+    -1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      126
+     ],
+     [
+      -90.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      127
+     ],
+     [
+      -90.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push round ends into the two outer holes. Cross tips stay free."
+    ],
+    [
+     "Trykk runde ender inn i de to ytterhullene. La kryssendene stå fri."
+    ],
+    [
+     "Вставьте круглые концы в крайние отверстия. Крестовые концы свободны."
+    ],
+    [
+     "Runde Enden in die beiden äußeren Löcher drücken. Kreuzenden frei lassen."
+    ]
+   ],
+   "only": [
+    125
+   ]
+  },
+  {
+   "id": "fit-128",
+   "refs": [
+    128,
+    129
+   ],
+   "eye": [
+    -1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      128
+     ],
+     [
+      -90.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      129
+     ],
+     [
+      -90.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push the cross holes onto the axle tips."
+    ],
+    [
+     "Skyv krysshullene på akseltuppene."
+    ],
+    [
+     "Наденьте крестовые отверстия на концы осей."
+    ],
+    [
+     "Kreuzlöcher auf die Achsenden schieben."
+    ]
+   ],
+   "only": [
+    125,
+    126,
+    127
+   ]
+  },
+  {
+   "id": "seat-125",
+   "refs": [],
+   "eye": [
+    1.0,
+    0.8,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      125,
+      126,
+      127,
+      128,
+      129
+     ],
+     [
+      0,
+      120,
+      0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Lift the seat under the battery. Hold until pinned."
+    ],
+    [
+     "Løft setet under batteriet. Hold til det er festet."
+    ],
+    [
+     "Поднимите опору под батарею. Держите до крепления."
+    ],
+    [
+     "Auflage unter den Akku heben. Bis zum Feststecken halten."
+    ]
+   ],
+   "join": [
+    125,
+    126,
+    127,
+    128,
+    129
+   ]
+  },
+  {
+   "id": "fit-130",
+   "refs": [
+    143,
+    144
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      143
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      144
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push two red pins from the back, split tips first.",
+     "Seat both heads against the upright."
+    ],
+    [
+     "Skyv inn to røde pinner bakfra med splittenden først.",
+     "Trykk begge hodene mot stolpen."
+    ],
+    [
+     "Вставьте два красных штифта сзади разрезным концом вперёд.",
+     "Прижмите обе головки к стойке."
+    ],
+    [
+     "Zwei rote Stifte mit dem geschlitzten Ende voran von hinten einsetzen.",
+     "Beide Köpfe bis an den Pfosten drücken."
+    ]
+   ]
+  },
+  {
+   "id": "fit-132",
+   "refs": [
+    145,
+    146
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      145
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      146
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push two red pins from the front, split tips first.",
+     "Seat both heads against the upright."
+    ],
+    [
+     "Skyv inn to røde pinner forfra med splittenden først.",
+     "Trykk begge hodene mot stolpen."
+    ],
+    [
+     "Вставьте два красных штифта спереди разрезным концом вперёд.",
+     "Прижмите обе головки к стойке."
+    ],
+    [
+     "Zwei rote Stifte mit dem geschlitzten Ende voran von vorn einsetzen.",
+     "Beide Köpfe bis an den Pfosten drücken."
+    ]
+   ]
+  },
+  {
+   "id": "fit-134",
+   "refs": [
+    134
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [],
+   "text": [
+    [
+     "Lay down 9L. Wrap the middle five holes with snug felt.",
+     "Start with 1.2 mm over the top for the pack or 8.4 mm for AA."
+    ],
+    [
+     "Legg ned 9L. Fest filt stramt rundt de fem midterste hullene.",
+     "Start med 1,2 mm på toppen for pakken eller 8,4 mm for AA."
+    ],
+    [
+     "Положите 9L. Плотно оберните фетром пять средних отверстий.",
+     "Сверху 1,2 мм для аккумулятора или 8,4 мм для AA."
+    ],
+    [
+     "9L hinlegen. Mittlere fünf Löcher eng mit Filz umwickeln.",
+     "Oben 1,2 mm für Akku oder 8,4 mm für AA."
+    ]
+   ],
+   "only": []
+  },
+  {
+   "id": "fit-135",
+   "refs": [
+    135,
+    136
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      135
+     ],
+     [
+      90.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      136
+     ],
+     [
+      90.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push round ends into the two outer holes. Cross tips stay free."
+    ],
+    [
+     "Trykk runde ender inn i de to ytterhullene. La kryssendene stå fri."
+    ],
+    [
+     "Вставьте круглые концы в крайние отверстия. Крестовые концы свободны."
+    ],
+    [
+     "Runde Enden in die beiden äußeren Löcher drücken. Kreuzenden frei lassen."
+    ]
+   ],
+   "only": [
+    134
+   ]
+  },
+  {
+   "id": "fit-137",
+   "refs": [
+    137,
+    138
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      137
+     ],
+     [
+      90.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      138
+     ],
+     [
+      90.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push the cross holes onto the axle tips."
+    ],
+    [
+     "Skyv krysshullene på akseltuppene."
+    ],
+    [
+     "Наденьте крестовые отверстия на концы осей."
+    ],
+    [
+     "Kreuzlöcher auf die Achsenden schieben."
+    ]
+   ],
+   "only": [
+    134,
+    135,
+    136
+   ]
+  },
+  {
+   "id": "seat-134",
+   "refs": [],
+   "eye": [
+    1.0,
+    0.8,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      134,
+      135,
+      136,
+      137,
+      138
+     ],
+     [
+      0,
+      120,
+      0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Lift the seat under the battery. Hold until pinned."
+    ],
+    [
+     "Løft setet under batteriet. Hold til det er festet."
+    ],
+    [
+     "Поднимите опору под батарею. Держите до крепления."
+    ],
+    [
+     "Auflage unter den Akku heben. Bis zum Feststecken halten."
+    ]
+   ],
+   "join": [
+    134,
+    135,
+    136,
+    137,
+    138
+   ]
+  },
+  {
+   "id": "fit-139",
+   "refs": [
+    147,
+    148
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    -1.5
+   ],
+   "pull": [
+    [
+     [
+      147
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ],
+    [
+     [
+      148
+     ],
+     [
+      0.0,
+      0.0,
+      -90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push two red pins from the back, split tips first.",
+     "Seat both heads against the upright."
+    ],
+    [
+     "Skyv inn to røde pinner bakfra med splittenden først.",
+     "Trykk begge hodene mot stolpen."
+    ],
+    [
+     "Вставьте два красных штифта сзади разрезным концом вперёд.",
+     "Прижмите обе головки к стойке."
+    ],
+    [
+     "Zwei rote Stifte mit dem geschlitzten Ende voran von hinten einsetzen.",
+     "Beide Köpfe bis an den Pfosten drücken."
+    ]
+   ]
+  },
+  {
+   "id": "fit-141",
+   "refs": [
+    149,
+    150
+   ],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [
+    [
+     [
+      149
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ],
+    [
+     [
+      150
+     ],
+     [
+      0.0,
+      0.0,
+      90.0
+     ]
+    ]
+   ],
+   "text": [
+    [
+     "Push two red pins from the front, split tips first.",
+     "Seat both heads. Paper must drag on both pads without bowing the case.",
+     "Adjust felt if needed. Shake gently and reject movement."
+    ],
+    [
+     "Skyv inn to røde pinner forfra med splittenden først.",
+     "Trykk hodene helt inn. Papir skal klemmes mot begge puter uten at huset bøyes.",
+     "Juster filten. Rist lett og stopp ved bevegelse."
+    ],
+    [
+     "Вставьте два красных штифта спереди разрезным концом вперёд.",
+     "Прижмите головки. Бумага должна зажиматься на обеих опорах без прогиба корпуса.",
+     "Подгоните фетр. При лёгкой встряске сдвиг недопустим."
+    ],
+    [
+     "Zwei rote Stifte mit dem geschlitzten Ende voran von vorn einsetzen.",
+     "Köpfe anlegen. Papier muss an beiden Polstern klemmen, ohne das Gehäuse zu biegen.",
+     "Filz anpassen. Bei Bewegung im Rütteltest anhalten."
+    ]
+   ]
+  },
+  {
+   "id": "lead-a",
+   "refs": [],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [],
+   "text": [
+    [
+     "35 cm → A. Latch down on device, up on EV3.",
+     "Use a soft tie to the rear post at 3, above the EV3.",
+     "From the top of the 15L, pass a soft cord through hole 4. Loop loosely round the cable as shown."
+    ],
+    [
+     "35 cm → A. Låseflik ned på enheten, opp på EV3.",
+     "Fest med myk snor til bakre stolpe ved 3 over EV3.",
+     "Tre myk snor gjennom hull 4 fra toppen av 15L. Fest løst rundt kabelen som vist."
+    ],
+    [
+     "35 см → A. Защёлка вниз на устройстве, вверх на EV3.",
+     "Мягким шнуром привяжите к задней стойке у 3 выше EV3.",
+     "Пропустите мягкий шнур через четвёртое сверху отверстие 15L. Свободно обхватите кабель по рисунку."
+    ],
+    [
+     "35 cm → A. Rastnase am Gerät unten, am EV3 oben.",
+     "Mit weicher Schnur am hinteren Pfosten bei 3 über dem EV3 anbinden.",
+     "Weiche Schnur durch Loch 4 des 15L von oben führen. Wie gezeigt locker um das Kabel legen."
+    ]
+   ],
+   "routes": [
+    "A"
+   ],
+   "fixedRoutes": [],
+   "cables": {
+    "11146": 1
+   }
+  },
+  {
+   "id": "lead-1",
+   "refs": [],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [],
+   "text": [
+    [
+     "35 cm → 1. Latch down on device, up on EV3.",
+     "Use a soft tie to the front post at 1, above the EV3.",
+     "From the top of the 15L, pass a soft cord through hole 4. Loop loosely round the cable as shown."
+    ],
+    [
+     "35 cm → 1. Låseflik ned på enheten, opp på EV3.",
+     "Fest med myk snor til fremre stolpe ved 1 over EV3.",
+     "Tre myk snor gjennom hull 4 fra toppen av 15L. Fest løst rundt kabelen som vist."
+    ],
+    [
+     "35 см → 1. Защёлка вниз на устройстве, вверх на EV3.",
+     "Мягким шнуром привяжите к передней стойке у 1 выше EV3.",
+     "Пропустите мягкий шнур через четвёртое сверху отверстие 15L. Свободно обхватите кабель по рисунку."
+    ],
+    [
+     "35 cm → 1. Rastnase am Gerät unten, am EV3 oben.",
+     "Mit weicher Schnur am vorderen Pfosten bei 1 über dem EV3 anbinden.",
+     "Weiche Schnur durch Loch 4 des 15L von oben führen. Wie gezeigt locker um das Kabel legen."
+    ]
+   ],
+   "routes": [
+    "A",
+    "1"
+   ],
+   "fixedRoutes": [
+    "A"
+   ],
+   "cables": {
+    "11146": 1
+   }
+  },
+  {
+   "id": "lead-3",
+   "refs": [],
+   "eye": [
+    1.0,
+    -0.5,
+    1.5
+   ],
+   "pull": [],
+   "text": [
+    [
+     "50 cm → 3. Latch down on switch, up on EV3. Follow green S.",
+     "Tie loosely to front post at 3 (hole 4) with soft cord. Keep charger, stops and safety loops clear.",
+     "Before hanging, untie A and remove its whole blue lead. Set aside until 119."
+    ],
+    [
+     "50 cm → 3. Flik ned på bryter, opp på EV3. Følg grønn S.",
+     "Bind løst til fremre stolpe ved 3 (hull 4) med myk snor. Hold lader, stoppere og sikring fri.",
+     "Før oppheng, løsne A og ta av hele den blå kabelen. Legg den til side til 119."
+    ],
+    [
+     "50 см → 3. Защёлка вниз на кнопке, вверх на EV3. Уложите зелёный кабель буквой S.",
+     "Мягким шнуром свободно привяжите к передней стойке у 3 (отверстие 4) вдали от зарядки, упоров и страховки.",
+     "Перед подвеской развяжите A и полностью снимите синий кабель. Отложите до 119."
+    ],
+    [
+     "50 cm → 3. Rastnase am Taster unten, am EV3 oben. Grün in S-Form legen.",
+     "Mit weicher Schnur locker am vorderen Pfosten bei 3 (Loch 4) anbinden. Ladebuchse, Anschläge und Sicherungen frei halten.",
+     "Vor dem Aufhängen A losbinden und das ganze blaue Kabel bis 119 beiseitelegen."
+    ]
+   ],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ],
+   "fixedRoutes": [
+    "A",
+    "1"
+   ],
+   "cables": {
+    "11147": 1
+   }
+  },
+  {
+   "id": "thread",
+   "refs": [],
+   "pull": [],
+   "eye": [
+    1,
+    -0.5,
+    1.5
+   ],
+   "text": [
+    [
+     "Adult, power off. Support and thread between both roller pairs, under both tyres, through both frames and above the lower discs before fixing the end.",
+     "After fixing, take two thin cords over the rope between frames. Exit above the lower rails, then spread to separate seats.",
+     "Close each loop under its seat over a 3 mm spacer. Remove spacer. Clear tyres and controls."
+    ],
+    [
+     "Voksen, strøm av. Støtt og tre mellom begge rullepar, under begge dekk, gjennom begge rammer og over nedre skiver før enden festes.",
+     "Etter festing, legg to tynne snorer over tauet mellom rammene. Før ut over nedre bjelker, så til hvert sitt sete.",
+     "Lukk hver løkke under setet med 3 mm mellomlegg. Fjern mellomlegget. Hold dekk og knapper fri."
+    ],
+    [
+     "Взрослый, питание выключено. Подоприте вагон. До фиксации конца проденьте канат между обеими парами роликов, под шинами, через рамы и над нижними дисками.",
+     "После фиксации проведите два тонких шнура над канатом между рамами. Выведите над нижними балками и разведите к разным опорам.",
+     "Замкните под каждой опорой петлю с прокладкой 3 мм. Выньте прокладку. Не задевайте шины и кнопки."
+    ],
+    [
+     "Erwachsener, stromlos abstützen. Vor Befestigung des Endes zwischen beiden Rollenpaaren, unter beiden Reifen, durch beide Rahmen und über den unteren Scheiben einfädeln.",
+     "Nach dem Befestigen zwei dünne Schnüre zwischen den Rahmen über das Seil legen. Über den unteren Trägern nach außen, dann zu getrennten Auflagen führen.",
+     "Jede Schlaufe unter ihrer Auflage mit 3 mm Abstandsstück schließen. Dieses entfernen. Reifen und Tasten frei halten."
+    ]
+   ],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ],
+   "chapter": [
+    "On the rope",
+    "På tauet",
+    "На канате",
+    "Am Seil"
+   ]
+  },
+  {
+   "id": "stops",
+   "refs": [],
+   "pull": [],
+   "eye": [
+    1,
+    -0.5,
+    1.5
+   ],
+   "text": [
+    [
+     "Ends 165 mm above thick cushion. Loaded sag ≤25 mm. Lowest point including leads 15–50 mm clear throughout.",
+     "Adult, A unplugged. Support and hand-roll both ways before adding stops after 118.",
+     "Stop if the rope climbs a red rim or drifts, a roller drags, the frame rubs or a cord snags."
+    ],
+    [
+     "Ender 165 mm over tykk pute. Nedheng med vogn ≤25 mm. Laveste punkt med kabler 15–50 mm over puta hele veien.",
+     "Voksen, A frakoblet. Støtt og trill begge veier for hånd. Vent med stopperne til etter 118.",
+     "Stopp hvis tauet klatrer på en rød kant eller glir sidelengs, en rull går tregt, rammen gnisser eller en snor hekter seg fast."
+    ],
+    [
+     "Концы в 165 мм над толстой подушкой. Провис с вагоном ≤25 мм. От самой нижней точки с учётом кабелей до подушки везде 15–50 мм.",
+     "Взрослый, A отключён. Поддерживая вагон, прокатите вручную в обе стороны. Упоры ставьте после 118.",
+     "Стоп, если трос взбирается на красный ободок или уходит вбок, ролик заедает, рама трётся или шнур цепляется."
+    ],
+    [
+     "Enden 165 mm über dickem Kissen. Durchhang mit Wagen ≤25 mm. Tiefster Punkt samt Kabeln überall 15–50 mm über dem Kissen.",
+     "Erwachsener, A abgezogen. Wagen stützen und von Hand hin und her rollen. Anschläge erst nach 118.",
+     "Anhalten, wenn das Seil am roten Rand hochläuft oder seitlich wandert, eine Rolle klemmt, der Rahmen schleift oder eine Schnur hängen bleibt."
+    ]
+   ],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "id": "load",
+   "refs": [],
+   "pull": [],
+   "eye": [
+    1,
+    -0.5,
+    1.5
+   ],
+   "text": [
+    [
+     "Adult, A unplugged. Pull gently in all directions at quarter span.",
+     "Balance a 1 kg saddlebag on both seats for 60 s, clear of cushion.",
+     "Unload. Any opening, shift or contact? Support, remove, repair and retest."
+    ],
+    [
+     "Voksen, A ute. Trekk lett alle veier ved kvart spenn.",
+     "Balanser 1 kg i en dobbelveske på begge seter i 60 s, fri fra puten.",
+     "Avlast. Åpning, bevegelse eller kontakt? Støtt, ta ned, rett og prøv igjen."
+    ],
+    [
+     "Взрослый, A отключён. На четверти пролёта потяните во все стороны.",
+     "Подвесьте симметрично на обе опоры двойную сумку 1 кг на 60 с над подушкой.",
+     "Снимите груз. Зазор, сдвиг или касание? Подоприте, снимите, исправьте и повторите."
+    ],
+    [
+     "Erwachsener, A abgezogen. Bei Viertelspannweite sanft rundum ziehen.",
+     "1 kg Doppeltasche 60 s symmetrisch an beide Auflagen hängen, Kissen frei.",
+     "Entlasten. Öffnung, Versatz oder Berührung? Stützen, abnehmen, beheben und wiederholen."
+    ]
+   ],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "id": "foam",
+   "refs": [],
+   "eye": [
+    1,
+    -0.5,
+    1.5
+   ],
+   "pull": [],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ],
+   "text": [
+    [
+     "Power off. Support the car. Refit and tie A as in 113. Clamp split foam discs 400 mm from each end.",
+     "Push and swing by hand. Buttons alone must touch first and spring back.",
+     "Roll both ways. Stop for cable contact, snags, drift or any loose disc, switch or motor."
+    ],
+    [
+     "Strøm av. Støtt vogna. Koble og fest A som i 113. Klem fast delte skumskiver 400 mm fra endene.",
+     "Skyv og sving for hånd. Bare knappene skal treffe først og fjære tilbake.",
+     "Trill begge veier. Stopp ved kabelkontakt, hekting, sidevandring eller løs skive, bryter eller motor."
+    ],
+    [
+     "Питание выключено. Подоприте вагон. Верните и закрепите A как в 113. Зажмите разрезные диски в 400 мм от концов.",
+     "Покачайте и прокатите вручную. Сначала касаются только кнопки и сразу отпружинивают.",
+     "Прокатите в обе стороны. Стоп при касании кабелем, зацепе, боковом уходе или сдвиге диска, датчика или мотора."
+    ],
+    [
+     "Strom aus. Wagen stützen. A wie in 113 anschließen und anbinden. Geteilte Schaumstoffscheiben 400 mm vor den Enden festklemmen.",
+     "Von Hand schieben und schwenken. Nur Tasten dürfen zuerst treffen und zurückfedern.",
+     "In beide Richtungen rollen. Bei Kabelkontakt, Verhaken, Seitendrift oder loser Scheibe, Taster oder Motor anhalten."
+    ]
+   ]
+  },
+  {
+   "id": "brake",
+   "refs": [],
+   "eye": [
+    1,
+    -0.5,
+    1.5
+   ],
+   "pull": [],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ],
+   "text": [
+    [
+     "Support with tyres clear. Run shuttle.py and press centre.",
+     "Check tread moves away from 3 underneath. Press 3 then 1 for reverse and brake.",
+     "Restart supported and test Back. Stop if any check fails."
+    ],
+    [
+     "Støtt med frie dekk. Start shuttle.py og trykk midt.",
+     "Undersiden skal gå bort fra 3. Trykk 3 og 1 for retur og brems.",
+     "Prøv Tilbake ved ny start med støtte. Stopp ved feil."
+    ],
+    [
+     "Подоприте вагон со свободными шинами. Запустите shuttle.py и нажмите центр.",
+     "Низ шины идёт от 3. Нажмите 3 и 1 для реверса и торможения.",
+     "Повторите на опоре с Назад. При ошибке остановитесь."
+    ],
+    [
+     "Wagen mit freien Reifen stützen. shuttle.py starten, Mitte drücken.",
+     "Lauffläche unten von 3 weg. 3 und 1 für Umkehr und Bremse drücken.",
+     "Gestützt neu starten und Zurück prüfen. Bei Fehler abbrechen."
+    ]
+   ]
+  },
+  {
+   "id": "trip",
+   "refs": [],
+   "pull": [],
+   "eye": [
+    1,
+    -0.5,
+    1.5
+   ],
+   "text": [
+    [
+     "At the bottom choose Model files → shuttle.py → Open code in Brick Studio.",
+     "Start midway with both switches free. Press and release centre. Expect 3 then 1. Back stops immediately."
+    ],
+    [
+     "Velg Modellfiler → shuttle.py → Åpne kode i Brick Studio nederst.",
+     "Start midt på med frie brytere. Trykk og slipp midtknappen. Først 3, så 1. Tilbake stopper straks."
+    ],
+    [
+     "Внизу выберите Файлы модели → shuttle.py → Открыть код в Brick Studio.",
+     "Начните в центре со свободными кнопками. Нажмите и отпустите центр. Сначала 3, затем 1. Назад прерывает поездку."
+    ],
+    [
+     "Unten Modelldateien → shuttle.py → Code öffnen in Brick Studio wählen.",
+     "Mittig mit freien Tastern starten. Mitte drücken und loslassen. Erst 3, dann 1. Zurück bricht ab."
+    ]
+   ],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "id": "pins",
+   "refs": [],
+   "pull": [],
+   "eye": [
+    1,
+    -0.5,
+    1.5
+   ],
+   "text": [
+    [
+     "Power off and support the car. An adult frees one rope end. Remove stops and open both loops.",
+     "Free the three ties. Withdraw the loose rope and unplug leads.",
+     "Support both seats. Pull only their eight red pins straight out. Leave 34–35 in place."
+    ],
+    [
+     "Slå av og støtt vogna. En voksen løsner én ende av tauet. Fjern stopperne og åpne begge løkkene.",
+     "Løsne tre bånd. Trekk ut løst tau og koble fra kablene.",
+     "Støtt begge setene. Trekk bare de åtte røde setepinnene rett ut. La 34–35 stå."
+    ],
+    [
+     "Выключите и подоприте вагон. Взрослый отвязывает один конец каната. Снимите упоры и раскройте обе петли.",
+     "Развяжите три завязки. Вытяните ослабленный канат и отключите кабели.",
+     "Поддержите обе опоры. Вытяните прямо только восемь красных штифтов опор. Не трогайте 34–35."
+    ],
+    [
+     "Ausschalten und Wagen stützen. Ein Erwachsener löst ein Seilende. Anschläge abnehmen und beide Schlaufen öffnen.",
+     "Drei Schnüre lösen. Loses Seil herausziehen und Kabel abziehen.",
+     "Beide Auflagen stützen. Nur ihre acht roten Stifte gerade herausziehen. 34–35 bleiben montiert."
+    ]
+   ],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ],
+   "chapter": [
+    "Change the batteries",
+    "Bytt batteriene",
+    "Замена батарей",
+    "Batterien wechseln"
+   ],
+   "optional": 1
+  },
+  {
+   "id": "seats",
+   "refs": [],
+   "pull": [],
+   "eye": [
+    1,
+    -0.5,
+    1.5
+   ],
+   "text": [
+    [
+     "Lower both seats together. Change the battery. Reverse the moves and repeat the safety checks."
+    ],
+    [
+     "Senk begge setene. Bytt batteriet. Monter i motsatt rekkefølge og gjenta kontrollene."
+    ],
+    [
+     "Опустите обе опоры. Замените батарею. Соберите в обратном порядке и повторите проверки."
+    ],
+    [
+     "Beide Auflagen absenken. Batterie wechseln. Umgekehrt zusammenbauen und alle Prüfungen wiederholen."
+    ]
+   ],
+   "routes": [
+    "A",
+    "1",
+    "3"
+   ],
+   "optional": 1
+  }
+ ]
+}

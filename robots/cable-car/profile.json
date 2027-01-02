@@ -1,0 +1,21 @@
+{
+  "id": "cable-car",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://github.com/aacchhee/ev3-models",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "cable-car",
+      "name": "Cable Car",
+      "kit": 45544,
+      "lesson": "cable-car",
+      "ports": {
+        "A": "medium",
+        "1": "touch",
+        "3": "touch"
+      },
+      "optional": ""
+    }
+  ]
+}
